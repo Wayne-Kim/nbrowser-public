@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "kn",
-  "updatedAt": "2026-12-26T11:38:11Z",
-  "checkedAt": "2026-12-26T11:38:11Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "sports",
@@ -108,28 +108,44 @@
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ರೈಲುಸಾರಿಗೆ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%B0%E0%B3%88%E0%B2%B2%E0%B3%81%E0%B2%B8%E0%B2%BE%E0%B2%B0%E0%B2%BF%E0%B2%97%E0%B3%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1dd9f6b330059719520529a6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ದೂರದರ್ಶಕ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%A6%E0%B3%82%E0%B2%B0%E0%B2%A6%E0%B2%B0%E0%B3%8D%E0%B2%B6%E0%B2%95",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c16805f987f42d0e535b1e12.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಸೂಕ್ಷ್ಮ ದರ್ಶಕ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%B8%E0%B3%82%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B3%8D%E0%B2%AE_%E0%B2%A6%E0%B2%B0%E0%B3%8D%E0%B2%B6%E0%B2%95",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "dad66251b025dbd574a2d56c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಅಂತರಜಾಲ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%85%E0%B2%82%E0%B2%A4%E0%B2%B0%E0%B2%9C%E0%B2%BE%E0%B2%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
@@ -271,21 +287,33 @@
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಇಸ್ಪೀಟಾಟ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%87%E0%B2%B8%E0%B3%8D%E0%B2%AA%E0%B3%80%E0%B2%9F%E0%B2%BE%E0%B2%9F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f6ba04af2483a7a630f46129.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಚದುರಂಗ (ಆಟ)",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%A6%E0%B3%81%E0%B2%B0%E0%B2%82%E0%B2%97_(%E0%B2%86%E0%B2%9F)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8210923d44a195e9fe3c53f0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಗಾಳಿಪಟ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%97%E0%B2%BE%E0%B2%B3%E0%B2%BF%E0%B2%AA%E0%B2%9F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "61df93a5c09f5bba73c6e4f0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -376,7 +404,11 @@
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ತಾಜ್ ಮಹಲ್",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%A4%E0%B2%BE%E0%B2%9C%E0%B3%8D_%E0%B2%AE%E0%B2%B9%E0%B2%B2%E0%B3%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6fe874d0aa33775156069761.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -460,7 +492,11 @@
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಚಹಾ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%9A%E0%B2%B9%E0%B2%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e9d6a0c3d201770af9cd4ccf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -533,14 +569,22 @@
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಕಲೆ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%95%E0%B2%B2%E0%B3%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "58ac6446514d4d4e2e498141.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ವಾಸ್ತುಕಲೆ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%B5%E0%B2%BE%E0%B2%B8%E0%B3%8D%E0%B2%A4%E0%B3%81%E0%B2%95%E0%B2%B2%E0%B3%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e326c10b1d8b3df0d19b79b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -679,7 +723,11 @@
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಬೇಸ್ಬಾಲ್",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%AC%E0%B3%87%E0%B2%B8%E0%B3%8D%E0%B2%AC%E0%B2%BE%E0%B2%B2%E0%B3%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5575d5d6ce5073575c460323.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -693,14 +741,22 @@
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಬಾಕ್ಸಿಂಗ್",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%AC%E0%B2%BE%E0%B2%95%E0%B3%8D%E0%B2%B8%E0%B2%BF%E0%B2%82%E0%B2%97%E0%B3%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f52c82eca8141706ea6b57bf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಬ್ಯಾಸ್ಕೆಟ್‌ಬಾಲ್‌",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%AC%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%B8%E0%B3%8D%E0%B2%95%E0%B3%86%E0%B2%9F%E0%B3%8D%E2%80%8C%E0%B2%AC%E0%B2%BE%E0%B2%B2%E0%B3%8D%E2%80%8C",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ece4ba3869783b97e6eed405.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -751,28 +807,44 @@
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಆನೆ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%86%E0%B2%A8%E0%B3%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c9d445890888efc78c311fc1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಜಿರಾಫೆ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%9C%E0%B2%BF%E0%B2%B0%E0%B2%BE%E0%B2%AB%E0%B3%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "848992e259b678970375cfb7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಮಳೆಕಾಡು",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%AE%E0%B2%B3%E0%B3%86%E0%B2%95%E0%B2%BE%E0%B2%A1%E0%B3%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "77605d879faaec56e64368cd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "ವಿಕಿಪೀಡಿಯ",
       "title": "ಹಿಮ ಚಿರತೆ",
       "url": "https://kn.wikipedia.org/wiki/%E0%B2%B9%E0%B2%BF%E0%B2%AE_%E0%B2%9A%E0%B2%BF%E0%B2%B0%E0%B2%A4%E0%B3%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "57953efc02c013dc982b8d17.jpg",
+        "source": "article"
+      }
     }
   ]
 }

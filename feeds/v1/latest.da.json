@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "da",
-  "updatedAt": "2026-12-26T11:37:39Z",
-  "checkedAt": "2026-12-26T11:37:39Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "science",
@@ -165,8 +165,8 @@
       "url": "https://da.wikipedia.org/wiki/Internet",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "d4dff8839a4b0f42b15c98bb.jpg"
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
       }
     },
     {
@@ -185,7 +185,11 @@
       "source": "Wikipedia",
       "title": "Cykel",
       "url": "https://da.wikipedia.org/wiki/Cykel",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "41e8436691370078b66c1cbd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -199,14 +203,22 @@
       "source": "Wikipedia",
       "title": "Elektromotor",
       "url": "https://da.wikipedia.org/wiki/Elektromotor",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9b7f58022c96aacaa85dc9ea.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Solcelle",
       "url": "https://da.wikipedia.org/wiki/Solcelle",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "90faf040f702691ca94afc4a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -378,7 +390,11 @@
       "source": "Wikipedia",
       "title": "Skak",
       "url": "https://da.wikipedia.org/wiki/Skak",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -440,14 +456,22 @@
       "source": "Wikipedia",
       "title": "Paris",
       "url": "https://da.wikipedia.org/wiki/Paris",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "27baa1ee42c5ac2156240982.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Colosseum",
       "url": "https://da.wikipedia.org/wiki/Colosseum",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2b8c70c543f74f106e3685d3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -523,14 +547,22 @@
       "source": "Wikipedia",
       "title": "Te",
       "url": "https://da.wikipedia.org/wiki/Te",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "26e340663342625f0bee4411.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Pasta",
       "url": "https://da.wikipedia.org/wiki/Pasta",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "25d7d0f2e980fc63bec4e9e2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -592,21 +624,33 @@
       "source": "Wikipedia",
       "title": "Kunst",
       "url": "https://da.wikipedia.org/wiki/Kunst",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Maleri",
       "url": "https://da.wikipedia.org/wiki/Maleri",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f953702d8137be9a524fad52.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Violin",
       "url": "https://da.wikipedia.org/wiki/Violin",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a9f8915e88736e654ff2b463.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -734,28 +778,44 @@
       "source": "Wikipedia",
       "title": "Fodbold",
       "url": "https://da.wikipedia.org/wiki/Fodbold",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Olympiske lege",
       "url": "https://da.wikipedia.org/wiki/Olympiske_lege",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Bueskydning",
       "url": "https://da.wikipedia.org/wiki/Bueskydning",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "63f7739e6156c96aaa0ffe11.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Basketball",
       "url": "https://da.wikipedia.org/wiki/Basketball",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "36e48db711dba36b4638527c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -835,14 +895,22 @@
       "source": "Wikipedia",
       "title": "Koralrev",
       "url": "https://da.wikipedia.org/wiki/Koralrev",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bba8e55469c57a11c9e40e7b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Regnskov",
       "url": "https://da.wikipedia.org/wiki/Regnskov",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "197f063e9e4b490ae5699351.jpg",
+        "source": "article"
+      }
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "ta",
-  "updatedAt": "2026-12-26T11:39:11Z",
-  "checkedAt": "2026-12-26T11:39:11Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -86,28 +86,44 @@
       "source": "விக்கிப்பீடியா",
       "title": "தானியங்கி",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AE%BE%E0%AE%A9%E0%AE%BF%E0%AE%AF%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "விக்கிப்பீடியா",
       "title": "இருப்புப்பாதைப் போக்குவரத்து",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%87%E0%AE%B0%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%A4%E0%AF%88%E0%AE%AA%E0%AF%8D_%E0%AE%AA%E0%AF%8B%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%B5%E0%AE%B0%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "371eee6cc524405912cc4c75.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "விக்கிப்பீடியா",
       "title": "கணினி",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%A3%E0%AE%BF%E0%AE%A9%E0%AE%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5ad0f1cad2b7b91eb74bc80f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "விக்கிப்பீடியா",
       "title": "தொலைபேசி",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%A4%E0%AF%8A%E0%AE%B2%E0%AF%88%E0%AE%AA%E0%AF%87%E0%AE%9A%E0%AE%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f1fa9587d111a026640cc8d1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -257,7 +273,11 @@
       "source": "விக்கிப்பீடியா",
       "title": "சதுரங்கம்",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%9A%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%AE%E0%AF%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -432,14 +452,22 @@
       "source": "விக்கிப்பீடியா",
       "title": "பீத்சா",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%AA%E0%AF%80%E0%AE%A4%E0%AF%8D%E0%AE%9A%E0%AE%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "297f3f117ca7650399aed611.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "விக்கிப்பீடியா",
       "title": "நெல்",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%A8%E0%AF%86%E0%AE%B2%E0%AF%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "124b038a142228df9a7ec059.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -508,14 +536,22 @@
       "source": "விக்கிப்பீடியா",
       "title": "கித்தார்",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%BF%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BE%E0%AE%B0%E0%AF%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "771259e5df802c35666e71db.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "விக்கிப்பீடியா",
       "title": "கலை",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%B2%E0%AF%88",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bcd269e44ecfa26e0ea00d74.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -566,14 +602,22 @@
       "source": "விக்கிப்பீடியா",
       "title": "விசித்திரக் கதை",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%B5%E0%AE%BF%E0%AE%9A%E0%AE%BF%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%A4%E0%AF%88",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2a82d7924b85ad6859de928a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "விக்கிப்பீடியா",
       "title": "மகாபாரதம்",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%AE%E0%AE%95%E0%AE%BE%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AE%A4%E0%AE%AE%E0%AF%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca51c71030d6c478f78e2819.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -649,21 +693,33 @@
       "source": "விக்கிப்பீடியா",
       "title": "கால்பந்து கூட்டமைப்பு",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%95%E0%AE%BE%E0%AE%B2%E0%AF%8D%E0%AE%AA%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AF%81_%E0%AE%95%E0%AF%82%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%88%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "விக்கிப்பீடியா",
       "title": "ஒலிம்பிக்கு விளையாட்டுகள்",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%92%E0%AE%B2%E0%AE%BF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81_%E0%AE%B5%E0%AE%BF%E0%AE%B3%E0%AF%88%E0%AE%AF%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "விக்கிப்பீடியா",
       "title": "அடிபந்தாட்டம்",
       "url": "https://ta.wikipedia.org/wiki/%E0%AE%85%E0%AE%9F%E0%AE%BF%E0%AE%AA%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%AE%E0%AF%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5575d5d6ce5073575c460323.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",

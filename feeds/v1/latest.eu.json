@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "eu",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -70,14 +70,22 @@
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://eu.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Robot",
       "url": "https://eu.wikipedia.org/wiki/Robot",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7738a2b4cd2cfc18f1eef6dc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -318,7 +326,11 @@
       "source": "Wikipedia",
       "title": "Venezia",
       "url": "https://eu.wikipedia.org/wiki/Venezia",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9315993e750e43ab2a105e75.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -464,28 +476,44 @@
       "source": "Wikipedia",
       "title": "Biolin",
       "url": "https://eu.wikipedia.org/wiki/Biolin",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "435b3810bcdd5b85ce41f148.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Museo",
       "url": "https://eu.wikipedia.org/wiki/Museo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1bdf5032d37dc2ab261710b8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Buztingintza",
       "url": "https://eu.wikipedia.org/wiki/Buztingintza",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c0e7a13e32dce08755d039c6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Margolaritza",
       "url": "https://eu.wikipedia.org/wiki/Margolaritza",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "716e046e1a82d16acf4461ad.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -624,21 +652,33 @@
       "source": "Wikipedia",
       "title": "Olinpiar Jokoak",
       "url": "https://eu.wikipedia.org/wiki/Olinpiar_Jokoak",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Futbol",
       "url": "https://eu.wikipedia.org/wiki/Futbol",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Beisbol",
       "url": "https://eu.wikipedia.org/wiki/Beisbol",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5575d5d6ce5073575c460323.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -696,28 +736,45 @@
       "source": "Wikipedia",
       "title": "Jirafa",
       "url": "https://eu.wikipedia.org/wiki/Jirafa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bcc048cb584b6fb4b203a64.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Tigre",
       "url": "https://eu.wikipedia.org/wiki/Tigre",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "add63e28f9c8461414bf7cbf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Euri-oihan",
       "url": "https://eu.wikipedia.org/wiki/Euri-oihan",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3d042a0499d6a62e5068d31d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Kolibri",
       "url": "https://eu.wikipedia.org/wiki/Kolibri",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b2f35208d7078aa43f4baf5a.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

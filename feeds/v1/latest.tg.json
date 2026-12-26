@@ -39,28 +39,44 @@
       "source": "Википедиа",
       "title": "Нерӯгоҳ",
       "url": "https://tg.wikipedia.org/wiki/%D0%9D%D0%B5%D1%80%D3%AF%D0%B3%D0%BE%D2%B3",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0f9f7b1727dc8eac914ecb88.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Википедиа",
       "title": "Интернет",
       "url": "https://tg.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Википедиа",
       "title": "Роёна",
       "url": "https://tg.wikipedia.org/wiki/%D0%A0%D0%BE%D1%91%D0%BD%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51eed549d5faeefce8fa8906.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Википедиа",
       "title": "Худрав",
       "url": "https://tg.wikipedia.org/wiki/%D0%A5%D1%83%D0%B4%D1%80%D0%B0%D0%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d8deba4ad4536700edf8f6e9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -340,28 +356,44 @@
       "source": "Википедиа",
       "title": "Гандум",
       "url": "https://tg.wikipedia.org/wiki/%D0%93%D0%B0%D0%BD%D0%B4%D1%83%D0%BC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f92f5be1797d4a64be066b0a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Википедиа",
       "title": "Намак",
       "url": "https://tg.wikipedia.org/wiki/%D0%9D%D0%B0%D0%BC%D0%B0%D0%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c6d1760d561438a54f975dc4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Википедиа",
       "title": "Чой",
       "url": "https://tg.wikipedia.org/wiki/%D0%A7%D0%BE%D0%B9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e5918d917a9379b6c3e84d9c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Википедиа",
       "title": "Биринҷ",
       "url": "https://tg.wikipedia.org/wiki/%D0%91%D0%B8%D1%80%D0%B8%D0%BD%D2%B7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d7b2508edb5bd732c4a04bcd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -375,7 +407,11 @@
       "source": "Википедиа",
       "title": "Шир",
       "url": "https://tg.wikipedia.org/wiki/%D0%A8%D0%B8%D1%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5dfd73bd627b55a3394758c3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -418,7 +454,11 @@
       "source": "Википедиа",
       "title": "Хона",
       "url": "https://tg.wikipedia.org/wiki/%D0%A5%D0%BE%D0%BD%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ba8452e83ed47aa74b4af876.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -439,7 +479,11 @@
       "source": "Википедиа",
       "title": "Фортепиано",
       "url": "https://tg.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D1%82%D0%B5%D0%BF%D0%B8%D0%B0%D0%BD%D0%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9c77240655e380e39b8443c0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -479,28 +523,44 @@
       "source": "Википедиа",
       "title": "Рӯзнома",
       "url": "https://tg.wikipedia.org/wiki/%D0%A0%D3%AF%D0%B7%D0%BD%D0%BE%D0%BC%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3abe673773aaf5e0bbc79823.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Википедиа",
       "title": "Донишнома",
       "url": "https://tg.wikipedia.org/wiki/%D0%94%D0%BE%D0%BD%D0%B8%D1%88%D0%BD%D0%BE%D0%BC%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bb94a066fb1920d22349689.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Википедиа",
       "title": "Адабиёти кӯдак",
       "url": "https://tg.wikipedia.org/wiki/%D0%90%D0%B4%D0%B0%D0%B1%D0%B8%D1%91%D1%82%D0%B8_%D0%BA%D3%AF%D0%B4%D0%B0%D0%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "132ca072991de0a0259f7a21.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Википедиа",
       "title": "Устура",
       "url": "https://tg.wikipedia.org/wiki/%D0%A3%D1%81%D1%82%D1%83%D1%80%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f8243e63438f6295ad3927a0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -558,14 +618,22 @@
       "source": "Википедиа",
       "title": "Лигаи Қаҳрамонҳои УЕФА",
       "url": "https://tg.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B3%D0%B0%D0%B8_%D2%9A%D0%B0%D2%B3%D1%80%D0%B0%D0%BC%D0%BE%D0%BD%D2%B3%D0%BE%D0%B8_%D0%A3%D0%95%D0%A4%D0%90",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c40212a207ff3c7c09501919.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Википедиа",
       "title": "Ҳокейи рӯи ях",
       "url": "https://tg.wikipedia.org/wiki/%D2%B2%D0%BE%D0%BA%D0%B5%D0%B9%D0%B8_%D1%80%D3%AF%D0%B8_%D1%8F%D1%85",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "704194f311f3e1fc12035a18.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -579,7 +647,11 @@
       "source": "Википедиа",
       "title": "Камонварӣ",
       "url": "https://tg.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BC%D0%BE%D0%BD%D0%B2%D0%B0%D1%80%D3%A3",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "63f7739e6156c96aaa0ffe11.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -671,5 +743,6 @@
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

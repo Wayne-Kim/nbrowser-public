@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "el",
-  "updatedAt": "2026-12-26T11:40:18Z",
-  "checkedAt": "2026-12-26T11:40:18Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -130,21 +130,33 @@
       "source": "Βικιπαίδεια",
       "title": "Διαδίκτυο",
       "url": "https://el.wikipedia.org/wiki/%CE%94%CE%B9%CE%B1%CE%B4%CE%AF%CE%BA%CF%84%CF%85%CE%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Βικιπαίδεια",
       "title": "Ηλεκτρονικός υπολογιστής",
       "url": "https://el.wikipedia.org/wiki/%CE%97%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%BF%CE%BD%CE%B9%CE%BA%CF%8C%CF%82_%CF%85%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CF%84%CE%AE%CF%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7ab8bab9c1d0ac8f281cdb01.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Βικιπαίδεια",
       "title": "Τηλεσκόπιο",
       "url": "https://el.wikipedia.org/wiki/%CE%A4%CE%B7%CE%BB%CE%B5%CF%83%CE%BA%CF%8C%CF%80%CE%B9%CE%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9ebdfd545e8a8178101ff080.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -283,14 +295,22 @@
       "source": "Βικιπαίδεια",
       "title": "Σκάκι",
       "url": "https://el.wikipedia.org/wiki/%CE%A3%CE%BA%CE%AC%CE%BA%CE%B9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Βικιπαίδεια",
       "title": "Ντόμινο",
       "url": "https://el.wikipedia.org/wiki/%CE%9D%CF%84%CF%8C%CE%BC%CE%B9%CE%BD%CE%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "db610a14b5436d6bfa2a8dd7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -304,7 +324,11 @@
       "source": "Βικιπαίδεια",
       "title": "Τάβλι",
       "url": "https://el.wikipedia.org/wiki/%CE%A4%CE%AC%CE%B2%CE%BB%CE%B9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e87302eea48ca1a512b310e5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -476,7 +500,11 @@
       "source": "Βικιπαίδεια",
       "title": "Πίτσα",
       "url": "https://el.wikipedia.org/wiki/%CE%A0%CE%AF%CF%84%CF%83%CE%B1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1e496e93db3092b8d7f17a6e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -527,14 +555,22 @@
       "source": "Βικιπαίδεια",
       "title": "Αρχιτεκτονική",
       "url": "https://el.wikipedia.org/wiki/%CE%91%CF%81%CF%87%CE%B9%CF%84%CE%B5%CE%BA%CF%84%CE%BF%CE%BD%CE%B9%CE%BA%CE%AE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3d1d0eb2fab8b260b96db002.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Βικιπαίδεια",
       "title": "Μουσείο",
       "url": "https://el.wikipedia.org/wiki/%CE%9C%CE%BF%CF%85%CF%83%CE%B5%CE%AF%CE%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ab83e3606ef89cc426d05b84.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -548,7 +584,11 @@
       "source": "Βικιπαίδεια",
       "title": "Χορός",
       "url": "https://el.wikipedia.org/wiki/%CE%A7%CE%BF%CF%81%CF%8C%CF%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0bf9c3356ab7acae533e403b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -676,35 +716,55 @@
       "source": "Βικιπαίδεια",
       "title": "Ποδόσφαιρο",
       "url": "https://el.wikipedia.org/wiki/%CE%A0%CE%BF%CE%B4%CF%8C%CF%83%CF%86%CE%B1%CE%B9%CF%81%CE%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "497f08e4e9886071a54878ab.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Βικιπαίδεια",
       "title": "Πετοσφαίριση",
       "url": "https://el.wikipedia.org/wiki/%CE%A0%CE%B5%CF%84%CE%BF%CF%83%CF%86%CE%B1%CE%AF%CF%81%CE%B9%CF%83%CE%B7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2dccf4d1611166056812e0fe.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Βικιπαίδεια",
       "title": "Ολυμπιακοί Αγώνες",
       "url": "https://el.wikipedia.org/wiki/%CE%9F%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CE%BF%CE%AF_%CE%91%CE%B3%CF%8E%CE%BD%CE%B5%CF%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Βικιπαίδεια",
       "title": "Καλαθοσφαίριση",
       "url": "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CE%BB%CE%B1%CE%B8%CE%BF%CF%83%CF%86%CE%B1%CE%AF%CF%81%CE%B9%CF%83%CE%B7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1941bdd86f7bead03d6129f3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Βικιπαίδεια",
       "title": "Τρέξιμο",
       "url": "https://el.wikipedia.org/wiki/%CE%A4%CF%81%CE%AD%CE%BE%CE%B9%CE%BC%CE%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "53162259d7899292617d930a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -788,7 +848,11 @@
       "source": "Βικιπαίδεια",
       "title": "Τίγρη",
       "url": "https://el.wikipedia.org/wiki/%CE%A4%CE%AF%CE%B3%CF%81%CE%B7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c4b4ef181c5720173ee81743.jpg",
+        "source": "article"
+      }
     }
   ]
 }

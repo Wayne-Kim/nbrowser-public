@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "ca",
-  "updatedAt": "2026-12-26T11:36:38Z",
-  "checkedAt": "2026-12-26T11:36:38Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "culture",
@@ -108,21 +108,33 @@
       "source": "Viquipèdia",
       "title": "Ordinador",
       "url": "https://ca.wikipedia.org/wiki/Ordinador",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c21d6aca97f74ff632ae9eee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Viquipèdia",
       "title": "Robot",
       "url": "https://ca.wikipedia.org/wiki/Robot",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "977299b1a63c295f79b7c16b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Viquipèdia",
       "title": "Internet",
       "url": "https://ca.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "science",
@@ -360,21 +372,33 @@
       "source": "Viquipèdia",
       "title": "París",
       "url": "https://ca.wikipedia.org/wiki/Par%C3%ADs",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a41234a7f01677df74a1cd73.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Viquipèdia",
       "title": "Taj Mahal",
       "url": "https://ca.wikipedia.org/wiki/Taj_Mahal",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2ab7360ee55ac05402063431.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Viquipèdia",
       "title": "Mont Fuji",
       "url": "https://ca.wikipedia.org/wiki/Mont_Fuji",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ed01628e5f8018671d80a903.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -513,28 +537,44 @@
       "source": "Viquipèdia",
       "title": "Art",
       "url": "https://ca.wikipedia.org/wiki/Art",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "Viquipèdia",
       "title": "Escultura",
       "url": "https://ca.wikipedia.org/wiki/Escultura",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d9226ccc8b4a7b1a35c1ecd0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Viquipèdia",
       "title": "Música",
       "url": "https://ca.wikipedia.org/wiki/M%C3%BAsica",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5f7f130aae0de55a27603c04.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Viquipèdia",
       "title": "Museu",
       "url": "https://ca.wikipedia.org/wiki/Museu",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0d1e1ea0b109ba187ab06b22.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -695,14 +735,22 @@
       "source": "Viquipèdia",
       "title": "Jocs Olímpics",
       "url": "https://ca.wikipedia.org/wiki/Jocs_Ol%C3%ADmpics",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Viquipèdia",
       "title": "Boxa",
       "url": "https://ca.wikipedia.org/wiki/Boxa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f52c82eca8141706ea6b57bf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -782,7 +830,11 @@
       "source": "Viquipèdia",
       "title": "Elefants",
       "url": "https://ca.wikipedia.org/wiki/Elefants",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5afbb5744edac32a1f2b084e.jpg",
+        "source": "article"
+      }
     }
   ]
 }

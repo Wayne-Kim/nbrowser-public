@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "nl",
-  "updatedAt": "2026-12-26T11:40:50Z",
-  "checkedAt": "2026-12-26T11:40:50Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "science",
@@ -152,28 +152,44 @@
       "source": "Wikipedia",
       "title": "Telescoop (optica)",
       "url": "https://nl.wikipedia.org/wiki/Telescoop_(optica)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8c5a3209db3c4cfa1b044622.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Computer",
       "url": "https://nl.wikipedia.org/wiki/Computer",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f9d06c174c7fa411ea3d5d11.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Elektromotor",
       "url": "https://nl.wikipedia.org/wiki/Elektromotor",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bebcf03177531a7028fad524.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://nl.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "science",
@@ -257,7 +273,11 @@
       "source": "Wikipedia",
       "title": "Melkweg (sterrenstelsel)",
       "url": "https://nl.wikipedia.org/wiki/Melkweg_(sterrenstelsel)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "732b1c0b327548599f63d129.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -319,7 +339,11 @@
       "source": "Wikipedia",
       "title": "Kaartspel",
       "url": "https://nl.wikipedia.org/wiki/Kaartspel",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c672a3883b9c3a6fa64645f1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -333,7 +357,11 @@
       "source": "Wikipedia",
       "title": "Mahjong",
       "url": "https://nl.wikipedia.org/wiki/Mahjong",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9c550cec4d24ebc6d9c70222.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -395,7 +423,11 @@
       "source": "Wikipedia",
       "title": "Himalaya",
       "url": "https://nl.wikipedia.org/wiki/Himalaya",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1d45ddb4fa52849a6c94a76c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -409,7 +441,11 @@
       "source": "Wikipedia",
       "title": "Istanbul",
       "url": "https://nl.wikipedia.org/wiki/Istanbul",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "03d0de5b2fbc0cf897cd6827.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -471,21 +507,33 @@
       "source": "Wikipedia",
       "title": "Koffie (drank)",
       "url": "https://nl.wikipedia.org/wiki/Koffie_(drank)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c288e8c131ba4e225bf01fb6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Kaas",
       "url": "https://nl.wikipedia.org/wiki/Kaas",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0d6306642845586c4017c399.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Brood",
       "url": "https://nl.wikipedia.org/wiki/Brood",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2e6fef0a054a6e94a586a01d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -547,21 +595,33 @@
       "source": "Wikipedia",
       "title": "Schilderkunst",
       "url": "https://nl.wikipedia.org/wiki/Schilderkunst",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e71703cbd89ede5a9f883d97.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Muziek",
       "url": "https://nl.wikipedia.org/wiki/Muziek",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "dd23f840ee24ef4746e4e1b2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Piano (instrument)",
       "url": "https://nl.wikipedia.org/wiki/Piano_(instrument)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5c2d11b9264bd31a2d78a429.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -645,7 +705,11 @@
       "source": "Wikipedia",
       "title": "Mahabharata",
       "url": "https://nl.wikipedia.org/wiki/Mahabharata",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca51c71030d6c478f78e2819.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -696,28 +760,44 @@
       "source": "Wikipedia",
       "title": "Basketbal",
       "url": "https://nl.wikipedia.org/wiki/Basketbal",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ece4ba3869783b97e6eed405.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Honkbal",
       "url": "https://nl.wikipedia.org/wiki/Honkbal",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "54313b7a4dfec0b7faacc55c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Tennis",
       "url": "https://nl.wikipedia.org/wiki/Tennis",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "96dc238e9a3203c3dbf481eb.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Olympische Spelen",
       "url": "https://nl.wikipedia.org/wiki/Olympische_Spelen",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "nature",
@@ -768,28 +848,44 @@
       "source": "Wikipedia",
       "title": "Reuzenpanda",
       "url": "https://nl.wikipedia.org/wiki/Reuzenpanda",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7c2cb68cc2d936cca9f9cb48.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Olifanten",
       "url": "https://nl.wikipedia.org/wiki/Olifanten",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "039ce9b38b7ae79042062f8e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Orchideeënfamilie",
       "url": "https://nl.wikipedia.org/wiki/Orchidee%C3%ABnfamilie",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "58e2bf5537fd9f8b8676a99f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Kolibries",
       "url": "https://nl.wikipedia.org/wiki/Kolibries",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "04271459e6331c0d9c44067c.jpg",
+        "source": "article"
+      }
     }
   ]
 }

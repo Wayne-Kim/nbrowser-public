@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "yi",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -41,14 +41,22 @@
       "source": "װיקיפּעדיע",
       "title": "אינטערנעט",
       "url": "https://yi.wikipedia.org/wiki/%D7%90%D7%99%D7%A0%D7%98%D7%A2%D7%A8%D7%A0%D7%A2%D7%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "װיקיפּעדיע",
       "title": "טעלעפאן",
       "url": "https://yi.wikipedia.org/wiki/%D7%98%D7%A2%D7%9C%D7%A2%D7%A4%D7%90%D7%9F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5305e773e08fb74f81209c13.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -62,7 +70,11 @@
       "source": "װיקיפּעדיע",
       "title": "קאמפיוטער",
       "url": "https://yi.wikipedia.org/wiki/%D7%A7%D7%90%D7%9E%D7%A4%D7%99%D7%95%D7%98%D7%A2%D7%A8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51eed549d5faeefce8fa8906.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
@@ -142,14 +154,22 @@
       "source": "װיקיפּעדיע",
       "title": "זון סיסטעם",
       "url": "https://yi.wikipedia.org/wiki/%D7%96%D7%95%D7%9F_%D7%A1%D7%99%D7%A1%D7%98%D7%A2%D7%9D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "18a8ab1b12bf5253cf590f13.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "װיקיפּעדיע",
       "title": "לבנה",
       "url": "https://yi.wikipedia.org/wiki/%D7%9C%D7%91%D7%A0%D7%94",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "77ef9f546ccb52f788b9809c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -218,7 +238,11 @@
       "source": "װיקיפּעדיע",
       "title": "גא",
       "url": "https://yi.wikipedia.org/wiki/%D7%92%D7%90",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "78192945d8787f5bb2ff28b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -301,7 +325,11 @@
       "source": "װיקיפּעדיע",
       "title": "אייפל טורעם",
       "url": "https://yi.wikipedia.org/wiki/%D7%90%D7%99%D7%99%D7%A4%D7%9C_%D7%98%D7%95%D7%A8%D7%A2%D7%9D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "593ae0a39c67cd01179e36c1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -352,14 +380,22 @@
       "source": "װיקיפּעדיע",
       "title": "ברויט",
       "url": "https://yi.wikipedia.org/wiki/%D7%91%D7%A8%D7%95%D7%99%D7%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "33c5bad3e13f67e857464cd6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "װיקיפּעדיע",
       "title": "אייזקרעם",
       "url": "https://yi.wikipedia.org/wiki/%D7%90%D7%99%D7%99%D7%96%D7%A7%D7%A8%D7%A2%D7%9D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f6e21a4463db0d969e4b79d0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -413,14 +449,22 @@
       "source": "װיקיפּעדיע",
       "title": "מוזיק",
       "url": "https://yi.wikipedia.org/wiki/%D7%9E%D7%95%D7%96%D7%99%D7%A7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "װיקיפּעדיע",
       "title": "מוזיי",
       "url": "https://yi.wikipedia.org/wiki/%D7%9E%D7%95%D7%96%D7%99%D7%99",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "05f4bdcde48ad884729554e7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -434,7 +478,11 @@
       "source": "װיקיפּעדיע",
       "title": "קונסט",
       "url": "https://yi.wikipedia.org/wiki/%D7%A7%D7%95%D7%A0%D7%A1%D7%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "36bfd9dd43f3b2eac066028b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -509,7 +557,11 @@
       "source": "װיקיפּעדיע",
       "title": "ביבליאטעק",
       "url": "https://yi.wikipedia.org/wiki/%D7%91%D7%99%D7%91%D7%9C%D7%99%D7%90%D7%98%D7%A2%D7%A7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3f21c62cdbfc5b8d1243c293.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -549,7 +601,11 @@
       "source": "װיקיפּעדיע",
       "title": "אלימפיאדע",
       "url": "https://yi.wikipedia.org/wiki/%D7%90%D7%9C%D7%99%D7%9E%D7%A4%D7%99%D7%90%D7%93%D7%A2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -617,7 +673,11 @@
       "source": "װיקיפּעדיע",
       "title": "זשיראף",
       "url": "https://yi.wikipedia.org/wiki/%D7%96%D7%A9%D7%99%D7%A8%D7%90%D7%A3",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bcc048cb584b6fb4b203a64.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -631,7 +691,12 @@
       "source": "װיקיפּעדיע",
       "title": "שניי לעמפערט",
       "url": "https://yi.wikipedia.org/wiki/%D7%A9%D7%A0%D7%99%D7%99_%D7%9C%D7%A2%D7%9E%D7%A4%D7%A2%D7%A8%D7%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "57953efc02c013dc982b8d17.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

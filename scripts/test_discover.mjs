@@ -79,6 +79,24 @@ test('never prints another language when the primary page returns the wrong edit
   assert.equal(elements['#feed-status'].textContent, labels.ko.articleError);
 });
 
+test('credits the original Commons photograph separately from a reading illustration', async () => {
+  const item = {
+    topic: 'science', title: '月', url: 'https://ja.wikipedia.org/wiki/Example',
+    source: 'ウィキペディア', publishedAt: null,
+  };
+  for (const source of ['article', 'generated']) {
+    const preview = { source, file: '123456789abcdef123456789.jpg' };
+    const feed = {...ko, language: 'ja', items: [{...item, preview}]};
+    const {elements} = await run(async url =>
+      Response.json(url === 'languages.json' ? labels : feed), ['ja-JP']);
+    const [link] = elements['#feed'].children[0].children;
+    const caption = link.children.at(-1).children.at(-1).textContent;
+    assert.equal(caption.includes(labels.ja.aiArt), source === 'generated');
+    const hasCredits = elements.footer?.children.some(a => a.href === 'credits.html');
+    assert.equal(Boolean(hasCredits), source === 'article');
+  }
+});
+
 test('a stale mixed edition on Pages is replaced by the Korean edition on main', async () => {
   const {elements} = await run(async url => {
     if (url === 'languages.json') return Response.json(labels);

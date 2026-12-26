@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "sd",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -41,28 +41,44 @@
       "source": "وڪيپيڊيا",
       "title": "سمارٽ فون",
       "url": "https://sd.wikipedia.org/wiki/%D8%B3%D9%85%D8%A7%D8%B1%D9%BD_%D9%81%D9%88%D9%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "4784625a03123f34137e6a6d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "وڪيپيڊيا",
       "title": "ريلوي آمدورفت",
       "url": "https://sd.wikipedia.org/wiki/%D8%B1%D9%8A%D9%84%D9%88%D9%8A_%D8%A2%D9%85%D8%AF%D9%88%D8%B1%D9%81%D8%AA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c614dc1e96ba3d0663c24bf3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "وڪيپيڊيا",
       "title": "ڪمپيوٽر",
       "url": "https://sd.wikipedia.org/wiki/%DA%AA%D9%85%D9%BE%D9%8A%D9%88%D9%BD%D8%B1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51eed549d5faeefce8fa8906.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "وڪيپيڊيا",
       "title": "انٽرنيٽ",
       "url": "https://sd.wikipedia.org/wiki/%D8%A7%D9%86%D9%BD%D8%B1%D9%86%D9%8A%D9%BD",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
@@ -182,14 +198,22 @@
       "source": "وڪيپيڊيا",
       "title": "وڊيو گيم",
       "url": "https://sd.wikipedia.org/wiki/%D9%88%DA%8A%D9%8A%D9%88_%DA%AF%D9%8A%D9%85",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "games",
       "source": "وڪيپيڊيا",
       "title": "گو (راند)",
       "url": "https://sd.wikipedia.org/wiki/%DA%AF%D9%88_(%D8%B1%D8%A7%D9%86%D8%AF)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6d8b6575bedabd062ac96c00.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -356,28 +380,44 @@
       "source": "وڪيپيڊيا",
       "title": "ڪَري",
       "url": "https://sd.wikipedia.org/wiki/%DA%AA%D9%8E%D8%B1%D9%8A",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e7d0154539f7cc0c9c963a43.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "وڪيپيڊيا",
       "title": "ڏهي",
       "url": "https://sd.wikipedia.org/wiki/%DA%8F%D9%87%D9%8A",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a7b0f10039c18a5d7c1d25f4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "وڪيپيڊيا",
       "title": "چانهہ",
       "url": "https://sd.wikipedia.org/wiki/%DA%86%D8%A7%D9%86%D9%87%DB%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6298fcf97054ed226252d166.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "وڪيپيڊيا",
       "title": "پاسٽا",
       "url": "https://sd.wikipedia.org/wiki/%D9%BE%D8%A7%D8%B3%D9%BD%D8%A7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1426e7605c1b67f3fe3988f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -461,7 +501,11 @@
       "source": "وڪيپيڊيا",
       "title": "فن",
       "url": "https://sd.wikipedia.org/wiki/%D9%81%D9%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -530,14 +574,22 @@
       "source": "وڪيپيڊيا",
       "title": "ناول",
       "url": "https://sd.wikipedia.org/wiki/%D9%86%D8%A7%D9%88%D9%84",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8cd6def2aa1de80819ea37fd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "وڪيپيڊيا",
       "title": "انسائيڪلوپيڊيا",
       "url": "https://sd.wikipedia.org/wiki/%D8%A7%D9%86%D8%B3%D8%A7%D8%A6%D9%8A%DA%AA%D9%84%D9%88%D9%BE%D9%8A%DA%8A%D9%8A%D8%A7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7a0a2fc8494c26c90be2ed51.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -557,8 +609,8 @@
       "url": "https://sd.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B3%DA%AA%D9%BD_%D8%A8%D8%A7%D9%84",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "2a4f69c3cda7c746eb3cebc3.jpg"
+        "file": "31f6931177a7c381baa1c373.jpg",
+        "source": "article"
       }
     },
     {
@@ -577,21 +629,33 @@
       "source": "وڪيپيڊيا",
       "title": "اولمپڪ رانديون",
       "url": "https://sd.wikipedia.org/wiki/%D8%A7%D9%88%D9%84%D9%85%D9%BE%DA%AA_%D8%B1%D8%A7%D9%86%D8%AF%D9%8A%D9%88%D9%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "وڪيپيڊيا",
       "title": "ايسوسيئيشن فٽبال",
       "url": "https://sd.wikipedia.org/wiki/%D8%A7%D9%8A%D8%B3%D9%88%D8%B3%D9%8A%D8%A6%D9%8A%D8%B4%D9%86_%D9%81%D9%BD%D8%A8%D8%A7%D9%84",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "وڪيپيڊيا",
       "title": "ڪرڪيٽ",
       "url": "https://sd.wikipedia.org/wiki/%DA%AA%D8%B1%DA%AA%D9%8A%D9%BD",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7f6a95f85c8ba4812432d3a5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -656,28 +720,45 @@
       "source": "وڪيپيڊيا",
       "title": "شينهن",
       "url": "https://sd.wikipedia.org/wiki/%D8%B4%D9%8A%D9%86%D9%87%D9%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "81e88817e9696471d5cb73b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "وڪيپيڊيا",
       "title": "هاٿي",
       "url": "https://sd.wikipedia.org/wiki/%D9%87%D8%A7%D9%BF%D9%8A",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8d039c0258ed742fa0e09dfe.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "وڪيپيڊيا",
       "title": "نيري وهيل",
       "url": "https://sd.wikipedia.org/wiki/%D9%86%D9%8A%D8%B1%D9%8A_%D9%88%D9%87%D9%8A%D9%84",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "45e6bc3e793f0e80510e84c3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "وڪيپيڊيا",
       "title": "زرافہ",
       "url": "https://sd.wikipedia.org/wiki/%D8%B2%D8%B1%D8%A7%D9%81%DB%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bcc048cb584b6fb4b203a64.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

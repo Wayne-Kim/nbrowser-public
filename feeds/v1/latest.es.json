@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "es",
-  "updatedAt": "2026-12-26T11:25:17Z",
-  "checkedAt": "2026-12-26T10:50:30Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "games",
@@ -251,28 +251,44 @@
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://es.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Bicicleta",
       "url": "https://es.wikipedia.org/wiki/Bicicleta",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7151cd6631e8a3efee8ac428.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Teléfono inteligente",
       "url": "https://es.wikipedia.org/wiki/Tel%C3%A9fono_inteligente",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "478b16cb0e4e6862655ee349.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Robot",
       "url": "https://es.wikipedia.org/wiki/Robot",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5abc64ede43f7e3119d041cd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -323,21 +339,33 @@
       "source": "Wikipedia",
       "title": "Tierra",
       "url": "https://es.wikipedia.org/wiki/Tierra",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "52729f71192bf44e2dd2e496.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Estrella",
       "url": "https://es.wikipedia.org/wiki/Estrella",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3f76ca0bed3c6adcb385139e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Sol",
       "url": "https://es.wikipedia.org/wiki/Sol",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0cdfa7597d026ee42550fbe6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -417,14 +445,22 @@
       "source": "Wikipedia",
       "title": "Juego de tablero",
       "url": "https://es.wikipedia.org/wiki/Juego_de_tablero",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bd411d96136ad0f2db763ee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Go",
       "url": "https://es.wikipedia.org/wiki/Go",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "721675e9b9e44a5b8d27bba2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -585,14 +621,22 @@
       "source": "Wikipedia",
       "title": "Pan",
       "url": "https://es.wikipedia.org/wiki/Pan",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5a8047c2648903ca85dc9727.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Té",
       "url": "https://es.wikipedia.org/wiki/T%C3%A9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "73b00161470aded3c923d474.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -654,21 +698,33 @@
       "source": "Wikipedia",
       "title": "Escultura",
       "url": "https://es.wikipedia.org/wiki/Escultura",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d9226ccc8b4a7b1a35c1ecd0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Piano",
       "url": "https://es.wikipedia.org/wiki/Piano",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3b6f075754ef5f4acbc64d3c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Alfarería",
       "url": "https://es.wikipedia.org/wiki/Alfarer%C3%ADa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "feb26246a384799de18d3726.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -807,28 +863,44 @@
       "source": "Wikipedia",
       "title": "Juegos Olímpicos",
       "url": "https://es.wikipedia.org/wiki/Juegos_Ol%C3%ADmpicos",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Boxeo",
       "url": "https://es.wikipedia.org/wiki/Boxeo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a14453b2e9a48cdab6a3a462.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Fútbol",
       "url": "https://es.wikipedia.org/wiki/F%C3%BAtbol",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Baloncesto",
       "url": "https://es.wikipedia.org/wiki/Baloncesto",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c10fbdd920da02f861229eaf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -890,7 +962,11 @@
       "source": "Wikipedia",
       "title": "Arrecife de coral",
       "url": "https://es.wikipedia.org/wiki/Arrecife_de_coral",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ed0a4e6c9d2b669bf8795f55.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -904,7 +980,11 @@
       "source": "Wikipedia",
       "title": "Rhopalocera",
       "url": "https://es.wikipedia.org/wiki/Rhopalocera",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ec933cfdc77daad67f01dafc.jpg",
+        "source": "article"
+      }
     }
   ]
 }

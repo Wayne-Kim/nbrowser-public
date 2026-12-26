@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-26T11:36:42Z",
-  "checkedAt": "2026-12-26T11:36:42Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "sports",
@@ -119,28 +119,44 @@
       "source": "Wikipedie",
       "title": "Jízdní kolo",
       "url": "https://cs.wikipedia.org/wiki/J%C3%ADzdn%C3%AD_kolo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7151cd6631e8a3efee8ac428.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedie",
       "title": "Internet",
       "url": "https://cs.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedie",
       "title": "Telefon",
       "url": "https://cs.wikipedia.org/wiki/Telefon",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "fb43e66c4688ed9b9a2e2ce6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedie",
       "title": "Robot",
       "url": "https://cs.wikipedia.org/wiki/Robot",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -224,7 +240,11 @@
       "source": "Wikipedie",
       "title": "Hvězda",
       "url": "https://cs.wikipedia.org/wiki/Hv%C4%9Bzda",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3f76ca0bed3c6adcb385139e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -275,14 +295,22 @@
       "source": "Wikipedie",
       "title": "Go (desková hra)",
       "url": "https://cs.wikipedia.org/wiki/Go_(deskov%C3%A1_hra)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1fb7a998e6e104f30c98cfc4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedie",
       "title": "Videohra",
       "url": "https://cs.wikipedia.org/wiki/Videohra",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6d69d09fb8249841370ffb08.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -296,7 +324,11 @@
       "source": "Wikipedie",
       "title": "Rubikova kostka",
       "url": "https://cs.wikipedia.org/wiki/Rubikova_kostka",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7cd81c00ab6e628532297963.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -380,7 +412,11 @@
       "source": "Wikipedie",
       "title": "Paříž",
       "url": "https://cs.wikipedia.org/wiki/Pa%C5%99%C3%AD%C5%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c4a9843c08baae41993d3af2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -519,28 +555,44 @@
       "source": "Wikipedie",
       "title": "Opera",
       "url": "https://cs.wikipedia.org/wiki/Opera",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ce330fe3b5ea772d85305c28.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedie",
       "title": "Kytara",
       "url": "https://cs.wikipedia.org/wiki/Kytara",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "771259e5df802c35666e71db.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedie",
       "title": "Hudba",
       "url": "https://cs.wikipedia.org/wiki/Hudba",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedie",
       "title": "Architektura",
       "url": "https://cs.wikipedia.org/wiki/Architektura",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "61d41b5625a9f8cef30d5159.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -690,21 +742,33 @@
       "source": "Wikipedie",
       "title": "Fotbal",
       "url": "https://cs.wikipedia.org/wiki/Fotbal",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedie",
       "title": "Olympijské hry",
       "url": "https://cs.wikipedia.org/wiki/Olympijsk%C3%A9_hry",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "662bce6c6d1f72d4b7d690fe.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedie",
       "title": "Baseball",
       "url": "https://cs.wikipedia.org/wiki/Baseball",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "4ed8e153e58a0c552e394893.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -755,28 +819,44 @@
       "source": "Wikipedie",
       "title": "Panda velká",
       "url": "https://cs.wikipedia.org/wiki/Panda_velk%C3%A1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b44ac7045e9fe108fa15cd0b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedie",
       "title": "Tygr",
       "url": "https://cs.wikipedia.org/wiki/Tygr",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c54091e9377fd36968b70a2f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedie",
       "title": "Irbis",
       "url": "https://cs.wikipedia.org/wiki/Irbis",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "57953efc02c013dc982b8d17.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedie",
       "title": "Žirafa",
       "url": "https://cs.wikipedia.org/wiki/%C5%BDirafa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "152a3a88260a552c5df55203.jpg",
+        "source": "article"
+      }
     }
   ]
 }

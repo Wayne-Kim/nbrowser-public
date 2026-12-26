@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "ro",
-  "updatedAt": "2026-12-26T11:38:49Z",
-  "checkedAt": "2026-12-26T11:38:49Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "science",
@@ -152,28 +152,44 @@
       "source": "Wikipedia",
       "title": "Calculator",
       "url": "https://ro.wikipedia.org/wiki/Calculator",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51eed549d5faeefce8fa8906.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://ro.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Motor electric",
       "url": "https://ro.wikipedia.org/wiki/Motor_electric",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bebcf03177531a7028fad524.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Bicicletă",
       "url": "https://ro.wikipedia.org/wiki/Biciclet%C4%83",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "81cfdf1220094ec3ecfe5bd5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -257,7 +273,11 @@
       "source": "Wikipedia",
       "title": "Stea",
       "url": "https://ro.wikipedia.org/wiki/Stea",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "96c0ecfac9a9b774571b421c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -308,7 +328,11 @@
       "source": "Wikipedia",
       "title": "Șah",
       "url": "https://ro.wikipedia.org/wiki/%C8%98ah",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -322,14 +346,22 @@
       "source": "Wikipedia",
       "title": "Cubul Rubik",
       "url": "https://ro.wikipedia.org/wiki/Cubul_Rubik",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8d5d1dd8f3db2bb4d37c9cc6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Joc video",
       "url": "https://ro.wikipedia.org/wiki/Joc_video",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "travel",
@@ -413,7 +445,11 @@
       "source": "Wikipedia",
       "title": "Istanbul",
       "url": "https://ro.wikipedia.org/wiki/Istanbul",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "03d0de5b2fbc0cf897cd6827.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -475,21 +511,33 @@
       "source": "Wikipedia",
       "title": "Cafea",
       "url": "https://ro.wikipedia.org/wiki/Cafea",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a374cbd41e54b7849590132f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Ceai",
       "url": "https://ro.wikipedia.org/wiki/Ceai",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e9d6a0c3d201770af9cd4ccf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Miere",
       "url": "https://ro.wikipedia.org/wiki/Miere",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c866aac3877c3ead6cc21510.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -551,21 +599,33 @@
       "source": "Wikipedia",
       "title": "Pictură",
       "url": "https://ro.wikipedia.org/wiki/Pictur%C4%83",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "300dea05a7c8e63b0290c1d7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Pian",
       "url": "https://ro.wikipedia.org/wiki/Pian",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad30e3efe629a61c2edc5ccb.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Artă",
       "url": "https://ro.wikipedia.org/wiki/Art%C4%83",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6114513639ec7a5e73ede3b0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -726,14 +786,22 @@
       "source": "Wikipedia",
       "title": "Jocurile Olimpice",
       "url": "https://ro.wikipedia.org/wiki/Jocurile_Olimpice",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Fotbal",
       "url": "https://ro.wikipedia.org/wiki/Fotbal",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -817,7 +885,11 @@
       "source": "Wikipedia",
       "title": "Elefant",
       "url": "https://ro.wikipedia.org/wiki/Elefant",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "22505485d64cfe2ae888177a.jpg",
+        "source": "article"
+      }
     }
   ]
 }

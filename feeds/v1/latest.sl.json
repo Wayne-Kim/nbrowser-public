@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "sl",
-  "updatedAt": "2026-12-26T11:39:57Z",
-  "checkedAt": "2026-12-26T11:39:57Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "sports",
@@ -152,28 +152,44 @@
       "source": "Wikipedija",
       "title": "Računalnik",
       "url": "https://sl.wikipedia.org/wiki/Ra%C4%8Dunalnik",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c21d6aca97f74ff632ae9eee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedija",
       "title": "Telefon",
       "url": "https://sl.wikipedia.org/wiki/Telefon",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cd5025e9bf3d79c0a30a46c6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedija",
       "title": "Elektromotor",
       "url": "https://sl.wikipedia.org/wiki/Elektromotor",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9b7f58022c96aacaa85dc9ea.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedija",
       "title": "Internet",
       "url": "https://sl.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5e8ba3ad651c49d263a6fedb.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -312,14 +328,22 @@
       "source": "Wikipedija",
       "title": "Igra na deski",
       "url": "https://sl.wikipedia.org/wiki/Igra_na_deski",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bd411d96136ad0f2db763ee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedija",
       "title": "Videoigra",
       "url": "https://sl.wikipedia.org/wiki/Videoigra",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "24170c0db4491934b41c2739.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -494,7 +518,11 @@
       "source": "Wikipedija",
       "title": "Kari (jed)",
       "url": "https://sl.wikipedia.org/wiki/Kari_(jed)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "dc7001ad60130d339d98ff0a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -552,7 +580,11 @@
       "source": "Wikipedija",
       "title": "Muzej",
       "url": "https://sl.wikipedia.org/wiki/Muzej",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5f5e5ed6497a6c01a11345e9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -719,14 +751,22 @@
       "source": "Wikipedija",
       "title": "Olimpijske igre",
       "url": "https://sl.wikipedia.org/wiki/Olimpijske_igre",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedija",
       "title": "Nogomet",
       "url": "https://sl.wikipedia.org/wiki/Nogomet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -806,14 +846,22 @@
       "source": "Wikipedija",
       "title": "Koralni greben",
       "url": "https://sl.wikipedia.org/wiki/Koralni_greben",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "009039faf04ba3b10c679e0c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedija",
       "title": "Žirafa",
       "url": "https://sl.wikipedia.org/wiki/%C5%BDirafa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bcc048cb584b6fb4b203a64.jpg",
+        "source": "article"
+      }
     }
   ]
 }

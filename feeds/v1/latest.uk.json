@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "uk",
-  "updatedAt": "2026-12-26T11:39:14Z",
-  "checkedAt": "2026-12-26T11:39:14Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "sports",
@@ -154,8 +154,8 @@
       "url": "https://uk.wikipedia.org/wiki/%D0%86%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "c0b4cbca95bd22b8f24ebcb0.jpg"
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
       }
     },
     {
@@ -416,7 +416,11 @@
       "source": "Вікіпедія",
       "title": "Париж",
       "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B8%D0%B6",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a41234a7f01677df74a1cd73.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -500,7 +504,11 @@
       "source": "Вікіпедія",
       "title": "Чай",
       "url": "https://uk.wikipedia.org/wiki/%D0%A7%D0%B0%D0%B9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e9d6a0c3d201770af9cd4ccf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -562,14 +570,22 @@
       "source": "Вікіпедія",
       "title": "Музика",
       "url": "https://uk.wikipedia.org/wiki/%D0%9C%D1%83%D0%B7%D0%B8%D0%BA%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "Вікіпедія",
       "title": "Живопис",
       "url": "https://uk.wikipedia.org/wiki/%D0%96%D0%B8%D0%B2%D0%BE%D0%BF%D0%B8%D1%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7527038f73b90b930479c32f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -652,7 +668,11 @@
       "source": "Вікіпедія",
       "title": "Поезія",
       "url": "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B5%D0%B7%D1%96%D1%8F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad027452f8f003c5b17df964.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -703,21 +723,33 @@
       "source": "Вікіпедія",
       "title": "Бейсбол",
       "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%B5%D0%B9%D1%81%D0%B1%D0%BE%D0%BB",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "73ebe33083b063bbe5c1dd8f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Вікіпедія",
       "title": "Олімпійські ігри",
       "url": "https://uk.wikipedia.org/wiki/%D0%9E%D0%BB%D1%96%D0%BC%D0%BF%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D1%96_%D1%96%D0%B3%D1%80%D0%B8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Вікіпедія",
       "title": "Футбол",
       "url": "https://uk.wikipedia.org/wiki/%D0%A4%D1%83%D1%82%D0%B1%D0%BE%D0%BB",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -793,14 +825,22 @@
       "source": "Вікіпедія",
       "title": "Дощовий ліс",
       "url": "https://uk.wikipedia.org/wiki/%D0%94%D0%BE%D1%89%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BB%D1%96%D1%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "77605d879faaec56e64368cd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Вікіпедія",
       "title": "Жирафа",
       "url": "https://uk.wikipedia.org/wiki/%D0%96%D0%B8%D1%80%D0%B0%D1%84%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "38a2b4ab417d1b05a812f796.jpg",
+        "source": "article"
+      }
     }
   ]
 }

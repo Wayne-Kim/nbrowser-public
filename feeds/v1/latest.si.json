@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "si",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -70,14 +70,22 @@
       "source": "විකිපීඩියා",
       "title": "අන්තර්ජාලය",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%85%E0%B6%B1%E0%B7%8A%E0%B6%AD%E0%B6%BB%E0%B7%8A%E0%B6%A2%E0%B7%8F%E0%B6%BD%E0%B6%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5e8ba3ad651c49d263a6fedb.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "විකිපීඩියා",
       "title": "පරිගණකය",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%B4%E0%B6%BB%E0%B7%92%E0%B6%9C%E0%B6%AB%E0%B6%9A%E0%B6%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "388c702cfaa0b15a3e442010.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -157,7 +165,11 @@
       "source": "විකිපීඩියා",
       "title": "චන්ද්‍රයා",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%A0%E0%B6%B1%E0%B7%8A%E0%B6%AF%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B6%BA%E0%B7%8F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2ce29fbb9cd47830db141917.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -215,14 +227,22 @@
       "source": "විකිපීඩියා",
       "title": "චෙස්",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%A0%E0%B7%99%E0%B7%83%E0%B7%8A",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "විකිපීඩියා",
       "title": "වීඩියෝ ක්‍රීඩා",
       "url": "https://si.wikipedia.org/wiki/%E0%B7%80%E0%B7%93%E0%B6%A9%E0%B7%92%E0%B6%BA%E0%B7%9D_%E0%B6%9A%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B7%93%E0%B6%A9%E0%B7%8F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "games",
@@ -291,7 +311,11 @@
       "source": "විකිපීඩියා",
       "title": "ෆූජි කන්ද",
       "url": "https://si.wikipedia.org/wiki/%E0%B7%86%E0%B7%96%E0%B6%A2%E0%B7%92_%E0%B6%9A%E0%B6%B1%E0%B7%8A%E0%B6%AF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "189f9abd132581c8c5cecd67.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -305,7 +329,11 @@
       "source": "විකිපීඩියා",
       "title": "හිමාලය",
       "url": "https://si.wikipedia.org/wiki/%E0%B7%84%E0%B7%92%E0%B6%B8%E0%B7%8F%E0%B6%BD%E0%B6%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b754784d4ae944895ea7c316.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -367,14 +395,22 @@
       "source": "විකිපීඩියා",
       "title": "පීසා",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%B4%E0%B7%93%E0%B7%83%E0%B7%8F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a4d77f8ddb7124b456a86d18.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "විකිපීඩියා",
       "title": "කේජු",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%9A%E0%B7%9A%E0%B6%A2%E0%B7%94",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "33df60624474f0771f97c296.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -428,14 +464,22 @@
       "source": "විකිපීඩියා",
       "title": "කලාව",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%9A%E0%B6%BD%E0%B7%8F%E0%B7%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b235aa34b45bd9bd9ddc8f14.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "විකිපීඩියා",
       "title": "නර්තන කලාව",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%B1%E0%B6%BB%E0%B7%8A%E0%B6%AD%E0%B6%B1_%E0%B6%9A%E0%B6%BD%E0%B7%8F%E0%B7%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "423740816ab2a003e45a8297.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -533,7 +577,11 @@
       "source": "විකිපීඩියා",
       "title": "කාව්‍යය",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%9A%E0%B7%8F%E0%B7%80%E0%B7%8A%E2%80%8D%E0%B6%BA%E0%B6%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad027452f8f003c5b17df964.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -595,14 +643,22 @@
       "source": "විකිපීඩියා",
       "title": "ඔලිම්පික්",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%94%E0%B6%BD%E0%B7%92%E0%B6%B8%E0%B7%8A%E0%B6%B4%E0%B7%92%E0%B6%9A%E0%B7%8A",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "විකිපීඩියා",
       "title": "බේස්බෝල්",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%B6%E0%B7%9A%E0%B7%83%E0%B7%8A%E0%B6%B6%E0%B7%9D%E0%B6%BD%E0%B7%8A",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5575d5d6ce5073575c460323.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -682,14 +738,23 @@
       "source": "විකිපීඩියා",
       "title": "කොරල් පර",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%9A%E0%B7%9C%E0%B6%BB%E0%B6%BD%E0%B7%8A_%E0%B6%B4%E0%B6%BB",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bba8e55469c57a11c9e40e7b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "විකිපීඩියා",
       "title": "දිය ඇලි",
       "url": "https://si.wikipedia.org/wiki/%E0%B6%AF%E0%B7%92%E0%B6%BA_%E0%B6%87%E0%B6%BD%E0%B7%92",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5092055a7da33f40d9f1397f.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

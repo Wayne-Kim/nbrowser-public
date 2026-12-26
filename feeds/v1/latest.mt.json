@@ -17,21 +17,33 @@
       "source": "Wikipedija",
       "title": "Kompjuter",
       "url": "https://mt.wikipedia.org/wiki/Kompjuter",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "388c702cfaa0b15a3e442010.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedija",
       "title": "Internet",
       "url": "https://mt.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedija",
       "title": "Karozza",
       "url": "https://mt.wikipedia.org/wiki/Karozza",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3d08201e5939d348af7785b0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -118,7 +130,11 @@
       "source": "Wikipedija",
       "title": "Qamar",
       "url": "https://mt.wikipedia.org/wiki/Qamar",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "77ef9f546ccb52f788b9809c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -143,7 +159,11 @@
       "source": "Wikipedija",
       "title": "Ċess",
       "url": "https://mt.wikipedia.org/wiki/%C4%8Aess",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e61acd5c5bdfa6a004bc3540.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -215,21 +235,33 @@
       "source": "Wikipedija",
       "title": "Belt ta' New York",
       "url": "https://mt.wikipedia.org/wiki/Belt_ta%27_New_York",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "85f3d634cca207ce3f6110fc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedija",
       "title": "Fuji",
       "url": "https://mt.wikipedia.org/wiki/Fuji",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ec64d30c9cdea92648a4f67f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedija",
       "title": "Ħajt il-Kbir taċ-Ċina",
       "url": "https://mt.wikipedia.org/wiki/%C4%A6ajt_il-Kbir_ta%C4%8B-%C4%8Aina",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "02334be9c9ec2f1958adaf9c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -287,7 +319,11 @@
       "source": "Wikipedija",
       "title": "Kċina Maltija",
       "url": "https://mt.wikipedia.org/wiki/K%C4%8Bina_Maltija",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb091d98543f1d45d55a94f5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -338,14 +374,22 @@
       "source": "Wikipedija",
       "title": "L-Arti",
       "url": "https://mt.wikipedia.org/wiki/L-Arti",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7ffeb436396666e1aee5f075.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedija",
       "title": "Mużika",
       "url": "https://mt.wikipedia.org/wiki/Mu%C5%BCika",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
@@ -359,7 +403,11 @@
       "source": "Wikipedija",
       "title": "Pittura",
       "url": "https://mt.wikipedia.org/wiki/Pittura",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88ef93b949e0b10b75c8134c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -410,21 +458,33 @@
       "source": "Wikipedija",
       "title": "Enċiklopedija",
       "url": "https://mt.wikipedia.org/wiki/En%C4%8Biklopedija",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "fee614b45d0863461d435a27.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedija",
       "title": "Bibbja",
       "url": "https://mt.wikipedia.org/wiki/Bibbja",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8c87177bf22b39e9ac5198da.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedija",
       "title": "Koran",
       "url": "https://mt.wikipedia.org/wiki/Koran",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f0d710e4723ba503e33900e4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -460,14 +520,22 @@
       "source": "Wikipedija",
       "title": "Arċerija",
       "url": "https://mt.wikipedia.org/wiki/Ar%C4%8Berija",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "63f7739e6156c96aaa0ffe11.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedija",
       "title": "Cristiano Ronaldo",
       "url": "https://mt.wikipedia.org/wiki/Cristiano_Ronaldo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e0ee71adc4d626313c2a58ef.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -488,7 +556,11 @@
       "source": "Wikipedija",
       "title": "Logħob Olimpiku",
       "url": "https://mt.wikipedia.org/wiki/Log%C4%A7ob_Olimpiku",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -546,21 +618,33 @@
       "source": "Wikipedija",
       "title": "Ħuta",
       "url": "https://mt.wikipedia.org/wiki/%C4%A6uta",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3eaa36ed614d1945da6721d2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedija",
       "title": "Pjanta",
       "url": "https://mt.wikipedia.org/wiki/Pjanta",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "02f6ca21df6cde3349785728.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedija",
       "title": "Żiemel",
       "url": "https://mt.wikipedia.org/wiki/%C5%BBiemel",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "595dca370e08354b71cadaa1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -571,5 +655,6 @@
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

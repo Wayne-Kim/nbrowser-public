@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "et",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -52,28 +52,44 @@
       "source": "Vikipeedia",
       "title": "Raudteetransport",
       "url": "https://et.wikipedia.org/wiki/Raudteetransport",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e07c50b354a742d1f69ac687.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Vikipeedia",
       "title": "Nutitelefon",
       "url": "https://et.wikipedia.org/wiki/Nutitelefon",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e1e0408b95135ce58d031d80.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Vikipeedia",
       "title": "Internet",
       "url": "https://et.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Vikipeedia",
       "title": "Elektrimootor",
       "url": "https://et.wikipedia.org/wiki/Elektrimootor",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9b7f58022c96aacaa85dc9ea.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -212,7 +228,11 @@
       "source": "Vikipeedia",
       "title": "Lauamäng",
       "url": "https://et.wikipedia.org/wiki/Lauam%C3%A4ng",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bd411d96136ad0f2db763ee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -226,14 +246,22 @@
       "source": "Vikipeedia",
       "title": "Go",
       "url": "https://et.wikipedia.org/wiki/Go",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "78192945d8787f5bb2ff28b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Vikipeedia",
       "title": "Mänguasi",
       "url": "https://et.wikipedia.org/wiki/M%C3%A4nguasi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cf531085cc1ba3cc7435350b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -295,21 +323,33 @@
       "source": "Vikipeedia",
       "title": "Himaalaja",
       "url": "https://et.wikipedia.org/wiki/Himaalaja",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1b38b47e16e89b79d0029f3b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Vikipeedia",
       "title": "Suur Hiina müür",
       "url": "https://et.wikipedia.org/wiki/Suur_Hiina_m%C3%BC%C3%BCr",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "350829748551338a0fbf6747.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Vikipeedia",
       "title": "İstanbul",
       "url": "https://et.wikipedia.org/wiki/%C4%B0stanbul",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "03d0de5b2fbc0cf897cd6827.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -360,21 +400,33 @@
       "source": "Vikipeedia",
       "title": "Mesi",
       "url": "https://et.wikipedia.org/wiki/Mesi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "abc9cd4959831cb1ed838530.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Vikipeedia",
       "title": "Šokolaad",
       "url": "https://et.wikipedia.org/wiki/%C5%A0okolaad",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d0ef513a17072532e58f5112.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Vikipeedia",
       "title": "Tee (jook)",
       "url": "https://et.wikipedia.org/wiki/Tee_(jook)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e5918d917a9379b6c3e84d9c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -432,7 +484,11 @@
       "source": "Vikipeedia",
       "title": "Muusika",
       "url": "https://et.wikipedia.org/wiki/Muusika",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
@@ -453,7 +509,11 @@
       "source": "Vikipeedia",
       "title": "Kalligraafia",
       "url": "https://et.wikipedia.org/wiki/Kalligraafia",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "063d91e604ccad9cd99d9a36.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -573,21 +633,33 @@
       "source": "Vikipeedia",
       "title": "Nüüdisaegsed olümpiamängud",
       "url": "https://et.wikipedia.org/wiki/N%C3%BC%C3%BCdisaegsed_ol%C3%BCmpiam%C3%A4ngud",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipeedia",
       "title": "Kriket",
       "url": "https://et.wikipedia.org/wiki/Kriket",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "300fa29aac4ff2bb8af26019.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipeedia",
       "title": "Jalgpall",
       "url": "https://et.wikipedia.org/wiki/Jalgpall",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -601,7 +673,11 @@
       "source": "Vikipeedia",
       "title": "Sulgpall",
       "url": "https://et.wikipedia.org/wiki/Sulgpall",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "fb327be059df436e61f5180e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -630,11 +706,7 @@
       "source": "Vikipeedia",
       "title": "Vihmamets",
       "url": "https://et.wikipedia.org/wiki/Vihmamets",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "c2317755bef91c93965a3100.jpg"
-      }
+      "publishedAt": null
     },
     {
       "topic": "nature",
@@ -652,28 +724,45 @@
       "source": "Vikipeedia",
       "title": "Kaelkirjak",
       "url": "https://et.wikipedia.org/wiki/Kaelkirjak",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bcc048cb584b6fb4b203a64.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Vikipeedia",
       "title": "Käpalised",
       "url": "https://et.wikipedia.org/wiki/K%C3%A4palised",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6bbcee5b99cd9e516bfab0e7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Vikipeedia",
       "title": "Hiidpanda",
       "url": "https://et.wikipedia.org/wiki/Hiidpanda",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "07097e20938139adc801cb28.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Vikipeedia",
       "title": "Lumeleopard",
       "url": "https://et.wikipedia.org/wiki/Lumeleopard",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "57953efc02c013dc982b8d17.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

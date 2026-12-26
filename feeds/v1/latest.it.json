@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2026-12-26T11:25:17Z",
-  "checkedAt": "2026-12-26T10:50:39Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "sports",
@@ -218,28 +218,44 @@
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://it.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Computer",
       "url": "https://it.wikipedia.org/wiki/Computer",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b7a25e75638fd98ffad80241.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Bicicletta",
       "url": "https://it.wikipedia.org/wiki/Bicicletta",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e06abfbd25b34c383f800b35.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Smartphone",
       "url": "https://it.wikipedia.org/wiki/Smartphone",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ddc7ca8c1b0be2ac22c98fd1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -396,14 +412,22 @@
       "source": "Wikipedia",
       "title": "Scacchi",
       "url": "https://it.wikipedia.org/wiki/Scacchi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Videogioco",
       "url": "https://it.wikipedia.org/wiki/Videogioco",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3af1054bb0dcd05dec3664f5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -465,21 +489,33 @@
       "source": "Wikipedia",
       "title": "Istanbul",
       "url": "https://it.wikipedia.org/wiki/Istanbul",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c1d2f48921c866964fa805df.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Parigi",
       "url": "https://it.wikipedia.org/wiki/Parigi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a41234a7f01677df74a1cd73.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Everest",
       "url": "https://it.wikipedia.org/wiki/Everest",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "05d0967af251ab6e313d4873.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -530,28 +566,44 @@
       "source": "Wikipedia",
       "title": "Cioccolato",
       "url": "https://it.wikipedia.org/wiki/Cioccolato",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b8c1c5469510bce7e53afb2f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Pizza",
       "url": "https://it.wikipedia.org/wiki/Pizza",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "297f3f117ca7650399aed611.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Tè",
       "url": "https://it.wikipedia.org/wiki/T%C3%A8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "db5e7fd63d2a71dc25c74763.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Kimchi",
       "url": "https://it.wikipedia.org/wiki/Kimchi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "00010dae04652a375e00451d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -602,7 +654,11 @@
       "source": "Wikipedia",
       "title": "Pianoforte",
       "url": "https://it.wikipedia.org/wiki/Pianoforte",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "608ca0674e3fa5d35090a8f1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -616,7 +672,11 @@
       "source": "Wikipedia",
       "title": "Danza",
       "url": "https://it.wikipedia.org/wiki/Danza",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d967d55f022f16f76f78196d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -784,14 +844,22 @@
       "source": "Wikipedia",
       "title": "Calcio (sport)",
       "url": "https://it.wikipedia.org/wiki/Calcio_(sport)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Giochi olimpici",
       "url": "https://it.wikipedia.org/wiki/Giochi_olimpici",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "nature",

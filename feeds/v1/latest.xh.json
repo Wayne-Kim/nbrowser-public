@@ -39,7 +39,11 @@
       "source": "Wikipedia",
       "title": "Ikhompyutha",
       "url": "https://xh.wikipedia.org/wiki/Ikhompyutha",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51eed549d5faeefce8fa8906.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
@@ -107,14 +111,22 @@
       "source": "Wikipedia",
       "title": "Inkwenkwezi",
       "url": "https://xh.wikipedia.org/wiki/Inkwenkwezi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3f76ca0bed3c6adcb385139e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Itshesi",
       "url": "https://xh.wikipedia.org/wiki/Itshesi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -182,7 +194,11 @@
       "source": "Wikipedia",
       "title": "I-Nile",
       "url": "https://xh.wikipedia.org/wiki/I-Nile",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9180592de2c262ed2bdf4aea.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -258,7 +274,11 @@
       "source": "Wikipedia",
       "title": "Inkcubeko",
       "url": "https://xh.wikipedia.org/wiki/Inkcubeko",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "08c12e3a509a838b4cd37170.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -290,7 +310,11 @@
       "source": "Wikipedia",
       "title": "IBhayibhile",
       "url": "https://xh.wikipedia.org/wiki/IBhayibhile",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8c87177bf22b39e9ac5198da.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -354,7 +378,11 @@
       "source": "Wikipedia",
       "title": "Ibhola ekhatywayo",
       "url": "https://xh.wikipedia.org/wiki/Ibhola_ekhatywayo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -368,7 +396,11 @@
       "source": "Wikipedia",
       "title": "Iqakamba",
       "url": "https://xh.wikipedia.org/wiki/Iqakamba",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "862914403f5159ffa7f10cd9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -400,21 +432,33 @@
       "source": "Wikipedia",
       "title": "Ihlathi",
       "url": "https://xh.wikipedia.org/wiki/Ihlathi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b490acd4dc132e3e2b0c1e7f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Intaba",
       "url": "https://xh.wikipedia.org/wiki/Intaba",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d6bf748d02b0c9f3b96af40d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Umlambo",
       "url": "https://xh.wikipedia.org/wiki/Umlambo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cff8dce5a538591817583646.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -432,5 +476,6 @@
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

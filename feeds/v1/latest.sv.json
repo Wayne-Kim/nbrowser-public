@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-26T11:39:02Z",
-  "checkedAt": "2026-12-26T11:39:02Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "sports",
@@ -218,28 +218,44 @@
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://sv.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Cykel",
       "url": "https://sv.wikipedia.org/wiki/Cykel",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0d01a7948c62190c464e0ed0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Solcell",
       "url": "https://sv.wikipedia.org/wiki/Solcell",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eeeae30b5e1ce5b604fa24ea.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Telefon",
       "url": "https://sv.wikipedia.org/wiki/Telefon",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f1fa9587d111a026640cc8d1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -378,21 +394,33 @@
       "source": "Wikipedia",
       "title": "Schack",
       "url": "https://sv.wikipedia.org/wiki/Schack",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Go (brädspel)",
       "url": "https://sv.wikipedia.org/wiki/Go_(br%C3%A4dspel)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "721675e9b9e44a5b8d27bba2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Rubiks kub",
       "url": "https://sv.wikipedia.org/wiki/Rubiks_kub",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e217f2e38b795053a9c8656d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -483,7 +511,11 @@
       "source": "Wikipedia",
       "title": "Kinesiska muren",
       "url": "https://sv.wikipedia.org/wiki/Kinesiska_muren",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "de5a2b5a46bdc8679fae0ea1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -545,21 +577,33 @@
       "source": "Wikipedia",
       "title": "Bröd",
       "url": "https://sv.wikipedia.org/wiki/Br%C3%B6d",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5a8047c2648903ca85dc9727.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Pizza",
       "url": "https://sv.wikipedia.org/wiki/Pizza",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "297f3f117ca7650399aed611.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Ost",
       "url": "https://sv.wikipedia.org/wiki/Ost",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "14ef940d3d5eb0375d40f50f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -610,28 +654,44 @@
       "source": "Wikipedia",
       "title": "Musik",
       "url": "https://sv.wikipedia.org/wiki/Musik",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d1344eb73b448b3f75b68c43.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Arkitektur",
       "url": "https://sv.wikipedia.org/wiki/Arkitektur",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "940ff403609f08ec0274fead.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Skulptur",
       "url": "https://sv.wikipedia.org/wiki/Skulptur",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ddfb5136e24f4fcffce916ad.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Krukmakeri",
       "url": "https://sv.wikipedia.org/wiki/Krukmakeri",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "210646de4b3f2efe55a41d85.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -770,28 +830,44 @@
       "source": "Wikipedia",
       "title": "Olympiska spelen",
       "url": "https://sv.wikipedia.org/wiki/Olympiska_spelen",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88160911620c09afec18cd81.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Fotboll",
       "url": "https://sv.wikipedia.org/wiki/Fotboll",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Baseboll",
       "url": "https://sv.wikipedia.org/wiki/Baseboll",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5575d5d6ce5073575c460323.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Badminton",
       "url": "https://sv.wikipedia.org/wiki/Badminton",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "374589f67c057e0783d0af6e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -853,21 +929,33 @@
       "source": "Wikipedia",
       "title": "Tiger",
       "url": "https://sv.wikipedia.org/wiki/Tiger",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "939e8c218e69102f34360cf9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Jättepanda",
       "url": "https://sv.wikipedia.org/wiki/J%C3%A4ttepanda",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2625e3d59624d137d71e7517.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Regnskog",
       "url": "https://sv.wikipedia.org/wiki/Regnskog",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "864153c86cb44f6cb7674632.jpg",
+        "source": "article"
+      }
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "ar",
-  "updatedAt": "2026-12-26T11:25:17Z",
-  "checkedAt": "2026-12-26T11:09:07Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "culture",
@@ -163,21 +163,33 @@
       "source": "ويكيبيديا",
       "title": "حاسوب",
       "url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%A7%D8%B3%D9%88%D8%A8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ebbc72a8770b14f0c9144477.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "ويكيبيديا",
       "title": "روبوت",
       "url": "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%A8%D9%88%D8%AA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "ويكيبيديا",
       "title": "هاتف ذكي",
       "url": "https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D8%AA%D9%81_%D8%B0%D9%83%D9%8A",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0d84cf177d48c4cf650f7a7e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -230,8 +242,8 @@
       "url": "https://ar.wikipedia.org/wiki/%D8%A5%D8%B9%D8%B5%D8%A7%D8%B1_%D9%82%D9%85%D8%B9%D9%8A",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "160139a79168c5560e7a9be4.jpg"
+        "file": "744db8bf84bc46ce9f557877.jpg",
+        "source": "article"
       }
     },
     {
@@ -316,14 +328,22 @@
       "source": "ويكيبيديا",
       "title": "شطرنج",
       "url": "https://ar.wikipedia.org/wiki/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "ويكيبيديا",
       "title": "مكعب روبيك",
       "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%83%D8%B9%D8%A8_%D8%B1%D9%88%D8%A8%D9%8A%D9%83",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7cd81c00ab6e628532297963.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -337,7 +357,11 @@
       "source": "ويكيبيديا",
       "title": "ماجونغ",
       "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D8%AC%D9%88%D9%86%D8%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "02e798df6f98f6de191c496d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -582,14 +606,22 @@
       "source": "ويكيبيديا",
       "title": "موسيقى",
       "url": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "ويكيبيديا",
       "title": "فن",
       "url": "https://ar.wikipedia.org/wiki/%D9%81%D9%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -728,28 +760,44 @@
       "source": "ويكيبيديا",
       "title": "كرة السلة",
       "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D8%B3%D9%84%D8%A9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ece4ba3869783b97e6eed405.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "ويكيبيديا",
       "title": "الألعاب الأولمبية",
       "url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "ويكيبيديا",
       "title": "كرة المضرب",
       "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%85%D8%B6%D8%B1%D8%A8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "182b45bf4e2f20b15ad460d2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "ويكيبيديا",
       "title": "كرة القدم",
       "url": "https://ar.wikipedia.org/wiki/%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -822,14 +870,22 @@
       "source": "ويكيبيديا",
       "title": "ببر",
       "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A8%D8%B1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51f11e3e6244160454f98b3e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "ويكيبيديا",
       "title": "دب قطبي",
       "url": "https://ar.wikipedia.org/wiki/%D8%AF%D8%A8_%D9%82%D8%B7%D8%A8%D9%8A",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b12b3e8c6994dc6099a274a6.jpg",
+        "source": "article"
+      }
     }
   ]
 }

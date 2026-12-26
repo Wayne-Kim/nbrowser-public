@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "bg",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -41,35 +41,55 @@
       "source": "Уикипедия",
       "title": "Интернет",
       "url": "https://bg.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5e8ba3ad651c49d263a6fedb.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Уикипедия",
       "title": "Компютър",
       "url": "https://bg.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D1%8E%D1%82%D1%8A%D1%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c21d6aca97f74ff632ae9eee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Уикипедия",
       "title": "Велосипед",
       "url": "https://bg.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9adf3a6846b1e2760943ea54.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Уикипедия",
       "title": "Летателен апарат",
       "url": "https://bg.wikipedia.org/wiki/%D0%9B%D0%B5%D1%82%D0%B0%D1%82%D0%B5%D0%BB%D0%B5%D0%BD_%D0%B0%D0%BF%D0%B0%D1%80%D0%B0%D1%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "76f5189cd92c183e508c1826.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Уикипедия",
       "title": "Електрически двигател",
       "url": "https://bg.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8_%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%B5%D0%BB",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "62f99d5ab564b123f27209b6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -153,7 +173,11 @@
       "source": "Уикипедия",
       "title": "Луна",
       "url": "https://bg.wikipedia.org/wiki/%D0%9B%D1%83%D0%BD%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2ce29fbb9cd47830db141917.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -226,14 +250,22 @@
       "source": "Уикипедия",
       "title": "Шахмат",
       "url": "https://bg.wikipedia.org/wiki/%D0%A8%D0%B0%D1%85%D0%BC%D0%B0%D1%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Уикипедия",
       "title": "Играчка",
       "url": "https://bg.wikipedia.org/wiki/%D0%98%D0%B3%D1%80%D0%B0%D1%87%D0%BA%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "530a267eb636f691387031c0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -306,14 +338,22 @@
       "source": "Уикипедия",
       "title": "Истанбул",
       "url": "https://bg.wikipedia.org/wiki/%D0%98%D1%81%D1%82%D0%B0%D0%BD%D0%B1%D1%83%D0%BB",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "44a8b86c16bc9d50edc8749a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Уикипедия",
       "title": "Париж",
       "url": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%B8%D0%B6",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "08577c0b67cd31b52f36b754.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -375,21 +415,33 @@
       "source": "Уикипедия",
       "title": "Чай",
       "url": "https://bg.wikipedia.org/wiki/%D0%A7%D0%B0%D0%B9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e9d6a0c3d201770af9cd4ccf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Уикипедия",
       "title": "Пица",
       "url": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B8%D1%86%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "297f3f117ca7650399aed611.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Уикипедия",
       "title": "Сирене",
       "url": "https://bg.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%B5%D0%BD%D0%B5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "33df60624474f0771f97c296.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -451,21 +503,33 @@
       "source": "Уикипедия",
       "title": "Скулптура",
       "url": "https://bg.wikipedia.org/wiki/%D0%A1%D0%BA%D1%83%D0%BB%D0%BF%D1%82%D1%83%D1%80%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb15cbb045ad60018d0c9146.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Уикипедия",
       "title": "Изкуство",
       "url": "https://bg.wikipedia.org/wiki/%D0%98%D0%B7%D0%BA%D1%83%D1%81%D1%82%D0%B2%D0%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "Уикипедия",
       "title": "Архитектура",
       "url": "https://bg.wikipedia.org/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3303093e35a5b7d9cbd99188.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -714,14 +778,23 @@
       "source": "Уикипедия",
       "title": "Слон",
       "url": "https://bg.wikipedia.org/wiki/%D0%A1%D0%BB%D0%BE%D0%BD",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "05a9e3b20cd05f26b5d7bc5c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Уикипедия",
       "title": "Дъждовна гора",
       "url": "https://bg.wikipedia.org/wiki/%D0%94%D1%8A%D0%B6%D0%B4%D0%BE%D0%B2%D0%BD%D0%B0_%D0%B3%D0%BE%D1%80%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a689759ef65ffae839d43071.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

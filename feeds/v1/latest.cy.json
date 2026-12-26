@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "cy",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -65,8 +65,8 @@
       "url": "https://cy.wikipedia.org/wiki/Y_rhyngrwyd",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "c0b4cbca95bd22b8f24ebcb0.jpg"
+        "file": "5e8ba3ad651c49d263a6fedb.jpg",
+        "source": "article"
       }
     },
     {
@@ -81,7 +81,11 @@
       "source": "Wicipedia",
       "title": "Telesgop",
       "url": "https://cy.wikipedia.org/wiki/Telesgop",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bf2e3d41e095f1077e32c076.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -227,14 +231,22 @@
       "source": "Wicipedia",
       "title": "Gêm fideo",
       "url": "https://cy.wikipedia.org/wiki/G%C3%AAm_fideo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "games",
       "source": "Wicipedia",
       "title": "Dis",
       "url": "https://cy.wikipedia.org/wiki/Dis",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6f3227d8e7c559a06c994ca0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -402,14 +414,22 @@
       "source": "Wicipedia",
       "title": "Te",
       "url": "https://cy.wikipedia.org/wiki/Te",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ffe269bee8a0dc015c7aa857.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wicipedia",
       "title": "Pitsa",
       "url": "https://cy.wikipedia.org/wiki/Pitsa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "297f3f117ca7650399aed611.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -482,14 +502,22 @@
       "source": "Wicipedia",
       "title": "Cerddoriaeth",
       "url": "https://cy.wikipedia.org/wiki/Cerddoriaeth",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "Wicipedia",
       "title": "Dawns",
       "url": "https://cy.wikipedia.org/wiki/Dawns",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a4c2fc56e2b312665ace7753.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -650,14 +678,22 @@
       "source": "Wicipedia",
       "title": "Gemau Olympaidd Modern",
       "url": "https://cy.wikipedia.org/wiki/Gemau_Olympaidd_Modern",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "Wicipedia",
       "title": "Pêl-droed",
       "url": "https://cy.wikipedia.org/wiki/P%C3%AAl-droed",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -719,21 +755,34 @@
       "source": "Wicipedia",
       "title": "Glöyn byw",
       "url": "https://cy.wikipedia.org/wiki/Gl%C3%B6yn_byw",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "10c6ce3c0bf32585735987b5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wicipedia",
       "title": "Jiráff",
       "url": "https://cy.wikipedia.org/wiki/Jir%C3%A1ff",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bae86c7338de3a0764287510.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wicipedia",
       "title": "Eliffant",
       "url": "https://cy.wikipedia.org/wiki/Eliffant",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "039ce9b38b7ae79042062f8e.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

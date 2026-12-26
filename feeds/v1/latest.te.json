@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "te",
-  "updatedAt": "2026-12-26T11:39:12Z",
-  "checkedAt": "2026-12-26T11:39:12Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "food",
@@ -174,14 +174,22 @@
       "source": "వికీపీడియా",
       "title": "ముద్రణా యంత్రం",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B1%81%E0%B0%A6%E0%B1%8D%E0%B0%B0%E0%B0%A3%E0%B0%BE_%E0%B0%AF%E0%B0%82%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eb9f2aa8c678ed0cae6c0407.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "వికీపీడియా",
       "title": "అంతర్జాలం",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%85%E0%B0%82%E0%B0%A4%E0%B0%B0%E0%B1%8D%E0%B0%9C%E0%B0%BE%E0%B0%B2%E0%B0%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "science",
@@ -327,14 +335,22 @@
       "source": "వికీపీడియా",
       "title": "చదరంగం (ఆట)",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%9A%E0%B0%A6%E0%B0%B0%E0%B0%82%E0%B0%97%E0%B0%82_(%E0%B0%86%E0%B0%9F)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "వికీపీడియా",
       "title": "పజిల్",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B0%9C%E0%B0%BF%E0%B0%B2%E0%B1%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e9409fbd25b4dc8b0104e471.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -425,7 +441,11 @@
       "source": "వికీపీడియా",
       "title": "తాజ్ మహల్",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%A4%E0%B0%BE%E0%B0%9C%E0%B1%8D_%E0%B0%AE%E0%B0%B9%E0%B0%B2%E0%B1%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "73dc5007f276d1cc4b8d44e1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -476,21 +496,33 @@
       "source": "వికీపీడియా",
       "title": "రొట్టె",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%B0%E0%B1%8A%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B1%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5a8047c2648903ca85dc9727.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "వికీపీడియా",
       "title": "కాఫీ",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%95%E0%B0%BE%E0%B0%AB%E0%B1%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "18548e5db94ec7e274f3ddb1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "వికీపీడియా",
       "title": "పిజ్జా",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B0%BF%E0%B0%9C%E0%B1%8D%E0%B0%9C%E0%B0%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "297f3f117ca7650399aed611.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -559,21 +591,33 @@
       "source": "వికీపీడియా",
       "title": "చిత్రలేఖనం",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%9A%E0%B0%BF%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%B2%E0%B1%87%E0%B0%96%E0%B0%A8%E0%B0%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2cacfe302a7b666575408dbf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "వికీపీడియా",
       "title": "మృణ్మయ పాత్రలు",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%AE%E0%B1%83%E0%B0%A3%E0%B1%8D%E0%B0%AE%E0%B0%AF_%E0%B0%AA%E0%B0%BE%E0%B0%A4%E0%B1%8D%E0%B0%B0%E0%B0%B2%E0%B1%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "24ba5603fd293f975c9b973b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "వికీపీడియా",
       "title": "శిల్పం",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%B6%E0%B0%BF%E0%B0%B2%E0%B1%8D%E0%B0%AA%E0%B0%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bf2813502615ae645cb01860.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -723,21 +767,33 @@
       "source": "వికీపీడియా",
       "title": "జిమ్నాస్టిక్స్",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%9C%E0%B0%BF%E0%B0%AE%E0%B1%8D%E0%B0%A8%E0%B0%BE%E0%B0%B8%E0%B1%8D%E0%B0%9F%E0%B0%BF%E0%B0%95%E0%B1%8D%E0%B0%B8%E0%B1%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "fb7f52fd1ae2faa1a89b1718.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "వికీపీడియా",
       "title": "ఒలింపిక్ క్రీడలు",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%92%E0%B0%B2%E0%B0%BF%E0%B0%82%E0%B0%AA%E0%B0%BF%E0%B0%95%E0%B1%8D_%E0%B0%95%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%A1%E0%B0%B2%E0%B1%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "వికీపీడియా",
       "title": "ఫుట్‌బాల్",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%AB%E0%B1%81%E0%B0%9F%E0%B1%8D%E2%80%8C%E0%B0%AC%E0%B0%BE%E0%B0%B2%E0%B1%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -788,14 +844,22 @@
       "source": "వికీపీడియా",
       "title": "పులి",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%AA%E0%B1%81%E0%B0%B2%E0%B0%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b0a4758c275bfcdeb82d7c5c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "వికీపీడియా",
       "title": "ఏనుగు",
       "url": "https://te.wikipedia.org/wiki/%E0%B0%8F%E0%B0%A8%E0%B1%81%E0%B0%97%E0%B1%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "05a9e3b20cd05f26b5d7bc5c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",

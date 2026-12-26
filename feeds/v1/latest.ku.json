@@ -39,39 +39,51 @@
       "source": "Wîkîpediya",
       "title": "Telefon",
       "url": "https://ku.wikipedia.org/wiki/Telefon",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "117d37cd8767ea54a93a85b3.jpg"
-      }
+      "publishedAt": null
     },
     {
       "topic": "technology",
       "source": "Wîkîpediya",
       "title": "Înternet",
       "url": "https://ku.wikipedia.org/wiki/%C3%8Enternet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eb858c5a0a1ff3d7313b4600.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wîkîpediya",
       "title": "Teknolojî",
       "url": "https://ku.wikipedia.org/wiki/Teknoloj%C3%AE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "41a20f151000f27cd5de5cfc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wîkîpediya",
       "title": "Radyo",
       "url": "https://ku.wikipedia.org/wiki/Radyo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ed003cb7ee4f62919849c2aa.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wîkîpediya",
       "title": "Otomobîl",
       "url": "https://ku.wikipedia.org/wiki/Otomob%C3%AEl",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "db5d648d5fb57a5804d4c5f4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -367,28 +379,44 @@
       "source": "Wîkîpediya",
       "title": "Meqarne",
       "url": "https://ku.wikipedia.org/wiki/Meqarne",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c6c69dcd1f20ede95fb4ffe7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wîkîpediya",
       "title": "Hingiv",
       "url": "https://ku.wikipedia.org/wiki/Hingiv",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8d11ee38a9437c8382ed8f1a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wîkîpediya",
       "title": "Çay (vexwarin)",
       "url": "https://ku.wikipedia.org/wiki/%C3%87ay_(vexwarin)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e5918d917a9379b6c3e84d9c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wîkîpediya",
       "title": "Bestenî",
       "url": "https://ku.wikipedia.org/wiki/Besten%C3%AE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2060eda9e76d2eb3ad0cd0ae.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -655,7 +683,11 @@
       "source": "Wîkîpediya",
       "title": "Melevanî",
       "url": "https://ku.wikipedia.org/wiki/Melevan%C3%AE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0a5df3274e1278af8d79e4ae.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -724,7 +756,11 @@
       "source": "Wîkîpediya",
       "title": "Gur",
       "url": "https://ku.wikipedia.org/wiki/Gur",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "81e0f4b86a9e208eb3b84d84.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -735,5 +771,6 @@
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "th",
-  "updatedAt": "2026-12-26T11:25:17Z",
-  "checkedAt": "2026-12-26T11:09:33Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "games",
@@ -196,14 +196,22 @@
       "source": "วิกิพีเดีย",
       "title": "มอเตอร์ไฟฟ้า",
       "url": "https://th.wikipedia.org/wiki/%E0%B8%A1%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%84%E0%B8%9F%E0%B8%9F%E0%B9%89%E0%B8%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9b7f58022c96aacaa85dc9ea.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "วิกิพีเดีย",
       "title": "อากาศยาน",
       "url": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%A2%E0%B8%B2%E0%B8%99",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "37d751e9d928f8b7402d08f2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -375,7 +383,11 @@
       "source": "วิกิพีเดีย",
       "title": "วิดีโอเกม",
       "url": "https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B4%E0%B8%94%E0%B8%B5%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%81%E0%B8%A1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "travel",
@@ -547,7 +559,11 @@
       "source": "วิกิพีเดีย",
       "title": "พิซซา",
       "url": "https://th.wikipedia.org/wiki/%E0%B8%9E%E0%B8%B4%E0%B8%8B%E0%B8%8B%E0%B8%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "996ba0a1eaf020d21b0d8fe2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -609,21 +625,33 @@
       "source": "วิกิพีเดีย",
       "title": "อุปรากร",
       "url": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B8%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%81%E0%B8%A3",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "98058e474a5eb5296ac72616.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "วิกิพีเดีย",
       "title": "ไวโอลิน",
       "url": "https://th.wikipedia.org/wiki/%E0%B9%84%E0%B8%A7%E0%B9%82%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%99",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "435b3810bcdd5b85ce41f148.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "วิกิพีเดีย",
       "title": "พิพิธภัณฑสถาน",
       "url": "https://th.wikipedia.org/wiki/%E0%B8%9E%E0%B8%B4%E0%B8%9E%E0%B8%B4%E0%B8%98%E0%B8%A0%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f440a0e0e51a87986be565d4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -795,7 +823,11 @@
       "source": "วิกิพีเดีย",
       "title": "กีฬาโอลิมปิก",
       "url": "https://th.wikipedia.org/wiki/%E0%B8%81%E0%B8%B5%E0%B8%AC%E0%B8%B2%E0%B9%82%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%B4%E0%B8%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "as",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -41,28 +41,44 @@
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "অণুবীক্ষণ যন্ত্ৰ",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%A3%E0%A7%81%E0%A6%AC%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3_%E0%A6%AF%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A7%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "dad66251b025dbd574a2d56c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "ৰবট",
       "url": "https://as.wikipedia.org/wiki/%E0%A7%B0%E0%A6%AC%E0%A6%9F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "কম্পিউটাৰ",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%BE%E0%A7%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c21d6aca97f74ff632ae9eee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "ইণ্টাৰনেট",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%87%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A7%B0%E0%A6%A8%E0%A7%87%E0%A6%9F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "science",
@@ -223,14 +239,22 @@
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "মন'পলি (খেল)",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%AE%E0%A6%A8%27%E0%A6%AA%E0%A6%B2%E0%A6%BF_(%E0%A6%96%E0%A7%87%E0%A6%B2)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7774463afd5b29eb8ad98b74.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "দবা খেল",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%A6%E0%A6%AC%E0%A6%BE_%E0%A6%96%E0%A7%87%E0%A6%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ce340325db6beb3c48837761.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -292,7 +316,11 @@
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "হিমালয়",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%B9%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b72185b8296600d7487362a4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -306,7 +334,11 @@
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "তাজমহল",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%A4%E0%A6%BE%E0%A6%9C%E0%A6%AE%E0%A6%B9%E0%A6%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "79a06e172308639bb9d49e01.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -390,7 +422,11 @@
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "চাহ",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%9A%E0%A6%BE%E0%A6%B9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8077f23a55f04fa044881a39.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -441,21 +477,33 @@
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "সংগীত",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A7%80%E0%A6%A4",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "কলা",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%95%E0%A6%B2%E0%A6%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "অপেৰা",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%AA%E0%A7%87%E0%A7%B0%E0%A6%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c490822705f9752a1685e45b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -538,7 +586,11 @@
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "কবিতা",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%95%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad027452f8f003c5b17df964.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -578,28 +630,44 @@
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "অলিম্পিক",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%B2%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%95",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "টেনিছ",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%9F%E0%A7%87%E0%A6%A8%E0%A6%BF%E0%A6%9B",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e355f08d6dbcacfae21d986c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "ফুটবল",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%AB%E0%A7%81%E0%A6%9F%E0%A6%AC%E0%A6%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "অসমীয়া ৱিকিপিডিয়া",
       "title": "বেছবল",
       "url": "https://as.wikipedia.org/wiki/%E0%A6%AC%E0%A7%87%E0%A6%9B%E0%A6%AC%E0%A6%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8cd9ba2c06cc9e781e33abdf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -663,5 +731,6 @@
       "url": "https://as.wikipedia.org/wiki/%E0%A6%AC%E0%A7%B0%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A7%B0%E0%A6%A3%E0%A7%8D%E0%A6%AF",
       "publishedAt": null
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

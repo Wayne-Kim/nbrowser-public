@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "mk",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -63,21 +63,33 @@
       "source": "Википедија",
       "title": "Електромотор",
       "url": "https://mk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BC%D0%BE%D1%82%D0%BE%D1%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "324203935d3cf5d8556e756a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Википедија",
       "title": "Робот",
       "url": "https://mk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B1%D0%BE%D1%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Википедија",
       "title": "Интернет",
       "url": "https://mk.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "science",
@@ -238,14 +250,22 @@
       "source": "Википедија",
       "title": "Играчка",
       "url": "https://mk.wikipedia.org/wiki/%D0%98%D0%B3%D1%80%D0%B0%D1%87%D0%BA%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8a89563a75094fbeee55d812.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Википедија",
       "title": "Шах",
       "url": "https://mk.wikipedia.org/wiki/%D0%A8%D0%B0%D1%85",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -395,21 +415,33 @@
       "source": "Википедија",
       "title": "Сирење",
       "url": "https://mk.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%B5%D1%9A%D0%B5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "61fdd7c8f0cf26b8d13c37b4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Википедија",
       "title": "Леб",
       "url": "https://mk.wikipedia.org/wiki/%D0%9B%D0%B5%D0%B1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3befcaa6c1c6528b171a1093.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Википедија",
       "title": "Чај",
       "url": "https://mk.wikipedia.org/wiki/%D0%A7%D0%B0%D1%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e9d6a0c3d201770af9cd4ccf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -489,7 +521,11 @@
       "source": "Википедија",
       "title": "Пијано",
       "url": "https://mk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%98%D0%B0%D0%BD%D0%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b87e53ef7bbc1d5f0559f2a9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -639,21 +675,33 @@
       "source": "Википедија",
       "title": "Фудбал",
       "url": "https://mk.wikipedia.org/wiki/%D0%A4%D1%83%D0%B4%D0%B1%D0%B0%D0%BB",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Википедија",
       "title": "Гимнастика",
       "url": "https://mk.wikipedia.org/wiki/%D0%93%D0%B8%D0%BC%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D0%BA%D0%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1bfbc632c15800c8a1275780.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Википедија",
       "title": "Олимписки игри",
       "url": "https://mk.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D0%B8%D1%81%D0%BA%D0%B8_%D0%B8%D0%B3%D1%80%D0%B8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -743,5 +791,6 @@
         "file": "756ae4d0cf35b859c13b0eb1.jpg"
       }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

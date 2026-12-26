@@ -8,8 +8,8 @@
       "url": "https://eo.wikipedia.org/wiki/Interreto",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "c0b4cbca95bd22b8f24ebcb0.jpg"
+        "file": "5e8ba3ad651c49d263a6fedb.jpg",
+        "source": "article"
       }
     },
     {
@@ -662,28 +662,44 @@
       "source": "Vikipedio",
       "title": "Teniso",
       "url": "https://eo.wikipedia.org/wiki/Teniso",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d03da42c47d5d9cec5bf69a1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipedio",
       "title": "Olimpiaj ludoj",
       "url": "https://eo.wikipedia.org/wiki/Olimpiaj_ludoj",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "662bce6c6d1f72d4b7d690fe.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipedio",
       "title": "Futbalo",
       "url": "https://eo.wikipedia.org/wiki/Futbalo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipedio",
       "title": "Rugbeo",
       "url": "https://eo.wikipedia.org/wiki/Rugbeo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "56ba54a27561be41c9eca067.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -775,5 +791,6 @@
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

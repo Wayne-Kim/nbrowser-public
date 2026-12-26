@@ -50,28 +50,44 @@
       "source": "Wikipedya",
       "title": "Elektrisite",
       "url": "https://ht.wikipedia.org/wiki/Elektrisite",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "999baefd7b255cd7610dc79f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedya",
       "title": "Bato",
       "url": "https://ht.wikipedia.org/wiki/Bato",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "4de77d69f98efb35c5f86a9d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedya",
       "title": "Santral elektrik",
       "url": "https://ht.wikipedia.org/wiki/Santral_elektrik",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "392e15ee3b982526b7cdf65c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedya",
       "title": "Avyon",
       "url": "https://ht.wikipedia.org/wiki/Avyon",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3f5525b7bcdaf7befd15716b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -144,7 +160,11 @@
       "source": "Wikipedya",
       "title": "Latè",
       "url": "https://ht.wikipedia.org/wiki/Lat%C3%A8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2f5fc19369d32060588c481e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -267,21 +287,33 @@
       "source": "Wikipedya",
       "title": "Nouyòk",
       "url": "https://ht.wikipedia.org/wiki/Nouy%C3%B2k",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "85f3d634cca207ce3f6110fc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedya",
       "title": "Wòm (Itali)",
       "url": "https://ht.wikipedia.org/wiki/W%C3%B2m_(Itali)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "16512675b055c51d76b50202.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedya",
       "title": "Itali",
       "url": "https://ht.wikipedia.org/wiki/Itali",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e55fe1105c38ebbc7f4be807.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -299,14 +331,22 @@
       "source": "Wikipedya",
       "title": "Fwomaj",
       "url": "https://ht.wikipedia.org/wiki/Fwomaj",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "31c31a4028e110144fb0813f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedya",
       "title": "Krèm glase",
       "url": "https://ht.wikipedia.org/wiki/Kr%C3%A8m_glase",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "07ad2c4a93b34a5d1655cbbe.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -320,14 +360,22 @@
       "source": "Wikipedya",
       "title": "Dlo",
       "url": "https://ht.wikipedia.org/wiki/Dlo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b4f90488dc6a737d4b234273.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedya",
       "title": "Bannann",
       "url": "https://ht.wikipedia.org/wiki/Bannann",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c5333d3725d29664df2a2ac.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -396,14 +444,22 @@
       "source": "Wikipedya",
       "title": "Atizay",
       "url": "https://ht.wikipedia.org/wiki/Atizay",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0b828fccf99f5f63258e78b3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedya",
       "title": "Powèt",
       "url": "https://ht.wikipedia.org/wiki/Pow%C3%A8t",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8c7afb942aa6ae0bf353f96d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -475,7 +531,11 @@
       "source": "Wikipedya",
       "title": "Edikasyon timoun",
       "url": "https://ht.wikipedia.org/wiki/Edikasyon_timoun",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b50dc9deccf056e8d2774a17.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -543,7 +603,11 @@
       "source": "Wikipedya",
       "title": "Rigbi",
       "url": "https://ht.wikipedia.org/wiki/Rigbi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1921e60796a3390c800e7a17.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -608,7 +672,11 @@
       "source": "Wikipedya",
       "title": "Pwason",
       "url": "https://ht.wikipedia.org/wiki/Pwason",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2cf8b83e07fe30b39dcca218.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -622,16 +690,25 @@
       "source": "Wikipedya",
       "title": "Rivyè",
       "url": "https://ht.wikipedia.org/wiki/Rivy%C3%A8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c8da7953110784ac711f20e8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedya",
       "title": "Cheval",
       "url": "https://ht.wikipedia.org/wiki/Cheval",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "595dca370e08354b71cadaa1.jpg",
+        "source": "article"
+      }
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

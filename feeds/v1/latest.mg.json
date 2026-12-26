@@ -39,7 +39,11 @@
       "source": "Wikipedia",
       "title": "Rôbô",
       "url": "https://mg.wikipedia.org/wiki/R%C3%B4b%C3%B4",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -53,21 +57,33 @@
       "source": "Wikipedia",
       "title": "Milina etona",
       "url": "https://mg.wikipedia.org/wiki/Milina_etona",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a0049bb5896a606a28577548.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Kodiarana",
       "url": "https://mg.wikipedia.org/wiki/Kodiarana",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9016d2b48f63e73350d3c701.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Solosaina",
       "url": "https://mg.wikipedia.org/wiki/Solosaina",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51eed549d5faeefce8fa8906.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "science",
@@ -92,7 +108,11 @@
       "source": "Wikipedia",
       "title": "Rafi-masoandro",
       "url": "https://mg.wikipedia.org/wiki/Rafi-masoandro",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a4b2f00d0473c3660c8aaa86.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -106,7 +126,11 @@
       "source": "Wikipedia",
       "title": "Volana",
       "url": "https://mg.wikipedia.org/wiki/Volana",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2ce29fbb9cd47830db141917.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -120,7 +144,11 @@
       "source": "Wikipedia",
       "title": "Rambondanitra",
       "url": "https://mg.wikipedia.org/wiki/Rambondanitra",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6a790c5655b5590785ca0de9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -400,35 +428,55 @@
       "source": "Wikipedia",
       "title": "Fakana sary",
       "url": "https://mg.wikipedia.org/wiki/Fakana_sary",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "223b87888b511ba447981994.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Kaligrafia",
       "url": "https://mg.wikipedia.org/wiki/Kaligrafia",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b05a7f0631b77dc6516ce090.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Ballet",
       "url": "https://mg.wikipedia.org/wiki/Ballet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "841a727a08e31ca74f63ed9a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Zavamaneno",
       "url": "https://mg.wikipedia.org/wiki/Zavamaneno",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1cf5e3c318ba8df26259dda8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Zavakanto",
       "url": "https://mg.wikipedia.org/wiki/Zavakanto",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -468,35 +516,55 @@
       "source": "Wikipedia",
       "title": "Alina iraika amby arivo",
       "url": "https://mg.wikipedia.org/wiki/Alina_iraika_amby_arivo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3360126e190d027e35f99af7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Iliada",
       "url": "https://mg.wikipedia.org/wiki/Iliada",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "4081e00f9aaceb4042b12c9e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Mahabharata",
       "url": "https://mg.wikipedia.org/wiki/Mahabharata",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "65e092d76600ad773627491c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Tantara lava",
       "url": "https://mg.wikipedia.org/wiki/Tantara_lava",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8cd6def2aa1de80819ea37fd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Fedrà",
       "url": "https://mg.wikipedia.org/wiki/Fedr%C3%A0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "26e741a23aa2686f8620c013.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -514,7 +582,11 @@
       "source": "Wikipedia",
       "title": "Baseball",
       "url": "https://mg.wikipedia.org/wiki/Baseball",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c716ada506b7094b0a3c895a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -528,14 +600,22 @@
       "source": "Wikipedia",
       "title": "Lalao Olaimpika",
       "url": "https://mg.wikipedia.org/wiki/Lalao_Olaimpika",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Baolina kitra",
       "url": "https://mg.wikipedia.org/wiki/Baolina_kitra",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -556,7 +636,11 @@
       "source": "Wikipedia",
       "title": "Handball",
       "url": "https://mg.wikipedia.org/wiki/Handball",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "414c318555c0d3c069847dbe.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -629,7 +713,11 @@
       "source": "Wikipedia",
       "title": "Orchidaceae",
       "url": "https://mg.wikipedia.org/wiki/Orchidaceae",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "05592dc881049166a86e89b8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -640,5 +728,6 @@
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

@@ -6,7 +6,11 @@
       "source": "Wikipedia",
       "title": "Motokā",
       "url": "https://mi.wikipedia.org/wiki/Motok%C4%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3d08201e5939d348af7785b0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -57,18 +61,18 @@
       "source": "Wikipedia",
       "title": "Whetū",
       "url": "https://mi.wikipedia.org/wiki/Whet%C5%AB",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "65d7760d543bf7d5ed30e54c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Mahimaina",
       "url": "https://mi.wikipedia.org/wiki/Mahimaina",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "b8e1a830307081be85837ac0.jpg"
-      }
+      "publishedAt": null
     },
     {
       "topic": "games",
@@ -136,7 +140,11 @@
       "source": "Wikipedia",
       "title": "Peihinga",
       "url": "https://mi.wikipedia.org/wiki/Peihinga",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7fcdc1c565c1cf9297d17385.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -183,28 +191,44 @@
       "source": "Wikipedia",
       "title": "Maika",
       "url": "https://mi.wikipedia.org/wiki/Maika",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d4099fc78c5d384287eeb68d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Kōpakipaki",
       "url": "https://mi.wikipedia.org/wiki/K%C5%8Dpakipaki",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e36b157a915291e15a2ba88f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Waiū",
       "url": "https://mi.wikipedia.org/wiki/Wai%C5%AB",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "36efb4a81f8325c24f84cec9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Solanum lycopersicum",
       "url": "https://mi.wikipedia.org/wiki/Solanum_lycopersicum",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c1a9555ea2f064186cfed6c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -222,11 +246,7 @@
       "source": "Wikipedia",
       "title": "Reo Māori",
       "url": "https://mi.wikipedia.org/wiki/Reo_M%C4%81ori",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "18d1d1ef81e1ab6cf4cf7ddd.jpg"
-      }
+      "publishedAt": null
     },
     {
       "topic": "culture",
@@ -255,7 +275,11 @@
       "source": "Wikipedia",
       "title": "Kiri Te Kanawa",
       "url": "https://mi.wikipedia.org/wiki/Kiri_Te_Kanawa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "32b30cff23d0778e63e0e3c4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -320,7 +344,11 @@
       "source": "Wikipedia",
       "title": "Ngā Orimipia",
       "url": "https://mi.wikipedia.org/wiki/Ng%C4%81_Orimipia",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -360,7 +388,11 @@
       "source": "Wikipedia",
       "title": "Hoka",
       "url": "https://mi.wikipedia.org/wiki/Hoka",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -399,21 +431,33 @@
       "source": "Wikipedia",
       "title": "Ika",
       "url": "https://mi.wikipedia.org/wiki/Ika",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8f4f97de3970a49455cc1dee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Maunga",
       "url": "https://mi.wikipedia.org/wiki/Maunga",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad2484f19efa114c3f4c79a4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Awa",
       "url": "https://mi.wikipedia.org/wiki/Awa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9c178795fcb1e2e720d9f5cb.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -439,5 +483,6 @@
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

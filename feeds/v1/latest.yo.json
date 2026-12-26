@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "yo",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -19,14 +19,22 @@
       "source": "Wikipedia",
       "title": "Tẹlifóònù",
       "url": "https://yo.wikipedia.org/wiki/T%E1%BA%B9lif%C3%B3%C3%B2n%C3%B9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ef5e42615254a8b9ad5ce997.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://yo.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
@@ -44,7 +52,11 @@
       "source": "Wikipedia",
       "title": "Kọ̀mpútà",
       "url": "https://yo.wikipedia.org/wiki/K%E1%BB%8D%CC%80mp%C3%BAt%C3%A0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51eed549d5faeefce8fa8906.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "science",
@@ -95,28 +107,44 @@
       "source": "Wikipedia",
       "title": "Ayé",
       "url": "https://yo.wikipedia.org/wiki/Ay%C3%A9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "15f3bfa58311aea6b0e74065.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Òrùn",
       "url": "https://yo.wikipedia.org/wiki/%C3%92r%C3%B9n",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "95331d03aa85e2166dc1d377.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Òṣùpá",
       "url": "https://yo.wikipedia.org/wiki/%C3%92%E1%B9%A3%C3%B9p%C3%A1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2ce29fbb9cd47830db141917.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Ìsúlẹ̀ Òòrùn",
       "url": "https://yo.wikipedia.org/wiki/%C3%8Cs%C3%BAl%E1%BA%B9%CC%80_%C3%92%C3%B2r%C3%B9n",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "dcf022c45e905cb9f1424ee3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -134,7 +162,11 @@
       "source": "Wikipedia",
       "title": "Chess",
       "url": "https://yo.wikipedia.org/wiki/Chess",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e61acd5c5bdfa6a004bc3540.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -174,14 +206,22 @@
       "source": "Wikipedia",
       "title": "Parisi",
       "url": "https://yo.wikipedia.org/wiki/Parisi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6dfc79ada7c346fa351b6af3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Himalaya",
       "url": "https://yo.wikipedia.org/wiki/Himalaya",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b72185b8296600d7487362a4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -221,7 +261,11 @@
       "source": "Wikipedia",
       "title": "Oyin",
       "url": "https://yo.wikipedia.org/wiki/Oyin",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "644ee54d9c226a6fb71ab85e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -272,14 +316,22 @@
       "source": "Wikipedia",
       "title": "Iṣẹ́ ọnà",
       "url": "https://yo.wikipedia.org/wiki/I%E1%B9%A3%E1%BA%B9%CC%81_%E1%BB%8Dn%C3%A0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Oníṣọ̀nà",
       "url": "https://yo.wikipedia.org/wiki/On%C3%AD%E1%B9%A3%E1%BB%8D%CC%80n%C3%A0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8ff11a71c39de5979ee4b494.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -308,14 +360,22 @@
       "source": "Wikipedia",
       "title": "Lítíréṣọ̀",
       "url": "https://yo.wikipedia.org/wiki/L%C3%ADt%C3%ADr%C3%A9%E1%B9%A3%E1%BB%8D%CC%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3a7ae858b4d6c2db15ccf143.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Ewì",
       "url": "https://yo.wikipedia.org/wiki/Ew%C3%AC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad027452f8f003c5b17df964.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -344,21 +404,33 @@
       "source": "Wikipedia",
       "title": "Bọ́ọ̀lù-alápẹ̀rẹ̀",
       "url": "https://yo.wikipedia.org/wiki/B%E1%BB%8D%CC%81%E1%BB%8D%CC%80l%C3%B9-al%C3%A1p%E1%BA%B9%CC%80r%E1%BA%B9%CC%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ece4ba3869783b97e6eed405.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Boolu-afesegba",
       "url": "https://yo.wikipedia.org/wiki/Boolu-afesegba",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Àwọn Ìdíje Òlímpíkì",
       "url": "https://yo.wikipedia.org/wiki/%C3%80w%E1%BB%8Dn_%C3%8Cd%C3%ADje_%C3%92l%C3%ADmp%C3%ADk%C3%AC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -398,7 +470,11 @@
       "source": "Wikipedia",
       "title": "Òfàfà ti Ìgbà òtútù",
       "url": "https://yo.wikipedia.org/wiki/%C3%92f%C3%A0f%C3%A0_ti_%C3%8Cgb%C3%A0_%C3%B2t%C3%BAt%C3%B9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5fb583a0eee2370121cd06f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -412,7 +488,12 @@
       "source": "Wikipedia",
       "title": "Erin",
       "url": "https://yo.wikipedia.org/wiki/Erin",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9971150a608663fd95dc3516.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

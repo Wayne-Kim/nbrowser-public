@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "pt",
-  "updatedAt": "2026-12-26T11:25:17Z",
-  "checkedAt": "2026-12-26T10:50:57Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "nature",
@@ -141,7 +141,11 @@
       "source": "Wikipédia",
       "title": "Internet",
       "url": "https://pt.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5e8ba3ad651c49d263a6fedb.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -225,7 +229,11 @@
       "source": "Wikipédia",
       "title": "Sistema Solar",
       "url": "https://pt.wikipedia.org/wiki/Sistema_Solar",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bf3eb3b9321204ba7429d315.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -287,21 +295,33 @@
       "source": "Wikipédia",
       "title": "Mahjong",
       "url": "https://pt.wikipedia.org/wiki/Mahjong",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1e28ad7683989a23f579b643.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipédia",
       "title": "Xadrez",
       "url": "https://pt.wikipedia.org/wiki/Xadrez",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f56c27edf62e2bae099bed70.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipédia",
       "title": "Gamão",
       "url": "https://pt.wikipedia.org/wiki/Gam%C3%A3o",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1ae393f5ecfa062460cfd7a4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -374,14 +394,22 @@
       "source": "Wikipédia",
       "title": "Himalaias",
       "url": "https://pt.wikipedia.org/wiki/Himalaias",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1d45ddb4fa52849a6c94a76c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipédia",
       "title": "Paris",
       "url": "https://pt.wikipedia.org/wiki/Paris",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "edde18214c52dd55d1d52883.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -443,21 +471,33 @@
       "source": "Wikipédia",
       "title": "Queijo",
       "url": "https://pt.wikipedia.org/wiki/Queijo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "33df60624474f0771f97c296.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipédia",
       "title": "Pão",
       "url": "https://pt.wikipedia.org/wiki/P%C3%A3o",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5a8047c2648903ca85dc9727.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipédia",
       "title": "Chá",
       "url": "https://pt.wikipedia.org/wiki/Ch%C3%A1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6298fcf97054ed226252d166.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -530,14 +570,22 @@
       "source": "Wikipédia",
       "title": "Arte",
       "url": "https://pt.wikipedia.org/wiki/Arte",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0b828fccf99f5f63258e78b3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipédia",
       "title": "Arquitetura",
       "url": "https://pt.wikipedia.org/wiki/Arquitetura",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c0fb8848afe8cb804474e97c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -687,21 +735,33 @@
       "source": "Wikipédia",
       "title": "Futebol",
       "url": "https://pt.wikipedia.org/wiki/Futebol",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipédia",
       "title": "Jogos Olímpicos",
       "url": "https://pt.wikipedia.org/wiki/Jogos_Ol%C3%ADmpicos",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipédia",
       "title": "Arqueria",
       "url": "https://pt.wikipedia.org/wiki/Arqueria",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "63f7739e6156c96aaa0ffe11.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -774,14 +834,22 @@
       "source": "Wikipédia",
       "title": "Elefante",
       "url": "https://pt.wikipedia.org/wiki/Elefante",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "039ce9b38b7ae79042062f8e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipédia",
       "title": "Borboleta",
       "url": "https://pt.wikipedia.org/wiki/Borboleta",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d50f206668d6bfb87dfa7946.jpg",
+        "source": "article"
+      }
     }
   ]
 }

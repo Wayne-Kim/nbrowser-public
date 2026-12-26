@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "ka",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -52,28 +52,44 @@
       "source": "ვიკიპედია",
       "title": "ტელესკოპი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%A2%E1%83%94%E1%83%9A%E1%83%94%E1%83%A1%E1%83%99%E1%83%9D%E1%83%9E%E1%83%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b357f5c4724cfbc9be7c373e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "ვიკიპედია",
       "title": "ინტერნეტი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%98%E1%83%9C%E1%83%A2%E1%83%94%E1%83%A0%E1%83%9C%E1%83%94%E1%83%A2%E1%83%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "ვიკიპედია",
       "title": "ველოსიპედი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1%E1%83%98%E1%83%9E%E1%83%94%E1%83%93%E1%83%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "febaff5b9380be915baef220.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "ვიკიპედია",
       "title": "მიკროსკოპი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%98%E1%83%99%E1%83%A0%E1%83%9D%E1%83%A1%E1%83%99%E1%83%9D%E1%83%9E%E1%83%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "dad66251b025dbd574a2d56c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -223,21 +239,33 @@
       "source": "ვიკიპედია",
       "title": "ვიდეო თამაში",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%98%E1%83%93%E1%83%94%E1%83%9D_%E1%83%97%E1%83%90%E1%83%9B%E1%83%90%E1%83%A8%E1%83%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1933ae7f421ba90451a73817.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "ვიკიპედია",
       "title": "რუბიკის კუბი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%A0%E1%83%A3%E1%83%91%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%99%E1%83%A3%E1%83%91%E1%83%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "79a0ed37901490139e5074e2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "ვიკიპედია",
       "title": "ბანქო",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%91%E1%83%90%E1%83%9C%E1%83%A5%E1%83%9D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "daab9893e93480c4833251b5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -310,7 +338,11 @@
       "source": "ვიკიპედია",
       "title": "სტამბოლი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%9B%E1%83%91%E1%83%9D%E1%83%9A%E1%83%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c1d2f48921c866964fa805df.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -401,7 +433,11 @@
       "source": "ვიკიპედია",
       "title": "პური",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%9E%E1%83%A3%E1%83%A0%E1%83%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "62a0446ea87afe4a22be73d6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -463,21 +499,33 @@
       "source": "ვიკიპედია",
       "title": "ხელოვნება",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9D%E1%83%95%E1%83%9C%E1%83%94%E1%83%91%E1%83%90",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b235aa34b45bd9bd9ddc8f14.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "ვიკიპედია",
       "title": "კალიგრაფია",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%99%E1%83%90%E1%83%9A%E1%83%98%E1%83%92%E1%83%A0%E1%83%90%E1%83%A4%E1%83%98%E1%83%90",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d0fb609185d199b626714421.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "ვიკიპედია",
       "title": "ცეკვა",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%AA%E1%83%94%E1%83%99%E1%83%95%E1%83%90",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ce59f70d7b4a8ee532fbb4c2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -638,7 +686,11 @@
       "source": "ვიკიპედია",
       "title": "ბადმინტონი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%91%E1%83%90%E1%83%93%E1%83%9B%E1%83%98%E1%83%9C%E1%83%A2%E1%83%9D%E1%83%9C%E1%83%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "fb327be059df436e61f5180e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -696,21 +748,33 @@
       "source": "ვიკიპედია",
       "title": "ვეფხვი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%95%E1%83%94%E1%83%A4%E1%83%AE%E1%83%95%E1%83%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8fb2dee979f3dd9c373db13f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "ვიკიპედია",
       "title": "წვიმის ტყეები",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%AC%E1%83%95%E1%83%98%E1%83%9B%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%A7%E1%83%94%E1%83%94%E1%83%91%E1%83%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a689759ef65ffae839d43071.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "ვიკიპედია",
       "title": "მარჯნის რიფი",
       "url": "https://ka.wikipedia.org/wiki/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A0%E1%83%98%E1%83%A4%E1%83%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bba8e55469c57a11c9e40e7b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -719,5 +783,6 @@
       "url": "https://ka.wikipedia.org/wiki/%E1%83%A9%E1%83%90%E1%83%9C%E1%83%A9%E1%83%A5%E1%83%94%E1%83%A0%E1%83%98",
       "publishedAt": null
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

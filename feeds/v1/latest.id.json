@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "id",
-  "updatedAt": "2026-12-26T11:25:17Z",
-  "checkedAt": "2026-12-26T10:51:22Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "nature",
@@ -86,28 +86,44 @@
       "source": "Wikipedia",
       "title": "Transportasi rel",
       "url": "https://id.wikipedia.org/wiki/Transportasi_rel",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f5390ca26d9692d30a75c6b2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://id.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Sel surya",
       "url": "https://id.wikipedia.org/wiki/Sel_surya",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "90faf040f702691ca94afc4a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Mesin cetak",
       "url": "https://id.wikipedia.org/wiki/Mesin_cetak",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "77a54538030f320137c1bf84.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -180,14 +196,22 @@
       "source": "Wikipedia",
       "title": "Bintang",
       "url": "https://id.wikipedia.org/wiki/Bintang",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "37a99c48e4c2c88c795577a9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Bumi",
       "url": "https://id.wikipedia.org/wiki/Bumi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "67e909548c4d0456d4d313a0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -251,8 +275,8 @@
       "url": "https://id.wikipedia.org/wiki/Layang-layang",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "68fcb9aa8d8707b42173e264.jpg"
+        "file": "c3dc00619cee1ca4a58952b3.jpg",
+        "source": "article"
       }
     },
     {
@@ -271,7 +295,11 @@
       "source": "Wikipedia",
       "title": "Igo",
       "url": "https://id.wikipedia.org/wiki/Igo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "78192945d8787f5bb2ff28b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -355,7 +383,11 @@
       "source": "Wikipedia",
       "title": "Istanbul",
       "url": "https://id.wikipedia.org/wiki/Istanbul",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c1d2f48921c866964fa805df.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -527,7 +559,11 @@
       "source": "Wikipedia",
       "title": "Seni",
       "url": "https://id.wikipedia.org/wiki/Seni",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -688,14 +724,22 @@
       "source": "Wikipedia",
       "title": "Olimpiade",
       "url": "https://id.wikipedia.org/wiki/Olimpiade",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Sepak bola",
       "url": "https://id.wikipedia.org/wiki/Sepak_bola",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6353002ffb2a7382aae6353f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -768,14 +812,22 @@
       "source": "Wikipedia",
       "title": "Harimau",
       "url": "https://id.wikipedia.org/wiki/Harimau",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "81e88817e9696471d5cb73b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Gajah",
       "url": "https://id.wikipedia.org/wiki/Gajah",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8d039c0258ed742fa0e09dfe.jpg",
+        "source": "article"
+      }
     }
   ]
 }

@@ -28,39 +28,51 @@
       "source": "Wikipedia",
       "title": "Teleskop",
       "url": "https://nn.wikipedia.org/wiki/Teleskop",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "34d584609676eebd090e7fc8.jpg"
-      }
+      "publishedAt": null
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Radio",
       "url": "https://nn.wikipedia.org/wiki/Radio",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1e2c247b80c49082c1016d27.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Bil",
       "url": "https://nn.wikipedia.org/wiki/Bil",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e113feab6c532b66595099ec.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Mobiltelefon",
       "url": "https://nn.wikipedia.org/wiki/Mobiltelefon",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "aa4099a3142df1926d3eefe9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Datamaskin",
       "url": "https://nn.wikipedia.org/wiki/Datamaskin",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51eed549d5faeefce8fa8906.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
@@ -151,7 +163,11 @@
       "source": "Wikipedia",
       "title": "Tornado",
       "url": "https://nn.wikipedia.org/wiki/Tornado",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad74c0888903d5dd8b8914f0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -231,7 +247,11 @@
       "source": "Wikipedia",
       "title": "Stigespel",
       "url": "https://nn.wikipedia.org/wiki/Stigespel",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b63cd0eb7039fbd1524c2906.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -381,21 +401,33 @@
       "source": "Wikipedia",
       "title": "Kaffi",
       "url": "https://nn.wikipedia.org/wiki/Kaffi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "dcbde20b99cf52011843911d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Vatn",
       "url": "https://nn.wikipedia.org/wiki/Vatn",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "127da9d5d02e561bb26374ac.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Kveite",
       "url": "https://nn.wikipedia.org/wiki/Kveite",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "04a0214fc611540080d7fe87.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -446,28 +478,44 @@
       "source": "Wikipedia",
       "title": "Utøvande kunst",
       "url": "https://nn.wikipedia.org/wiki/Ut%C3%B8vande_kunst",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "4bbb7ac7f1c55453275c3993.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Ballett",
       "url": "https://nn.wikipedia.org/wiki/Ballett",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bc9257659a723527d8996f84.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Dipavali",
       "url": "https://nn.wikipedia.org/wiki/Dipavali",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f176e7564f9989ae1e4cd487.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Festival",
       "url": "https://nn.wikipedia.org/wiki/Festival",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ccc325a50815ecb94a810c9a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -631,7 +679,11 @@
       "source": "Wikipedia",
       "title": "Champions League",
       "url": "https://nn.wikipedia.org/wiki/Champions_League",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1532cb13d9be5a1b3a705efd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -693,7 +745,11 @@
       "source": "Wikipedia",
       "title": "Kolibriar",
       "url": "https://nn.wikipedia.org/wiki/Kolibriar",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "213ead23a968568b7e46ae79.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -707,9 +763,14 @@
       "source": "Wikipedia",
       "title": "Hund",
       "url": "https://nn.wikipedia.org/wiki/Hund",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "fd1fadcb924e8c762292d2ca.jpg",
+        "source": "article"
+      }
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "lv",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -30,11 +30,7 @@
       "source": "Vikipēdija",
       "title": "Telefons",
       "url": "https://lv.wikipedia.org/wiki/Telefons",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "98d0fc3000ed8a563061e6d3.jpg"
-      }
+      "publishedAt": null
     },
     {
       "topic": "technology",
@@ -52,21 +48,33 @@
       "source": "Vikipēdija",
       "title": "Internets",
       "url": "https://lv.wikipedia.org/wiki/Internets",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Vikipēdija",
       "title": "Dators",
       "url": "https://lv.wikipedia.org/wiki/Dators",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c21d6aca97f74ff632ae9eee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Vikipēdija",
       "title": "Elektrodzinējs",
       "url": "https://lv.wikipedia.org/wiki/Elektrodzin%C4%93js",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9b7f58022c96aacaa85dc9ea.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -230,7 +238,11 @@
       "source": "Vikipēdija",
       "title": "Šahs",
       "url": "https://lv.wikipedia.org/wiki/%C5%A0ahs",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -464,7 +476,11 @@
       "source": "Vikipēdija",
       "title": "Mūzika",
       "url": "https://lv.wikipedia.org/wiki/M%C5%ABzika",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
@@ -485,7 +501,11 @@
       "source": "Vikipēdija",
       "title": "Kaligrāfija",
       "url": "https://lv.wikipedia.org/wiki/Kaligr%C4%81fija",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b05a7f0631b77dc6516ce090.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -631,21 +651,33 @@
       "source": "Vikipēdija",
       "title": "Futbols",
       "url": "https://lv.wikipedia.org/wiki/Futbols",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipēdija",
       "title": "Beisbols",
       "url": "https://lv.wikipedia.org/wiki/Beisbols",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5575d5d6ce5073575c460323.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipēdija",
       "title": "Basketbols",
       "url": "https://lv.wikipedia.org/wiki/Basketbols",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ece4ba3869783b97e6eed405.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -687,8 +719,8 @@
       "url": "https://lv.wikipedia.org/wiki/Lietus_me%C5%BEs",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "c2317755bef91c93965a3100.jpg"
+        "file": "dccb2e66fed626aa1ecad095.jpg",
+        "source": "article"
       }
     },
     {
@@ -696,7 +728,11 @@
       "source": "Vikipēdija",
       "title": "Tīģeris",
       "url": "https://lv.wikipedia.org/wiki/T%C4%AB%C4%A3eris",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9c35d58a62c8ac9267626d81.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -710,14 +746,23 @@
       "source": "Vikipēdija",
       "title": "Delfīni",
       "url": "https://lv.wikipedia.org/wiki/Delf%C4%ABni",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e8e765363c1d87511823c19f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Vikipēdija",
       "title": "Kolibri",
       "url": "https://lv.wikipedia.org/wiki/Kolibri",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b2f35208d7078aa43f4baf5a.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

@@ -27,6 +27,24 @@ class PublishedPreviewTests(unittest.TestCase):
         credits = read(FEEDS / 'credits.json')
         illustrations = read(article_previews.ILLUSTRATIONS)
         self.assertEqual(len(set(illustrations.values())), len(illustrations))
+        # One reading may have many translations. Register only the URLs
+        # for which the original article has no suitable photograph.
+        reading_art = read(ROOT / 'scripts/reading_illustrations.json')
+        art_by_url = {}
+        art_files = set()
+        for subject, asset in reading_art.items():
+            self.assertRegex(subject, r'^Q[1-9][0-9]*$')
+            self.assertTrue(asset['subject'].strip() and asset['articles'])
+            name = asset['file']
+            self.assertTrue(article_previews.valid_file(FEEDS / 'previews', name))
+            self.assertNotIn(name, art_files)
+            self.assertNotIn(name, credits)
+            self.assertNotIn(name, illustrations.values())
+            art_files.add(name)
+            for url in asset['articles']:
+                self.assertNotIn(url, art_by_url)
+                art_by_url[url] = name
+        illustrated = {}
         used = set()
         languages = set()
         for file in FEEDS.glob('latest*.json'):
@@ -74,6 +92,10 @@ class PublishedPreviewTests(unittest.TestCase):
                     if 'preview' not in item:
                         continue
                     preview = item['preview']
+                    if preview['source'] == 'generated':
+                        self.assertEqual(preview['file'], art_by_url.get(item['url']))
+                        illustrated[item['url']] = preview['file']
+                        continue
                     self.assertEqual(preview['source'], 'article')
                     self.assertNotIn(preview['file'], photos)
                     photos.add(preview['file'])
@@ -88,6 +110,7 @@ class PublishedPreviewTests(unittest.TestCase):
             self.assertEqual(links(left), links(right))
             for entry in right:
                 self.assertNotRegex(entry['title'], '[А-Яа-яЂђЉљЊњЋћЈј]')
+        self.assertEqual(illustrated, art_by_url)
         self.assertTrue(used)
         self.assertEqual(used, credits.keys())
         labels = read(ROOT / 'discover/languages.json')

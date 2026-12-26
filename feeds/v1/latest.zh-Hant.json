@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2026-12-26T11:25:17Z",
-  "checkedAt": "2026-12-26T10:51:29Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -152,28 +152,44 @@
       "source": "維基百科",
       "title": "航空器",
       "url": "https://zh.wikipedia.org/zh-hant/%E8%88%AA%E7%A9%BA%E5%99%A8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "49e042f2b43c04f4059b8fbf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "維基百科",
       "title": "電子計算機",
       "url": "https://zh.wikipedia.org/zh-hant/%E7%94%B5%E5%AD%90%E8%AE%A1%E7%AE%97%E6%9C%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51eed549d5faeefce8fa8906.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "維基百科",
       "title": "機器人",
       "url": "https://zh.wikipedia.org/zh-hant/%E6%9C%BA%E5%99%A8%E4%BA%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7738a2b4cd2cfc18f1eef6dc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "維基百科",
       "title": "互聯網",
       "url": "https://zh.wikipedia.org/zh-hant/%E4%BA%92%E8%81%94%E7%BD%91",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5e8ba3ad651c49d263a6fedb.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -334,14 +350,22 @@
       "source": "維基百科",
       "title": "麻將",
       "url": "https://zh.wikipedia.org/zh-hant/%E9%BA%BB%E5%B0%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7f7a79075c61388fae812d01.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "維基百科",
       "title": "圍棋",
       "url": "https://zh.wikipedia.org/zh-hant/%E5%9B%B4%E6%A3%8B",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "721675e9b9e44a5b8d27bba2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -557,35 +581,55 @@
       "source": "維基百科",
       "title": "鋼琴",
       "url": "https://zh.wikipedia.org/zh-hant/%E9%92%A2%E7%90%B4",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9c77240655e380e39b8443c0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "維基百科",
       "title": "博物館",
       "url": "https://zh.wikipedia.org/zh-hant/%E5%8D%9A%E7%89%A9%E9%A6%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3da1e9f0f9141d27915f0b6d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "維基百科",
       "title": "歌劇",
       "url": "https://zh.wikipedia.org/zh-hant/%E6%AD%8C%E5%89%A7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c84663b271ef005071fef7d0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "維基百科",
       "title": "吉他",
       "url": "https://zh.wikipedia.org/zh-hant/%E5%90%89%E4%BB%96",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7ad2c149fdbabba1b61ca768.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "維基百科",
       "title": "製陶",
       "url": "https://zh.wikipedia.org/zh-hant/%E8%A3%BD%E9%99%B6",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "dbcb9185b665d40103eb019b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -724,28 +768,44 @@
       "source": "維基百科",
       "title": "奧林匹克運動會",
       "url": "https://zh.wikipedia.org/zh-hant/%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "維基百科",
       "title": "棒球",
       "url": "https://zh.wikipedia.org/zh-hant/%E6%A3%92%E7%90%83",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "54313b7a4dfec0b7faacc55c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "維基百科",
       "title": "足球",
       "url": "https://zh.wikipedia.org/zh-hant/%E8%B6%B3%E7%90%83",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "維基百科",
       "title": "網球",
       "url": "https://zh.wikipedia.org/zh-hant/%E7%BD%91%E7%90%83",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0f9b39f5dc63f1edffec177d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -818,14 +878,22 @@
       "source": "維基百科",
       "title": "長頸鹿",
       "url": "https://zh.wikipedia.org/zh-hant/%E9%95%BF%E9%A2%88%E9%B9%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bcc048cb584b6fb4b203a64.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "維基百科",
       "title": "大熊貓",
       "url": "https://zh.wikipedia.org/zh-hant/%E5%A4%A7%E7%86%8A%E7%8C%AB",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51ee27196ea594964f262d14.jpg",
+        "source": "article"
+      }
     }
   ]
 }

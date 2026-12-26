@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "am",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -30,14 +30,22 @@
       "source": "ውክፔዲያ",
       "title": "ኮምፒዩተር",
       "url": "https://am.wikipedia.org/wiki/%E1%8A%AE%E1%88%9D%E1%8D%92%E1%8B%A9%E1%89%B0%E1%88%AD",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51eed549d5faeefce8fa8906.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "ውክፔዲያ",
       "title": "ድረ ገጽ መረብ",
       "url": "https://am.wikipedia.org/wiki/%E1%8B%B5%E1%88%A8_%E1%8C%88%E1%8C%BD_%E1%88%98%E1%88%A8%E1%89%A5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
@@ -51,7 +59,11 @@
       "source": "ውክፔዲያ",
       "title": "ሮቦት",
       "url": "https://am.wikipedia.org/wiki/%E1%88%AE%E1%89%A6%E1%89%B5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7738a2b4cd2cfc18f1eef6dc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -127,7 +139,11 @@
       "source": "ውክፔዲያ",
       "title": "ጨረቃ",
       "url": "https://am.wikipedia.org/wiki/%E1%8C%A8%E1%88%A8%E1%89%83",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3d3736bc9ad1e0bd258b161c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -152,7 +168,11 @@
       "source": "ውክፔዲያ",
       "title": "ሰንጠረዥ",
       "url": "https://am.wikipedia.org/wiki/%E1%88%B0%E1%8A%95%E1%8C%A0%E1%88%A8%E1%8B%A5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -210,21 +230,33 @@
       "source": "ውክፔዲያ",
       "title": "ኢስታንቡል",
       "url": "https://am.wikipedia.org/wiki/%E1%8A%A2%E1%88%B5%E1%89%B3%E1%8A%95%E1%89%A1%E1%88%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "42c8416f8d28565b7e458526.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "ውክፔዲያ",
       "title": "ፓሪስ",
       "url": "https://am.wikipedia.org/wiki/%E1%8D%93%E1%88%AA%E1%88%B5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "826c9265df760baa56ee932a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "ውክፔዲያ",
       "title": "የቻይና ታላቅ ግድግዳ",
       "url": "https://am.wikipedia.org/wiki/%E1%8B%A8%E1%89%BB%E1%8B%AD%E1%8A%93_%E1%89%B3%E1%88%8B%E1%89%85_%E1%8C%8D%E1%8B%B5%E1%8C%8D%E1%8B%B3",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "4680ba26be2aec9ef090328a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -251,8 +283,8 @@
       "url": "https://am.wikipedia.org/wiki/%E1%89%A1%E1%8A%93",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "31a3c9e28aa1d1cc2b5e0302.jpg"
+        "file": "b8ac11f2452db8dc50348010.jpg",
+        "source": "article"
       }
     },
     {
@@ -296,7 +328,11 @@
       "source": "ውክፔዲያ",
       "title": "ሻይ",
       "url": "https://am.wikipedia.org/wiki/%E1%88%BB%E1%8B%AD",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "74a82595bcf737d32008f85f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -415,14 +451,22 @@
       "source": "ውክፔዲያ",
       "title": "ቅኔ",
       "url": "https://am.wikipedia.org/wiki/%E1%89%85%E1%8A%94",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad027452f8f003c5b17df964.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
       "source": "ውክፔዲያ",
       "title": "ሼክስፒር",
       "url": "https://am.wikipedia.org/wiki/%E1%88%BC%E1%8A%AD%E1%88%B5%E1%8D%92%E1%88%AD",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "84af647cf3d2bbd02d0a14b8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -436,7 +480,11 @@
       "source": "ውክፔዲያ",
       "title": "ቤተ መጻሕፍት",
       "url": "https://am.wikipedia.org/wiki/%E1%89%A4%E1%89%B0_%E1%88%98%E1%8C%BB%E1%88%95%E1%8D%8D%E1%89%B5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1bf85234be44dfae2f90da0d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -461,7 +509,11 @@
       "source": "ውክፔዲያ",
       "title": "የኦሎምፒክ ጨዋታዎች",
       "url": "https://am.wikipedia.org/wiki/%E1%8B%A8%E1%8A%A6%E1%88%8E%E1%88%9D%E1%8D%92%E1%8A%AD_%E1%8C%A8%E1%8B%8B%E1%89%B3%E1%8B%8E%E1%89%BD",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -523,28 +575,45 @@
       "source": "ውክፔዲያ",
       "title": "ቀጭኔ",
       "url": "https://am.wikipedia.org/wiki/%E1%89%80%E1%8C%AD%E1%8A%94",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bcc048cb584b6fb4b203a64.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "ውክፔዲያ",
       "title": "ዝሆን",
       "url": "https://am.wikipedia.org/wiki/%E1%8B%9D%E1%88%86%E1%8A%95",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5afbb5744edac32a1f2b084e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "ውክፔዲያ",
       "title": "ኦርኪድ",
       "url": "https://am.wikipedia.org/wiki/%E1%8A%A6%E1%88%AD%E1%8A%AA%E1%8B%B5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "80e8134ddc9734dc426b294e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "ውክፔዲያ",
       "title": "የዋልታ ድብ",
       "url": "https://am.wikipedia.org/wiki/%E1%8B%A8%E1%8B%8B%E1%88%8D%E1%89%B3_%E1%8B%B5%E1%89%A5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "fcd29dac73d2317d25dcc762.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

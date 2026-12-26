@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-26T11:46:40Z",
-  "checkedAt": "2026-12-26T11:46:40Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -163,21 +163,33 @@
       "source": "ویکی‌پدیا",
       "title": "ترابری ریلی",
       "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%B1%D8%A7%D8%A8%D8%B1%DB%8C_%D8%B1%DB%8C%D9%84%DB%8C",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c614dc1e96ba3d0663c24bf3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "ویکی‌پدیا",
       "title": "اینترنت",
       "url": "https://fa.wikipedia.org/wiki/%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5e8ba3ad651c49d263a6fedb.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "ویکی‌پدیا",
       "title": "موتور الکتریکی",
       "url": "https://fa.wikipedia.org/wiki/%D9%85%D9%88%D8%AA%D9%88%D8%B1_%D8%A7%D9%84%DA%A9%D8%AA%D8%B1%DB%8C%DA%A9%DB%8C",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5799dde6c96a919ed7d5eff0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -208,8 +220,8 @@
       "url": "https://fa.wikipedia.org/wiki/%D9%BE%DB%8C%DA%86%D9%86%D8%AF",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "160139a79168c5560e7a9be4.jpg"
+        "file": "744db8bf84bc46ce9f557877.jpg",
+        "source": "article"
       }
     },
     {
@@ -613,7 +625,11 @@
       "source": "ویکی‌پدیا",
       "title": "تئاتر",
       "url": "https://fa.wikipedia.org/wiki/%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7975c10cfb1ddfbac50d6b35.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -697,7 +713,11 @@
       "source": "ویکی‌پدیا",
       "title": "شعر",
       "url": "https://fa.wikipedia.org/wiki/%D8%B4%D8%B9%D8%B1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad027452f8f003c5b17df964.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -748,28 +768,44 @@
       "source": "ویکی‌پدیا",
       "title": "فوتبال",
       "url": "https://fa.wikipedia.org/wiki/%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "ویکی‌پدیا",
       "title": "والیبال",
       "url": "https://fa.wikipedia.org/wiki/%D9%88%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%84",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1f7c81fceac44f35c0e8776d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "ویکی‌پدیا",
       "title": "دویدن",
       "url": "https://fa.wikipedia.org/wiki/%D8%AF%D9%88%DB%8C%D8%AF%D9%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "64debdbda5441c28cc919b5e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "ویکی‌پدیا",
       "title": "المپیک",
       "url": "https://fa.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D9%BE%DB%8C%DA%A9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88160911620c09afec18cd81.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",

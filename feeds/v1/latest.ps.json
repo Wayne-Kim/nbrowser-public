@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "ps",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -63,14 +63,22 @@
       "source": "ويکيپېډيا",
       "title": "انټرنېټ",
       "url": "https://ps.wikipedia.org/wiki/%D8%A7%D9%86%D9%BC%D8%B1%D9%86%DB%90%D9%BC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "ويکيپېډيا",
       "title": "روباټ",
       "url": "https://ps.wikipedia.org/wiki/%D8%B1%D9%88%D8%A8%D8%A7%D9%BC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9b0c473d9be5fad5c1987b60.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -174,14 +182,22 @@
       "source": "ويکيپېډيا",
       "title": "باديوه",
       "url": "https://ps.wikipedia.org/wiki/%D8%A8%D8%A7%D8%AF%D9%8A%D9%88%D9%87",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9e4e1a92ff09c0766b5534f2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "ويکيپېډيا",
       "title": "قمار",
       "url": "https://ps.wikipedia.org/wiki/%D9%82%D9%85%D8%A7%D8%B1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "19b6f463cbac4e6b971a09a7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -301,7 +317,11 @@
       "source": "ويکيپېډيا",
       "title": "ډوډۍ",
       "url": "https://ps.wikipedia.org/wiki/%DA%89%D9%88%DA%89%DB%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "62a0446ea87afe4a22be73d6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -322,7 +342,11 @@
       "source": "ويکيپېډيا",
       "title": "پيزا",
       "url": "https://ps.wikipedia.org/wiki/%D9%BE%D9%8A%D8%B2%D8%A7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "297f3f117ca7650399aed611.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -395,14 +419,22 @@
       "source": "ويکيپېډيا",
       "title": "دېوالي (هندي اختر)",
       "url": "https://ps.wikipedia.org/wiki/%D8%AF%DB%90%D9%88%D8%A7%D9%84%D9%8A_(%D9%87%D9%86%D8%AF%D9%8A_%D8%A7%D8%AE%D8%AA%D8%B1)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f2669c5c3c178db7b40d4046.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "ويکيپېډيا",
       "title": "سندارا",
       "url": "https://ps.wikipedia.org/wiki/%D8%B3%D9%86%D8%AF%D8%A7%D8%B1%D8%A7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -460,7 +492,11 @@
       "source": "ويکيپېډيا",
       "title": "شعر",
       "url": "https://ps.wikipedia.org/wiki/%D8%B4%D8%B9%D8%B1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad027452f8f003c5b17df964.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -474,7 +510,11 @@
       "source": "ويکيپېډيا",
       "title": "د لغتونو ټولګه (قاموس)",
       "url": "https://ps.wikipedia.org/wiki/%D8%AF_%D9%84%D8%BA%D8%AA%D9%88%D9%86%D9%88_%D9%BC%D9%88%D9%84%DA%AB%D9%87_(%D9%82%D8%A7%D9%85%D9%88%D8%B3)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "211edef94488d9b74ec247b0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -503,21 +543,33 @@
       "source": "ويکيپېډيا",
       "title": "باسکېټبال",
       "url": "https://ps.wikipedia.org/wiki/%D8%A8%D8%A7%D8%B3%DA%A9%DB%90%D9%BC%D8%A8%D8%A7%D9%84",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ece4ba3869783b97e6eed405.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "ويکيپېډيا",
       "title": "بډمنټن",
       "url": "https://ps.wikipedia.org/wiki/%D8%A8%DA%89%D9%85%D9%86%D9%BC%D9%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "374589f67c057e0783d0af6e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "ويکيپېډيا",
       "title": "فوټبال",
       "url": "https://ps.wikipedia.org/wiki/%D9%81%D9%88%D9%BC%D8%A8%D8%A7%D9%84",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -571,14 +623,22 @@
       "source": "ويکيپېډيا",
       "title": "قطبي اېږ",
       "url": "https://ps.wikipedia.org/wiki/%D9%82%D8%B7%D8%A8%D9%8A_%D8%A7%DB%90%DA%96",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "42b1d9a661859a22acdf4047.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "ويکيپېډيا",
       "title": "شکرخوره",
       "url": "https://ps.wikipedia.org/wiki/%D8%B4%DA%A9%D8%B1%D8%AE%D9%88%D8%B1%D9%87",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b2f35208d7078aa43f4baf5a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -587,5 +647,6 @@
       "url": "https://ps.wikipedia.org/wiki/%D8%B2%D8%B1%D8%A7%D9%81%D9%87",
       "publishedAt": null
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "ml",
-  "updatedAt": "2026-12-26T11:38:13Z",
-  "checkedAt": "2026-12-26T11:38:13Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "sports",
@@ -137,14 +137,22 @@
       "source": "വിക്കിപീഡിയ",
       "title": "ഇന്റർനെറ്റ്",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%87%E0%B4%A8%E0%B5%8D%E0%B4%B1%E0%B5%BC%E0%B4%A8%E0%B5%86%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "വിക്കിപീഡിയ",
       "title": "സ്മാർട്ട് ഫോൺ",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%B8%E0%B5%8D%E0%B4%AE%E0%B4%BE%E0%B5%BC%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8D_%E0%B4%AB%E0%B5%8B%E0%B5%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7b0eafb523dd893414d03164.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -283,14 +291,22 @@
       "source": "വിക്കിപീഡിയ",
       "title": "ചെസ്സ്",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%9A%E0%B5%86%E0%B4%B8%E0%B5%8D%E0%B4%B8%E0%B5%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "വിക്കിപീഡിയ",
       "title": "റൂബിക്സ് ക്യൂബ്",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%B1%E0%B5%82%E0%B4%AC%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%B8%E0%B5%8D_%E0%B4%95%E0%B5%8D%E0%B4%AF%E0%B5%82%E0%B4%AC%E0%B5%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bb775d293395af693b804177.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -373,14 +389,22 @@
       "source": "വിക്കിപീഡിയ",
       "title": "ഇസ്താംബുൾ",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%87%E0%B4%B8%E0%B5%8D%E0%B4%A4%E0%B4%BE%E0%B4%82%E0%B4%AC%E0%B5%81%E0%B5%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "16a60b347e116a0a4426c243.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "വിക്കിപീഡിയ",
       "title": "എവറസ്റ്റ്‌ കൊടുമുടി",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%8E%E0%B4%B5%E0%B4%B1%E0%B4%B8%E0%B5%8D%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%8D%E2%80%8C_%E0%B4%95%E0%B5%8A%E0%B4%9F%E0%B5%81%E0%B4%AE%E0%B5%81%E0%B4%9F%E0%B4%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "80074665762bf273b82a4822.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -453,14 +477,22 @@
       "source": "വിക്കിപീഡിയ",
       "title": "ചായ",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%9A%E0%B4%BE%E0%B4%AF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b65ea8f47f756274d5821c33.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "വിക്കിപീഡിയ",
       "title": "ഐസ്‌ക്രീം",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%90%E0%B4%B8%E0%B5%8D%E2%80%8C%E0%B4%95%E0%B5%8D%E0%B4%B0%E0%B5%80%E0%B4%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d78f3f0a586b547acc42cb85.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -511,14 +543,22 @@
       "source": "വിക്കിപീഡിയ",
       "title": "വാസ്തുവിദ്യ",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%B5%E0%B4%BE%E0%B4%B8%E0%B5%8D%E0%B4%A4%E0%B5%81%E0%B4%B5%E0%B4%BF%E0%B4%A6%E0%B5%8D%E0%B4%AF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6fe874d0aa33775156069761.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "വിക്കിപീഡിയ",
       "title": "സംഗീതം",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%B8%E0%B4%82%E0%B4%97%E0%B5%80%E0%B4%A4%E0%B4%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
@@ -693,14 +733,22 @@
       "source": "വിക്കിപീഡിയ",
       "title": "ഫുട്ബോൾ",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%AB%E0%B5%81%E0%B4%9F%E0%B5%8D%E0%B4%AC%E0%B5%8B%E0%B5%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "വിക്കിപീഡിയ",
       "title": "ഒളിമ്പിക്സ്",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%92%E0%B4%B3%E0%B4%BF%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%B8%E0%B5%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "nature",
@@ -751,28 +799,44 @@
       "source": "വിക്കിപീഡിയ",
       "title": "ആന",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%86%E0%B4%A8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c9d445890888efc78c311fc1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "വിക്കിപീഡിയ",
       "title": "ചിത്രശലഭം",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%9A%E0%B4%BF%E0%B4%A4%E0%B5%8D%E0%B4%B0%E0%B4%B6%E0%B4%B2%E0%B4%AD%E0%B4%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "af14642aca664ac38f701a1c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "വിക്കിപീഡിയ",
       "title": "പവിഴപ്പുറ്റ്",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%AA%E0%B4%B5%E0%B4%BF%E0%B4%B4%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%81%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bba8e55469c57a11c9e40e7b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "വിക്കിപീഡിയ",
       "title": "കടുവ",
       "url": "https://ml.wikipedia.org/wiki/%E0%B4%95%E0%B4%9F%E0%B5%81%E0%B4%B5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3b51fe539167bae9bb8be6c1.jpg",
+        "source": "article"
+      }
     }
   ]
 }

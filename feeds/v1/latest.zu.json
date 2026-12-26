@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "zu",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -52,28 +52,44 @@
       "source": "Wikipedia",
       "title": "Uxhakaxholo",
       "url": "https://zu.wikipedia.org/wiki/Uxhakaxholo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "IsiThununu",
       "url": "https://zu.wikipedia.org/wiki/IsiThununu",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Isihlongakude",
       "url": "https://zu.wikipedia.org/wiki/Isihlongakude",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c16805f987f42d0e535b1e12.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "UMakhalipha",
       "url": "https://zu.wikipedia.org/wiki/UMakhalipha",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "adb5dd983877b1169300b2cf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -164,14 +180,22 @@
       "source": "Wikipedia",
       "title": "Uthimba",
       "url": "https://zu.wikipedia.org/wiki/Uthimba",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f56c27edf62e2bae099bed70.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Itshe,Iphepha isikelo",
       "url": "https://zu.wikipedia.org/wiki/Itshe,Iphepha_isikelo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7fe246a29943951797d8854c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -185,14 +209,22 @@
       "source": "Wikipedia",
       "title": "Umdlalo wesibukelwa",
       "url": "https://zu.wikipedia.org/wiki/Umdlalo_wesibukelwa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Uqwembe lothimba",
       "url": "https://zu.wikipedia.org/wiki/Uqwembe_lothimba",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2a222b5b25af7756da080270.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -293,14 +325,22 @@
       "source": "Wikipedia",
       "title": "Ushizi",
       "url": "https://zu.wikipedia.org/wiki/Ushizi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d6571ae391c9b517f136f9de.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Itiye",
       "url": "https://zu.wikipedia.org/wiki/Itiye",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e9d6a0c3d201770af9cd4ccf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -347,7 +387,11 @@
       "source": "Wikipedia",
       "title": "Ubuciko",
       "url": "https://zu.wikipedia.org/wiki/Ubuciko",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
@@ -361,14 +405,22 @@
       "source": "Wikipedia",
       "title": "Umculo",
       "url": "https://zu.wikipedia.org/wiki/Umculo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Ukhamba",
       "url": "https://zu.wikipedia.org/wiki/Ukhamba",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7f9d0e7ff5a7bcdd2d1b48ff.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -419,7 +471,11 @@
       "source": "Wikipedia",
       "title": "INgqoqelolwazi",
       "url": "https://zu.wikipedia.org/wiki/INgqoqelolwazi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "79d5942e433c30ef58f26a2f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -469,7 +525,11 @@
       "source": "Wikipedia",
       "title": "Ibhola likanobhutshuzwayo",
       "url": "https://zu.wikipedia.org/wiki/Ibhola_likanobhutshuzwayo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -530,7 +590,11 @@
       "source": "Wikipedia",
       "title": "UMuyambi woMangijani",
       "url": "https://zu.wikipedia.org/wiki/UMuyambi_woMangijani",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bba8e55469c57a11c9e40e7b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -539,5 +603,6 @@
       "url": "https://zu.wikipedia.org/wiki/Ihlathi_Lemvula",
       "publishedAt": null
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

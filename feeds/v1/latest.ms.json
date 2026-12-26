@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "ms",
-  "updatedAt": "2026-12-26T12:18:17Z",
-  "checkedAt": "2026-12-26T11:40:15Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "food",
@@ -110,8 +110,8 @@
       "url": "https://ms.wikipedia.org/wiki/Internet",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "5d9c4112225b3a958ee88878.jpg"
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
       }
     },
     {
@@ -130,7 +130,11 @@
       "source": "Wikipedia",
       "title": "Teleskop",
       "url": "https://ms.wikipedia.org/wiki/Teleskop",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "4ddf5e187701afa8f839de09.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -144,7 +148,11 @@
       "source": "Wikipedia",
       "title": "Komputer",
       "url": "https://ms.wikipedia.org/wiki/Komputer",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "619a0b821215d757cd8bbf7e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -217,14 +225,22 @@
       "source": "Wikipedia",
       "title": "Sistem Suria",
       "url": "https://ms.wikipedia.org/wiki/Sistem_Suria",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "fd1779411876eddcb1ad5ce9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Bulan",
       "url": "https://ms.wikipedia.org/wiki/Bulan",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f45d9df8cee3ce553bcfaa1c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -282,7 +298,11 @@
       "source": "Wikipedia",
       "title": "Kiub Rubik",
       "url": "https://ms.wikipedia.org/wiki/Kiub_Rubik",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e217f2e38b795053a9c8656d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -296,7 +316,11 @@
       "source": "Wikipedia",
       "title": "Catur",
       "url": "https://ms.wikipedia.org/wiki/Catur",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -464,7 +488,11 @@
       "source": "Wikipedia",
       "title": "Yogurt",
       "url": "https://ms.wikipedia.org/wiki/Yogurt",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6f9a19a12cc25e85677b8bb6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -515,14 +543,22 @@
       "source": "Wikipedia",
       "title": "Gitar",
       "url": "https://ms.wikipedia.org/wiki/Gitar",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "771259e5df802c35666e71db.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Seni",
       "url": "https://ms.wikipedia.org/wiki/Seni",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c2c06e5b5b704bcf7bb38f50.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -536,7 +572,11 @@
       "source": "Wikipedia",
       "title": "Piano",
       "url": "https://ms.wikipedia.org/wiki/Piano",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b87e53ef7bbc1d5f0559f2a9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -587,28 +627,44 @@
       "source": "Wikipedia",
       "title": "Iliás",
       "url": "https://ms.wikipedia.org/wiki/Ili%C3%A1s",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "977bc7e8dfd9144d8cd67656.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Odýsseia",
       "url": "https://ms.wikipedia.org/wiki/Od%C3%BDsseia",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "331e198214f045bac1fc44ac.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Ramayana",
       "url": "https://ms.wikipedia.org/wiki/Ramayana",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b36d537ae63800f0ab647a35.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Mahabharata",
       "url": "https://ms.wikipedia.org/wiki/Mahabharata",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8b6a438fa9c2d4f5eae36e97.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -655,7 +711,11 @@
       "source": "Wikipedia",
       "title": "Badminton",
       "url": "https://ms.wikipedia.org/wiki/Badminton",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "14e55f937e3b32e97c23df47.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -669,14 +729,22 @@
       "source": "Wikipedia",
       "title": "Sukan Olimpik",
       "url": "https://ms.wikipedia.org/wiki/Sukan_Olimpik",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Bola sepak",
       "url": "https://ms.wikipedia.org/wiki/Bola_sepak",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -738,21 +806,33 @@
       "source": "Wikipedia",
       "title": "Gajah",
       "url": "https://ms.wikipedia.org/wiki/Gajah",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8d039c0258ed742fa0e09dfe.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Kupu-kupu",
       "url": "https://ms.wikipedia.org/wiki/Kupu-kupu",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "36d5813a936e7ddef9984487.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Zirafah",
       "url": "https://ms.wikipedia.org/wiki/Zirafah",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bae86c7338de3a0764287510.jpg",
+        "source": "article"
+      }
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "so",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -30,28 +30,44 @@
       "source": "Wikipedia",
       "title": "Baaskiil",
       "url": "https://so.wikipedia.org/wiki/Baaskiil",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7151cd6631e8a3efee8ac428.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Kasjil (kombiyuutar)",
       "url": "https://so.wikipedia.org/wiki/Kasjil_(kombiyuutar)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51eed549d5faeefce8fa8906.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Xuubcaarada caalamiga (Internet)",
       "url": "https://so.wikipedia.org/wiki/Xuubcaarada_caalamiga_(Internet)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Smartphone",
       "url": "https://so.wikipedia.org/wiki/Smartphone",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0852b8c5b4da359a579fbd4b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -135,14 +151,22 @@
       "source": "Wikipedia",
       "title": "Bahda Qoraxdu Midaysay",
       "url": "https://so.wikipedia.org/wiki/Bahda_Qoraxdu_Midaysay",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5a8c6bbe07dc42535dede4a5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Farraare",
       "url": "https://so.wikipedia.org/wiki/Farraare",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c2fe3a4c1b42dab262ac5b75.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -178,14 +202,22 @@
       "source": "Wikipedia",
       "title": "Shataranjiga",
       "url": "https://so.wikipedia.org/wiki/Shataranjiga",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Dumnad",
       "url": "https://so.wikipedia.org/wiki/Dumnad",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "db610a14b5436d6bfa2a8dd7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -214,7 +246,11 @@
       "source": "Wikipedia",
       "title": "Istanbuul",
       "url": "https://so.wikipedia.org/wiki/Istanbuul",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9c25b611950ba12d0326062c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -257,7 +293,11 @@
       "source": "Wikipedia",
       "title": "Venice",
       "url": "https://so.wikipedia.org/wiki/Venice",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a406e2133647d78ef3fa9a0a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -308,7 +348,11 @@
       "source": "Wikipedia",
       "title": "Baasto",
       "url": "https://so.wikipedia.org/wiki/Baasto",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2e06ffcb00a3445cc986ca5e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -322,14 +366,22 @@
       "source": "Wikipedia",
       "title": "Jalaato",
       "url": "https://so.wikipedia.org/wiki/Jalaato",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2060eda9e76d2eb3ad0cd0ae.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Shaax",
       "url": "https://so.wikipedia.org/wiki/Shaax",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "db02c35de344cfa65d114362.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -369,7 +421,11 @@
       "source": "Wikipedia",
       "title": "Gitaar",
       "url": "https://so.wikipedia.org/wiki/Gitaar",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6247d7dddb32d331807ea670.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -420,14 +476,22 @@
       "source": "Wikipedia",
       "title": "Gabay",
       "url": "https://so.wikipedia.org/wiki/Gabay",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad027452f8f003c5b17df964.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Maktabad",
       "url": "https://so.wikipedia.org/wiki/Maktabad",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6b8446f4f82a5fc551fa3ab7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -456,14 +520,22 @@
       "source": "Wikipedia",
       "title": "Kubadda Cagta",
       "url": "https://so.wikipedia.org/wiki/Kubadda_Cagta",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Kubadda Koleyga",
       "url": "https://so.wikipedia.org/wiki/Kubadda_Koleyga",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ece4ba3869783b97e6eed405.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -512,8 +584,8 @@
       "url": "https://so.wikipedia.org/wiki/Kaymaha_roobka",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "c2317755bef91c93965a3100.jpg"
+        "file": "77605d879faaec56e64368cd.jpg",
+        "source": "article"
       }
     },
     {
@@ -521,21 +593,34 @@
       "source": "Wikipedia",
       "title": "Geri",
       "url": "https://so.wikipedia.org/wiki/Geri",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "570174f4a2ff8bfd50537edc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Maroodi",
       "url": "https://so.wikipedia.org/wiki/Maroodi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "22505485d64cfe2ae888177a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Balanbaalista",
       "url": "https://so.wikipedia.org/wiki/Balanbaalista",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "771f21a5958fc9da57400657.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

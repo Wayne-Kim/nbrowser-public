@@ -39,14 +39,22 @@
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://rm.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Smartphone",
       "url": "https://rm.wikipedia.org/wiki/Smartphone",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ddc7ca8c1b0be2ac22c98fd1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -104,21 +112,33 @@
       "source": "Wikipedia",
       "title": "Via da latg",
       "url": "https://rm.wikipedia.org/wiki/Via_da_latg",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "912f7f9ae487581e99ec6784.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Glina",
       "url": "https://rm.wikipedia.org/wiki/Glina",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2ce29fbb9cd47830db141917.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Galaxia",
       "url": "https://rm.wikipedia.org/wiki/Galaxia",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c78db57c08f4c1c0fc5675db.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -136,7 +156,11 @@
       "source": "Wikipedia",
       "title": "Schah",
       "url": "https://rm.wikipedia.org/wiki/Schah",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -179,7 +203,11 @@
       "source": "Wikipedia",
       "title": "Londra",
       "url": "https://rm.wikipedia.org/wiki/Londra",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0ea4095c42f04bf28bbddd8a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -200,21 +228,33 @@
       "source": "Wikipedia",
       "title": "Istanbul",
       "url": "https://rm.wikipedia.org/wiki/Istanbul",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "44a8b86c16bc9d50edc8749a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Rio de Janeiro",
       "url": "https://rm.wikipedia.org/wiki/Rio_de_Janeiro",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0402741fd7942ee30fd00fd1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Café",
       "url": "https://rm.wikipedia.org/wiki/Caf%C3%A9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a374cbd41e54b7849590132f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -249,21 +289,33 @@
       "source": "Wikipedia",
       "title": "Ghitarra",
       "url": "https://rm.wikipedia.org/wiki/Ghitarra",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb1cb7fd26dc2f89ee2d31b8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Clavazin",
       "url": "https://rm.wikipedia.org/wiki/Clavazin",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ac63650eb3c73d7cc4516fb4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Violina",
       "url": "https://rm.wikipedia.org/wiki/Violina",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a9f8915e88736e654ff2b463.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -303,14 +355,22 @@
       "source": "Wikipedia",
       "title": "Bibla",
       "url": "https://rm.wikipedia.org/wiki/Bibla",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8c87177bf22b39e9ac5198da.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Pledari",
       "url": "https://rm.wikipedia.org/wiki/Pledari",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "667427b29a80193f71bea9d5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -368,7 +428,11 @@
       "source": "Wikipedia",
       "title": "Gieus olimpics",
       "url": "https://rm.wikipedia.org/wiki/Gieus_olimpics",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -382,14 +446,22 @@
       "source": "Wikipedia",
       "title": "Ballamaun",
       "url": "https://rm.wikipedia.org/wiki/Ballamaun",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b0097845c392aade2fab76fb.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Maraton",
       "url": "https://rm.wikipedia.org/wiki/Maraton",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "abac1c05a8d904428b15ecc8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -440,30 +512,47 @@
       "source": "Wikipedia",
       "title": "Luf",
       "url": "https://rm.wikipedia.org/wiki/Luf",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3ed65f42179e0811bb468d4a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Chaun",
       "url": "https://rm.wikipedia.org/wiki/Chaun",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "736aeee07f3965d744d0d8a5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Guaud",
       "url": "https://rm.wikipedia.org/wiki/Guaud",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eedc433dc6f8f12bbd7c921a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Planta (bostg)",
       "url": "https://rm.wikipedia.org/wiki/Planta_(bostg)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "21fb1784320269e9c7604f70.jpg",
+        "source": "article"
+      }
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

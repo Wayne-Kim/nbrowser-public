@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "is",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -63,21 +63,33 @@
       "source": "Wikipedia",
       "title": "Sólarsella",
       "url": "https://is.wikipedia.org/wiki/S%C3%B3larsella",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1a478923d5b7c0322b170cea.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Reiðhjól",
       "url": "https://is.wikipedia.org/wiki/Rei%C3%B0hj%C3%B3l",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5d504572f4af18826a9c01a6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Internetið",
       "url": "https://is.wikipedia.org/wiki/Interneti%C3%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "science",
@@ -227,21 +239,33 @@
       "source": "Wikipedia",
       "title": "Skák",
       "url": "https://is.wikipedia.org/wiki/Sk%C3%A1k",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Tölvuleikur",
       "url": "https://is.wikipedia.org/wiki/T%C3%B6lvuleikur",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Borðspil",
       "url": "https://is.wikipedia.org/wiki/Bor%C3%B0spil",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bd411d96136ad0f2db763ee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -314,14 +338,22 @@
       "source": "Wikipedia",
       "title": "Istanbúl",
       "url": "https://is.wikipedia.org/wiki/Istanb%C3%BAl",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "03d0de5b2fbc0cf897cd6827.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Kínamúrinn",
       "url": "https://is.wikipedia.org/wiki/K%C3%ADnam%C3%BArinn",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "24ed4f3d56521bc2f3807f49.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -405,7 +437,11 @@
       "source": "Wikipedia",
       "title": "Pasta",
       "url": "https://is.wikipedia.org/wiki/Pasta",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6c2cf66a7c434a379bed4200.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -456,7 +492,11 @@
       "source": "Wikipedia",
       "title": "List",
       "url": "https://is.wikipedia.org/wiki/List",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "65ffc25aa59ad36f6cc2d9a7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -470,14 +510,22 @@
       "source": "Wikipedia",
       "title": "Píanó",
       "url": "https://is.wikipedia.org/wiki/P%C3%ADan%C3%B3",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "fedf1a1aab8edd3f7132a659.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Tónlist",
       "url": "https://is.wikipedia.org/wiki/T%C3%B3nlist",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "248c571e92312014f74aeb96.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -605,28 +653,44 @@
       "source": "Wikipedia",
       "title": "Körfuknattleikur",
       "url": "https://is.wikipedia.org/wiki/K%C3%B6rfuknattleikur",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "4fcd57673a830b462e278911.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Knattspyrna",
       "url": "https://is.wikipedia.org/wiki/Knattspyrna",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Ólympíuleikarnir",
       "url": "https://is.wikipedia.org/wiki/%C3%93lymp%C3%ADuleikarnir",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Bogfimi",
       "url": "https://is.wikipedia.org/wiki/Bogfimi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "19629803b44b2a5d52a8be7c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -698,14 +762,23 @@
       "source": "Wikipedia",
       "title": "Snjóhlébarði",
       "url": "https://is.wikipedia.org/wiki/Snj%C3%B3hl%C3%A9bar%C3%B0i",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "57953efc02c013dc982b8d17.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Pandabjörn",
       "url": "https://is.wikipedia.org/wiki/Pandabj%C3%B6rn",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d2356216c4ebfc1500a84300.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

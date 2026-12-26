@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "bs",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -41,35 +41,55 @@
       "source": "Wikipedia",
       "title": "Računar",
       "url": "https://bs.wikipedia.org/wiki/Ra%C4%8Dunar",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c21d6aca97f74ff632ae9eee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Svemirska letjelica",
       "url": "https://bs.wikipedia.org/wiki/Svemirska_letjelica",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7a308bd228e01d2657ff88ec.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://bs.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Robot",
       "url": "https://bs.wikipedia.org/wiki/Robot",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Teleskop",
       "url": "https://bs.wikipedia.org/wiki/Teleskop",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5ba45161c51b168d7c0020b8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -153,7 +173,11 @@
       "source": "Wikipedia",
       "title": "Kometa",
       "url": "https://bs.wikipedia.org/wiki/Kometa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6e6754f2714c6b6f5b4b536d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -204,7 +228,11 @@
       "source": "Wikipedia",
       "title": "Šah",
       "url": "https://bs.wikipedia.org/wiki/%C5%A0ah",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -218,7 +246,11 @@
       "source": "Wikipedia",
       "title": "Rubikova kocka",
       "url": "https://bs.wikipedia.org/wiki/Rubikova_kocka",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7cd81c00ab6e628532297963.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -386,14 +418,22 @@
       "source": "Wikipedia",
       "title": "Kimchi",
       "url": "https://bs.wikipedia.org/wiki/Kimchi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "20d442ed7fc0a49a29a457f3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Čaj",
       "url": "https://bs.wikipedia.org/wiki/%C4%8Caj",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e9d6a0c3d201770af9cd4ccf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -616,14 +656,22 @@
       "source": "Wikipedia",
       "title": "Olimpijske igre",
       "url": "https://bs.wikipedia.org/wiki/Olimpijske_igre",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "675434564a9a23199bd4bbac.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Košarka",
       "url": "https://bs.wikipedia.org/wiki/Ko%C5%A1arka",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ece4ba3869783b97e6eed405.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -637,7 +685,11 @@
       "source": "Wikipedia",
       "title": "Badminton",
       "url": "https://bs.wikipedia.org/wiki/Badminton",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "374589f67c057e0783d0af6e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -710,14 +762,23 @@
       "source": "Wikipedia",
       "title": "Slon",
       "url": "https://bs.wikipedia.org/wiki/Slon",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "22505485d64cfe2ae888177a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Kišna šuma",
       "url": "https://bs.wikipedia.org/wiki/Ki%C5%A1na_%C5%A1uma",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "115ffe938df42772c26a3d83.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

@@ -64,14 +64,22 @@
       "source": "Wikipedia",
       "title": "Telepon",
       "url": "https://su.wikipedia.org/wiki/Telepon",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f1fa9587d111a026640cc8d1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Internét",
       "url": "https://su.wikipedia.org/wiki/Intern%C3%A9t",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "science",
@@ -151,7 +159,11 @@
       "source": "Wikipedia",
       "title": "Samagaha panonpoé",
       "url": "https://su.wikipedia.org/wiki/Samagaha_panonpo%C3%A9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "dcf022c45e905cb9f1424ee3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -182,8 +194,8 @@
       "url": "https://su.wikipedia.org/wiki/Langlayangan",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "68fcb9aa8d8707b42173e264.jpg"
+        "file": "c3dc00619cee1ca4a58952b3.jpg",
+        "source": "article"
       }
     },
     {
@@ -202,7 +214,11 @@
       "source": "Wikipedia",
       "title": "Gapléh",
       "url": "https://su.wikipedia.org/wiki/Gapl%C3%A9h",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8e8a6dc6518b4d7f9d118762.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -216,14 +232,22 @@
       "source": "Wikipedia",
       "title": "Sondah",
       "url": "https://su.wikipedia.org/wiki/Sondah",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "885b5cdff6952b49cdb027c8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Bonéka",
       "url": "https://su.wikipedia.org/wiki/Bon%C3%A9ka",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "4ef8cfe216c975001823f788.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -296,14 +320,22 @@
       "source": "Wikipedia",
       "title": "Sydney",
       "url": "https://su.wikipedia.org/wiki/Sydney",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c394d86c4112287eaafd2d2b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Tokyo",
       "url": "https://su.wikipedia.org/wiki/Tokyo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "32157b4d4d358554b95cd7a1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -354,28 +386,44 @@
       "source": "Wikipedia",
       "title": "Uyah",
       "url": "https://su.wikipedia.org/wiki/Uyah",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3a35c883ad64f89a18cd364d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Éskrim",
       "url": "https://su.wikipedia.org/wiki/%C3%89skrim",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "07ad2c4a93b34a5d1655cbbe.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Entéh",
       "url": "https://su.wikipedia.org/wiki/Ent%C3%A9h",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d5e12884b9dcc16ebcc95d74.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Cai",
       "url": "https://su.wikipedia.org/wiki/Cai",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "83abcf82f39ee7fe2b49d471.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -415,21 +463,33 @@
       "source": "Wikipedia",
       "title": "Gitar",
       "url": "https://su.wikipedia.org/wiki/Gitar",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6247d7dddb32d331807ea670.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Arsitéktur",
       "url": "https://su.wikipedia.org/wiki/Arsit%C3%A9ktur",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1096ae0e0f8f804798be6e86.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Seni rupa",
       "url": "https://su.wikipedia.org/wiki/Seni_rupa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66960afef7d8c720a74c5eb0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -559,35 +619,55 @@
       "source": "Wikipedia",
       "title": "Rugbi union",
       "url": "https://su.wikipedia.org/wiki/Rugbi_union",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "35f0d0bcb62970c088b4673e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Maén bal",
       "url": "https://su.wikipedia.org/wiki/Ma%C3%A9n_bal",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Olimpiade",
       "url": "https://su.wikipedia.org/wiki/Olimpiade",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Ngojay",
       "url": "https://su.wikipedia.org/wiki/Ngojay",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "59d136f164ea8e1db5544a9b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Ténis",
       "url": "https://su.wikipedia.org/wiki/T%C3%A9nis",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f57222f532c21231f7aa0c49.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -638,7 +718,11 @@
       "source": "Wikipedia",
       "title": "Tangkal",
       "url": "https://su.wikipedia.org/wiki/Tangkal",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "af1933bfcc82a9d9f079bcf7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -652,16 +736,25 @@
       "source": "Wikipedia",
       "title": "Gajah",
       "url": "https://su.wikipedia.org/wiki/Gajah",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5176a59b22e5ee7fa134a00d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Manuk",
       "url": "https://su.wikipedia.org/wiki/Manuk",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bdf5607cf54d51871d777cb4.jpg",
+        "source": "article"
+      }
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

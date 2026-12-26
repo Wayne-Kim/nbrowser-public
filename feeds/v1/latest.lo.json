@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "lo",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -41,7 +41,11 @@
       "source": "ວິກິພີເດຍ",
       "title": "ຄອມພິວເຕີ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BA%84%E0%BA%AD%E0%BA%A1%E0%BA%9E%E0%BA%B4%E0%BA%A7%E0%BB%80%E0%BA%95%E0%BA%B5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "632c679fd297515dba875d76.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -55,7 +59,11 @@
       "source": "ວິກິພີເດຍ",
       "title": "ອິນເຕີເນັດ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BA%AD%E0%BA%B4%E0%BA%99%E0%BB%80%E0%BA%95%E0%BA%B5%E0%BB%80%E0%BA%99%E0%BA%B1%E0%BA%94",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "science",
@@ -102,7 +110,11 @@
       "source": "ວິກິພີເດຍ",
       "title": "ລະບົບສຸລິຍະ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BA%A5%E0%BA%B0%E0%BA%9A%E0%BA%BB%E0%BA%9A%E0%BA%AA%E0%BA%B8%E0%BA%A5%E0%BA%B4%E0%BA%8D%E0%BA%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca9b4cc6ba6f222f946a89da.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -228,14 +240,22 @@
       "source": "ວິກິພີເດຍ",
       "title": "ຫໍແອບແຟນ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BA%AB%E0%BB%8D%E0%BB%81%E0%BA%AD%E0%BA%9A%E0%BB%81%E0%BA%9F%E0%BA%99",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a40b85075ab82bfdd63a8e30.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "ວິກິພີເດຍ",
       "title": "ເວນີສ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BB%80%E0%BA%A7%E0%BA%99%E0%BA%B5%E0%BA%AA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "db64c7bb54ad35aaea5f8cb6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -286,7 +306,11 @@
       "source": "ວິກິພີເດຍ",
       "title": "ພິຊຊ່າ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BA%9E%E0%BA%B4%E0%BA%8A%E0%BA%8A%E0%BB%88%E0%BA%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "996ba0a1eaf020d21b0d8fe2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -300,14 +324,22 @@
       "source": "ວິກິພີເດຍ",
       "title": "ຊາ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BA%8A%E0%BA%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e9d6a0c3d201770af9cd4ccf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "ວິກິພີເດຍ",
       "title": "ກະແລມ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BA%81%E0%BA%B0%E0%BB%81%E0%BA%A5%E0%BA%A1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d78f3f0a586b547acc42cb85.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -354,7 +386,11 @@
       "source": "ວິກິພີເດຍ",
       "title": "ດົນຕີ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BA%94%E0%BA%BB%E0%BA%99%E0%BA%95%E0%BA%B5",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
@@ -375,7 +411,11 @@
       "source": "ວິກິພີເດຍ",
       "title": "ສິນລະປະ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BA%AA%E0%BA%B4%E0%BA%99%E0%BA%A5%E0%BA%B0%E0%BA%9B%E0%BA%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -411,7 +451,11 @@
       "source": "ວິກິພີເດຍ",
       "title": "ກາບກອນ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BA%81%E0%BA%B2%E0%BA%9A%E0%BA%81%E0%BA%AD%E0%BA%99",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad027452f8f003c5b17df964.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -425,7 +469,11 @@
       "source": "ວິກິພີເດຍ",
       "title": "ຫໍສະໝຸດ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BA%AB%E0%BB%8D%E0%BA%AA%E0%BA%B0%E0%BB%9D%E0%BA%B8%E0%BA%94",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0e7339edcc78aecd2ba41c8e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -443,7 +491,11 @@
       "source": "ວິກິພີເດຍ",
       "title": "ກິລາໂອແລມປິກ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BA%81%E0%BA%B4%E0%BA%A5%E0%BA%B2%E0%BB%82%E0%BA%AD%E0%BB%81%E0%BA%A5%E0%BA%A1%E0%BA%9B%E0%BA%B4%E0%BA%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -471,7 +523,11 @@
       "source": "ວິກິພີເດຍ",
       "title": "ເຕະບານ",
       "url": "https://lo.wikipedia.org/wiki/%E0%BB%80%E0%BA%95%E0%BA%B0%E0%BA%9A%E0%BA%B2%E0%BA%99",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -502,5 +558,6 @@
       "url": "https://lo.wikipedia.org/wiki/%E0%BA%8A%E0%BB%89%E0%BA%B2%E0%BA%87",
       "publishedAt": null
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

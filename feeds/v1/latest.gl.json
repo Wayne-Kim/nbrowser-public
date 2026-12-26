@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "gl",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -169,7 +169,11 @@
       "source": "Wikipedia",
       "title": "Tornado",
       "url": "https://gl.wikipedia.org/wiki/Tornado",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5e6b006eea4396fc153eddcf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -242,7 +246,11 @@
       "source": "Wikipedia",
       "title": "Go",
       "url": "https://gl.wikipedia.org/wiki/Go",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "78192945d8787f5bb2ff28b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -300,7 +308,11 @@
       "source": "Wikipedia",
       "title": "Angkor Wat",
       "url": "https://gl.wikipedia.org/wiki/Angkor_Wat",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8ee55fda360cf0a614f89be5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -314,14 +326,22 @@
       "source": "Wikipedia",
       "title": "Coliseo de Roma",
       "url": "https://gl.wikipedia.org/wiki/Coliseo_de_Roma",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5637fa5e1821d0931aadcee2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Taj Mahal",
       "url": "https://gl.wikipedia.org/wiki/Taj_Mahal",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2ab7360ee55ac05402063431.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -493,7 +513,11 @@
       "source": "Wikipedia",
       "title": "Música",
       "url": "https://gl.wikipedia.org/wiki/M%C3%BAsica",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -643,21 +667,33 @@
       "source": "Wikipedia",
       "title": "Crícket",
       "url": "https://gl.wikipedia.org/wiki/Cr%C3%ADcket",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ec4f57a67c4bb992057fe4b8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Fútbol",
       "url": "https://gl.wikipedia.org/wiki/F%C3%BAtbol",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Xogos Olímpicos",
       "url": "https://gl.wikipedia.org/wiki/Xogos_Ol%C3%ADmpicos",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -741,7 +777,12 @@
       "source": "Wikipedia",
       "title": "Xirafa",
       "url": "https://gl.wikipedia.org/wiki/Xirafa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bcc048cb584b6fb4b203a64.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

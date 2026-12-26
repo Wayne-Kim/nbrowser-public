@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "fil",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -41,35 +41,55 @@
       "source": "Wikipedia",
       "title": "Kompyuter",
       "url": "https://tl.wikipedia.org/wiki/Kompyuter",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c21d6aca97f74ff632ae9eee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://tl.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Robot",
       "url": "https://tl.wikipedia.org/wiki/Robot",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Teleskopyo",
       "url": "https://tl.wikipedia.org/wiki/Teleskopyo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c16805f987f42d0e535b1e12.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Matalinong telepono",
       "url": "https://tl.wikipedia.org/wiki/Matalinong_telepono",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "adb5dd983877b1169300b2cf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -120,28 +140,44 @@
       "source": "Wikipedia",
       "title": "Daigdig",
       "url": "https://tl.wikipedia.org/wiki/Daigdig",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0f7b0e6157acabe5dd79a43b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Sistemang Solar",
       "url": "https://tl.wikipedia.org/wiki/Sistemang_Solar",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f265151eac4f946d6dd93853.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Hupiter (planeta)",
       "url": "https://tl.wikipedia.org/wiki/Hupiter_(planeta)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2909ca682c89de4663c586a1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Grabedad",
       "url": "https://tl.wikipedia.org/wiki/Grabedad",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c3dc40ef131467904fa5757f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -225,7 +261,11 @@
       "source": "Wikipedia",
       "title": "Ahedres",
       "url": "https://tl.wikipedia.org/wiki/Ahedres",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -276,14 +316,22 @@
       "source": "Wikipedia",
       "title": "Toreng Eiffel",
       "url": "https://tl.wikipedia.org/wiki/Toreng_Eiffel",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "826c9265df760baa56ee932a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Paris",
       "url": "https://tl.wikipedia.org/wiki/Paris",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cadf8a62958a6030a7ad2483.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -297,7 +345,11 @@
       "source": "Wikipedia",
       "title": "Mahabang Muog ng Tsina",
       "url": "https://tl.wikipedia.org/wiki/Mahabang_Muog_ng_Tsina",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "76e36547672b3ec8d7c528c5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -436,7 +488,11 @@
       "source": "Wikipedia",
       "title": "Pagpapalayok",
       "url": "https://tl.wikipedia.org/wiki/Pagpapalayok",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a9f0f5509674bfbeaefa45ff.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -450,14 +506,22 @@
       "source": "Wikipedia",
       "title": "Pinta",
       "url": "https://tl.wikipedia.org/wiki/Pinta",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c3d778a7f79951144b15921b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Sining",
       "url": "https://tl.wikipedia.org/wiki/Sining",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -529,7 +593,11 @@
       "source": "Wikipedia",
       "title": "Mahabharata",
       "url": "https://tl.wikipedia.org/wiki/Mahabharata",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0decfd64fc92cd0ee1a17b8c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -602,14 +670,22 @@
       "source": "Wikipedia",
       "title": "Palarong Olimpiko",
       "url": "https://tl.wikipedia.org/wiki/Palarong_Olimpiko",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Futbol",
       "url": "https://tl.wikipedia.org/wiki/Futbol",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -699,5 +775,6 @@
         "file": "e34bd111421d81a48b4350b4.jpg"
       }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

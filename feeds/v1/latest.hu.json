@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "hu",
-  "updatedAt": "2026-12-26T11:38:06Z",
-  "checkedAt": "2026-12-26T11:38:06Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "science",
@@ -121,8 +121,8 @@
       "url": "https://hu.wikipedia.org/wiki/Internet",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "5d9c4112225b3a958ee88878.jpg"
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
       }
     },
     {
@@ -143,8 +143,8 @@
       "url": "https://hu.wikipedia.org/wiki/Telefonk%C3%A9sz%C3%BCl%C3%A9k",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "3ae4c08a833a1580bf8e188b.jpg"
+        "file": "2fb013442cda3395737f5f89.jpg",
+        "source": "article"
       }
     },
     {
@@ -152,28 +152,44 @@
       "source": "Wikipédia",
       "title": "Távcső",
       "url": "https://hu.wikipedia.org/wiki/T%C3%A1vcs%C5%91",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c16805f987f42d0e535b1e12.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipédia",
       "title": "Kerékpár",
       "url": "https://hu.wikipedia.org/wiki/Ker%C3%A9kp%C3%A1r",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e06abfbd25b34c383f800b35.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipédia",
       "title": "Robot (automatizálás)",
       "url": "https://hu.wikipedia.org/wiki/Robot_(automatiz%C3%A1l%C3%A1s)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c03a6b0c5bd53dc1abfdaa95.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipédia",
       "title": "Légi jármű",
       "url": "https://hu.wikipedia.org/wiki/L%C3%A9gi_j%C3%A1rm%C5%B1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "24f5f097b75a2a7a3a4c9c21.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -312,28 +328,44 @@
       "source": "Wikipédia",
       "title": "Go (játék)",
       "url": "https://hu.wikipedia.org/wiki/Go_(j%C3%A1t%C3%A9k)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "36936baffe8fbc59d74e5806.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipédia",
       "title": "Videójáték",
       "url": "https://hu.wikipedia.org/wiki/Vide%C3%B3j%C3%A1t%C3%A9k",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipédia",
       "title": "Társasjáték",
       "url": "https://hu.wikipedia.org/wiki/T%C3%A1rsasj%C3%A1t%C3%A9k",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bd411d96136ad0f2db763ee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipédia",
       "title": "Játékszer",
       "url": "https://hu.wikipedia.org/wiki/J%C3%A1t%C3%A9kszer",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7f806b00ea5b16a227ab4e38.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -395,21 +427,33 @@
       "source": "Wikipédia",
       "title": "Velence (Olaszország)",
       "url": "https://hu.wikipedia.org/wiki/Velence_(Olaszorsz%C3%A1g)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a406e2133647d78ef3fa9a0a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipédia",
       "title": "Isztambul",
       "url": "https://hu.wikipedia.org/wiki/Isztambul",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "44a8b86c16bc9d50edc8749a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipédia",
       "title": "Tádzs Mahal",
       "url": "https://hu.wikipedia.org/wiki/T%C3%A1dzs_Mahal",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d9e18e297869a1edf84e884c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -460,28 +504,44 @@
       "source": "Wikipédia",
       "title": "Tea (ital)",
       "url": "https://hu.wikipedia.org/wiki/Tea_(ital)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e9d6a0c3d201770af9cd4ccf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipédia",
       "title": "Kávé",
       "url": "https://hu.wikipedia.org/wiki/K%C3%A1v%C3%A9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "98db8bd85e709701c80ecddf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipédia",
       "title": "Kenyér",
       "url": "https://hu.wikipedia.org/wiki/Keny%C3%A9r",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "780034cdf51002db06b9f9c8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipédia",
       "title": "Csokoládé",
       "url": "https://hu.wikipedia.org/wiki/Csokol%C3%A1d%C3%A9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3bdc0859fa48fafc9dec2771.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -532,21 +592,33 @@
       "source": "Wikipédia",
       "title": "Hegedű",
       "url": "https://hu.wikipedia.org/wiki/Heged%C5%B1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5760acf58bc62c70093dc13b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipédia",
       "title": "Opera (színmű)",
       "url": "https://hu.wikipedia.org/wiki/Opera_(sz%C3%ADnm%C5%B1)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c86691a450d0484320453c0e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipédia",
       "title": "Zongora",
       "url": "https://hu.wikipedia.org/wiki/Zongora",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3b6f075754ef5f4acbc64d3c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -626,14 +698,22 @@
       "source": "Wikipédia",
       "title": "Az Ezeregyéjszaka meséi",
       "url": "https://hu.wikipedia.org/wiki/Az_Ezeregy%C3%A9jszaka_mes%C3%A9i",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0e724804d8193a70702a8132.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipédia",
       "title": "Könyv",
       "url": "https://hu.wikipedia.org/wiki/K%C3%B6nyv",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ce2fb2d1b3917419e3784bca.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -684,21 +764,33 @@
       "source": "Wikipédia",
       "title": "Labdarúgás",
       "url": "https://hu.wikipedia.org/wiki/Labdar%C3%BAg%C3%A1s",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "11eeba88eb60c7c0d7ef5753.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipédia",
       "title": "Olimpiai játékok",
       "url": "https://hu.wikipedia.org/wiki/Olimpiai_j%C3%A1t%C3%A9kok",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipédia",
       "title": "Baseball",
       "url": "https://hu.wikipedia.org/wiki/Baseball",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "423dadec405f6f189d1e0bc0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -756,7 +848,11 @@
       "source": "Wikipédia",
       "title": "Óriáspanda",
       "url": "https://hu.wikipedia.org/wiki/%C3%93ri%C3%A1spanda",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "55d7cb6ae21c49febebb7cfa.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -770,14 +866,22 @@
       "source": "Wikipédia",
       "title": "Hópárduc",
       "url": "https://hu.wikipedia.org/wiki/H%C3%B3p%C3%A1rduc",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "be9ac4bc80bf1d7197ee964c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipédia",
       "title": "Korallzátony",
       "url": "https://hu.wikipedia.org/wiki/Korallz%C3%A1tony",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ed0a4e6c9d2b669bf8795f55.jpg",
+        "source": "article"
+      }
     }
   ]
 }

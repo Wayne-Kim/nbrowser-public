@@ -50,7 +50,11 @@
       "source": "Vicipéid",
       "title": "Ríomhaire",
       "url": "https://ga.wikipedia.org/wiki/R%C3%ADomhaire",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "632c679fd297515dba875d76.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -64,14 +68,22 @@
       "source": "Vicipéid",
       "title": "Rothar",
       "url": "https://ga.wikipedia.org/wiki/Rothar",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e06abfbd25b34c383f800b35.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Vicipéid",
       "title": "Eitleán",
       "url": "https://ga.wikipedia.org/wiki/Eitle%C3%A1n",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f923401099f63b3bdc2a73fc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -199,21 +211,33 @@
       "source": "Vicipéid",
       "title": "Cloch, Páipéar, Siosúr",
       "url": "https://ga.wikipedia.org/wiki/Cloch,_P%C3%A1ip%C3%A9ar,_Sios%C3%BAr",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7fe246a29943951797d8854c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Vicipéid",
       "title": "Gó (cluiche cláir)",
       "url": "https://ga.wikipedia.org/wiki/G%C3%B3_(cluiche_cl%C3%A1ir)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "78192945d8787f5bb2ff28b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Vicipéid",
       "title": "Monopoly",
       "url": "https://ga.wikipedia.org/wiki/Monopoly",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "429242994be35872ed3a667f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -227,7 +251,11 @@
       "source": "Vicipéid",
       "title": "Clár fichille",
       "url": "https://ga.wikipedia.org/wiki/Cl%C3%A1r_fichille",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3a27c936cb609c03baddc054.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -443,14 +471,22 @@
       "source": "Vicipéid",
       "title": "Ceoldráma",
       "url": "https://ga.wikipedia.org/wiki/Ceoldr%C3%A1ma",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5178b914f4120233084be6df.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Vicipéid",
       "title": "Ailtireacht",
       "url": "https://ga.wikipedia.org/wiki/Ailtireacht",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "81a54ffad93b8fedda6a58ce.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -464,14 +500,22 @@
       "source": "Vicipéid",
       "title": "Grianghrafadóireacht",
       "url": "https://ga.wikipedia.org/wiki/Grianghrafad%C3%B3ireacht",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f714d5dd46f6c7a1dc83c7f3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Vicipéid",
       "title": "Díbheálaí",
       "url": "https://ga.wikipedia.org/wiki/D%C3%ADbhe%C3%A1la%C3%AD",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8def5cf58f1ddab0c884491e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -735,5 +779,6 @@
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "hy",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -52,28 +52,44 @@
       "source": "Վիքիպեդիա",
       "title": "Համացանց",
       "url": "https://hy.wikipedia.org/wiki/%D5%80%D5%A1%D5%B4%D5%A1%D6%81%D5%A1%D5%B6%D6%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5e8ba3ad651c49d263a6fedb.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Վիքիպեդիա",
       "title": "Ռոբոտ",
       "url": "https://hy.wikipedia.org/wiki/%D5%8C%D5%B8%D5%A2%D5%B8%D5%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Վիքիպեդիա",
       "title": "Աստղադիտակ",
       "url": "https://hy.wikipedia.org/wiki/%D4%B1%D5%BD%D5%BF%D5%B2%D5%A1%D5%A4%D5%AB%D5%BF%D5%A1%D5%AF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c33643de23e3e270d83c17cc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Վիքիպեդիա",
       "title": "Ֆոտոէլեմենտ",
       "url": "https://hy.wikipedia.org/wiki/%D5%96%D5%B8%D5%BF%D5%B8%D5%A7%D5%AC%D5%A5%D5%B4%D5%A5%D5%B6%D5%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a9c847e07c4f15c263fcd95c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -212,28 +228,44 @@
       "source": "Վիքիպեդիա",
       "title": "Համակարգչային խաղ",
       "url": "https://hy.wikipedia.org/wiki/%D5%80%D5%A1%D5%B4%D5%A1%D5%AF%D5%A1%D6%80%D5%A3%D5%B9%D5%A1%D5%B5%D5%AB%D5%B6_%D5%AD%D5%A1%D5%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "games",
       "source": "Վիքիպեդիա",
       "title": "Դոմինո",
       "url": "https://hy.wikipedia.org/wiki/%D4%B4%D5%B8%D5%B4%D5%AB%D5%B6%D5%B8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "db610a14b5436d6bfa2a8dd7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Վիքիպեդիա",
       "title": "Շախմատ",
       "url": "https://hy.wikipedia.org/wiki/%D5%87%D5%A1%D5%AD%D5%B4%D5%A1%D5%BF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Վիքիպեդիա",
       "title": "Ռուբիկի խորանարդ",
       "url": "https://hy.wikipedia.org/wiki/%D5%8C%D5%B8%D6%82%D5%A2%D5%AB%D5%AF%D5%AB_%D5%AD%D5%B8%D6%80%D5%A1%D5%B6%D5%A1%D6%80%D5%A4",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f29e67ffca8969386689699b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -460,28 +492,44 @@
       "source": "Վիքիպեդիա",
       "title": "Քանդակագործություն",
       "url": "https://hy.wikipedia.org/wiki/%D5%94%D5%A1%D5%B6%D5%A4%D5%A1%D5%AF%D5%A1%D5%A3%D5%B8%D6%80%D5%AE%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c5c1aa53932ed1aac50a6478.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Վիքիպեդիա",
       "title": "Երաժշտություն",
       "url": "https://hy.wikipedia.org/wiki/%D4%B5%D6%80%D5%A1%D5%AA%D5%B7%D5%BF%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "507f5e19ae05d90adb88617f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Վիքիպեդիա",
       "title": "Դաշնամուր",
       "url": "https://hy.wikipedia.org/wiki/%D4%B4%D5%A1%D5%B7%D5%B6%D5%A1%D5%B4%D5%B8%D6%82%D6%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3b6f075754ef5f4acbc64d3c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Վիքիպեդիա",
       "title": "Ճարտարապետություն",
       "url": "https://hy.wikipedia.org/wiki/%D5%83%D5%A1%D6%80%D5%BF%D5%A1%D6%80%D5%A1%D5%BA%D5%A5%D5%BF%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2f1bf7e67c55c9243b393ec5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -653,7 +701,11 @@
       "source": "Վիքիպեդիա",
       "title": "Օլիմպիական խաղեր",
       "url": "https://hy.wikipedia.org/wiki/%D5%95%D5%AC%D5%AB%D5%B4%D5%BA%D5%AB%D5%A1%D5%AF%D5%A1%D5%B6_%D5%AD%D5%A1%D5%B2%D5%A5%D6%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -717,8 +769,8 @@
       "url": "https://hy.wikipedia.org/wiki/%D4%BD%D5%B8%D5%B6%D5%A1%D5%BE_%D5%A1%D5%B6%D5%BF%D5%A1%D5%BC%D5%B6%D5%A5%D6%80",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "c2317755bef91c93965a3100.jpg"
+        "file": "913eeaec0d19eb62ff827dd1.jpg",
+        "source": "article"
       }
     },
     {
@@ -726,7 +778,11 @@
       "source": "Վիքիպեդիա",
       "title": "Ձյունահովազ",
       "url": "https://hy.wikipedia.org/wiki/%D5%81%D5%B5%D5%B8%D6%82%D5%B6%D5%A1%D5%B0%D5%B8%D5%BE%D5%A1%D5%A6",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "57953efc02c013dc982b8d17.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -735,5 +791,6 @@
       "url": "https://hy.wikipedia.org/wiki/%D4%BF%D5%A1%D5%BA%D5%B8%D6%82%D5%B5%D5%BF_%D5%AF%D5%A5%D5%BF",
       "publishedAt": null
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

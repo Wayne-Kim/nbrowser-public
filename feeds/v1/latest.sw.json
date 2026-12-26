@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "sw",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -21,8 +21,8 @@
       "url": "https://sw.wikipedia.org/wiki/Darubini",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "b3dcb9afb87ed99ffa491c0c.jpg"
+        "file": "39b3f960232dcee0338364a7.jpg",
+        "source": "article"
       }
     },
     {
@@ -32,8 +32,8 @@
       "url": "https://sw.wikipedia.org/wiki/Baisikeli",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "ddd9a7f223de6f17b6b4f454.jpg"
+        "file": "e1f5dd4c5a83de3a0094b43c.jpg",
+        "source": "article"
       }
     },
     {
@@ -41,14 +41,22 @@
       "source": "Wikipedia",
       "title": "Intaneti",
       "url": "https://sw.wikipedia.org/wiki/Intaneti",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Tarakilishi",
       "url": "https://sw.wikipedia.org/wiki/Tarakilishi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "03f8d9b0ba6cc178032856b8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -69,7 +77,11 @@
       "source": "Wikipedia",
       "title": "Simujanja",
       "url": "https://sw.wikipedia.org/wiki/Simujanja",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "4f4ec369242c49d65709cc11.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -120,14 +132,22 @@
       "source": "Wikipedia",
       "title": "Mfumo wa Jua",
       "url": "https://sw.wikipedia.org/wiki/Mfumo_wa_Jua",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "272f29efe9631a25278b7c8c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Njia Nyeupe",
       "url": "https://sw.wikipedia.org/wiki/Njia_Nyeupe",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb9109744ad3c3a70c31ea25.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -188,28 +208,44 @@
       "source": "Wikipedia",
       "title": "Toi",
       "url": "https://sw.wikipedia.org/wiki/Toi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f8a811f654765d7d89afb224.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Go (mchezo)",
       "url": "https://sw.wikipedia.org/wiki/Go_(mchezo)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "78192945d8787f5bb2ff28b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Dadu",
       "url": "https://sw.wikipedia.org/wiki/Dadu",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6f3227d8e7c559a06c994ca0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Mchezo wa video",
       "url": "https://sw.wikipedia.org/wiki/Mchezo_wa_video",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "99186d56aa9b1b4a3ff4ee9f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -271,21 +307,33 @@
       "source": "Wikipedia",
       "title": "Koloseo",
       "url": "https://sw.wikipedia.org/wiki/Koloseo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f76a83ce415b7f7489e037c7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Venezia",
       "url": "https://sw.wikipedia.org/wiki/Venezia",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0a3c3dba5aa73fdec87d9606.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Ukuta wa China",
       "url": "https://sw.wikipedia.org/wiki/Ukuta_wa_China",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "4133f4a70f362e41b852922c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -336,28 +384,44 @@
       "source": "Wikipedia",
       "title": "Mkate",
       "url": "https://sw.wikipedia.org/wiki/Mkate",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3befcaa6c1c6528b171a1093.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Pizza",
       "url": "https://sw.wikipedia.org/wiki/Pizza",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "297f3f117ca7650399aed611.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Chai",
       "url": "https://sw.wikipedia.org/wiki/Chai",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "981d308601fa655faa77765d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Keki",
       "url": "https://sw.wikipedia.org/wiki/Keki",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6c7b29435957e1dba635c685.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -415,21 +479,33 @@
       "source": "Wikipedia",
       "title": "Muziki",
       "url": "https://sw.wikipedia.org/wiki/Muziki",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Fidla",
       "url": "https://sw.wikipedia.org/wiki/Fidla",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "435b3810bcdd5b85ce41f148.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Kaligrafia",
       "url": "https://sw.wikipedia.org/wiki/Kaligrafia",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "214c8305756af8c2af89059f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -491,7 +567,11 @@
       "source": "Wikipedia",
       "title": "Kamusi",
       "url": "https://sw.wikipedia.org/wiki/Kamusi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9b576dfe01eda055dcb1d9d2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -545,7 +625,11 @@
       "source": "Wikipedia",
       "title": "Kriketi",
       "url": "https://sw.wikipedia.org/wiki/Kriketi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "862914403f5159ffa7f10cd9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -559,14 +643,22 @@
       "source": "Wikipedia",
       "title": "Tennis",
       "url": "https://sw.wikipedia.org/wiki/Tennis",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d03da42c47d5d9cec5bf69a1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Michezo ya Olimpiki",
       "url": "https://sw.wikipedia.org/wiki/Michezo_ya_Olimpiki",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -635,21 +727,34 @@
       "source": "Wikipedia",
       "title": "Twiga",
       "url": "https://sw.wikipedia.org/wiki/Twiga",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bcc048cb584b6fb4b203a64.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Kipepeo",
       "url": "https://sw.wikipedia.org/wiki/Kipepeo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e1d99c72af7a0d4f7a279937.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Kolibri",
       "url": "https://sw.wikipedia.org/wiki/Kolibri",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b2f35208d7078aa43f4baf5a.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

@@ -13,7 +13,11 @@
       "source": "Wikipedia",
       "title": "Igare",
       "url": "https://rw.wikipedia.org/wiki/Igare",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c7db62c6586268961365895a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -96,42 +100,66 @@
       "source": "Wikipedia",
       "title": "Maroke",
       "url": "https://rw.wikipedia.org/wiki/Maroke",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ec596a167e41d9e83c16e781.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Kenya",
       "url": "https://rw.wikipedia.org/wiki/Kenya",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "49b02353f53c70dda5dfa2aa.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Nili",
       "url": "https://rw.wikipedia.org/wiki/Nili",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b8094df9a5d3c2c1a199d37.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Istanbul",
       "url": "https://rw.wikipedia.org/wiki/Istanbul",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8ba94a5f723819d0bef30824.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Ubutaliyani",
       "url": "https://rw.wikipedia.org/wiki/Ubutaliyani",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f09cb30ac7e272cedec62fd0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Dublin",
       "url": "https://rw.wikipedia.org/wiki/Dublin",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "835b2185a16573a94c6a3edf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -182,21 +210,33 @@
       "source": "Wikipedia",
       "title": "Inyanya",
       "url": "https://rw.wikipedia.org/wiki/Inyanya",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c8f8082eed4abe40ec5c6d18.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Umuceli",
       "url": "https://rw.wikipedia.org/wiki/Umuceli",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7a136c774cd13b2135040810.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Amazi",
       "url": "https://rw.wikipedia.org/wiki/Amazi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d28aafdb59868430b13b6816.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -243,14 +283,22 @@
       "source": "Wikipedia",
       "title": "Piyano",
       "url": "https://rw.wikipedia.org/wiki/Piyano",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3b6f075754ef5f4acbc64d3c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Inzu y'akinyarwanda",
       "url": "https://rw.wikipedia.org/wiki/Inzu_y%27akinyarwanda",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5576ceeeb0a3d2bbda8775c8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -275,7 +323,11 @@
       "source": "Wikipedia",
       "title": "Ibendera",
       "url": "https://rw.wikipedia.org/wiki/Ibendera",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a27378485be964111b5957a3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -284,8 +336,8 @@
       "url": "https://rw.wikipedia.org/wiki/Umuvugo",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "6b10de111b3ccdbcbb1e0611.jpg"
+        "file": "ad027452f8f003c5b17df964.jpg",
+        "source": "generated"
       }
     },
     {
@@ -322,7 +374,11 @@
       "source": "Wikipedia",
       "title": "Igitabo",
       "url": "https://rw.wikipedia.org/wiki/Igitabo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b1db8947da14a56df98e0a5a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -362,14 +418,22 @@
       "source": "Wikipedia",
       "title": "Umupira w’agatebo",
       "url": "https://rw.wikipedia.org/wiki/Umupira_w%E2%80%99agatebo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ece4ba3869783b97e6eed405.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Umupira w’amaguru",
       "url": "https://rw.wikipedia.org/wiki/Umupira_w%E2%80%99amaguru",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -387,14 +451,22 @@
       "source": "Wikipedia",
       "title": "Umupira w’agakoni",
       "url": "https://rw.wikipedia.org/wiki/Umupira_w%E2%80%99agakoni",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "033e0394a4d6825d568f3c29.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Umupira w’intoke",
       "url": "https://rw.wikipedia.org/wiki/Umupira_w%E2%80%99intoke",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5d02935223e6792e15db08a8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -434,28 +506,44 @@
       "source": "Wikipedia",
       "title": "Amafi",
       "url": "https://rw.wikipedia.org/wiki/Amafi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "54c5abd8a0e68d528da90b31.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Ikirere",
       "url": "https://rw.wikipedia.org/wiki/Ikirere",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a405a24393312f285362f5bd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Urubura",
       "url": "https://rw.wikipedia.org/wiki/Urubura",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "67360d68e679eb8070080929.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Ikimera",
       "url": "https://rw.wikipedia.org/wiki/Ikimera",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "381096b27fe9635bf93fc3ed.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -466,5 +554,6 @@
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

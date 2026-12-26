@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "az",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -74,14 +74,22 @@
       "source": "Vikipediya",
       "title": "Kompüter",
       "url": "https://az.wikipedia.org/wiki/Komp%C3%BCter",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c21d6aca97f74ff632ae9eee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Vikipediya",
       "title": "İnternet",
       "url": "https://az.wikipedia.org/wiki/%C4%B0nternet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "science",
@@ -165,7 +173,11 @@
       "source": "Vikipediya",
       "title": "Ay",
       "url": "https://az.wikipedia.org/wiki/Ay",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2ce29fbb9cd47830db141917.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -245,7 +257,11 @@
       "source": "Vikipediya",
       "title": "Qo",
       "url": "https://az.wikipedia.org/wiki/Qo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b7a2538b3572f14152df3ae4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -329,7 +345,11 @@
       "source": "Vikipediya",
       "title": "İstanbul",
       "url": "https://az.wikipedia.org/wiki/%C4%B0stanbul",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "03d0de5b2fbc0cf897cd6827.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -413,7 +433,11 @@
       "source": "Vikipediya",
       "title": "Bal",
       "url": "https://az.wikipedia.org/wiki/Bal",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "abc9cd4959831cb1ed838530.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -464,14 +488,22 @@
       "source": "Vikipediya",
       "title": "Dulusçuluq",
       "url": "https://az.wikipedia.org/wiki/Dulus%C3%A7uluq",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7e673ebd89b7e9f162be2643.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Vikipediya",
       "title": "Musiqi",
       "url": "https://az.wikipedia.org/wiki/Musiqi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
@@ -615,8 +647,8 @@
       "url": "https://az.wikipedia.org/wiki/Olimpiya_oyunlar%C4%B1",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "0e71b6cd6631dafeace76e9b.jpg"
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
       }
     },
     {
@@ -635,21 +667,33 @@
       "source": "Vikipediya",
       "title": "Voleybol",
       "url": "https://az.wikipedia.org/wiki/Voleybol",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2dccf4d1611166056812e0fe.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipediya",
       "title": "Futbol",
       "url": "https://az.wikipedia.org/wiki/Futbol",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipediya",
       "title": "Basketbol",
       "url": "https://az.wikipedia.org/wiki/Basketbol",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ece4ba3869783b97e6eed405.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -735,5 +779,6 @@
       "url": "https://az.wikipedia.org/wiki/S%C9%99hl%C9%99bkimil%C9%99r",
       "publishedAt": null
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

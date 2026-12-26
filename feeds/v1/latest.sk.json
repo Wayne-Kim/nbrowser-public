@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "sk",
-  "updatedAt": "2026-12-26T11:38:55Z",
-  "checkedAt": "2026-12-26T11:38:55Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -86,21 +86,33 @@
       "source": "Wikipédia",
       "title": "Počítač",
       "url": "https://sk.wikipedia.org/wiki/Po%C4%8D%C3%ADta%C4%8D",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "388c702cfaa0b15a3e442010.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipédia",
       "title": "Internet",
       "url": "https://sk.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipédia",
       "title": "Elektromotor",
       "url": "https://sk.wikipedia.org/wiki/Elektromotor",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9b7f58022c96aacaa85dc9ea.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -235,14 +247,22 @@
       "source": "Wikipédia",
       "title": "Šach (hra)",
       "url": "https://sk.wikipedia.org/wiki/%C5%A0ach_(hra)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipédia",
       "title": "Počítačová hra",
       "url": "https://sk.wikipedia.org/wiki/Po%C4%8D%C3%ADta%C4%8Dov%C3%A1_hra",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "games",
@@ -263,7 +283,11 @@
       "source": "Wikipédia",
       "title": "Go",
       "url": "https://sk.wikipedia.org/wiki/Go",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "78192945d8787f5bb2ff28b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -336,7 +360,11 @@
       "source": "Wikipédia",
       "title": "Paríž",
       "url": "https://sk.wikipedia.org/wiki/Par%C3%AD%C5%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "08577c0b67cd31b52f36b754.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -416,14 +444,22 @@
       "source": "Wikipédia",
       "title": "Čaj",
       "url": "https://sk.wikipedia.org/wiki/%C4%8Caj",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "77545a6d21e98012ba4da032.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipédia",
       "title": "Zmrzlina",
       "url": "https://sk.wikipedia.org/wiki/Zmrzlina",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d78f3f0a586b547acc42cb85.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -481,21 +517,33 @@
       "source": "Wikipédia",
       "title": "Múzeum",
       "url": "https://sk.wikipedia.org/wiki/M%C3%BAzeum",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a3546d6b2e784f4ded57a178.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipédia",
       "title": "Architektúra",
       "url": "https://sk.wikipedia.org/wiki/Architekt%C3%BAra",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "16f6f8dd7f5a402a34bcfddc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipédia",
       "title": "Maliarstvo",
       "url": "https://sk.wikipedia.org/wiki/Maliarstvo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c6a30c00ae99ed15ecab6e91.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -659,7 +707,11 @@
       "source": "Wikipédia",
       "title": "Olympijské hry (moderné)",
       "url": "https://sk.wikipedia.org/wiki/Olympijsk%C3%A9_hry_(modern%C3%A9)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "nature",
@@ -710,28 +762,44 @@
       "source": "Wikipédia",
       "title": "Panda veľká",
       "url": "https://sk.wikipedia.org/wiki/Panda_ve%C4%BEk%C3%A1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b44ac7045e9fe108fa15cd0b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipédia",
       "title": "Leopard snežný",
       "url": "https://sk.wikipedia.org/wiki/Leopard_sne%C5%BEn%C3%BD",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "57953efc02c013dc982b8d17.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipédia",
       "title": "Kolibríkovité",
       "url": "https://sk.wikipedia.org/wiki/Kolibr%C3%ADkovit%C3%A9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b041c694137bf45d6450d278.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipédia",
       "title": "Žirafa (rod)",
       "url": "https://sk.wikipedia.org/wiki/%C5%BDirafa_(rod)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bcc048cb584b6fb4b203a64.jpg",
+        "source": "article"
+      }
     }
   ]
 }

@@ -35,14 +35,22 @@
       "source": "Uicipeid",
       "title": "Eadar-lìon",
       "url": "https://gd.wikipedia.org/wiki/Eadar-l%C3%ACon",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Uicipeid",
       "title": "Càr",
       "url": "https://gd.wikipedia.org/wiki/C%C3%A0r",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c650b98c8a0c63cfe73ea411.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -114,7 +122,11 @@
       "source": "Uicipeid",
       "title": "Gealach",
       "url": "https://gd.wikipedia.org/wiki/Gealach",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2ce29fbb9cd47830db141917.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -128,14 +140,22 @@
       "source": "Uicipeid",
       "title": "Reul",
       "url": "https://gd.wikipedia.org/wiki/Reul",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3f76ca0bed3c6adcb385139e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Uicipeid",
       "title": "An Crios-Grèine",
       "url": "https://gd.wikipedia.org/wiki/An_Crios-Gr%C3%A8ine",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c0eef2ea749040de510a19f6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -236,7 +256,11 @@
       "source": "Uicipeid",
       "title": "Cairo",
       "url": "https://gd.wikipedia.org/wiki/Cairo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "361277d07078b5e1a311f1f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -257,7 +281,11 @@
       "source": "Uicipeid",
       "title": "Baile Átha Cliath",
       "url": "https://gd.wikipedia.org/wiki/Baile_%C3%81tha_Cliath",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d1b4b161d020bcb6df2b9f88.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -293,7 +321,11 @@
       "source": "Uicipeid",
       "title": "Tì",
       "url": "https://gd.wikipedia.org/wiki/T%C3%AC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "29e535ba5d040191240ec3f6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -307,7 +339,11 @@
       "source": "Uicipeid",
       "title": "Ubhal",
       "url": "https://gd.wikipedia.org/wiki/Ubhal",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad35874940d33574097a4147.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -328,7 +364,11 @@
       "source": "Uicipeid",
       "title": "Cruithneachd-Innseanach",
       "url": "https://gd.wikipedia.org/wiki/Cruithneachd-Innseanach",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d56f88105627db70fed93b32.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -390,21 +430,33 @@
       "source": "Uicipeid",
       "title": "Ceòl",
       "url": "https://gd.wikipedia.org/wiki/Ce%C3%B2l",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "Uicipeid",
       "title": "Ealain",
       "url": "https://gd.wikipedia.org/wiki/Ealain",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "Uicipeid",
       "title": "Breabadair",
       "url": "https://gd.wikipedia.org/wiki/Breabadair",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ae80000427f848d60d0c6e0c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -444,14 +496,22 @@
       "source": "Uicipeid",
       "title": "Clò-bhualadh",
       "url": "https://gd.wikipedia.org/wiki/Cl%C3%B2-bhualadh",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d0cc914eddcd784edac2a593.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Uicipeid",
       "title": "Litreachas",
       "url": "https://gd.wikipedia.org/wiki/Litreachas",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3a7ae858b4d6c2db15ccf143.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -490,7 +550,11 @@
       "source": "Uicipeid",
       "title": "Aonadh Rugbaidh",
       "url": "https://gd.wikipedia.org/wiki/Aonadh_Rugbaidh",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "35f0d0bcb62970c088b4673e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -511,7 +575,11 @@
       "source": "Uicipeid",
       "title": "Na h-Olympics",
       "url": "https://gd.wikipedia.org/wiki/Na_h-Olympics",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -587,7 +655,11 @@
       "source": "Uicipeid",
       "title": "Eun",
       "url": "https://gd.wikipedia.org/wiki/Eun",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0870afaeca28e177c549b323.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -601,16 +673,25 @@
       "source": "Uicipeid",
       "title": "Ailbhean",
       "url": "https://gd.wikipedia.org/wiki/Ailbhean",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "831127b75dcf2268d35b750d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Uicipeid",
       "title": "Cat",
       "url": "https://gd.wikipedia.org/wiki/Cat",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "42649fe1cd19688ec041c39c.jpg",
+        "source": "article"
+      }
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

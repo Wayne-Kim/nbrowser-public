@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "uz",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -52,28 +52,44 @@
       "source": "Vikipediya",
       "title": "Internet",
       "url": "https://uz.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Vikipediya",
       "title": "Robot",
       "url": "https://uz.wikipedia.org/wiki/Robot",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Vikipediya",
       "title": "Kompyuter",
       "url": "https://uz.wikipedia.org/wiki/Kompyuter",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "51eed549d5faeefce8fa8906.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Vikipediya",
       "title": "Elektr dvigatel",
       "url": "https://uz.wikipedia.org/wiki/Elektr_dvigatel",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9b7f58022c96aacaa85dc9ea.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -299,7 +315,11 @@
       "source": "Vikipediya",
       "title": "Machu-Pikchu",
       "url": "https://uz.wikipedia.org/wiki/Machu-Pikchu",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "105475d59f8087658141c9d6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -313,7 +333,11 @@
       "source": "Vikipediya",
       "title": "Himolay",
       "url": "https://uz.wikipedia.org/wiki/Himolay",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "255d9a66445fd064bcb327a1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -397,7 +421,11 @@
       "source": "Vikipediya",
       "title": "Karri",
       "url": "https://uz.wikipedia.org/wiki/Karri",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "dc7001ad60130d339d98ff0a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -448,7 +476,11 @@
       "source": "Vikipediya",
       "title": "Musiqa",
       "url": "https://uz.wikipedia.org/wiki/Musiqa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
@@ -462,14 +494,22 @@
       "source": "Vikipediya",
       "title": "Meʼmorlik",
       "url": "https://uz.wikipedia.org/wiki/Me%CA%BCmorlik",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "76ccc21297a2c12092feb890.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Vikipediya",
       "title": "Kulolchilik",
       "url": "https://uz.wikipedia.org/wiki/Kulolchilik",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f5787b2fe1eb88f2b435ebec.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -553,7 +593,11 @@
       "source": "Vikipediya",
       "title": "Kutubxona",
       "url": "https://uz.wikipedia.org/wiki/Kutubxona",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3f21c62cdbfc5b8d1243c293.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -604,21 +648,33 @@
       "source": "Vikipediya",
       "title": "Olimpiya oʻyinlari",
       "url": "https://uz.wikipedia.org/wiki/Olimpiya_o%CA%BByinlari",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipediya",
       "title": "Futbol",
       "url": "https://uz.wikipedia.org/wiki/Futbol",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipediya",
       "title": "Boks",
       "url": "https://uz.wikipedia.org/wiki/Boks",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a51c558ee0b3a31f9fbf6f7c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -687,7 +743,11 @@
       "source": "Vikipediya",
       "title": "Fil",
       "url": "https://uz.wikipedia.org/wiki/Fil",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8d039c0258ed742fa0e09dfe.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -701,7 +761,12 @@
       "source": "Vikipediya",
       "title": "Katta panda",
       "url": "https://uz.wikipedia.org/wiki/Katta_panda",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d8890bb647dfb26fef1840b0.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

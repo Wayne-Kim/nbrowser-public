@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "hi",
-  "updatedAt": "2026-12-26T11:37:58Z",
-  "checkedAt": "2026-12-26T11:37:58Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "sports",
@@ -154,8 +154,8 @@
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%A6%E0%A5%82%E0%A4%B0%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A5%80",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "b9f8bebffe491cbaf8653266.jpg"
+        "file": "c16805f987f42d0e535b1e12.jpg",
+        "source": "article"
       }
     },
     {
@@ -163,14 +163,22 @@
       "source": "विकिपीडिया",
       "title": "अंतरजाल",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%B0%E0%A4%9C%E0%A4%BE%E0%A4%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "विकिपीडिया",
       "title": "विद्युत मोटर",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A4_%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9b7f58022c96aacaa85dc9ea.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -334,14 +342,22 @@
       "source": "विकिपीडिया",
       "title": "बोर्ड गेम",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A5%8B%E0%A4%B0%E0%A5%8D%E0%A4%A1_%E0%A4%97%E0%A5%87%E0%A4%AE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bd411d96136ad0f2db763ee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "विकिपीडिया",
       "title": "शतरंज",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%B6%E0%A4%A4%E0%A4%B0%E0%A4%82%E0%A4%9C",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e61acd5c5bdfa6a004bc3540.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -491,21 +507,33 @@
       "source": "विकिपीडिया",
       "title": "दही (योगहर्ट या योगर्ट)",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%A6%E0%A4%B9%E0%A5%80_(%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B9%E0%A4%B0%E0%A5%8D%E0%A4%9F_%E0%A4%AF%E0%A4%BE_%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%9F)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca99082277b17558a27532c2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "विकिपीडिया",
       "title": "सूप (झोल)",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A5%82%E0%A4%AA_(%E0%A4%9D%E0%A5%8B%E0%A4%B2)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c0a22c0aefe26457ba40dcf1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "विकिपीडिया",
       "title": "मधु",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%A7%E0%A5%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "fe8b0cc4b61df9211996df58.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -556,21 +584,33 @@
       "source": "विकिपीडिया",
       "title": "कला",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%95%E0%A4%B2%E0%A4%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f8045198b1024e43853c65ac.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "विकिपीडिया",
       "title": "संगीत",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%80%E0%A4%A4",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7298efc8ea9429b2459ba934.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "विकिपीडिया",
       "title": "नृत्य",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%A8%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%AF",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88697520f8c70f360cc60984.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -639,7 +679,11 @@
       "source": "विकिपीडिया",
       "title": "महाभारत",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "65e092d76600ad773627491c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -712,28 +756,44 @@
       "source": "विकिपीडिया",
       "title": "मुक्केबाज़ी",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%95%E0%A5%87%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BC%E0%A5%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f52c82eca8141706ea6b57bf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "विकिपीडिया",
       "title": "बास्केटबॉल",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%87%E0%A4%9F%E0%A4%AC%E0%A5%89%E0%A4%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "31f6931177a7c381baa1c373.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "विकिपीडिया",
       "title": "बैडमिंटन",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%AC%E0%A5%88%E0%A4%A1%E0%A4%AE%E0%A4%BF%E0%A4%82%E0%A4%9F%E0%A4%A8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "374589f67c057e0783d0af6e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "विकिपीडिया",
       "title": "फुटबॉल",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%AB%E0%A5%81%E0%A4%9F%E0%A4%AC%E0%A5%89%E0%A4%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -813,7 +873,11 @@
       "source": "विकिपीडिया",
       "title": "वर्षावन",
       "url": "https://hi.wikipedia.org/wiki/%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BE%E0%A4%B5%E0%A4%A8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "77605d879faaec56e64368cd.jpg",
+        "source": "article"
+      }
     }
   ]
 }

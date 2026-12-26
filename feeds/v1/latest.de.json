@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "de",
-  "updatedAt": "2026-12-26T11:25:17Z",
-  "checkedAt": "2026-12-26T10:50:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "sports",
@@ -247,28 +247,44 @@
       "source": "Wikipedia",
       "title": "Smartphone",
       "url": "https://de.wikipedia.org/wiki/Smartphone",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ddc7ca8c1b0be2ac22c98fd1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Solarzelle",
       "url": "https://de.wikipedia.org/wiki/Solarzelle",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "99c2b4a3cacf65a2ad61e954.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Fahrrad",
       "url": "https://de.wikipedia.org/wiki/Fahrrad",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e06abfbd25b34c383f800b35.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://de.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eb858c5a0a1ff3d7313b4600.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -341,14 +357,22 @@
       "source": "Wikipedia",
       "title": "Mond",
       "url": "https://de.wikipedia.org/wiki/Mond",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2ce29fbb9cd47830db141917.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Jupiter (Planet)",
       "url": "https://de.wikipedia.org/wiki/Jupiter_(Planet)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "475e6cabfe169e266ab96c82.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -399,7 +423,11 @@
       "source": "Wikipedia",
       "title": "Go (Spiel)",
       "url": "https://de.wikipedia.org/wiki/Go_(Spiel)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "78192945d8787f5bb2ff28b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -413,7 +441,11 @@
       "source": "Wikipedia",
       "title": "Computerspiel",
       "url": "https://de.wikipedia.org/wiki/Computerspiel",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "games",
@@ -504,7 +536,11 @@
       "source": "Wikipedia",
       "title": "Venedig",
       "url": "https://de.wikipedia.org/wiki/Venedig",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a406e2133647d78ef3fa9a0a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -566,21 +602,33 @@
       "source": "Wikipedia",
       "title": "Kaffee",
       "url": "https://de.wikipedia.org/wiki/Kaffee",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9a4e0f2ad05db7fefc3aaba4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Tee",
       "url": "https://de.wikipedia.org/wiki/Tee",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c0e60e826a04c2279dc87c31.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Schokolade",
       "url": "https://de.wikipedia.org/wiki/Schokolade",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f17f27782690100eeb46a51a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -631,28 +679,44 @@
       "source": "Wikipedia",
       "title": "Musik",
       "url": "https://de.wikipedia.org/wiki/Musik",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Oper",
       "url": "https://de.wikipedia.org/wiki/Oper",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "de176ea883f1664a7745f61d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Klavier",
       "url": "https://de.wikipedia.org/wiki/Klavier",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "56ef7f1e90c27f34f383a668.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Bildhauerkunst",
       "url": "https://de.wikipedia.org/wiki/Bildhauerkunst",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2b3f6902ba75b708d9650db3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -714,21 +778,33 @@
       "source": "Wikipedia",
       "title": "Enzyklopädie",
       "url": "https://de.wikipedia.org/wiki/Enzyklop%C3%A4die",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d55a9e7f68d75ef85d22cc12.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Roman",
       "url": "https://de.wikipedia.org/wiki/Roman",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8cd6def2aa1de80819ea37fd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Hamlet",
       "url": "https://de.wikipedia.org/wiki/Hamlet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "002269172886482d2c5abf59.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -779,28 +855,44 @@
       "source": "Wikipedia",
       "title": "Tischtennis",
       "url": "https://de.wikipedia.org/wiki/Tischtennis",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "175526adc486a899e02874f9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Olympische Spiele",
       "url": "https://de.wikipedia.org/wiki/Olympische_Spiele",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Basketball",
       "url": "https://de.wikipedia.org/wiki/Basketball",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ece4ba3869783b97e6eed405.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Boxen",
       "url": "https://de.wikipedia.org/wiki/Boxen",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "06391813ae96bf886c31dd2b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -851,28 +943,44 @@
       "source": "Wikipedia",
       "title": "Tiger",
       "url": "https://de.wikipedia.org/wiki/Tiger",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "81e88817e9696471d5cb73b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Orchideen",
       "url": "https://de.wikipedia.org/wiki/Orchideen",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "97f5f21cfbc5faaebb1a3429.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Giraffen",
       "url": "https://de.wikipedia.org/wiki/Giraffen",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "38a2b4ab417d1b05a812f796.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Schneeleopard",
       "url": "https://de.wikipedia.org/wiki/Schneeleopard",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "57953efc02c013dc982b8d17.jpg",
+        "source": "article"
+      }
     }
   ]
 }

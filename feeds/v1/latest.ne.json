@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "ne",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -52,28 +52,44 @@
       "source": "विकिपिडिया",
       "title": "विद्युतीय मोटर",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A4%E0%A5%80%E0%A4%AF_%E0%A4%AE%E0%A5%8B%E0%A4%9F%E0%A4%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "324203935d3cf5d8556e756a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "विकिपिडिया",
       "title": "इन्टरनेट",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%87%E0%A4%A8%E0%A5%8D%E0%A4%9F%E0%A4%B0%E0%A4%A8%E0%A5%87%E0%A4%9F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "विकिपिडिया",
       "title": "क्यामरा",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A4%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f88e91f3b24566a5f0076e79.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "विकिपिडिया",
       "title": "रेल यातायात",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%B0%E0%A5%87%E0%A4%B2_%E0%A4%AF%E0%A4%BE%E0%A4%A4%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%A4",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b906afd684eb621641e16fb9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -153,7 +169,11 @@
       "source": "विकिपिडिया",
       "title": "सूर्यग्रहण",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "dcf022c45e905cb9f1424ee3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -266,14 +286,22 @@
       "source": "विकिपिडिया",
       "title": "चीनको विशाल पर्खाल",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%9A%E0%A5%80%E0%A4%A8%E0%A4%95%E0%A5%8B_%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A4%BE%E0%A4%B2_%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%96%E0%A4%BE%E0%A4%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "16e4257b14c2cc4cef6a9db7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "विकिपिडिया",
       "title": "क्योटो",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%9F%E0%A5%8B",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8888971134f814b0a496e226.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -338,21 +366,33 @@
       "source": "विकिपिडिया",
       "title": "चिया",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%9A%E0%A4%BF%E0%A4%AF%E0%A4%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b13029e71f54e3e46d19674c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "विकिपिडिया",
       "title": "केक",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%95",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ae520cef441cf500051042af.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "विकिपिडिया",
       "title": "पाउरोटी",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%89%E0%A4%B0%E0%A5%8B%E0%A4%9F%E0%A5%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3befcaa6c1c6528b171a1093.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -377,7 +417,11 @@
       "source": "विकिपिडिया",
       "title": "सङ्गीत",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%B8%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A5%80%E0%A4%A4",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
@@ -391,14 +435,22 @@
       "source": "विकिपिडिया",
       "title": "चित्रकला",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B2%E0%A4%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "99a3d41d51b831882cb71f45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "विकिपिडिया",
       "title": "कला",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%95%E0%A4%B2%E0%A4%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -467,14 +519,22 @@
       "source": "विकिपिडिया",
       "title": "कविता",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%95%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad027452f8f003c5b17df964.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
       "source": "विकिपिडिया",
       "title": "रामायण",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A4%A3",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "832b9f3a0ef302e84eb29a64.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -505,8 +565,8 @@
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%AD%E0%A4%B2%E0%A4%BF%E0%A4%AC%E0%A4%B2",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "3edf43190248ae615a70c0ca.jpg"
+        "file": "15d3b3675f47cbd300a55c12.jpg",
+        "source": "article"
       }
     },
     {
@@ -514,14 +574,22 @@
       "source": "विकिपिडिया",
       "title": "फुटबल खेल",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%AB%E0%A5%81%E0%A4%9F%E0%A4%AC%E0%A4%B2_%E0%A4%96%E0%A5%87%E0%A4%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "विकिपिडिया",
       "title": "ओलम्पिक खेल",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%93%E0%A4%B2%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%BF%E0%A4%95_%E0%A4%96%E0%A5%87%E0%A4%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -535,7 +603,11 @@
       "source": "विकिपिडिया",
       "title": "बास्केटबल",
       "url": "https://ne.wikipedia.org/wiki/%E0%A4%AC%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%87%E0%A4%9F%E0%A4%AC%E0%A4%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ece4ba3869783b97e6eed405.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -632,5 +704,6 @@
         "file": "f925448a5bfce7c71a5b1a93.jpg"
       }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

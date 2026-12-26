@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "my",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -52,28 +52,44 @@
       "source": "ဝီကီပီးဒီးယား",
       "title": "အင်တာနက်",
       "url": "https://my.wikipedia.org/wiki/%E1%80%A1%E1%80%84%E1%80%BA%E1%80%90%E1%80%AC%E1%80%94%E1%80%80%E1%80%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "ဝီကီပီးဒီးယား",
       "title": "ကွန်ပျူတာ",
       "url": "https://my.wikipedia.org/wiki/%E1%80%80%E1%80%BD%E1%80%94%E1%80%BA%E1%80%95%E1%80%BB%E1%80%B0%E1%80%90%E1%80%AC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c21d6aca97f74ff632ae9eee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "ဝီကီပီးဒီးယား",
       "title": "မိုက္ကရိုစကုပ်",
       "url": "https://my.wikipedia.org/wiki/%E1%80%99%E1%80%AD%E1%80%AF%E1%80%80%E1%80%B9%E1%80%80%E1%80%9B%E1%80%AD%E1%80%AF%E1%80%85%E1%80%80%E1%80%AF%E1%80%95%E1%80%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "dad66251b025dbd574a2d56c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "ဝီကီပီးဒီးယား",
       "title": "စက်ရုပ်",
       "url": "https://my.wikipedia.org/wiki/%E1%80%85%E1%80%80%E1%80%BA%E1%80%9B%E1%80%AF%E1%80%95%E1%80%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e8a09cba400673d5ea9c0b79.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -201,14 +217,22 @@
       "source": "ဝီကီပီးဒီးယား",
       "title": "စစ်တုရင်ကစားခြင်း",
       "url": "https://my.wikipedia.org/wiki/%E1%80%85%E1%80%85%E1%80%BA%E1%80%90%E1%80%AF%E1%80%9B%E1%80%84%E1%80%BA%E1%80%80%E1%80%85%E1%80%AC%E1%80%B8%E1%80%81%E1%80%BC%E1%80%84%E1%80%BA%E1%80%B8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "ဝီကီပီးဒီးယား",
       "title": "ဗွီဒီယိုဂိမ်း",
       "url": "https://my.wikipedia.org/wiki/%E1%80%97%E1%80%BD%E1%80%AE%E1%80%92%E1%80%AE%E1%80%9A%E1%80%AD%E1%80%AF%E1%80%82%E1%80%AD%E1%80%99%E1%80%BA%E1%80%B8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "games",
@@ -445,7 +469,11 @@
       "source": "ဝီကီပီးဒီးယား",
       "title": "အနုပညာ",
       "url": "https://my.wikipedia.org/wiki/%E1%80%A1%E1%80%94%E1%80%AF%E1%80%95%E1%80%8A%E1%80%AC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
@@ -473,7 +501,11 @@
       "source": "ဝီကီပီးဒီးယား",
       "title": "ပန်းချီ",
       "url": "https://my.wikipedia.org/wiki/%E1%80%95%E1%80%94%E1%80%BA%E1%80%B8%E1%80%81%E1%80%BB%E1%80%AE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f2af66d599283daee2945ebc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -619,7 +651,11 @@
       "source": "ဝီကီပီးဒီးယား",
       "title": "အိုလံပစ် အားကစားပွဲတော်",
       "url": "https://my.wikipedia.org/wiki/%E1%80%A1%E1%80%AD%E1%80%AF%E1%80%9C%E1%80%B6%E1%80%95%E1%80%85%E1%80%BA_%E1%80%A1%E1%80%AC%E1%80%B8%E1%80%80%E1%80%85%E1%80%AC%E1%80%B8%E1%80%95%E1%80%BD%E1%80%B2%E1%80%90%E1%80%B1%E1%80%AC%E1%80%BA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -633,7 +669,11 @@
       "source": "ဝီကီပီးဒီးယား",
       "title": "ဘတ်စကက်ဘော",
       "url": "https://my.wikipedia.org/wiki/%E1%80%98%E1%80%90%E1%80%BA%E1%80%85%E1%80%80%E1%80%80%E1%80%BA%E1%80%98%E1%80%B1%E1%80%AC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7ed3dcacacc6426035006309.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -723,5 +763,6 @@
         "file": "f925448a5bfce7c71a5b1a93.jpg"
       }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "vi",
-  "updatedAt": "2026-12-26T11:25:17Z",
-  "checkedAt": "2026-12-26T11:11:30Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "sports",
@@ -218,28 +218,44 @@
       "source": "Wikipedia",
       "title": "Điện thoại thông minh",
       "url": "https://vi.wikipedia.org/wiki/%C4%90i%E1%BB%87n_tho%E1%BA%A1i_th%C3%B4ng_minh",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ddc7ca8c1b0be2ac22c98fd1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Kính viễn vọng",
       "url": "https://vi.wikipedia.org/wiki/K%C3%ADnh_vi%E1%BB%85n_v%E1%BB%8Dng",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cc0f82bf7fd36afd717766dc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://vi.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5e8ba3ad651c49d263a6fedb.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Vận tải đường sắt",
       "url": "https://vi.wikipedia.org/wiki/V%E1%BA%ADn_t%E1%BA%A3i_%C4%91%C6%B0%E1%BB%9Dng_s%E1%BA%AFt",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "54a9b3446e32aaac294f4b24.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -411,7 +427,11 @@
       "source": "Wikipedia",
       "title": "Cờ vua",
       "url": "https://vi.wikipedia.org/wiki/C%E1%BB%9D_vua",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -660,14 +680,22 @@
       "source": "Wikipedia",
       "title": "Đồ gốm",
       "url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%93_g%E1%BB%91m",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8ddb1402eb19dd03e251701c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Guitar",
       "url": "https://vi.wikipedia.org/wiki/Guitar",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "771259e5df802c35666e71db.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -813,21 +841,33 @@
       "source": "Wikipedia",
       "title": "Bóng đá",
       "url": "https://vi.wikipedia.org/wiki/B%C3%B3ng_%C4%91%C3%A1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Cricket",
       "url": "https://vi.wikipedia.org/wiki/Cricket",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "25fd31911fe5aff24d5eeedf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Thế vận hội",
       "url": "https://vi.wikipedia.org/wiki/Th%E1%BA%BF_v%E1%BA%ADn_h%E1%BB%99i",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "nature",

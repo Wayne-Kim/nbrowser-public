@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "ha",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -21,8 +21,8 @@
       "url": "https://ha.wikipedia.org/wiki/Yanar_gizo",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "c0b4cbca95bd22b8f24ebcb0.jpg"
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
       }
     },
     {
@@ -52,7 +52,11 @@
       "source": "Wikipedia",
       "title": "Saƙago",
       "url": "https://ha.wikipedia.org/wiki/Sa%C6%99ago",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -114,7 +118,11 @@
       "source": "Wikipedia",
       "title": "Guguwa",
       "url": "https://ha.wikipedia.org/wiki/Guguwa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6a790c5655b5590785ca0de9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -128,7 +136,11 @@
       "source": "Wikipedia",
       "title": "Aurora",
       "url": "https://ha.wikipedia.org/wiki/Aurora",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "793b908c56348ada9c8f1906.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -201,7 +213,11 @@
       "source": "Wikipedia",
       "title": "Wasan allo",
       "url": "https://ha.wikipedia.org/wiki/Wasan_allo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "96f3b4950e94fd1624858c44.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -336,28 +352,44 @@
       "source": "Wikipedia",
       "title": "Pizza",
       "url": "https://ha.wikipedia.org/wiki/Pizza",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "297f3f117ca7650399aed611.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Shinkafa",
       "url": "https://ha.wikipedia.org/wiki/Shinkafa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "62dacf7039c60abdd5b62c8c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Curry",
       "url": "https://ha.wikipedia.org/wiki/Curry",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e7d0154539f7cc0c9c963a43.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Cuku",
       "url": "https://ha.wikipedia.org/wiki/Cuku",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "61fdd7c8f0cf26b8d13c37b4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -441,7 +473,11 @@
       "source": "Wikipedia",
       "title": "Rawa",
       "url": "https://ha.wikipedia.org/wiki/Rawa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "98b107f66d7f38fe60e0fb0f.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -450,8 +486,8 @@
       "url": "https://ha.wikipedia.org/wiki/Wa%C6%99a",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "6b10de111b3ccdbcbb1e0611.jpg"
+        "file": "90c8c242be88226b7da62b5d.jpg",
+        "source": "article"
       }
     },
     {
@@ -499,21 +535,33 @@
       "source": "Wikipedia",
       "title": "Adabi",
       "url": "https://ha.wikipedia.org/wiki/Adabi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3a7ae858b4d6c2db15ccf143.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Ƙamus",
       "url": "https://ha.wikipedia.org/wiki/%C6%98amus",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "667427b29a80193f71bea9d5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Insakulofidiya",
       "url": "https://ha.wikipedia.org/wiki/Insakulofidiya",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e75c093c6089ffbafb12408c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -564,14 +612,22 @@
       "source": "Wikipedia",
       "title": "Kungiyar Kwallon Kafa",
       "url": "https://ha.wikipedia.org/wiki/Kungiyar_Kwallon_Kafa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Gasar Olympic",
       "url": "https://ha.wikipedia.org/wiki/Gasar_Olympic",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "nature",
@@ -589,7 +645,11 @@
       "source": "Wikipedia",
       "title": "Dajin ruwan sama",
       "url": "https://ha.wikipedia.org/wiki/Dajin_ruwan_sama",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "77605d879faaec56e64368cd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -603,7 +663,11 @@
       "source": "Wikipedia",
       "title": "Raƙumin dawa",
       "url": "https://ha.wikipedia.org/wiki/Ra%C6%99umin_dawa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1b64122236053617d3267573.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -616,5 +680,6 @@
         "file": "37a5a231d124e049400e17a2.jpg"
       }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

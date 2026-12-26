@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "fi",
-  "updatedAt": "2026-12-26T11:37:48Z",
-  "checkedAt": "2026-12-26T11:37:48Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "food",
@@ -137,21 +137,33 @@
       "source": "Wikipedia",
       "title": "Aurinkokenno",
       "url": "https://fi.wikipedia.org/wiki/Aurinkokenno",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e35a1cc7727795e6d0169dd0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://fi.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Robotti",
       "url": "https://fi.wikipedia.org/wiki/Robotti",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -165,7 +177,11 @@
       "source": "Wikipedia",
       "title": "Sähkömoottori",
       "url": "https://fi.wikipedia.org/wiki/S%C3%A4hk%C3%B6moottori",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "324203935d3cf5d8556e756a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -326,14 +342,22 @@
       "source": "Wikipedia",
       "title": "Shakki",
       "url": "https://fi.wikipedia.org/wiki/Shakki",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipedia",
       "title": "Go",
       "url": "https://fi.wikipedia.org/wiki/Go",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "78192945d8787f5bb2ff28b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -395,21 +419,33 @@
       "source": "Wikipedia",
       "title": "Kioto",
       "url": "https://fi.wikipedia.org/wiki/Kioto",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb6524911481244326e20efd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Pariisi",
       "url": "https://fi.wikipedia.org/wiki/Pariisi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c4a9843c08baae41993d3af2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Himalaja",
       "url": "https://fi.wikipedia.org/wiki/Himalaja",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a68a6ce5ef35067396d25e21.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -482,14 +518,22 @@
       "source": "Wikipedia",
       "title": "Suklaa",
       "url": "https://fi.wikipedia.org/wiki/Suklaa",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "09c80ada6f20ae81dcb74e85.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Jäätelö",
       "url": "https://fi.wikipedia.org/wiki/J%C3%A4%C3%A4tel%C3%B6",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bd8f6f35765239714c2b84f8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -540,28 +584,44 @@
       "source": "Wikipedia",
       "title": "Museo",
       "url": "https://fi.wikipedia.org/wiki/Museo",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "d354f003fd2baf2523882a8c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Arkkitehtuuri",
       "url": "https://fi.wikipedia.org/wiki/Arkkitehtuuri",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5f517f7675e1298271bb3965.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Keramiikka",
       "url": "https://fi.wikipedia.org/wiki/Keramiikka",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "30ccb93072d1a93bdd5391ba.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Musiikki",
       "url": "https://fi.wikipedia.org/wiki/Musiikki",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -634,14 +694,22 @@
       "source": "Wikipedia",
       "title": "Odysseia",
       "url": "https://fi.wikipedia.org/wiki/Odysseia",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cfe80943f33b043d8f4e715d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "Kirjasto",
       "url": "https://fi.wikipedia.org/wiki/Kirjasto",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "608399fb8c9afb7a7a6a85ce.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -692,7 +760,11 @@
       "source": "Wikipedia",
       "title": "Olympialaiset",
       "url": "https://fi.wikipedia.org/wiki/Olympialaiset",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "34100c15801b791eaa7081dc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -713,7 +785,11 @@
       "source": "Wikipedia",
       "title": "Tennis",
       "url": "https://fi.wikipedia.org/wiki/Tennis",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b60abc35c188812a6f983252.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -764,28 +840,44 @@
       "source": "Wikipedia",
       "title": "Jääkarhu",
       "url": "https://fi.wikipedia.org/wiki/J%C3%A4%C3%A4karhu",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b12b3e8c6994dc6099a274a6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Isopanda",
       "url": "https://fi.wikipedia.org/wiki/Isopanda",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "295432e07474159ad74501b1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Kämmekkäkasvit",
       "url": "https://fi.wikipedia.org/wiki/K%C3%A4mmekk%C3%A4kasvit",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "96ab9981964c66fe4b70762b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Kirahvi",
       "url": "https://fi.wikipedia.org/wiki/Kirahvi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bcc048cb584b6fb4b203a64.jpg",
+        "source": "article"
+      }
     }
   ]
 }

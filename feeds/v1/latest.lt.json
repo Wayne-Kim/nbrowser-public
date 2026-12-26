@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "lt",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -59,21 +59,33 @@
       "source": "Vikipedija",
       "title": "Erdvėlaivis",
       "url": "https://lt.wikipedia.org/wiki/Erdv%C4%97laivis",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "0c39d932089322e2206bc8d8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Vikipedija",
       "title": "Internetas",
       "url": "https://lt.wikipedia.org/wiki/Internetas",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Vikipedija",
       "title": "Kompiuteris",
       "url": "https://lt.wikipedia.org/wiki/Kompiuteris",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "388c702cfaa0b15a3e442010.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -124,14 +136,22 @@
       "source": "Vikipedija",
       "title": "Mėnulis",
       "url": "https://lt.wikipedia.org/wiki/M%C4%97nulis",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2ce29fbb9cd47830db141917.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Vikipedija",
       "title": "Paukščių Takas",
       "url": "https://lt.wikipedia.org/wiki/Pauk%C5%A1%C4%8Di%C5%B3_Takas",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8183b6cb885be99d24bb9a81.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -145,7 +165,11 @@
       "source": "Vikipedija",
       "title": "Saulės sistema",
       "url": "https://lt.wikipedia.org/wiki/Saul%C4%97s_sistema",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1d71e12dcdfdbf43532c288e.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -196,7 +220,11 @@
       "source": "Vikipedija",
       "title": "Kompiuterinis žaidimas",
       "url": "https://lt.wikipedia.org/wiki/Kompiuterinis_%C5%BEaidimas",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1933ae7f421ba90451a73817.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -290,14 +318,22 @@
       "source": "Vikipedija",
       "title": "Paryžius",
       "url": "https://lt.wikipedia.org/wiki/Pary%C5%BEius",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a41234a7f01677df74a1cd73.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Vikipedija",
       "title": "Koliziejus",
       "url": "https://lt.wikipedia.org/wiki/Koliziejus",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2b8c70c543f74f106e3685d3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -348,28 +384,44 @@
       "source": "Vikipedija",
       "title": "Arbata",
       "url": "https://lt.wikipedia.org/wiki/Arbata",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e9d6a0c3d201770af9cd4ccf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Vikipedija",
       "title": "Sūris",
       "url": "https://lt.wikipedia.org/wiki/S%C5%ABris",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9a01e3776479a8cad95e2c3d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Vikipedija",
       "title": "Pica",
       "url": "https://lt.wikipedia.org/wiki/Pica",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9bd73b25b16b621ad02b1720.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Vikipedija",
       "title": "Jogurtas",
       "url": "https://lt.wikipedia.org/wiki/Jogurtas",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a7b0f10039c18a5d7c1d25f4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -442,14 +494,22 @@
       "source": "Vikipedija",
       "title": "Menas",
       "url": "https://lt.wikipedia.org/wiki/Menas",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "Vikipedija",
       "title": "Muziejus",
       "url": "https://lt.wikipedia.org/wiki/Muziejus",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5c826820485117ba9dd06ffd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -591,14 +651,22 @@
       "source": "Vikipedija",
       "title": "Futbolas",
       "url": "https://lt.wikipedia.org/wiki/Futbolas",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Vikipedija",
       "title": "Olimpinės žaidynės",
       "url": "https://lt.wikipedia.org/wiki/Olimpin%C4%97s_%C5%BEaidyn%C4%97s",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -678,14 +746,23 @@
       "source": "Vikipedija",
       "title": "Koralinis rifas",
       "url": "https://lt.wikipedia.org/wiki/Koralinis_rifas",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1e56f2c9c4ff5134acdb043d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Vikipedija",
       "title": "Drambliai",
       "url": "https://lt.wikipedia.org/wiki/Drambliai",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "fe0454ac1d1c262774f23ccf.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

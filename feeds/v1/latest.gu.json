@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "gu",
-  "updatedAt": "2026-12-26T11:37:55Z",
-  "checkedAt": "2026-12-26T11:37:55Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "sports",
@@ -121,8 +121,8 @@
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%96%E0%AA%97%E0%AB%8B%E0%AA%B3%E0%AB%80%E0%AA%AF_%E0%AA%A6%E0%AB%82%E0%AA%B0%E0%AA%AC%E0%AB%80%E0%AA%A8",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "b9f8bebffe491cbaf8653266.jpg"
+        "file": "c16805f987f42d0e535b1e12.jpg",
+        "source": "article"
       }
     },
     {
@@ -130,7 +130,11 @@
       "source": "વિકિપીડિયા",
       "title": "ઇન્ટરનેટ",
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%87%E0%AA%A8%E0%AB%8D%E0%AA%9F%E0%AA%B0%E0%AA%A8%E0%AB%87%E0%AA%9F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
@@ -199,7 +203,11 @@
       "source": "વિકિપીડિયા",
       "title": "સૂર્યમંડળ",
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%B8%E0%AB%82%E0%AA%B0%E0%AB%8D%E0%AA%AF%E0%AA%AE%E0%AA%82%E0%AA%A1%E0%AA%B3",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "819232cb8d85354d35030db3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -213,7 +221,11 @@
       "source": "વિકિપીડિયા",
       "title": "ગુરુ (ગ્રહ)",
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%97%E0%AB%81%E0%AA%B0%E0%AB%81_(%E0%AA%97%E0%AB%8D%E0%AA%B0%E0%AA%B9)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c6ebcf4306f8718a34d5d5d5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -238,7 +250,11 @@
       "source": "વિકિપીડિયા",
       "title": "ચેસ",
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%9A%E0%AB%87%E0%AA%B8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -296,14 +312,22 @@
       "source": "વિકિપીડિયા",
       "title": "ઍફીલ ટાવર",
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%8D%E0%AA%AB%E0%AB%80%E0%AA%B2_%E0%AA%9F%E0%AA%BE%E0%AA%B5%E0%AA%B0",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "710d934f2aa96bfc8e66abba.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "વિકિપીડિયા",
       "title": "કોલોસીયમ",
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AB%8B%E0%AA%B2%E0%AB%8B%E0%AA%B8%E0%AB%80%E0%AA%AF%E0%AA%AE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cef98d3526a89b94363497e9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -375,14 +399,22 @@
       "source": "વિકિપીડિયા",
       "title": "આઇસ્ક્રીમ",
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%86%E0%AA%87%E0%AA%B8%E0%AB%8D%E0%AA%95%E0%AB%8D%E0%AA%B0%E0%AB%80%E0%AA%AE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2060eda9e76d2eb3ad0cd0ae.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "વિકિપીડિયા",
       "title": "દહીં",
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%A6%E0%AA%B9%E0%AB%80%E0%AA%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a7b0f10039c18a5d7c1d25f4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -422,14 +454,22 @@
       "source": "વિકિપીડિયા",
       "title": "માટીકામ",
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%AE%E0%AA%BE%E0%AA%9F%E0%AB%80%E0%AA%95%E0%AA%BE%E0%AA%AE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "31b2f2cc6d485007a59273f9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "વિકિપીડિયા",
       "title": "કલા",
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%95%E0%AA%B2%E0%AA%BE",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -546,14 +586,22 @@
       "source": "વિકિપીડિયા",
       "title": "અસોસિએશન ફુટબોલ",
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%85%E0%AA%B8%E0%AB%8B%E0%AA%B8%E0%AA%BF%E0%AA%8F%E0%AA%B6%E0%AA%A8_%E0%AA%AB%E0%AB%81%E0%AA%9F%E0%AA%AC%E0%AB%8B%E0%AA%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "વિકિપીડિયા",
       "title": "બાસ્કેટબોલ (રમત)",
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%AC%E0%AA%BE%E0%AA%B8%E0%AB%8D%E0%AA%95%E0%AB%87%E0%AA%9F%E0%AA%AC%E0%AB%8B%E0%AA%B2_(%E0%AA%B0%E0%AA%AE%E0%AA%A4)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ece4ba3869783b97e6eed405.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -611,7 +659,11 @@
       "source": "વિકિપીડિયા",
       "title": "જિરાફ",
       "url": "https://gu.wikipedia.org/wiki/%E0%AA%9C%E0%AA%BF%E0%AA%B0%E0%AA%BE%E0%AA%AB",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cbbcc28e0144168cb04f55b5.jpg",
+        "source": "article"
+      }
     }
   ]
 }

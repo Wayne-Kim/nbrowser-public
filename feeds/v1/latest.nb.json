@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "nb",
-  "updatedAt": "2026-12-26T11:38:19Z",
-  "checkedAt": "2026-12-26T11:38:19Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -163,11 +163,7 @@
       "source": "Wikipedia",
       "title": "Teleskop",
       "url": "https://no.wikipedia.org/wiki/Teleskop",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "34d584609676eebd090e7fc8.jpg"
-      }
+      "publishedAt": null
     },
     {
       "topic": "technology",
@@ -185,14 +181,22 @@
       "source": "Wikipedia",
       "title": "Internett",
       "url": "https://no.wikipedia.org/wiki/Internett",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Sykkel",
       "url": "https://no.wikipedia.org/wiki/Sykkel",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5661acf0686514f3ecc19f2d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -206,7 +210,11 @@
       "source": "Wikipedia",
       "title": "Telefon",
       "url": "https://no.wikipedia.org/wiki/Telefon",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ac234af1aa4950890b6b712d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -367,7 +375,11 @@
       "source": "Wikipedia",
       "title": "Sjakk",
       "url": "https://no.wikipedia.org/wiki/Sjakk",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -425,28 +437,44 @@
       "source": "Wikipedia",
       "title": "Paris",
       "url": "https://no.wikipedia.org/wiki/Paris",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e0a413b6617be8cdb5461422.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Angkor Vat",
       "url": "https://no.wikipedia.org/wiki/Angkor_Vat",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "1dc7d7fc0284c8f189d54cf7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Den kinesiske mur",
       "url": "https://no.wikipedia.org/wiki/Den_kinesiske_mur",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "24ed4f3d56521bc2f3807f49.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "Colosseum",
       "url": "https://no.wikipedia.org/wiki/Colosseum",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5637fa5e1821d0931aadcee2.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -519,14 +547,22 @@
       "source": "Wikipedia",
       "title": "Ost",
       "url": "https://no.wikipedia.org/wiki/Ost",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "73f281247ecc75b20ecec7f1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Ris",
       "url": "https://no.wikipedia.org/wiki/Ris",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "96ba86306f69a312d3017e27.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -584,21 +620,33 @@
       "source": "Wikipedia",
       "title": "Teater",
       "url": "https://no.wikipedia.org/wiki/Teater",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "985da5f2f37fa29b4982198c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Kunst",
       "url": "https://no.wikipedia.org/wiki/Kunst",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4c325b5f982acc315b251a5.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Musikk",
       "url": "https://no.wikipedia.org/wiki/Musikk",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e9c234e895c24c28bd1f7694.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -737,28 +785,44 @@
       "source": "Wikipedia",
       "title": "Olympiske leker",
       "url": "https://no.wikipedia.org/wiki/Olympiske_leker",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "66aaa4b07b3da8100d979063.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Fotball",
       "url": "https://no.wikipedia.org/wiki/Fotball",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Basketball",
       "url": "https://no.wikipedia.org/wiki/Basketball",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca53a4050ec187d5466cfe1c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "Tennis",
       "url": "https://no.wikipedia.org/wiki/Tennis",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2ec3041710ce72c804e5eba3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -831,14 +895,22 @@
       "source": "Wikipedia",
       "title": "Kolibrier",
       "url": "https://no.wikipedia.org/wiki/Kolibrier",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "04271459e6331c0d9c44067c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Korallrev",
       "url": "https://no.wikipedia.org/wiki/Korallrev",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "bba8e55469c57a11c9e40e7b.jpg",
+        "source": "article"
+      }
     }
   ]
 }

@@ -50,21 +50,33 @@
       "source": "Wikipedia",
       "title": "Telefon",
       "url": "https://lb.wikipedia.org/wiki/Telefon",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "fb43e66c4688ed9b9a2e2ce6.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Computer",
       "url": "https://lb.wikipedia.org/wiki/Computer",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "632c679fd297515dba875d76.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "Internet",
       "url": "https://lb.wikipedia.org/wiki/Internet",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
@@ -144,14 +156,22 @@
       "source": "Wikipedia",
       "title": "Äerdmound",
       "url": "https://lb.wikipedia.org/wiki/%C3%84erdmound",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2ce29fbb9cd47830db141917.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "Sonnendäischtert",
       "url": "https://lb.wikipedia.org/wiki/Sonnend%C3%A4ischtert",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6527f907a9fbe4c4a75da9b9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -180,7 +200,11 @@
       "source": "Wikipedia",
       "title": "Schach",
       "url": "https://lb.wikipedia.org/wiki/Schach",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -194,7 +218,11 @@
       "source": "Wikipedia",
       "title": "Computerspill",
       "url": "https://lb.wikipedia.org/wiki/Computerspill",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "games",
@@ -365,21 +393,33 @@
       "source": "Wikipedia",
       "title": "Waasser",
       "url": "https://lb.wikipedia.org/wiki/Waasser",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b4f90488dc6a737d4b234273.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Weess",
       "url": "https://lb.wikipedia.org/wiki/Weess",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a57bd812d56fe693f62b7d14.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "Kaffi",
       "url": "https://lb.wikipedia.org/wiki/Kaffi",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b8ac11f2452db8dc50348010.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -437,14 +477,22 @@
       "source": "Wikipedia",
       "title": "Molerei",
       "url": "https://lb.wikipedia.org/wiki/Molerei",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "40b15d26c9abe2008a0a4eab.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Wikipedia",
       "title": "Konscht",
       "url": "https://lb.wikipedia.org/wiki/Konscht",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "59d78b147288ae6ac5ec7bc4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -513,7 +561,11 @@
       "source": "Wikipedia",
       "title": "Bibel",
       "url": "https://lb.wikipedia.org/wiki/Bibel",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7f25b91998bb2b9905b33b74.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -603,7 +655,11 @@
       "source": "Wikipedia",
       "title": "Olympesch Spiller",
       "url": "https://lb.wikipedia.org/wiki/Olympesch_Spiller",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "nature",
@@ -621,11 +677,7 @@
       "source": "Wikipedia",
       "title": "Déiereräich",
       "url": "https://lb.wikipedia.org/wiki/D%C3%A9ierer%C3%A4ich",
-      "publishedAt": null,
-      "preview": {
-        "source": "article",
-        "file": "32b26b56ada6606e13c0ee32.jpg"
-      }
+      "publishedAt": null
     },
     {
       "topic": "nature",
@@ -654,21 +706,33 @@
       "source": "Wikipedia",
       "title": "Wollef",
       "url": "https://lb.wikipedia.org/wiki/Wollef",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "3ed65f42179e0811bb468d4a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Haushond",
       "url": "https://lb.wikipedia.org/wiki/Haushond",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6be163d51ba1b78b9e35c91b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipedia",
       "title": "Orchideeën",
       "url": "https://lb.wikipedia.org/wiki/Orchidee%C3%ABn",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6038b0d35aad2f5ebcc6b1a7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -679,5 +743,6 @@
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

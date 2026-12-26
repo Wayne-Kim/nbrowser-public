@@ -197,7 +197,7 @@ async function start() {
         return false;
       }
     });
-    if (feed.items.some(item => !item.publishedAt && item.preview)) {
+    if (feed.items.some(item => item.publishedAt === null && item.preview?.source === 'article')) {
       const credits = document.createElement('a');
       credits.href = 'credits.html';
       credits.textContent = 'Wikimedia Commons · CC';

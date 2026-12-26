@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "mn",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -48,28 +48,44 @@
       "source": "Википедиа",
       "title": "Интернэт",
       "url": "https://mn.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D1%8D%D1%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Википедиа",
       "title": "Унадаг дугуй",
       "url": "https://mn.wikipedia.org/wiki/%D0%A3%D0%BD%D0%B0%D0%B4%D0%B0%D0%B3_%D0%B4%D1%83%D0%B3%D1%83%D0%B9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e933f228b8b51a87398d7e82.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Википедиа",
       "title": "Цахилгаан мотор",
       "url": "https://mn.wikipedia.org/wiki/%D0%A6%D0%B0%D1%85%D0%B8%D0%BB%D0%B3%D0%B0%D0%B0%D0%BD_%D0%BC%D0%BE%D1%82%D0%BE%D1%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9b7f58022c96aacaa85dc9ea.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Википедиа",
       "title": "Төмөр зам",
       "url": "https://mn.wikipedia.org/wiki/%D0%A2%D3%A9%D0%BC%D3%A9%D1%80_%D0%B7%D0%B0%D0%BC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e07c50b354a742d1f69ac687.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -153,7 +169,11 @@
       "source": "Википедиа",
       "title": "Нарны аймаг",
       "url": "https://mn.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D0%BD%D1%8B_%D0%B0%D0%B9%D0%BC%D0%B0%D0%B3",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "827ac30faed281aa488867f0.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -171,14 +191,22 @@
       "source": "Википедиа",
       "title": "Компьютер тоглоом",
       "url": "https://mn.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80_%D1%82%D0%BE%D0%B3%D0%BB%D0%BE%D0%BE%D0%BC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "eded6a5214f97798b1fea7c8.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "games",
       "source": "Википедиа",
       "title": "Шатар",
       "url": "https://mn.wikipedia.org/wiki/%D0%A8%D0%B0%D1%82%D0%B0%D1%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -363,7 +391,11 @@
       "source": "Википедиа",
       "title": "Цай",
       "url": "https://mn.wikipedia.org/wiki/%D0%A6%D0%B0%D0%B9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a97d556dffe25a7db01ec210.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -435,21 +467,33 @@
       "source": "Википедиа",
       "title": "Дуурь",
       "url": "https://mn.wikipedia.org/wiki/%D0%94%D1%83%D1%83%D1%80%D1%8C",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8e6de11022739850d576323c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Википедиа",
       "title": "Театр",
       "url": "https://mn.wikipedia.org/wiki/%D0%A2%D0%B5%D0%B0%D1%82%D1%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "31b78ab0b94bf3f86af81e77.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
       "source": "Википедиа",
       "title": "Урлаг",
       "url": "https://mn.wikipedia.org/wiki/%D0%A3%D1%80%D0%BB%D0%B0%D0%B3",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
@@ -533,7 +577,11 @@
       "source": "Википедиа",
       "title": "Номын сан",
       "url": "https://mn.wikipedia.org/wiki/%D0%9D%D0%BE%D0%BC%D1%8B%D0%BD_%D1%81%D0%B0%D0%BD",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "b7370b5bcd644210eb8c97a3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -562,7 +610,11 @@
       "source": "Википедиа",
       "title": "Хөлбөмбөг",
       "url": "https://mn.wikipedia.org/wiki/%D0%A5%D3%A9%D0%BB%D0%B1%D3%A9%D0%BC%D0%B1%D3%A9%D0%B3",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -583,7 +635,11 @@
       "source": "Википедиа",
       "title": "Олимпын наадам",
       "url": "https://mn.wikipedia.org/wiki/%D0%9E%D0%BB%D0%B8%D0%BC%D0%BF%D1%8B%D0%BD_%D0%BD%D0%B0%D0%B0%D0%B4%D0%B0%D0%BC",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -637,7 +693,11 @@
       "source": "Википедиа",
       "title": "Ирвэс",
       "url": "https://mn.wikipedia.org/wiki/%D0%98%D1%80%D0%B2%D1%8D%D1%81",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "57953efc02c013dc982b8d17.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -651,7 +711,11 @@
       "source": "Википедиа",
       "title": "Ширэнгэн ой",
       "url": "https://mn.wikipedia.org/wiki/%D0%A8%D0%B8%D1%80%D1%8D%D0%BD%D0%B3%D1%8D%D0%BD_%D0%BE%D0%B9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "77605d879faaec56e64368cd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
@@ -665,7 +729,12 @@
       "source": "Википедиа",
       "title": "Анааш",
       "url": "https://mn.wikipedia.org/wiki/%D0%90%D0%BD%D0%B0%D0%B0%D1%88",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7bcc048cb584b6fb4b203a64.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

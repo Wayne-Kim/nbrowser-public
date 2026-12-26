@@ -61,7 +61,11 @@
       "source": "Wikipédia",
       "title": "Teleskop",
       "url": "https://jv.wikipedia.org/wiki/Teleskop",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c16805f987f42d0e535b1e12.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -75,7 +79,11 @@
       "source": "Wikipédia",
       "title": "Pit",
       "url": "https://jv.wikipedia.org/wiki/Pit",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e1f5dd4c5a83de3a0094b43c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -148,7 +156,11 @@
       "source": "Wikipédia",
       "title": "Tata Surya",
       "url": "https://jv.wikipedia.org/wiki/Tata_Surya",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "42a7589c1cdb765f289b4baf.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -175,8 +187,8 @@
       "url": "https://jv.wikipedia.org/wiki/Layangan",
       "publishedAt": null,
       "preview": {
-        "source": "article",
-        "file": "68fcb9aa8d8707b42173e264.jpg"
+        "file": "c3dc00619cee1ca4a58952b3.jpg",
+        "source": "article"
       }
     },
     {
@@ -206,14 +218,22 @@
       "source": "Wikipédia",
       "title": "Sekak",
       "url": "https://jv.wikipedia.org/wiki/Sekak",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ca5c64510cdff43ecf121b45.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
       "source": "Wikipédia",
       "title": "Bonékah",
       "url": "https://jv.wikipedia.org/wiki/Bon%C3%A9kah",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ccd920da15fbb5d5b4b646c9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -227,7 +247,11 @@
       "source": "Wikipédia",
       "title": "Lompat tali",
       "url": "https://jv.wikipedia.org/wiki/Lompat_tali",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8504aa4c9c850053cb74a59c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -399,7 +423,11 @@
       "source": "Wikipédia",
       "title": "Banyu",
       "url": "https://jv.wikipedia.org/wiki/Banyu",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e51497da10354841531e305c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -541,7 +569,11 @@
       "source": "Wikipédia",
       "title": "Kuran",
       "url": "https://jv.wikipedia.org/wiki/Kuran",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cbf0be8c8563cecb0bb0f854.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -609,14 +641,22 @@
       "source": "Wikipédia",
       "title": "Bal-balan",
       "url": "https://jv.wikipedia.org/wiki/Bal-balan",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipédia",
       "title": "Gim Olympiadé",
       "url": "https://jv.wikipedia.org/wiki/Gim_Olympiad%C3%A9",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -692,16 +732,25 @@
       "source": "Wikipédia",
       "title": "Kali",
       "url": "https://jv.wikipedia.org/wiki/Kali",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "fad62a8ded8943880cc7fc8d.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "nature",
       "source": "Wikipédia",
       "title": "Hiyu",
       "url": "https://jv.wikipedia.org/wiki/Hiyu",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "7b2fd75f04944e3c6df6d9c8.jpg",
+        "source": "article"
+      }
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

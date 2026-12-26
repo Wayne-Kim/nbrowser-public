@@ -20,21 +20,33 @@
       "source": "Wikipedia",
       "title": "تور (ئىنتېرنېت)",
       "url": "https://ug.wikipedia.org/wiki/%D8%AA%D9%88%D8%B1_(%D8%A6%D9%89%D9%86%D8%AA%DB%90%D8%B1%D9%86%DB%90%D8%AA)",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "روبوت",
       "url": "https://ug.wikipedia.org/wiki/%D8%B1%D9%88%D8%A8%D9%88%D8%AA",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e4911a4f2d33bf41c4927920.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "Wikipedia",
       "title": "ئاپتوموبىل",
       "url": "https://ug.wikipedia.org/wiki/%D8%A6%D8%A7%D9%BE%D8%AA%D9%88%D9%85%D9%88%D8%A8%D9%89%D9%84",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "6eb5bef217ec37ab2d5e495c.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
@@ -132,14 +144,22 @@
       "source": "Wikipedia",
       "title": "قۇياش سىستېمىسى",
       "url": "https://ug.wikipedia.org/wiki/%D9%82%DB%87%D9%8A%D8%A7%D8%B4_%D8%B3%D9%89%D8%B3%D8%AA%DB%90%D9%85%D9%89%D8%B3%D9%89",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "e39a7678c78069f87bbe0633.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
       "source": "Wikipedia",
       "title": "ئالەملىك تارتىش كۈچى",
       "url": "https://ug.wikipedia.org/wiki/%D8%A6%D8%A7%D9%84%DB%95%D9%85%D9%84%D9%89%D9%83_%D8%AA%D8%A7%D8%B1%D8%AA%D9%89%D8%B4_%D9%83%DB%88%DA%86%D9%89",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5cc613e9cf4ae47af60a35fd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -182,7 +202,11 @@
       "source": "Wikipedia",
       "title": "ئىستانبۇل",
       "url": "https://ug.wikipedia.org/wiki/%D8%A6%D9%89%D8%B3%D8%AA%D8%A7%D9%86%D8%A8%DB%87%D9%84",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "03d0de5b2fbc0cf897cd6827.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -203,21 +227,33 @@
       "source": "Wikipedia",
       "title": "پارىژ",
       "url": "https://ug.wikipedia.org/wiki/%D9%BE%D8%A7%D8%B1%D9%89%DA%98",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "818cf4a0932463ce111a2651.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "ئافرىقا",
       "url": "https://ug.wikipedia.org/wiki/%D8%A6%D8%A7%D9%81%D8%B1%D9%89%D9%82%D8%A7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c4681423524ddc92ec78ff0b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
       "source": "Wikipedia",
       "title": "بېيجىڭ شەھىرى",
       "url": "https://ug.wikipedia.org/wiki/%D8%A8%DB%90%D9%8A%D8%AC%D9%89%DA%AD_%D8%B4%DB%95%DA%BE%D9%89%D8%B1%D9%89",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8090ee19a868d2f2d7225151.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -271,21 +307,33 @@
       "source": "Wikipedia",
       "title": "بانان",
       "url": "https://ug.wikipedia.org/wiki/%D8%A8%D8%A7%D9%86%D8%A7%D9%86",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "788c4b3f8396ed6660ffa4bc.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "پىياز",
       "url": "https://ug.wikipedia.org/wiki/%D9%BE%D9%89%D9%8A%D8%A7%D8%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "afdab088b867a11bb842d89a.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "Wikipedia",
       "title": "پىسسا قاتلىمى",
       "url": "https://ug.wikipedia.org/wiki/%D9%BE%D9%89%D8%B3%D8%B3%D8%A7_%D9%82%D8%A7%D8%AA%D9%84%D9%89%D9%85%D9%89",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "297f3f117ca7650399aed611.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -313,7 +361,11 @@
       "source": "Wikipedia",
       "title": "مۇزىكا",
       "url": "https://ug.wikipedia.org/wiki/%D9%85%DB%87%D8%B2%D9%89%D9%83%D8%A7",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
@@ -378,7 +430,11 @@
       "source": "Wikipedia",
       "title": "قۇرئان كەرىم",
       "url": "https://ug.wikipedia.org/wiki/%D9%82%DB%87%D8%B1%D8%A6%D8%A7%D9%86_%D9%83%DB%95%D8%B1%D9%89%D9%85",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f0d710e4723ba503e33900e4.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -399,14 +455,22 @@
       "source": "Wikipedia",
       "title": "شېئىر",
       "url": "https://ug.wikipedia.org/wiki/%D8%B4%DB%90%D8%A6%D9%89%D8%B1",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ad027452f8f003c5b17df964.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "books",
       "source": "Wikipedia",
       "title": "يېزىق",
       "url": "https://ug.wikipedia.org/wiki/%D9%8A%DB%90%D8%B2%D9%89%D9%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "a5919bd93443e12f502bc12b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
@@ -431,14 +495,22 @@
       "source": "Wikipedia",
       "title": "ئوقياچىلىق",
       "url": "https://ug.wikipedia.org/wiki/%D8%A6%D9%88%D9%82%D9%8A%D8%A7%DA%86%D9%89%D9%84%D9%89%D9%82",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "63f7739e6156c96aaa0ffe11.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
       "source": "Wikipedia",
       "title": "پۇتبول",
       "url": "https://ug.wikipedia.org/wiki/%D9%BE%DB%87%D8%AA%D8%A8%D9%88%D9%84",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "2c16fe17c2de0b219f44c6f7.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -549,9 +621,14 @@
       "source": "Wikipedia",
       "title": "دېڭىز",
       "url": "https://ug.wikipedia.org/wiki/%D8%AF%DB%90%DA%AD%D9%89%D8%B2",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "dbee2f2b90a3876d4d18bd9b.jpg",
+        "source": "article"
+      }
     }
   ],
   "version": 1,
-  "updatedAt": "2026-12-26T11:25:17Z"
+  "updatedAt": "2026-12-26T14:32:59Z",
+  "checkedAt": "2026-12-26T14:32:59Z"
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "language": "km",
-  "updatedAt": "2026-12-26T11:25:17Z",
+  "updatedAt": "2026-12-26T14:32:59Z",
   "items": [
     {
       "topic": "technology",
@@ -41,21 +41,33 @@
       "source": "វិគីភីឌា",
       "title": "កុំព្យូទ័រ",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%80%E1%9E%BB%E1%9F%86%E1%9E%96%E1%9F%92%E1%9E%99%E1%9E%BC%E1%9E%91%E1%9F%90%E1%9E%9A",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c21d6aca97f74ff632ae9eee.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
       "source": "វិគីភីឌា",
       "title": "អ៊ីនធើណេត",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%A2%E1%9F%8A%E1%9E%B8%E1%9E%93%E1%9E%92%E1%9E%BE%E1%9E%8E%E1%9F%81%E1%9E%8F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "88b1d6c66b4fd902e2a9bd0b.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "technology",
       "source": "វិគីភីឌា",
       "title": "ទូរស័ព្ទ",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%91%E1%9E%BC%E1%9E%9A%E1%9E%9F%E1%9F%90%E1%9E%96%E1%9F%92%E1%9E%91",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "f1fa9587d111a026640cc8d1.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "science",
@@ -150,7 +162,11 @@
       "source": "វិគីភីឌា",
       "title": "ខ្លែង",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%81%E1%9F%92%E1%9E%9B%E1%9F%82%E1%9E%84",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "c3dc00619cee1ca4a58952b3.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
@@ -197,7 +213,11 @@
       "source": "វិគីភីឌា",
       "title": "ប្រាសាទ អង្គរវត្ត",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%94%E1%9F%92%E1%9E%9A%E1%9E%B6%E1%9E%9F%E1%9E%B6%E1%9E%91_%E1%9E%A2%E1%9E%84%E1%9F%92%E1%9E%82%E1%9E%9A%E1%9E%9C%E1%9E%8F%E1%9F%92%E1%9E%8F",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "515e69ddcc2e964775ef41bd.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -211,7 +231,11 @@
       "source": "វិគីភីឌា",
       "title": "ក្យូតុ",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%80%E1%9F%92%E1%9E%99%E1%9E%BC%E1%9E%8F%E1%9E%BB",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "9e34191cf40577eeb319e9ab.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "travel",
@@ -276,14 +300,22 @@
       "source": "វិគីភីឌា",
       "title": "ភីហ្សា",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%97%E1%9E%B8%E1%9E%A0%E1%9F%92%E1%9E%9F%E1%9E%B6",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "297f3f117ca7650399aed611.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
       "source": "វិគីភីឌា",
       "title": "សូកូឡា",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%9F%E1%9E%BC%E1%9E%80%E1%9E%BC%E1%9E%A1%E1%9E%B6",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "08fdd85275191f683f19ee1b.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "food",
@@ -297,7 +329,11 @@
       "source": "វិគីភីឌា",
       "title": "ស៊ូស៊ី",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%9F%E1%9F%8A%E1%9E%BC%E1%9E%9F%E1%9F%8A%E1%9E%B8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "8c98228ff1599428b30cec34.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "culture",
@@ -351,14 +387,22 @@
       "source": "វិគីភីឌា",
       "title": "តន្ត្រី",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%8F%E1%9E%93%E1%9F%92%E1%9E%8F%E1%9F%92%E1%9E%9A%E1%9E%B8",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ba4a97824e6d1a937cf335.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
       "source": "វិគីភីឌា",
       "title": "សិល្បៈ",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%9F%E1%9E%B7%E1%9E%9B%E1%9F%92%E1%9E%94%E1%9F%88",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "5b2f3398f6a18c37f6b9e846.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "culture",
@@ -397,14 +441,22 @@
       "source": "វិគីភីឌា",
       "title": "រឿងមហាភារតយុទ្ធ",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%9A%E1%9E%BF%E1%9E%84%E1%9E%98%E1%9E%A0%E1%9E%B6%E1%9E%97%E1%9E%B6%E1%9E%9A%E1%9E%8F%E1%9E%99%E1%9E%BB%E1%9E%91%E1%9F%92%E1%9E%92",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "12ab71d8fecfe53fcd566e48.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "books",
       "source": "វិគីភីឌា",
       "title": "វីលីម ហ្សេកស្ពែរ",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%9C%E1%9E%B8%E1%9E%9B%E1%9E%B8%E1%9E%98_%E1%9E%A0%E1%9F%92%E1%9E%9F%E1%9F%81%E1%9E%80%E1%9E%9F%E1%9F%92%E1%9E%96%E1%9F%82%E1%9E%9A",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "84af647cf3d2bbd02d0a14b8.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "sports",
@@ -422,7 +474,11 @@
       "source": "វិគីភីឌា",
       "title": "កីឡាអូឡាំពិក",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%80%E1%9E%B8%E1%9E%A1%E1%9E%B6%E1%9E%A2%E1%9E%BC%E1%9E%A1%E1%9E%B6%E1%9F%86%E1%9E%96%E1%9E%B7%E1%9E%80",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "cb97e506a932d2a039363028.jpg",
+        "source": "generated"
+      }
     },
     {
       "topic": "sports",
@@ -458,7 +514,12 @@
       "source": "វិគីភីឌា",
       "title": "ត្រីផ្សោតនៅកម្ពុជា",
       "url": "https://km.wikipedia.org/wiki/%E1%9E%8F%E1%9F%92%E1%9E%9A%E1%9E%B8%E1%9E%95%E1%9F%92%E1%9E%9F%E1%9F%84%E1%9E%8F%E1%9E%93%E1%9F%85%E1%9E%80%E1%9E%98%E1%9F%92%E1%9E%96%E1%9E%BB%E1%9E%87%E1%9E%B6",
-      "publishedAt": null
+      "publishedAt": null,
+      "preview": {
+        "file": "ed7b7e83a6fdd3c537b66e1e.jpg",
+        "source": "article"
+      }
     }
-  ]
+  ],
+  "checkedAt": "2026-12-26T14:32:59Z"
 }
