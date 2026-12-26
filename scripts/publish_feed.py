@@ -15,11 +15,11 @@ from bs4 import BeautifulSoup, ParserRejectedMarkup
 
 if __package__:
     from . import article_previews as previews
-    from .sources import (CATALOGS, KOREA, PUBLISHERS, SUPPLEMENTS, clean_url, declared_language,
+    from .sources import (CATALOGS, KOREA, PUBLISHERS, SUPPLEMENTS, clean_url, declared_language, headline,
                           matches_language, read_source, timestamp)
 else:
     import article_previews as previews
-    from sources import (CATALOGS, KOREA, PUBLISHERS, SUPPLEMENTS, clean_url, declared_language,
+    from sources import (CATALOGS, KOREA, PUBLISHERS, SUPPLEMENTS, clean_url, declared_language, headline,
                          matches_language, read_source, timestamp)
 
 FEED_PATH = Path(__file__).resolve().parents[1] / 'feeds/v1/latest.json'
@@ -70,7 +70,8 @@ def belongs_to(item, language):
     }.get(parts.hostname)
     if edition and not parts.path.startswith(edition):
         return False
-    return matches_language(item['title'], language) and any(
+    # Reapply headline filters when reusing an older edition.
+    return bool(headline(item['title'], item['topic'], language)) and any(
         item['topic'] == topic and item['source'] == name and clean_url(item['url'], hosts) == item['url']
         for topic, name, _, hosts in PUBLISHERS[language]
     )

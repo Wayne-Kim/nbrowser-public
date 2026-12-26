@@ -173,6 +173,13 @@ class PreviewTests(unittest.TestCase):
         self.assertEqual(inside, [('og', full), ('og', small)])
         self.assertEqual(outside, [('og', small)])
 
+    def test_cropped_share_jpeg_can_point_to_the_owning_articles_original_png(self):
+        page = 'https://www.ecotiger.co.kr/news/story'
+        small = 'https://cdn.ecotiger.co.kr/news/thumbnail/day/123_v150.jpg'
+        full = 'https://cdn.ecotiger.co.kr/news/photo/day/123.png'
+        html = f'<meta property="og:image" content="{small}"><article><img src="{full}"></article>'
+        self.assertEqual(list(previews.candidates(html, page, previews.CDNS)), [('og', full), ('og', small)])
+
     def test_wordpress_fallback_is_the_same_og_photo_on_the_same_publisher(self):
         host = 'bigganblog.org'
         page = 'https://' + host + '/science'

@@ -22,7 +22,7 @@ from PIL import Image, ImageOps
 # Additional image hosts used by the publishers. Never follow a page
 # or image redirect to an arbitrary host on the build machine.
 CDNS = {
-    'cdn.gamemeca.com', 'cdn.hellodd.com', 'cdn.readersnews.com', 'cdn.travie.com',
+    'cdn.ecotiger.co.kr', 'cdn.gamemeca.com', 'cdn.hellodd.com', 'cdn.readersnews.com', 'cdn.travie.com',
     'cdn.aitimes.com', 'recipe1.ezmember.co.kr', 'static.toss.im',
     'static.greenpeace.org', 'www.greenpeace.org', 'www.greenkorea.org',
     'ichef.bbci.co.uk', 'th-thumbnailer.cdn-si-edu.com', 'media.esa.int',
@@ -147,10 +147,14 @@ def candidates(html, page, hosts):
     # Prefer the full size of that exact photo when the article provides it.
     originals = []
     for value in og:
-        if value and root and urlsplit(page).hostname in {'www.travie.com', 'www.hellodd.com'}:
+        if value and root and urlsplit(page).hostname in {
+                'www.travie.com', 'www.hellodd.com', 'www.ecotiger.co.kr'}:
             large = re.sub(r'_v\d+(?=\.jpg$)', '', value.replace('/news/thumbnail/', '/news/photo/'))
-            if large != value and root.find('img', src=large):
-                originals.append(large)
+            if large != value:
+                for filename in (large, re.sub(r'\.jpg$', '.png', large)):
+                    if root.find('img', src=filename):
+                        originals.append(filename)
+                        break
         originals.append(value)
         # WordPress Photon exposes the original host and upload path. If the
         # resized OG image fails, try that same photo directly on this publisher.

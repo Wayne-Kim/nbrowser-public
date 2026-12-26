@@ -16,6 +16,7 @@ from bs4 import BeautifulSoup
 
 KOREA = timezone(timedelta(hours=9))
 MAX_RSS_BYTES = 2 * 1024 * 1024
+ECO = 'https://www.ecotiger.co.kr/rss/allArticle.xml'
 KASI = 'https://www.kasi.re.kr/kor/publication/post/newsMaterial'
 RECIPES = 'https://www.10000recipe.com/recipe/list.html?order=date'
 
@@ -42,6 +43,7 @@ CATALOGS = {
         source('books', '독서신문', 'https://www.readersnews.com/rss/S1N28.xml'),
         source('sports', '연합뉴스', 'https://www.yna.co.kr/rss/sports.xml'),
         source('nature', '녹색연합', 'https://www.greenkorea.org/feed/'),
+        source('nature', '에코타임스', ECO),
         source('nature', '그린피스', 'https://www.greenpeace.org/korea/feed/'),
     ),
     'en': (
@@ -385,7 +387,7 @@ def headline(text, topic, language):
     title = ' '.join(re.sub(r'</?(?:br|b|strong|em|i)\s*/?>', ' ', unescape(text), flags=re.I).split())
     if not matches_language(title, language) or re.search(r'<[^>]+>|삭제\s*요청', title):
         return None
-    if re.search(r'^\[(인사|부고|조간브리핑|게시판|연합뉴스[^\]]*|[^\]]*(?:전적|순위|일정))\]|^Lit Hub Daily:', title):
+    if re.search(r'^\[(공지(?:사항)?|인사|부고|조간브리핑|게시판|연합뉴스[^\]]*|[^\]]*(?:전적|순위|일정))\]|^Lit Hub Daily:', title):
         return None
     if language == 'ja' and topic == 'food' and not re.search(
             r'おかず|料理|レシピ|飯|肉|野菜|食べ|焼き|炒め|煮|揚げ|ケーキ|スープ|パン|お菓子|鍋|サラダ|調理|作り方', title):
@@ -453,8 +455,12 @@ def read_source(source, now):
             title = headline(title, topic, language)
             if not title:
                 continue
-            # The Korean science RSS uses old HTTP links for its HTTPS pages.
-            if feed_url == 'https://www.hellodd.com/rss/allArticle.xml' and link.startswith('http://www.hellodd.com/'):
+            if feed_url == ECO and not re.search(
+                    r'야생|생태|습지|보호생물|서식지|멸종|철새|국립공원|자연보전|생물다양성', title):
+                continue
+            # Two Korean publishers still put HTTP links in their HTTPS feeds.
+            if (feed_url in {ECO, 'https://www.hellodd.com/rss/allArticle.xml'}
+                    and link.startswith('http://' + urlsplit(feed_url).hostname + '/')):
                 link = 'https://' + link[7:]
             url = clean_url(link, hosts)
             if not url:

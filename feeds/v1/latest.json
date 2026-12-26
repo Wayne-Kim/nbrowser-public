@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "ko",
-  "updatedAt": "2026-12-26T12:18:16Z",
-  "checkedAt": "2026-12-26T10:41:28Z",
+  "updatedAt": "2026-12-26T14:32:24Z",
+  "checkedAt": "2026-12-26T14:32:24Z",
   "items": [
     {
       "topic": "games",
@@ -793,6 +793,17 @@
       }
     },
     {
+      "topic": "nature",
+      "title": "경남 고성·전북 부안, ‘생태관광지역’ 신규 지정",
+      "source": "에코타임스",
+      "url": "https://www.ecotiger.co.kr/news/articleView.html?idxno=53093",
+      "publishedAt": "2026-12-21T00:26:43Z",
+      "preview": {
+        "file": "7689be61f293c6f68bc2be40.jpg",
+        "source": "og"
+      }
+    },
+    {
       "topic": "travel",
       "title": "의자가 이렇게 멋있어도 되나? 코펜하겐에서 발견한 디자인의 매력",
       "source": "트래비 해외여행",
@@ -1005,17 +1016,6 @@
       "publishedAt": "2026-12-14T09:07:26Z",
       "preview": {
         "file": "74dd72445917e37ac70fc71a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "[공지] 2024년 후원 안내 전화 이전 수탁업체의 개인정보 유출 안내",
-      "source": "그린피스",
-      "url": "https://www.greenpeace.org/korea/update/38945/notice-20261211/",
-      "publishedAt": "2026-12-11T06:20:43Z",
-      "preview": {
-        "file": "66ec884961883c9b1b108d24.jpg",
         "source": "og"
       }
     },

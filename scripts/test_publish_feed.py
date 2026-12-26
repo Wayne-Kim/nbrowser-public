@@ -16,8 +16,9 @@ def article(topic, day, language='ko'):
     _, name, _, hosts = next(s for s in feed.CATALOGS[language] if s[0] == topic)
     host = sorted(hosts)[0]
     prefix = {'news.samsung.com': '/kr', 'www.kasi.re.kr': '/kor'}.get(host, '')
+    title = '새 문화 소식 ' if topic == 'culture' else '새 소식 '
     return {
-        'topic': topic, 'title': ('새 소식 ' if language == 'ko' else 'Story ') + str(day),
+        'topic': topic, 'title': (title if language == 'ko' else 'Story ') + str(day),
         'source': name, 'url': f'https://{host}{prefix}/{topic}/{day}',
         'publishedAt': f'2026-01-{day:02d}T00:00:00Z',
     }
@@ -46,12 +47,27 @@ class PublishFeedTests(unittest.TestCase):
         ko = article('technology', 1)
         en = article('technology', 1, 'en')
         self.assertFalse(feed.belongs_to(dict(ko, title='The news in English'), 'ko'))
+        self.assertFalse(feed.belongs_to(dict(ko, title='[공지] 후원자 개인정보 안내'), 'ko'))
+        self.assertIsNone(sources.headline('[공지사항] 서비스 점검 안내', 'nature', 'ko'))
         self.assertFalse(feed.belongs_to(dict(en, title='오늘의 뉴스'), 'en'))
         self.assertFalse(feed.belongs_to(dict(en, title='번역된 제목'), 'ko'))
         self.assertFalse(feed.belongs_to(dict(ko, url='https://news.samsung.com/us/new'), 'ko'))
         self.assertEqual(sources.headline('과학&lt;/br&gt; 소식(종합)', 'science', 'ko'), '과학 소식')
         self.assertIsNone(sources.headline('요리 (삭제요청)', 'food', 'ko'))
         self.assertIsNone(sources.headline('[농구 중간순위] 26일', 'sports', 'ko'))
+
+    def test_korean_environment_news_filters_unrelated_rows_and_keeps_the_original_host(self):
+        source = next(row for row in feed.CATALOGS['ko'] if row[2] == sources.ECO)
+        rows = [('고성 생태관광 지역', 'http://www.ecotiger.co.kr/wetland'),
+                ('이번 주 인사 발표', 'http://www.ecotiger.co.kr/office'),
+                ('습지의 생물다양성', 'http://www.ecotiger.co.kr.example.org/wetland'),
+                ('[공지] 습지 행사 장소 변경', 'https://www.ecotiger.co.kr/notice')]
+        entries = [(title, link, '2026-12-21 13:00:00') for title, link in rows]
+        now = sources.publication_date('2026-12-22 10:00:00', 'ko')
+        with patch.object(sources, 'read_data'), patch.object(sources, 'rss_entries', return_value=entries):
+            result = sources.read_source(source, now)
+        self.assertEqual([row['url'] for row in result], ['https://www.ecotiger.co.kr/wetland'])
+        self.assertTrue(feed.belongs_to(result[0], 'ko'))
 
     def test_link_must_lead_to_a_page_in_the_selected_language(self):
         story = article('food', 1)
