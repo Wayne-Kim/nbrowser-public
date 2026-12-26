@@ -98,12 +98,14 @@ async function readJSON(url, language) {
     const timer = setTimeout(() => controller.abort(), 6000);
     try {
       const response = await fetch(path, {
-        credentials: 'omit', referrerPolicy: 'no-referrer', signal: controller.signal,
+        credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-cache', signal: controller.signal,
       });
       if (!response.ok) continue;
       const data = await response.json();
       if (!language) {
-        if (data?.ko && data?.en) return data;
+        // Pages and the browser may still have a menu from before this
+        // edition was published. Try main before giving up on a direct link.
+        if (data?.ko && data?.en && (!languages || chooseLanguage(data, [languages]))) return data;
       } else if (data?.version === 1 && data.language === language &&
                  Array.isArray(data.items) && data.items.length) {
         return data;
@@ -119,13 +121,13 @@ async function readJSON(url, language) {
 
 // Keep the browser's ordered language preferences and writing systems in sync
 // with the app. Both Portuguese variants share a single reading edition.
-function chooseLanguage(catalog) {
+function chooseLanguage(catalog, preferences) {
   const aliases = { no: 'nb', tl: 'fil', iw: 'he', in: 'id', ji: 'yi', cmn: 'zh', jw: 'jv' };
   const scripts = {
     pa: 'guru', uz: 'latn', sd: 'arab', az: 'latn', mn: 'cyrl',
     ku: 'latn', ha: 'latn', ug: 'arab', kk: 'cyrl', tg: 'cyrl',
   };
-  for (const tag of [languages, ...(navigator.languages || [navigator.language])]) {
+  for (const tag of preferences) {
     if (!tag) continue;
     const [first, ...parts] = tag.trim().toLowerCase().replaceAll('_', '-').split(/-[a-z0-9]-/)[0].split('-');
     let code = Object.hasOwn(aliases, first) ? aliases[first] : first;
@@ -143,12 +145,12 @@ function chooseLanguage(catalog) {
     }
     if (Object.hasOwn(catalog, code)) return code;
   }
-  return 'en';
+  return null;
 }
 
 async function start() {
   const catalog = await readJSON('languages.json');
-  const language = chooseLanguage(catalog);
+  const language = chooseLanguage(catalog, languages ? [languages] : navigator.languages || [navigator.language]) || 'en';
   const labels = catalog[language];
   document.documentElement.lang = labels.locale;
   document.documentElement.dir = ['ar','fa','he','ur','ps','sd','yi','ug'].includes(language) ? 'rtl' : 'ltr';

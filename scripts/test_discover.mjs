@@ -19,7 +19,7 @@ class Element extends EventTarget {
   querySelectorAll() { return [{value: 'science', nextElementSibling: new Element()}]; }
 }
 
-async function run(fetch, languages = ['ko-KR', 'en-US']) {
+async function run(fetch, languages = ['ko-KR', 'en-US'], search = '') {
   const elements = {};
   const context = {
     document: {
@@ -27,7 +27,7 @@ async function run(fetch, languages = ['ko-KR', 'en-US']) {
       querySelector: name => elements[name] ??= new Element(),
       createElement: () => new Element(),
     },
-    fetch, navigator: {languages}, location: {search: ''}, Option: Element,
+    fetch, navigator: {languages}, location: {search}, Option: Element,
     URLSearchParams, URL, AbortController, setTimeout, clearTimeout,
   };
   await runInNewContext(script, context);
@@ -48,6 +48,31 @@ test('retries invalid JSON and a failed edition on the matching branch without c
     '../feeds/v1/latest.json', base + 'feeds/v1/latest.json']);
   assert.equal(context.document.documentElement.lang, 'ko');
   assert.equal(elements['#feed'].children.length, ko.items.filter(i => i.topic === 'science').length);
+});
+
+test('a stale language menu must not send an explicit request to another edition', async () => {
+  const {eo, ...stale} = labels;
+  const calls = [];
+  const sample = JSON.parse(await file('feeds/v1/latest.eo.json'));
+  const {context} = await run(async (url, options) => {
+    calls.push([url, options.cache]);
+    if (url === 'languages.json') return Response.json(stale);
+    if (url.endsWith('languages.json')) return Response.json(labels);
+    return Response.json(sample);
+  }, ['ko-KR'], '?lang=eo');
+  assert.equal(context.document.documentElement.lang, eo.locale);
+  assert.deepEqual(calls, [
+    ['languages.json', 'no-cache'],
+    [base + 'discover/languages.json', 'no-cache'],
+    ['../feeds/v1/latest.eo.json', 'no-cache'],
+  ]);
+});
+
+test('a missing requested edition never falls through to unrelated Korean stories', async () => {
+  const {eo, ...stale} = labels;
+  const {elements} = await run(async url => Response.json(url.endsWith('languages.json') ? stale : ko),
+    ['ko-KR'], '?lang=eo');
+  assert.equal(elements['#feed'].children.length, 0);
 });
 
 test('two failed previews leave a usable text link without a stale illustration label', async () => {
