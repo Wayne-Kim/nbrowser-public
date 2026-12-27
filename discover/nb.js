@@ -59,10 +59,81 @@
     location.assign(url.href);
   });
   select.closest('label').hidden=false;
+  function addSupportArticle(answer) {
+    const article=document.createElement('article');
+    article.id=article.lang=locale;
+    article.dir=document.documentElement.dir;
+    article.tabIndex=-1;
+
+    function path(parent, parts) {
+      parts.forEach((label,i)=>{
+        if (i) {
+          const arrow=document.createElement('span');
+          arrow.setAttribute('aria-hidden','true');
+          arrow.textContent=rtl?' ← ':' → ';
+          parent.append(arrow);
+        }
+        const name=document.createElement('bdi');
+        name.textContent=label;
+        parent.append(name);
+      });
+    }
+    function heading(...parts) {
+      const h=document.createElement('h3');
+      path(h,parts);
+      article.append(h);
+    }
+    function paragraph(...lines) {
+      for (const line of lines) {
+        const p=document.createElement('p');
+        p.textContent=line;
+        article.append(p);
+      }
+    }
+    const title=document.createElement('h2');
+    title.textContent='NBrowser · '+data.support;
+    article.append(title);
+
+    heading(data.more,data.language);
+    paragraph(answer.language);
+    heading(data.more,data.tutorial);
+    paragraph(answer.practice);
+    heading('Android 5.2',data.more,data.testFeatures);
+    paragraph(data.testAccess+' '+answer.test);
+    const banner=document.createElement('p');
+    path(banner,[data.removeAds,data.adToggle]);
+    article.append(banner);
+    heading(data.more,data.products,data.restore);
+    paragraph(answer.purchases,answer.adsScope,data.restoreHint);
+    heading(data.filters,data.image,data.blurPeople);
+    paragraph(data.peopleDevice,...data.faceRegistration.split(/\n+/),answer.faceWarning);
+    const faces=document.createElement('p');
+    path(faces,[data.blurPeople,answer.deleteEveryone]);
+    article.append(faces);
+    heading('Solo Way · '+data.support);
+    paragraph(answer.contact);
+    article.append(document.querySelector('#en .mail').parentElement.cloneNode(true));
+    document.getElementById('ko').before(article);
+
+    const link=document.createElement('a');
+    link.href='#'+locale;
+    link.lang=locale;
+    link.dir='auto';
+    link.textContent=data.name;
+    document.querySelector('.choice').prepend(link);
+  }
+
+  const answers=document.getElementById('answers');
+  if (page==='support' && answers && !['ko','en'].includes(locale)) {
+    const answer=JSON.parse(answers.textContent)[locale];
+    if (answer) addSupportArticle(answer);
+  }
   const articles = document.querySelectorAll('article[lang]');
+  const available=new Set(Array.from(articles,article=>article.lang));
   if (articles.length) {
     const showArticle=()=>{
-      const lang=['#ko','#en'].includes(location.hash)?location.hash.slice(1):(locale==='ko'?'ko':'en');
+      const hash=location.hash.slice(1);
+      const lang=available.has(hash)?hash:(available.has(locale)?locale:'en');
       for(const item of articles) item.hidden=item.lang!==lang;
       for(const link of document.querySelectorAll('.choice a')) link.setAttribute('aria-current',String(link.hash==='#'+lang));
     };
