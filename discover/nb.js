@@ -70,8 +70,9 @@
         if (i) {
           const arrow=document.createElement('span');
           arrow.setAttribute('aria-hidden','true');
-          arrow.textContent=rtl?' ← ':' → ';
-          parent.append(arrow);
+          arrow.textContent=rtl?'←':'→';
+          // Leave a word boundary when assistive technology skips the arrow.
+          parent.append(' ',arrow,' ');
         }
         const name=document.createElement('bdi');
         name.textContent=label;
