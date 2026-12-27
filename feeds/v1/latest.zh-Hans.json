@@ -1,36 +1,51 @@
 {
   "version": 1,
   "language": "zh-Hans",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:31:10Z",
+  "checkedAt": "2026-12-27T01:31:10Z",
   "items": [
     {
       "topic": "technology",
-      "title": "消息称三星人形机器人将在 CES 2027 跳 K-POP 舞，编舞师被邀请指导训练",
+      "title": "第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/047/960.htm",
-      "publishedAt": "2026-12-26T10:32:20Z"
-    },
-    {
-      "topic": "technology",
-      "title": "海思星闪 Mesh 正式开放：主打统一组网、调度和时间三大特性，干扰中断时长仅为传统方案 1/8",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/047/953.htm",
-      "publishedAt": "2026-12-26T10:04:06Z",
+      "url": "https://www.ithome.com/1/048/014.htm",
+      "publishedAt": "2026-12-27T00:53:11Z",
       "preview": {
-        "file": "42e0b8007c83b393fed4637c.jpg",
+        "file": "1aa19113f771d3f03d666f53.jpg",
         "source": "article"
       }
     },
     {
       "topic": "technology",
-      "title": "洛图科技：中国投影机市场连续四年收缩，2026 年出货量预计下滑 20.3%",
+      "title": "Waymo 无人驾驶出租车再成窃贼“逃跑专车”，美国旧金山今年已发生至少两起",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/047/952.htm",
-      "publishedAt": "2026-12-26T10:03:36Z",
+      "url": "https://www.ithome.com/1/048/011.htm",
+      "publishedAt": "2026-12-27T00:40:30Z",
       "preview": {
-        "file": "5a6183284661a0b6ce68c86f.jpg",
+        "file": "51ce3ffeb625608f25aabe93.jpg",
         "source": "article"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "飞利浦推出“27E3N2200ZS”27 英寸显示器：1080P 180Hz，649 元",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/048/010.htm",
+      "publishedAt": "2026-12-27T00:17:54Z",
+      "preview": {
+        "file": "b69b106f3c46986b747caf26.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "IGN《怪镇奇旅》前瞻：来自《胡闹厨房》团队的双人合作新尝试",
+      "source": "IGN 中国",
+      "url": "https://www.ign.com.cn/stage-fright/64942/ignguai-zhen-qi-lu-qian-zhan-lai-zi-hu-nao-chu-fang-tuan-dui-de-shuang-ren-he-zuo-xin-chang-shi",
+      "publishedAt": "2026-12-26T23:00:36Z",
+      "preview": {
+        "file": "12930745be3bc79d5d94082c.jpg",
+        "source": "og"
       }
     },
     {
@@ -52,17 +67,6 @@
       "publishedAt": "2026-12-25T12:03:17Z",
       "preview": {
         "file": "c76325ef45ab92d5cadc5a13.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "《鬼武者 剑之道》开发者介绍视频：大唾拉",
-      "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/onimusha-way-of-the-sword/64918/gui-wu-zhe-jian-zhi-dao-kai-fa-zhe-jie-shao-shi-pin-da-tuo-la",
-      "publishedAt": "2026-12-25T09:03:17Z",
-      "preview": {
-        "file": "32916ebc998f8c92ec2167bd.jpg",
         "source": "og"
       }
     },

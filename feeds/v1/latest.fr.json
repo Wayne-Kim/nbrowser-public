@@ -1,39 +1,50 @@
 {
   "version": 1,
   "language": "fr",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:31:18Z",
+  "checkedAt": "2026-12-27T01:31:18Z",
   "items": [
     {
       "topic": "science",
-      "title": "Acheté en 1924, ce fossile dormait dans les réserves d'un musée de Londres : c'est une nouvelle espèce de dinosaure prédateur, la première de son groupe en Europe",
+      "title": "Il y a plus de 6 000 ans, les habitants de l’Italie exploitaient déjà les oliviers : leur histoire commence bien avant celle des grandes civilisations méditerranéennes",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/planete/actualites/paleontologie-achete-1924-ce-fossile-dormait-reserves-musee-londres-cest-nouvelle-espece-dinosaure-predateur-premiere-son-groupe-europe-140120/",
-      "publishedAt": "2026-12-26T10:29:38Z",
+      "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-il-y-plus-6-000-ans-habitants-italie-exploitaient-deja-oliviers-leur-histoire-commence-bien-avant-celle-grandes-civilisations-mediterraneennes-140364/",
+      "publishedAt": "2026-12-26T20:00:00Z",
       "preview": {
-        "file": "c903cb052301cd408c9d5051.jpg",
+        "file": "01c8385282cb67815ec9b92a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "En Chine, huit dents vieilles de 300 000 ans révèlent un secret sur Homo erectus que les scientifiques n'avaient pas soupçonné",
+      "title": "Patient bizarre : 27 ans après un grave accident de voiture, les médecins découvrent que des morceaux de sa rate vivent dans sa poitrine",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/sciences/actualites/homme-prehistorique-chine-huit-dents-vieilles-300-000-ans-revelent-secret-homo-erectus-scientifiques-navaient-pas-soupconne-k8p9-140445/",
-      "publishedAt": "2026-12-26T09:00:00Z",
+      "url": "https://www.futura-sciences.com/sante/actualites/anatomie-patient-bizarre-27-ans-apres-grave-accident-voiture-medecins-decouvrent-morceaux-rate-vivent-poitrine-140416/",
+      "publishedAt": "2026-12-26T19:01:42Z",
       "preview": {
-        "file": "cff4ec4ac839e274ae7ce4a5.jpg",
+        "file": "a4d733cc7bd0529459549374.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Oubliées dans un tiroir de souvenirs de famille, ces 35 gravures étaient des eaux-fortes originales de Rembrandt",
+      "title": "Google dans la tourmente : un article supprimé révèle ce que l'entreprise refusait d’admettre sur son IA",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/sciences/actualites/art-oubliees-tiroir-souvenirs-famille-ces-35-gravures-etaient-eaux-fortes-originales-rembrandt-g6r7-140477/",
-      "publishedAt": "2026-12-26T08:00:00Z",
+      "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-google-tourmente-article-supprime-revele-ce-entreprise-refusait-admettre-son-ia-140535/",
+      "publishedAt": "2026-12-26T18:00:00Z",
       "preview": {
-        "file": "e89d522f288e1c031803c86d.jpg",
+        "file": "c809dfe9b4ea1caf507c0456.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "La chanson de Noël la plus vendue au monde est... \"White Christmas\" !",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-chanson-de-no%C3%ABl-la-plus-vendue-au-monde-white-christmas-bing-crosby-irving-berlin-white-christmas-musique-culture-prime",
+      "publishedAt": "2026-12-26T17:38:57Z",
+      "preview": {
+        "file": "2dd62547632dd9e858fd513d.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-25T11:42:31Z",
       "preview": {
         "file": "311e3ce41878d09b26ba1edf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Pourquoi met-on une étoile au sommet du sapin de Noël ?",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-pourquoi-%C3%A9toile-sommet-sapin-no%C3%ABl-histoire-culture-prime",
-      "publishedAt": "2026-12-25T10:01:48Z",
-      "preview": {
-        "file": "7ba4e93066a74eb3e9d866c5.jpg",
         "source": "og"
       }
     },

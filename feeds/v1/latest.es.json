@@ -1,94 +1,127 @@
 {
   "version": 1,
   "language": "es",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:31:26Z",
+  "checkedAt": "2026-12-27T01:31:26Z",
   "items": [
     {
       "topic": "games",
-      "title": "Linux cada vez es mejor para jugar a videojuegos. EA y Epic Games quieren derribar una de las mayores barreras del gaming en PC",
+      "title": "GTA 6 puede recuperar uno de los grandes atractivos de GTA 5. Los dueños de Rockstar registran una marca que apunta en esa dirección",
       "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/juegos/fortnite/noticias/linux-cada-vez-mejor-para-jugar-a-videojuegos-ea-epic-games-quieren-derribar-mayores-barreras-gaming-pc",
-      "publishedAt": "2026-12-26T10:16:27Z",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-podria-recuperar-uno-grandes-atractivos-gta-5-duenos-rockstar-registran-marca-que-apunta-esa-direccion",
+      "publishedAt": "2026-12-26T22:25:00Z",
       "preview": {
-        "file": "9794acfe7f5b97abfb284764.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
-      "publishedAt": "2026-12-26T10:00:29Z",
-      "preview": {
-        "file": "ccb1e1b5f7579f8358ad6539.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "La paella de Antonio Banderas, ahora que cierra El Pimpi Marbella: receta paso a paso de su icónico plato",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/recetas-de-arroces/paella-antonio-banderas-cierra-pimpi-marbella-receta-paso-a-paso-su-iconico-plato",
-      "publishedAt": "2026-12-26T10:00:29Z",
-      "preview": {
-        "file": "248cbaa61da823dbf2c33a6e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "La paradoja de la innovación europea, en un mapa: tiene ciencia pero faltan empresas",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas",
-      "publishedAt": "2026-12-26T09:00:27Z",
-      "preview": {
-        "file": "819c0b4508aa5d61e8c50cba.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Este exprimidor desbanca al de toda la vida: en menos de un minuto da zumo casero sin cortar ni una naranja ni gastarse el dinero en el bar",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/consumidores/este-exprimidor-desbanca-al-toda-vida-minuto-da-zumo-casero-cortar-naranja-gastarse-dinero-bar",
-      "publishedAt": "2026-12-26T09:00:27Z",
-      "preview": {
-        "file": "963277dd138c05fe68a522d2.jpg",
+        "file": "52f6363e53b750bca8a92c97.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "El nivel de detalle de la serie de Harry Potter es tan loco que con solo una escena recuerdas el mejor videojuego de PS1: La Cámara Secreta",
+      "title": "PS6 podría no ser tan cara como pensamos. Un analista explica qué podría hacer Sony para atraer a los jugadores a su próxima consola",
       "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/tv-series/noticias/nivel-detalle-serie-harry-potter-loco-que-solo-escena-recuerdas-mejor-videojuego-ps1-camara-secreta",
-      "publishedAt": "2026-12-26T08:46:27Z",
+      "url": "https://www.3djuegos.com/ps5/noticias/ps6-podria-no-ser-cara-como-pensamos-3-analista-explica-que-podria-hacer-sony-para-atraer-a-jugadores-a-su-proxima-consola",
+      "publishedAt": "2026-12-26T20:21:00Z",
       "preview": {
-        "file": "fc4443741403e00b08babb68.jpg",
+        "file": "d789e8ea3eea9ca38e0ee437.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Microsoft lleva 15 años frenando los SSD: Windows 11 prepara su driver NVMe nativo con hasta un 65% más de velocidad",
+      "title": "En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo",
       "source": "Xataka",
-      "url": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad",
-      "publishedAt": "2026-12-26T08:43:03Z",
+      "url": "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
+      "publishedAt": "2026-12-26T20:00:28Z",
       "preview": {
-        "file": "86b4bd810208e98f4831d9e2.jpg",
+        "file": "4105d95bd3fa8f2a9c0f225f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Europa lanza más cohetes que nunca en los últimos años. Su problema ahora es hacerlo cuando dijo que lo haría",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/espacio/europa-lanza-cohetes-que-nunca-ultimos-anos-su-problema-ahora-hacerlo-cuando-dijo-que-haria",
+      "publishedAt": "2026-12-26T19:00:29Z",
+      "preview": {
+        "file": "de80924a2c440eb36aa67c8e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "Podría ser una catedral, pero es una iglesia: el impresionante pórtico que espera en uno de los pueblos más bonitos de Álava",
+      "title": "Más del 90% del plástico sigue sin reciclarse: la tecnología con la que las grandes marcas quieren cambiar las reglas del juego",
       "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/viajes/podria-ser-catedral-iglesia-impresionante-portico-que-espera-uno-pueblos-bonitos-alava",
-      "publishedAt": "2026-12-26T08:00:36Z",
+      "url": "https://www.directoalpaladar.com/consumidores/90-plastico-sigue-reciclarse-tecnologia-que-grandes-marcas-quieren-cambiar-reglas-juego",
+      "publishedAt": "2026-12-26T19:00:29Z",
       "preview": {
-        "file": "c724d32821e78e929ba04186.jpg",
+        "file": "7aad0bfb016f79f8c397d7be.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Comemos peor que nunca, pero morimos menos por culpa de la dieta. La ciencia tiene una explicación",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/medicina-y-salud/comemos-peor-que-nunca-morimos-culpa-dieta-ciencia-tiene-explicacion",
+      "publishedAt": "2026-12-26T18:00:31Z",
+      "preview": {
+        "file": "f4777954c00f4b36d8cef198.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Esta receta fácil de Julie Andrieu es la mejor manera de cocinar un salmón jugoso y con solo dos ingredientes",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/esta-receta-facil-julie-andrieu-mejor-manera-cocinar-salmon-jugoso-solo-dos-ingredientes-1",
+      "publishedAt": "2026-12-26T18:00:31Z",
+      "preview": {
+        "file": "dc5d29c191958e56369f3894.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Lomo de cerdo al curry de zanahoria y naranja: una receta original, tan fácil como sorprendente",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/lomo-cerdo-al-curry-zanahoria-naranja-receta-original-facil-como-sorprendente",
+      "publishedAt": "2026-12-26T17:00:29Z",
+      "preview": {
+        "file": "0c7260927de90beae210cba3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Derrame minero en el río Mapocho, Chile: expertos advierten efectos «irreparables» y a largo plazo",
+      "source": "Mongabay",
+      "url": "https://es.mongabay.com/2026/12/derrame-minero-en-el-rio-mapocho-chile-expertos-advierten-efectos-irreparables-y-a-largo-plazo/",
+      "publishedAt": "2026-12-26T13:09:08Z",
+      "preview": {
+        "file": "3baa872f95f25b9d687297db.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Perú: científicos y recolectores se unen para monitorear la pérdida de praderas de macroalgas por El Niño",
+      "source": "Mongabay",
+      "url": "https://es.mongabay.com/2026/12/peru-cientificos-recolectores-monitorear-perdida-praderas-macroalgas-el-nino/",
+      "publishedAt": "2026-12-26T12:42:34Z",
+      "preview": {
+        "file": "ffc6961996754f1e07449d2b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Un felino confundido con un gato doméstico, una «serpiente ciega» y una rana venenosa: seis especies descubiertas en Latinoamérica en 2026",
+      "source": "Mongabay",
+      "url": "https://es.mongabay.com/2026/12/seis-nuevas-especies-descubiertas-latinoamerica-2026/",
+      "publishedAt": "2026-12-26T11:52:30Z",
+      "preview": {
+        "file": "3a2127ce80e31773eeb58008.jpg",
         "source": "og"
       }
     },
@@ -100,39 +133,6 @@
       "publishedAt": "2026-12-25T17:40:45Z",
       "preview": {
         "file": "408ae5e17ae111a4f3e4cba1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Los jaguares no son tan solitarios como se creía: se juntan para acicalarse, jugar y cazar en el Pantanal, revela estudio",
-      "source": "Mongabay",
-      "url": "https://es.mongabay.com/short-article/2026/12/jaguares-pantanal-comportamiento-social-estudio/",
-      "publishedAt": "2026-12-24T18:11:16Z",
-      "preview": {
-        "file": "58bf92d3f1da3819df2382fc.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Derrame minero en el río Mapocho, Chile: expertos advierten efectos «irreparables» y a largo plazo",
-      "source": "Mongabay",
-      "url": "https://es.mongabay.com/2026/12/derrame-minero-en-el-rio-mapocho-chile-expertos-advierten-efectos-irreparables-y-a-largo-plazo/",
-      "publishedAt": "2026-12-24T18:09:08Z",
-      "preview": {
-        "file": "3baa872f95f25b9d687297db.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Paraguay decreta catástrofe climática por fuertes lluvias que ya dejan una veintena de fallecidos",
-      "source": "Mongabay",
-      "url": "https://es.mongabay.com/2026/12/paraguay-decreta-catastrofe-climatica-fuertes-lluvias-una-veintena-fallecidos/",
-      "publishedAt": "2026-12-24T13:06:03Z",
-      "preview": {
-        "file": "3ee354e008580dc3d0eb135b.jpg",
         "source": "og"
       }
     },

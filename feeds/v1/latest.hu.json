@@ -1,39 +1,83 @@
 {
   "version": 1,
   "language": "hu",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:32:41Z",
+  "checkedAt": "2026-12-27T01:32:41Z",
   "items": [
     {
-      "topic": "science",
-      "title": "Robot otthonra: Beni, a fürge házi operatőr",
+      "topic": "sports",
+      "title": "Szoboszlai szöglete gólt hozott a Liverpoolnak",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261226_beni-fotozo-terepjaro-robot",
-      "publishedAt": "2026-12-26T11:03:00Z",
+      "url": "https://hvg.hu/sport/20261226_szoboszlai-szoglete-golt-hozott-a-liverpoolnak",
+      "publishedAt": "2026-12-26T19:45:07Z",
       "preview": {
-        "file": "fd9d651de9519e78289fe433.jpg",
+        "file": "a1d981baaae9fb7724ac21ab.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Egyre több helyen bontogatják az Apple digitális kerítését",
+      "title": "Jó hírek érkeztek az árak emelkedéséről: talán hamarabb enyhülhet a memóriahiány, mint gondolták",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261226_japan-szabalyozas-iphone-es-harmadik-fel-okosorainak-kapcsolatarol",
-      "publishedAt": "2026-12-26T09:03:00Z",
+      "url": "https://hvg.hu/tudomany/20261226_memoriaarak-alakulasa-elorejelzes",
+      "publishedAt": "2026-12-26T19:03:00Z",
       "preview": {
-        "file": "09f3617642d7b3ebd02838e6.jpg",
+        "file": "197157358f23b853d61e11be.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Az új Harry Potter-sorozatba olyan részletek is belefértek, amiktől egy kicsit jobb lesz nekünk",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20261226_harry-potter-sorozat-kritika-hbo-jk-rowling-ebx",
+      "publishedAt": "2026-12-26T19:00:00Z",
+      "preview": {
+        "file": "90cbd362365e90e367cf300e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "A Demjén-film lenyomta a Reszkessetek betörőket",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20261226_a-demjen-film-lenyomta-a-reszkessetek-betoroket",
+      "publishedAt": "2026-12-26T17:32:02Z",
+      "preview": {
+        "file": "b04f754ccd557082e85b23c5.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Itt a rendszer, ami kivonja a légkörből a szén-dioxidot",
+      "title": "Miért nem kell meghosszabbítani a fogaskerekűt?",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261226_szen-dioxid-kivonasa-a-legkorbol-energia-globalis-felmelegedes",
-      "publishedAt": "2026-12-26T07:03:00Z",
+      "url": "https://hvg.hu/tudomany/20261226_fogaskereku-meghosszabbitasa-mernokok-interju-xii-kerulet",
+      "publishedAt": "2026-12-26T17:00:00Z",
       "preview": {
-        "file": "d7600927b49273a0625f533a.jpg",
+        "file": "bb9c2bc480ffd722e3caf68a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Fúró helyett fájdalommentes ecsettel is lehet kezelni a szuvas tejfogakat",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20261226_szuvas-tejfogak-kezelese-fajdalommentes-ecsetelessel",
+      "publishedAt": "2026-12-26T15:03:00Z",
+      "preview": {
+        "file": "4a6ee358187e8dacf902bc94.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "„Miféle jelzést küld ezzel Bécs 2027. január 1-jén?” - orosz karmester vezényli a Bécsi Filharmonikusokat",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20261226_mifele-jelzest-kuld-ezzel-becs-2027-januar-1-jen-orosz-karmester-vezenyli-a-becsi-filharmonikusokat",
+      "publishedAt": "2026-12-26T14:48:41Z",
+      "preview": {
+        "file": "f590130c2e721432d62ed181.jpg",
         "source": "og"
       }
     },
@@ -49,39 +93,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "Meghalt Demeter György rockzenész",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261225_meghalt-demeter-gyorgy-rockzenesz",
-      "publishedAt": "2026-12-25T14:30:00Z",
-      "preview": {
-        "file": "20d94b9d1f5914c0a074adfa.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Elhunyt Riccardo Pizzuti, a Bud Spencer-filmek jól ismert epizodistája",
-      "source": "HVG",
-      "url": "https://hvg.hu/elet/20261225_elhunyt-ricardo-pizzutti-bud-spencer-terence-hill-filmek",
-      "publishedAt": "2026-12-25T10:13:30Z",
-      "preview": {
-        "file": "24689701d8f73a39c20cb7a6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "II. Ulászló nem volt együgyű, a Jagelló-kor pedig nem volt hanyatlás – a Nemzeti Múzeum segít eloszlatni a tévhiteket",
-      "source": "HVG",
-      "url": "https://hvg.hu/360/20261224_hvg-jagellodinasztia-ii-ulaszlo-ii-lajos-matyas-mohacs-nemzeti-muzeum-kiallitas",
-      "publishedAt": "2026-12-24T15:00:00Z",
-      "preview": {
-        "file": "e1b666887be195578b80cf66.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "Tagadja az UEFA, hogy negyedik európai klubsorozat elindítására készülne",
       "source": "HVG",
@@ -89,17 +100,6 @@
       "publishedAt": "2026-12-24T14:03:04Z",
       "preview": {
         "file": "7fb1c472e69fbab545f0c587.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Las Vegas-i csapat csatlakozik az NBA-hez",
-      "source": "HVG",
-      "url": "https://hvg.hu/sport/20261223_kosarlabda-egyesult-allamok-nba-las-vegas-uj-csapat",
-      "publishedAt": "2026-12-23T15:42:16Z",
-      "preview": {
-        "file": "e28a1cac1a0f0c928e482d1f.jpg",
         "source": "og"
       }
     },

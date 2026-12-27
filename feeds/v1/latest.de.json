@@ -1,9 +1,75 @@
 {
   "version": 1,
   "language": "de",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:31:20Z",
+  "checkedAt": "2026-12-27T01:31:20Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Premier League: Nicolas Jackson führt Aston Villa zum Sieg gegen Leeds United",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/sport/fussball/premier-league-nicolas-jackson-fuehrt-aston-villa-zum-sieg-gegen-leeds-united-a-1d43aa60-a3a8-4e39-b8ed-1dc4a71ae21b",
+      "publishedAt": "2026-12-26T15:09:00Z",
+      "preview": {
+        "file": "083c9da7e7405574026bdb8d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Journalismus im Wandel: Zwei Reporterinnen darüber, was besser geworden ist - und was schlechter",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/kultur/journalismus-im-wandel-zwei-reporterinnen-darueber-was-besser-geworden-ist-und-was-schlechter-a-6bd1316e-1314-46d5-ad3e-d118937b3f23",
+      "publishedAt": "2026-12-26T15:08:00Z",
+      "preview": {
+        "file": "1f29b1d3d77e4f751aec9c63.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "»Borgen« im SPIEGEL-Serienkanon: Diese Serie macht Bock auf Demokratie",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/kultur/tv/borgen-im-spiegel-serienkanon-diese-serie-macht-bock-auf-demokratie-a-75fb6c36-ce13-422f-b8b3-190e7f099819",
+      "publishedAt": "2026-12-26T14:36:00Z",
+      "preview": {
+        "file": "799dcb12757a16c75510abfa.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Serienfinale: Sollte man das Ende einer Serie besser meiden?",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/kultur/tv/serienfinale-sollte-man-das-ende-einer-serie-besser-meiden-a-6a5cbc02-3d57-4e09-9fd2-2f3ee8091ea5",
+      "publishedAt": "2026-12-26T14:35:00Z",
+      "preview": {
+        "file": "1e91c9997c6a492ac08c1534.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Charlie the Unicorn: Zynisches Einhorn sendet Botschaft an junge trans Menschen",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/netzwelt/charlie-the-unicorn-zynisches-einhorn-sendet-botschaft-an-junge-trans-menschen-a-0941ac91-c7b8-4118-a91b-05a9f39395c5",
+      "publishedAt": "2026-12-26T11:32:00Z",
+      "preview": {
+        "file": "61f53dd8f9dccb875790f527.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "NBA: LeBron James gewinnt erstes Vater-Sohn-Duell gegen Bronny James",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/sport/basketball/nba-lebron-james-gewinnt-erstes-vater-sohn-duell-gegen-bronny-james-a-8d756992-1443-4dbd-81de-59be668b51e5",
+      "publishedAt": "2026-12-26T10:07:00Z",
+      "preview": {
+        "file": "44c0050615e0391ef1fac91c.jpg",
+        "source": "article"
+      }
+    },
     {
       "topic": "sports",
       "title": "NBA: LeBron James gewinnt erstes Vater-Sohn-Duell mit Bronny James",
@@ -16,17 +82,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "»Harry-Potter«-Serie: Der neue Hagrid will bezaubernder und fesselnder sein als der alte",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/kultur/tv/harry-potter-serie-der-neue-hagrid-will-bezaubernder-und-fesselnder-sein-als-der-alte-a-0ca6f484-78e3-4798-b8bf-13f3f847f081",
-      "publishedAt": "2026-12-26T08:56:00Z",
-      "preview": {
-        "file": "418621bd03abe6caae8a123b.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "Psychologie: Heilkraft des Schweigens – Was Stille unserer Psyche bringt",
       "source": "DER SPIEGEL",
@@ -34,46 +89,6 @@
       "publishedAt": "2026-12-26T06:08:00Z",
       "preview": {
         "file": "060c7948a92f23cb419de10a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Antarktis: Jüngste Südpol-Soloexpedition – Einsamkeit und Extremerfahrungen",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/sport/antarktis-juengste-suedpol-soloexpedition-einsamkeit-und-extremerfahrungen-a-8bf8d745-c5f9-455d-862d-8e5230e8f234",
-      "publishedAt": "2026-12-26T05:29:00Z",
-      "preview": {
-        "file": "7e5c67aa814c3bc7067554a6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Anke Engelke in »Eine halbe Stunde ist viel Zeit«: Slapstick als Kunstform",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/kultur/tv/anke-engelke-in-eine-halbe-stunde-ist-viel-zeit-slapstick-als-kunstform-a-9361ce58-0709-41dd-a91f-5cd17b5b73a7",
-      "publishedAt": "2026-12-26T05:26:00Z",
-      "preview": {
-        "file": "bfcb2db03919f61f72a73569.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Gender und Serien: Gucken Männer wirklich anderes Fernsehen als Frauen?",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/kultur/tv/gender-und-serien-gucken-maenner-wirklich-anderes-fernsehen-als-frauen-a-0db56402-75c9-44e3-a06c-213b44bdac29",
-      "publishedAt": "2026-12-25T18:37:00Z"
-    },
-    {
-      "topic": "sports",
-      "title": "Fußball-Bundesliga: Die 50 besten Spieler der Saison im SPIEGEL-Ranking",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/sport/fussball/fussball-bundesliga-die-50-besten-spieler-der-saison-im-spiegel-ranking-a-6e275e55-c455-46fd-9b30-3d790eaf3469",
-      "publishedAt": "2026-12-25T15:33:00Z",
-      "preview": {
-        "file": "1765cbb7b1d0326b0034588e.jpg",
         "source": "og"
       }
     },
@@ -118,17 +133,6 @@
       "publishedAt": "2026-12-25T08:18:00Z",
       "preview": {
         "file": "e8505af921ad334eb9f7aba4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Künstliche Intelligenz: OpenAI-Chef fordert Behörde zur KI-Regulierung",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/netzwelt/netzpolitik/kuenstliche-intelligenz-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e",
-      "publishedAt": "2026-12-24T08:19:00Z",
-      "preview": {
-        "file": "f73a5e18370bc4d56e587b64.jpg",
         "source": "og"
       }
     },

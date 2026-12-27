@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "sk",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:33:17Z",
+  "checkedAt": "2026-12-27T01:33:17Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Dostali ste nový dron? Nelietajte, kým si neprečítate toto",
+      "source": "TECHBOX",
+      "url": "https://www.techbox.sk/prvy-let-s-dronom",
+      "publishedAt": "2026-12-26T11:58:00Z",
+      "preview": {
+        "file": "7556d1baeffaec629ed44b69.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Dostali ste nový fotoaparát? Vypnite automatiku a skúste tieto triky",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-26T09:04:00Z",
       "preview": {
         "file": "b10e77df7b6f7a0ee5c02ec0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Nové bezdrôtové slúchadlá? Možno ani netušíte, čo všetko dokážu",
-      "source": "TECHBOX",
-      "url": "https://www.techbox.sk/ako-nastavit-bezdrotove-sluchadla",
-      "publishedAt": "2026-12-26T08:00:00Z",
-      "preview": {
-        "file": "ae04f10e6be4473f5072d646.jpg",
         "source": "og"
       }
     },

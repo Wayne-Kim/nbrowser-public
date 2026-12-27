@@ -1,39 +1,50 @@
 {
   "version": 1,
   "language": "bn",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:32:08Z",
+  "checkedAt": "2026-12-27T01:32:08Z",
   "items": [
     {
       "topic": "sports",
-      "title": "‘একটা নামই মনে আসে…’, মাধুরীর জন্য আজও পাগল আক্রম, বললেন, ‘ওর সবটা আমার প্রিয়’",
+      "title": "গাভাসকরকে ‘স্বৈরাচারী’ বলায় শুনতে হয়েছিল ‘নির্বোধ’ কটাক্ষ, এবার জবাব দিলেন বাংলার প্রাক্তন অধিনায়ক",
       "source": "সংবাদ প্রতিদিন",
-      "url": "https://www.sangbadpratidin.in/sports/cricket/wasim-akram-names-his-favorite-indian-actress-is-madhuri-dixit/pid/1491435/",
-      "publishedAt": "2026-12-26T11:30:48Z",
+      "url": "https://www.sangbadpratidin.in/sports/cricket/ashok-malhotra-clarifies-sunil-gavaskar-dictator-remark/pid/1492042/",
+      "publishedAt": "2026-12-26T16:05:08Z",
       "preview": {
-        "file": "704d713aaf692a9ce423d45c.jpg",
+        "file": "e7629f1521bc6fcda3fdfe58.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "আমি অন্ধভক্ত! ধোনিকে ‘তুচ্ছ’ করে গম্ভীরকে সেরা অধিনায়ক বাছলেন বিশ্বজয়ী স্পিনার",
+      "title": "‘অবসর ভাতার আশায় ওরা পিএসএলে নাম লিখিয়েছে’, মার্শদের খোঁচা সৌরভের দলের মালিকের",
       "source": "সংবাদ প্রতিদিন",
-      "url": "https://www.sangbadpratidin.in/sports/cricket/world-cup-winning-star-says-gautam-gambhir-better-captain-than-ms-dhoni/pid/1491283/",
-      "publishedAt": "2026-12-26T11:03:38Z",
+      "url": "https://www.sangbadpratidin.in/sports/cricket/retirement-package-sourav-gangulys-dc-co-owner-roasts-former-ipl-stars-playing-in-psl/pid/1492012/",
+      "publishedAt": "2026-12-26T16:00:14Z",
       "preview": {
-        "file": "7b9e97e4960dc4443830e420.jpg",
+        "file": "f4eb89caf481e29258fbc4c0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "লাগবে না ব্যাটারি বা স্প্রিং, স্রেফ বাতাসেই চলবে ঘড়ি, চমকে দিচ্ছে নয়া আবিষ্কার",
+      "source": "সংবাদ প্রতিদিন",
+      "url": "https://www.sangbadpratidin.in/lifestyle/tech/vacuum-and-air-pressure-power-prototype-watch-without-springs/pid/1491930/",
+      "publishedAt": "2026-12-26T15:21:40Z",
+      "preview": {
+        "file": "7ca8b68ec85cc9f5e582cf7a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "ইসলাম ত্যাগ করছেন সালাহ! বড়দিন সেলিব্রেট করতেই ধেয়ে এল কটাক্ষ, বিতর্কে সতীর্থ বললেন…",
+      "title": "জিতলেই সাত খুন মাফ! শ্রেয়সের বিশ্রী ফর্ম নিয়ে কী ভাবছে ম্যানেজমেন্ট? ফাঁস করলেন তিলক",
       "source": "সংবাদ প্রতিদিন",
-      "url": "https://www.sangbadpratidin.in/sports/football/mohamed-salah-faced-attack-after-celebrating-christmas/pid/1491148/",
-      "publishedAt": "2026-12-26T09:40:43Z",
+      "url": "https://www.sangbadpratidin.in/sports/cricket/tilak-varma-says-shreyas-iyers-form-isnt-an-issue-while-team-india-keep-winning/pid/1491923/",
+      "publishedAt": "2026-12-26T15:11:58Z",
       "preview": {
-        "file": "d5432b26afb6ca87e65367ce.jpg",
+        "file": "4625b30125fa0a9a19bd96bc.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-25T13:11:42Z",
       "preview": {
         "file": "5809204c99c87d65b525b551.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "যুগটা কৃত্রিম বুদ্ধিমত্তার, তবু ডাইনি ও জ্যোতিষীদের শরণাপন্ন হচ্ছে সিলিকন ভ্যালি! কিন্তু কেন?",
-      "source": "সংবাদ প্রতিদিন",
-      "url": "https://www.sangbadpratidin.in/lifestyle/tech/silicon-valleys-ai-industry-now-wants-cosmic-help/pid/1490096/",
-      "publishedAt": "2026-12-25T11:28:10Z",
-      "preview": {
-        "file": "715e9188b51faa3c8ec6d671.jpg",
         "source": "og"
       }
     },

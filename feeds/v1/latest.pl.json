@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:33:07Z",
+  "checkedAt": "2026-12-27T01:33:07Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Dramat Świątek w półfinale! Prowadziła już 3:0",
+      "title": "Kolejny fatalny błąd Donnarummy. Tak wygląda tabela Premier League",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/tenis/7,64987,33194310,dramat-swiatek-w-polfinale-prowadzila-juz-3-0.html",
-      "publishedAt": "2026-12-26T11:18:00Z",
+      "url": "https://www.sport.pl/pilka/7,65080,33194583,kolejny-fatalny-blad-donnarummy-tak-wyglada-tabela-premier.html",
+      "publishedAt": "2026-12-26T22:00:00Z",
       "preview": {
-        "file": "4904fa9e028873706de9baf0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "200 milionów kopców i 10 miliardów metrów sześciennych ziemi. Niewielkie termity w Brazylii zrealizowały największy projekt inżynieryjny w świecie zwierząt",
-      "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/200-milionow-kopcow-i-10-miliardow-metrow-szesciennych-ziemi-niewielkie-termity-w-brazylii-zrealizowaly-najwiekszy-projekt-inzynieryjny-w-swiecie-zwierzat",
-      "publishedAt": "2026-12-26T11:02:00Z",
-      "preview": {
-        "file": "093ff92547d1582b0e613b91.jpg",
+        "file": "b5cf6995a7a4c7e0b832651e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Chwalińska zagrała w parze z Rosjaninem. Tak sobie poradzili",
+      "title": "30 punktów gwiazdy w hicie Tauron Ligi. Tak wygląda tabela",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/tenis/7,64987,33194348,chwalinska-zagrala-w-parze-z-rosjaninem-tak-sobie-poradzili.html",
-      "publishedAt": "2026-12-26T11:01:00Z",
+      "url": "https://www.sport.pl/siatkowka/7,64948,33194577,30-punktow-gwiazdy-w-hicie-tauron-ligi-tak-wyglada-tabela.html",
+      "publishedAt": "2026-12-26T21:49:00Z",
       "preview": {
-        "file": "a315777ae40d94e8f614a22f.jpg",
+        "file": "98c1c15c8df6868b0704c579.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "\"Lewandowski liczy na powrót do Europy. Bayern pozostaje opcją\"",
+      "title": "Reprezentant Polski ogłosił tuż po szalonym hicie. \"To była trudna decyzja\"",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/pilka/7,64946,33194305,lewandowski-liczy-na-powrot-do-europy-bayern-pozostaje-opcja.html",
-      "publishedAt": "2026-12-26T10:07:00Z",
+      "url": "https://www.sport.pl/siatkowka/7,64948,33194580,reprezentant-polski-oglosil-tuz-po-szalonym-hicie-to-byla.html",
+      "publishedAt": "2026-12-26T21:32:00Z",
       "preview": {
-        "file": "5ab6d770d3550b7d79e8deba.jpg",
+        "file": "25590e28cf050b60caf9c785.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "To są jakieś jaja. Tesla sprzeda ci taksówkę, ale zabroni ci na niej zarabiać",
+      "title": "Sztuczny neuron połączył dwie sieci żywych komórek nerwowych. W Azji odbył się futurystyczny eksperyment",
       "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/tesla-cybercab-zakaz-zarabiania",
-      "publishedAt": "2026-12-26T10:06:00Z",
+      "url": "https://www.chip.pl/2026/12/sztuczny-neuron-laczy-sieci-komorek-nerwowych",
+      "publishedAt": "2026-12-26T19:57:00Z",
       "preview": {
-        "file": "aa1af6a19d414180437f3600.jpg",
+        "file": "3dda34a489a25c76fc17860b.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Lampa za 400 zł, bez której przeżyjesz. Ale jak zaczniesz, trudno będzie ją porzucić",
+      "title": "Kuleczki z dna oceanu nie pasują do Układu Słonecznego. Anomalia izotopowa strontu wskazuje na pochodzenie ze stopionej skały pozasłonecznego świata",
+      "source": "CHIP",
+      "url": "https://www.chip.pl/2026/12/kuleczki-z-dna-oceanu-nie-pasuja-do-ukladu-slonecznego-anomalia-izotopowa-strontu-wskazuje-na-pochodzenie-ze-stopionej-skaly-pozaslonecznego-swiata",
+      "publishedAt": "2026-12-26T19:02:00Z",
+      "preview": {
+        "file": "5b575a2dfcff1a8fd6be481a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "„Jestem w kokpicie sam”. Drugi pilot zasłabł, a do lądowania przyszła stewardesa",
       "source": "Spider’s Web",
-      "url": "https://spidersweb.pl/2026/12/godox-sr20r-test.html",
-      "publishedAt": "2026-12-26T09:00:00Z",
+      "url": "https://spidersweb.pl/2026/12/united-800-z-bostonu-do-denver-drugi-pilot-niezdolny-do-pracy.html",
+      "publishedAt": "2026-12-26T15:20:00Z",
       "preview": {
-        "file": "f9116d0e308785ed879215ff.jpg",
+        "file": "6bf575ca44621010d9496c7e.jpg",
         "source": "og"
       }
     },

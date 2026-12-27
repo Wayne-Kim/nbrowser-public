@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "ur",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:33:45Z",
+  "checkedAt": "2026-12-27T01:33:45Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "غیر ملکی کرکٹرز پر بھاری سرمایہ کاری، پاکستانی کھلاڑی بُرا محسوس نہ کریں، مالک ملتان سلطانز",
+      "source": "ہم نیوز",
+      "url": "https://www.humnews.pk/news/1001071/",
+      "publishedAt": "2026-12-26T13:10:34Z",
+      "preview": {
+        "file": "3a5ce1af0a18e55ddb281e6f.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "بھارتی کرکٹر سمیر رضوی نے ایک اننگز میں زیادہ چھکوں کا ریکارڈ توڑ دیا",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-25T16:01:01Z",
       "preview": {
         "file": "7988d4d7c0d3d88cd6a3ceeb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "نیوزی لینڈ کے خلاف ٹیسٹ سیریز برابر کرنے کا مشن، آسٹریلوی کپتان پیٹ کمنز کی ٹیم میں واپسی",
-      "source": "ہم نیوز",
-      "url": "https://www.humnews.pk/news/1001024/",
-      "publishedAt": "2026-12-25T07:46:33Z",
-      "preview": {
-        "file": "961c86ff5bb359f6f530b48d.jpg",
         "source": "og"
       }
     },

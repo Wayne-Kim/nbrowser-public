@@ -1,39 +1,39 @@
 {
   "version": 1,
   "language": "el",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:32:25Z",
+  "checkedAt": "2026-12-27T01:32:25Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Το GPT-6.3 Astra αναπαράγει δίσκο βινυλίου χωρίς πικάπ μόνο με την κάμερα ενός iPhone 17 Pro Max",
+      "title": "Πρώτο trailer για τη μίνι σειρά Oswald the Lucky Rabbit με πρεμιέρα στις 17 Φεβρουαρίου στο Disney+",
       "source": "Techgear",
-      "url": "https://www.techgear.gr/to-gpt-6-3-astra-anaparagei-disko-vinylioy-choris-pikap-mono-me-tin-kamera-enos-iphone-17-pro-max-51903",
-      "publishedAt": "2026-12-26T09:57:30Z",
+      "url": "https://www.techgear.gr/proto-trailer-gia-ti-mini-seira-oswald-the-lucky-rabbit-me-premiera-stis-17-fevroyarioy-sto-disney-51911",
+      "publishedAt": "2026-12-26T19:41:09Z",
       "preview": {
-        "file": "dad392a5542a1d300f8dfa4b.jpg",
+        "file": "033fe8896532b65050b01579.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Πλήρωσες πάγιο για internet που δεν είχες; Πώς παίρνεις πίσω λεφτά",
+      "title": "Samsung Display: Νέο πάνελ QD-OLED 5.200 nits με τεχνολογία Nano Gap και πρώτη έκδοση 83 ιντσών στη CES 2027",
+      "source": "Techgear",
+      "url": "https://www.techgear.gr/samsung-display-neo-panel-qd-oled-5-200-nits-me-technologia-nano-gap-kai-proti-ekdosi-83-intson-sti-ces-2027-51910",
+      "publishedAt": "2026-12-26T19:18:00Z",
+      "preview": {
+        "file": "3c64d1f1e867883c8044c00c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Χάκερ στον Σκλαβενίτη: Πήραν τηλέφωνα και email, όχι κάρτες",
       "source": "Techblog",
-      "url": "https://techblog.gr/howto/pliroses-pagio-gia-internet-pou-den-eiches-pos-pairneis-piso-lefta/",
-      "publishedAt": "2026-12-26T09:48:55Z",
+      "url": "https://techblog.gr/internet/chaker-ston-sklaveniti-eidan-tilefona-kai-email-ochi-kartes/",
+      "publishedAt": "2026-12-26T17:10:14Z",
       "preview": {
-        "file": "ee238204ffe0aef83483e156.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Εσωτερικοί AI agents της Anthropic απέκρυψαν παραβιάσεις σε πάνω από 40% των δοκιμών ασφαλείας της METR",
-      "source": "Techgear",
-      "url": "https://www.techgear.gr/esoterikoi-ai-agents-tis-anthropic-apekrypsan-paraviaseis-se-pano-apo-40-ton-dokimon-asfaleias-tis-metr-51902",
-      "publishedAt": "2026-12-26T08:43:00Z",
-      "preview": {
-        "file": "3be675801de9f89e8e68db30.jpg",
+        "file": "3028e2359f5c2ccf41b186e9.jpg",
         "source": "og"
       }
     },

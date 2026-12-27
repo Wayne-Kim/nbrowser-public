@@ -1,61 +1,61 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:31:15Z",
+  "checkedAt": "2026-12-27T01:31:15Z",
   "items": [
     {
       "topic": "technology",
-      "title": "幫程式碼「瘦身」能解決 AI 吃電怪獸危機，MIT 學者揭資料中心減碳新解方",
+      "title": "AI 寫作助手悄悄改變措辭，也牽動使用者心中的社交距離",
       "source": "科技新報",
-      "url": "https://technews.tw/2026/12/26/fast-code-halves-energy-consumption-ai-data-centers/",
-      "publishedAt": "2026-12-26T08:30:06Z",
+      "url": "https://technews.tw/2026/12/27/ai-could-be-influencing-our-relationships-one-email-at-a-time/",
+      "publishedAt": "2026-12-27T01:30:47Z",
       "preview": {
-        "file": "bdba35a24b940c1a754ce355.jpg",
+        "file": "5a4d9ec4c36e6e8477beb8ea.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "研究發現癌細胞會互相輸送 DNA 原料，協助彼此撐過化療",
+      "title": "康乃爾團隊以頸部電流刺激迷走神經，受試者進食量減少近一成",
       "source": "科技新報",
-      "url": "https://technews.tw/2026/12/26/scientists-discover-cancer-cells-help-each-other-to-survive-chemotherapy/",
-      "publishedAt": "2026-12-26T07:30:39Z",
+      "url": "https://technews.tw/2026/12/27/scientists-discover-a-way-to-eat-less-without-medication-or-conscious-effort/",
+      "publishedAt": "2026-12-27T00:30:12Z",
       "preview": {
-        "file": "a5c62e3c9795f06881cd8566.jpg",
+        "file": "cff0686d95b1ebb2a15fd18a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "CBAM 與碳費帶動減碳需求！淨零永續、智慧能源雙展明年 10/27 登場",
+      "title": "「再痛也要值班，因為沒人了！」篩檢量翻倍、待遇凍漲引爆放射師荒，恐衝擊全台醫療量能",
       "source": "科技新報",
-      "url": "https://technews.tw/2026/12/26/net-zero-taiwan/",
-      "publishedAt": "2026-12-26T07:03:57Z",
+      "url": "https://technews.tw/2026/12/27/cancer-screening-overwork-radiographer-low-pay/",
+      "publishedAt": "2026-12-27T00:00:02Z",
       "preview": {
-        "file": "eb0e13dda52a0b41f0c00b8a.jpg",
+        "file": "5baf780e432a01279cf57ac7.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "AMD不給只好自己來！GitHub專案讓RX 6000以上顯卡解鎖最高6倍補幀",
+      "title": "Intel Core Ultra 9 4950K再曝Geekbench 6，多核贏對手旗艦、緊追Core Ultra 7 270K Plus",
       "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84210/github-project-let-amd-gpu-mfg-6x",
-      "publishedAt": "2026-12-26T05:03:05Z",
+      "url": "https://www.4gamers.com.tw/news/detail/84216/intel-core-ultra-9-4950k-at-5-4-ghz-trades-blows-with-core-ultra-7-270k-plus-in-geekbench-leak",
+      "publishedAt": "2026-12-26T20:00:00Z",
       "preview": {
-        "file": "c0d44bd89be707ebd8abb7f4.jpg",
+        "file": "c8366bdcb72466d0920c690f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "EGS限免：第一人稱民俗恐怖《The Seven Enchantments》三日免費領 白天查七宗罪夜裡躲怪物",
+      "title": "EGS一日限免《UNBEATABLE》好評節奏冒險24小時限時免費 在音樂違法的世界盡情叛逆",
       "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84209/epic-free-the-seven-enchantments-folk-horror-survival-game",
-      "publishedAt": "2026-12-26T02:06:39Z",
+      "url": "https://www.4gamers.com.tw/news/detail/84215/unbeatable-is-free-to-keep-on-egs-for-24hr",
+      "publishedAt": "2026-12-26T16:41:23Z",
       "preview": {
-        "file": "0c1d00c54c86571995d86a3e.jpg",
+        "file": "afb013dd2507010c655c8680.jpg",
         "source": "og"
       }
     },

@@ -1,39 +1,83 @@
 {
   "version": 1,
   "language": "he",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:31:38Z",
+  "checkedAt": "2026-12-27T01:31:38Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "הרבה מעבר לאגרוף: כך יצר קלינט איסטווד את סרט הספורט הגדול בכל הזמנים",
-      "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/hy7bvanzml",
-      "publishedAt": "2026-12-26T09:00:04Z",
+      "topic": "technology",
+      "title": "40 שנה למהפכת הסלולר בישראל – איך הסמארטפון ישנה את חיינו בעשור הבא?",
+      "source": "ynet דיגיטל",
+      "url": "https://www.ynet.co.il/digital/article/bkrwwwfzql",
+      "publishedAt": "2026-12-27T00:44:00Z",
       "preview": {
-        "file": "5c978ed84863fea919c51c75.jpg",
+        "file": "028036a96dee779adda37de6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "הרגע ההיסטורי של לברון וברוני: \"הוא ניצח אותי בפוזשן הזה\"",
+      "title": "בדם, יזע ודמעות: 15 שנה של דייגו סימאונה באתלטיקו מדריד",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/worldbasketball/article/hj311pahb7l",
-      "publishedAt": "2026-12-26T09:00:00Z",
+      "url": "https://www.ynet.co.il/sport/article/rkcpcopbqx",
+      "publishedAt": "2026-12-26T23:30:00Z",
       "preview": {
-        "file": "89e3d4637a26f94942e3f549.jpg",
+        "file": "c7fd7194565eaffe06c207d1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "גם שחקני מנצ'סטר יונייטד יודעים: \"זה המשחק החשוב בחיינו\"",
+      "title": "מרביצים ובוכים: הצביעות של האוהדים שפרצו למגרש",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/worldsoccer/article/s1fddk6w7l",
-      "publishedAt": "2026-12-26T09:00:00Z",
+      "url": "https://www.ynet.co.il/sport/article/bycc11htw7x",
+      "publishedAt": "2026-12-26T23:30:00Z",
       "preview": {
-        "file": "09bacca9978a7a60fbb66476.jpg",
+        "file": "4674259727fdee995518748b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "פס מהמילואים: הליגה שהוקמה כדי לסייע למילואמיניקים",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/israelisoccer/article/s1nessa11xx",
+      "publishedAt": "2026-12-26T23:30:00Z",
+      "preview": {
+        "file": "1a9b4cfc9a297b9194861fd0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "\"כן\" של נדב לפיד ו\"חיים ללא כיסוי\" הם הזוכים הגדולים בפרסי פורום מבקרי הקולנוע",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/rk00ty00p11xg",
+      "publishedAt": "2026-12-26T19:03:20Z",
+      "preview": {
+        "file": "52572cf7749ab056ddc2dbe1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "אהרון גולדפינגר, מחלוצי אנשי הטלוויזיה בישראל, הלך לעולמו",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/sjxs8i611ml",
+      "publishedAt": "2026-12-26T15:20:55Z",
+      "preview": {
+        "file": "7333798a39ea8bf8501aac0b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "מפקמן ועד GTA 6: הגיימר הישראלי שמשחק באמצעות העיניים בלבד",
+      "source": "ynet דיגיטל",
+      "url": "https://www.ynet.co.il/digital/gaming/article/rjy6xqabml",
+      "publishedAt": "2026-12-26T11:33:47Z",
+      "preview": {
+        "file": "5f09783cd7369060421913af.jpg",
         "source": "og"
       }
     },
@@ -49,28 +93,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "אין פריים אחד ב\"הארי פוטר\" שלא זועק כמה כסף וכישרון הושקעו בסדרה - אבל איפה הקסם?",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/b19keznwmx",
-      "publishedAt": "2026-12-25T16:20:02Z",
-      "preview": {
-        "file": "031d7bdbe6732896372a2d3f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "הראפר פיוצ'ר נתבע על ידי בת זוגו לשעבר בגין אונס, תקיפה מינית ואלימות במשפחה",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/rkfymijbme",
-      "publishedAt": "2026-12-25T08:24:20Z",
-      "preview": {
-        "file": "a287a657d7be2a02194c69fd.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "\"הם יודעים שאנחנו בודקים אותם\": הישראלים שמכירים את הצד האפל של ה-AI",
       "source": "ynet דיגיטל",
@@ -78,28 +100,6 @@
       "publishedAt": "2026-12-24T22:00:00Z",
       "preview": {
         "file": "6cff25a8b136ebba3b17af40.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "המצלמה הזעירה שתוכלו לתלות על צרור המפתחות ועוד: גאדג'טים ששווה להכיר",
-      "source": "ynet דיגיטל",
-      "url": "https://www.ynet.co.il/digital/article/bymkvc5bxg",
-      "publishedAt": "2026-12-24T13:39:26Z",
-      "preview": {
-        "file": "6fa0a460832970cbbde7d363.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "לא צריך טילים כדי לשתק מדינה: האיום שמחכה לנו ב-2027",
-      "source": "ynet דיגיטל",
-      "url": "https://www.ynet.co.il/digital/technology/article/r1xueyqb7e",
-      "publishedAt": "2026-12-24T12:34:02Z",
-      "preview": {
-        "file": "2b058d0314e84e14a407ee60.jpg",
         "source": "og"
       }
     },

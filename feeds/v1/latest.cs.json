@@ -1,61 +1,57 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:32:14Z",
+  "checkedAt": "2026-12-27T01:32:14Z",
   "items": [
     {
+      "topic": "technology",
+      "title": "Úprava driver_override pro Linux 7.5, první vydání SVT-AV2",
+      "source": "Root.cz",
+      "url": "https://www.root.cz/clanky/uprava-driver-override-pro-linux-7-5-prvni-vydani-svt-av2/",
+      "publishedAt": "2026-12-26T23:00:00Z"
+    },
+    {
       "topic": "sports",
-      "title": "Pogačar vyhlášen nejlepším sportovcem Evropy",
+      "title": "Děsivý moment. Česká opora po krvavém zranění nedohrála",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/cyklistika-pogacar-vyhlasen-nejlepsim-sportovcem-evropy-5601078",
-      "publishedAt": "2026-12-26T11:19:29Z",
+      "url": "https://www.sport.cz/clanek/hokej-u20-ms-desivy-moment-ceska-opora-po-krvavem-zraneni-nedohrala-5602127",
+      "publishedAt": "2026-12-26T22:52:46Z",
       "preview": {
-        "file": "13f128e78041b1607b7f9149.jpg",
+        "file": "2445b840e9d72c6811f14574.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Důležitý vstup pro české mladíky. Na úvod vyzvou outsidera skupiny",
+      "title": "Hattrick slavil kanadský střelec před mámou. Nejspíš kouzlo Vánoc, culil se",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-u20-ms-2027-cesko-norsko-online-5601070",
-      "publishedAt": "2026-12-26T11:00:00Z",
+      "url": "https://www.sport.cz/clanek/hokej-extraliga-hattrick-slavil-kanadsky-strelec-pred-mamou-nejspis-kouzlo-vanoc-culil-se-5602079",
+      "publishedAt": "2026-12-26T20:36:05Z",
       "preview": {
-        "file": "cb62565b12c0b0147bcead74.jpg",
-        "source": "article"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Malá powerbanka Xiaomi nevzplane ani po propíchnutí hřebíkem. Má vysouvací kabel, displej a 55 W",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/xiaomi-power-bank-10000-55w-vysuvny-kabel-global/",
-      "publishedAt": "2026-12-26T11:00:00Z",
-      "preview": {
-        "file": "5a405da68d1eda9b3f98c6a8.jpg",
+        "file": "99ba0eff32b86579ab6aa448.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Dvacítka odhalila kapitána i asistenty. Céčko dostal loňský kat Kanady",
+      "title": "Emotivní gól pro brněnského hrdinu. Poslal ho nahoru, vysvětlil trenér",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-u20-ms-dvacitka-odhalila-kapitana-i-asistenty-cecko-dostal-lonsky-kat-kanady-5601068",
-      "publishedAt": "2026-12-26T10:23:20Z",
+      "url": "https://www.sport.cz/clanek/hokej-extraliga-emotivni-gol-pro-brnenskeho-hrdinu-poslal-ho-nahoru-vysvetlil-trener-5602062",
+      "publishedAt": "2026-12-26T19:58:56Z",
       "preview": {
-        "file": "a5a0dd54322a17deea039ffc.jpg",
-        "source": "article"
+        "file": "930af10241aae2815c5a6887.jpg",
+        "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Bluetooth 7.0 už přenese i video. Sluchátkům navíc slibuje bezztrátový zvuk",
+      "title": "Widgety v aplikaci Claude čerpají limit, i když ji nemáte otevřenou. Odebráním z plochy je nevypnete",
       "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/bluetooth-7-hdt-video-bezztratovy-zvuk/",
-      "publishedAt": "2026-12-26T07:00:00Z",
+      "url": "https://www.svetandroida.cz/claude-widgety-limity-predplatne/",
+      "publishedAt": "2026-12-26T16:00:00Z",
       "preview": {
-        "file": "a86947f4442ad7f275c64608.jpg",
+        "file": "a4dd7765cddb25656fe062d4.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "th",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:31:49Z",
+  "checkedAt": "2026-12-27T01:31:49Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "อิราโอล่าเดือดจวกผู้ตัดสินทำพลาดปล่อยฮัลล์ทำประตูตีเสมอหงส์",
+      "source": "มติชน",
+      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6028190",
+      "publishedAt": "2026-12-27T00:10:00Z",
+      "preview": {
+        "file": "f1b26796fc3845d89dc74ebc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "โดกูซัดชัยพาเรือบุกเฉือนสาลิกา 2-1 คืนรองจ่าฝูง ดอนนารุมม่าพลาดอีกแล้ว",
+      "source": "มติชน",
+      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6028184",
+      "publishedAt": "2026-12-26T22:07:22Z",
+      "preview": {
+        "file": "39b106a4d50133b14cd677ea.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "ฮัลล์เปิดบ้านไล่เจ๊าลิเวอร์พูล 1-1 นัดบ๊อกซิ่งเดย์",
+      "source": "มติชน",
+      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6028181",
+      "publishedAt": "2026-12-26T19:35:22Z",
+      "preview": {
+        "file": "a9f29bc2cc86db4ff924308c.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "games",
       "title": "หนุ่ม TikToker โพสต์คลิปขี่ม้าเข้าร้าน GameStop ซื้อแผ่น Red Dead Redemption 2 กลับไปเล่นที่บ้าน",
@@ -16,28 +49,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "โปเช็ตติโน่เล็งมาเลนเสริมแนวรุกผีตลาดปีใหม่ คาดต้องทุ่ม 70 ล้านยูโร",
-      "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6027884",
-      "publishedAt": "2026-12-26T09:33:52Z",
-      "preview": {
-        "file": "1daa10388749ca9f8c682ac7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ศุภจี หารือปรับโครงสร้างกระทรวง ย้ำ! จัดระบบบริหารภารกิจท่องเที่ยว–กีฬาให้ชัดเจน",
-      "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/thai-sport/news_6027656",
-      "publishedAt": "2026-12-26T07:00:36Z",
-      "preview": {
-        "file": "db0359868f43bf710cf02345.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "สหรัฐฯ ฟ้อง Roblox ชี้ทำผู้ปกครองเข้าใจผิด หลังระบบปิดแชทไม่เสถียร เปิดช่องผู้ใหญ่ล่อลวงเด็ก",
       "source": "THE STANDARD",
@@ -45,17 +56,6 @@
       "publishedAt": "2026-12-26T06:39:50Z",
       "preview": {
         "file": "4497f609c99420f0c01a974c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "รบ.ผู้ดีเตรียมแบนสปอนเซอร์บริษัทพนันผิด กม. หลายทีมพรีเมียร์ส่อเสียรายได้",
-      "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6027608",
-      "publishedAt": "2026-12-26T06:04:25Z",
-      "preview": {
-        "file": "331ffab2837143a8d20d3689.jpg",
         "source": "og"
       }
     },

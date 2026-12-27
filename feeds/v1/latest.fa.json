@@ -1,105 +1,105 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:33:37Z",
+  "checkedAt": "2026-12-27T01:33:37Z",
   "items": [
     {
-      "topic": "technology",
-      "title": "جزئیات افزایش ۳ میلیون تومانی حقوق اعلام شد/ احتمال بسته شدن بودجه‌ ۱۴۰۶ بدون نفت",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/iran-news/473844-iran-salary-increase-oil-free-budget/",
-      "publishedAt": "2026-12-26T11:30:00Z",
+      "topic": "games",
+      "title": "ولو موج جدید محرومیت‌های دائمی بازیکنان متقلب Dota 2 را آغاز کرد",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1650152/valve-permanently-bans-dota-2-cheaters/",
+      "publishedAt": "2026-12-27T01:01:56Z",
       "preview": {
-        "file": "7050bed73a21cb3dafd11775.jpg",
+        "file": "d897c0931629618900bc3553.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "تاریخ عرضه بازی بتل رویال سایبرپانکی Off The Grid مشخص شد",
+      "title": "تماشا کنید: همکاری فورتنایت و ارباب حلقه‌ها رسماً معرفی شد؛ بازیکنان به مصاف سائورون می‌روند",
       "source": "گیمفا",
-      "url": "https://gamefa.com/1649814/off-the-grid-coming-to-android-ios/",
-      "publishedAt": "2026-12-26T11:29:57Z",
+      "url": "https://gamefa.com/1650149/fortnite-lord-of-the-rings-crossover-trailer/",
+      "publishedAt": "2026-12-26T23:02:18Z",
       "preview": {
-        "file": "cce16dc1ace1848c8dd84845.jpg",
+        "file": "a55e968207c8807e66510f9f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "شاهکار ۲۰۰ میلیون تپه‌ای موریانه‌ها در برزیل؛ بزرگ‌ترین پروژه مهندسی جانوران زمینی",
+      "title": "بیش‌از هزار اعتبارسنج اتریوم پس از رخنه‌ای امنیتی از فعالیت بازماندند",
       "source": "زومیت",
-      "url": "https://www.zoomit.ir/biology/473662-brazil-termite-mounds-ancient-ecosystem/",
-      "publishedAt": "2026-12-26T11:20:00Z",
+      "url": "https://www.zoomit.ir/cryptocurrency/473804-launchnodes-lido-validators-exit-breach/",
+      "publishedAt": "2026-12-26T23:00:00Z",
       "preview": {
-        "file": "1062de659e4f6ccd4d046f11.jpg",
+        "file": "1332c66aca046f20afaad71a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "تصاویر جدیدی از لباس و تجهیزات سربازان آزکورپ در فیلم Avengers: Doomsday منتشر شد",
+      "title": "سریال Harry Potter بیشترین بیننده بریتانیایی شبکه HBO را از زمان پایان Game of Thrones به خود اختصاص داد",
       "source": "گیمفا",
-      "url": "https://gamefa.com/1649850/doomsday-reveals-best-look-oscorp-soldiers/",
-      "publishedAt": "2026-12-26T11:15:33Z",
+      "url": "https://gamefa.com/1650144/harry-potter-hbo-uk-viewership-record/",
+      "publishedAt": "2026-12-26T22:42:50Z",
       "preview": {
-        "file": "9b264728f9de17b84dabce4e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "۱۸ گنجینه باستانی در راه تهران",
-      "source": "کجارو",
-      "url": "https://www.kojaro.com/news/312126-turkey-returns-iranian-ancient-artifacts/",
-      "publishedAt": "2026-12-26T11:00:00Z",
-      "preview": {
-        "file": "8f3fbc0ee67fdac1d7772b34.jpg",
+        "file": "b95dc2f02608616bd329322b.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "مدیرعامل اپل برای تصمیم‌گیری‌های مهم به دوچرخه‌سواری پناه می‌برد",
+      "title": "دردسر در مدار عطارد؛ سپر خورشیدی فضاپیمای دو میلیارد دلاری بپی‌کلمبو جدا نشده است",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/space/473874-bepicolombo-sunshield-deployment-failure/",
+      "publishedAt": "2026-12-26T20:29:00Z",
+      "preview": {
+        "file": "2b872a699054f7ec7a751117.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "موفقیت چشمگیر واکسن سرطان معده در موش‌ها؛ گام بعدی آزمایش روی انسان است",
       "source": "دیجیاتو",
-      "url": "https://digiato.com/business/john-ternus-reveals-how-cycling-helps-him-make-decisions",
-      "publishedAt": "2026-12-26T10:55:00Z",
+      "url": "https://digiato.com/health/experimental-vaccine-may-protect-against-stomach-cancer",
+      "publishedAt": "2026-12-26T19:30:00Z",
       "preview": {
-        "file": "45aef716076549a4df308d9c.jpg",
+        "file": "1a96694866a0fbd018d09d66.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "خروج شبانه شاهکارهای هنری به مقصد لوور",
+      "title": "کوروش بزرگ در کتاب مقدس یهودیان؛ چرا تنها غیریهودی است که لقب «مسیح خداوند» گرفت؟",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/news/312127-ukraine-evacuates-museum-treasures-europe/",
-      "publishedAt": "2026-12-26T10:40:10Z",
+      "url": "https://www.kojaro.com/history-art-culture/311929-cyrus-anointed-hebrew-bible/",
+      "publishedAt": "2026-12-26T19:30:00Z",
       "preview": {
-        "file": "b0d31b1f536b8abf0fb75cf1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "خالق Resident Evil عرضه نخستین بازی استودیوی جدیدش را در سال ۲۰۲۷ تأیید کرد",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1649842/shinji-mikami-unbound-debut-game-2027/",
-      "publishedAt": "2026-12-26T10:16:06Z",
-      "preview": {
-        "file": "8c1cbddf9e8920158a0b3200.jpg",
+        "file": "0656a912eedd36241dfd0966.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "هاگوارتز جدید با بیش از ۲۰۰ دکور ساخته شد؛ جزئیات شگفت‌انگیز دنیای سریال هری پاتر",
+      "title": "محوطه‌ی مقدس و مسجد اتابکی پاسارگاد؛ از نیایشگاه بی‌سقف هخامنشی تا مشهد مادر سلیمان",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/news/312121-harry-potter-series-hogwarts-sets/",
-      "publishedAt": "2026-12-26T09:30:00Z",
+      "url": "https://www.kojaro.com/history-art-culture/311919-pasargadae-sacred-precinct-and-mosque/",
+      "publishedAt": "2026-12-26T18:30:00Z",
       "preview": {
-        "file": "1c981d3e549f569afa40de1a.jpg",
+        "file": "f54a5e236a8b080b4272c846.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "رونمایی از میراث سه‌بعدی کجارو؛ در پنج بنای تاریخی ایران پیش از ویرانی قدم بزنید",
+      "source": "کجارو",
+      "url": "https://www.kojaro.com/iran-wonders/312134-kojaro-3d-heritage-launch/",
+      "publishedAt": "2026-12-26T17:30:00Z",
+      "preview": {
+        "file": "c0ea19d40f881e6f382cea82.jpg",
         "source": "og"
       }
     },

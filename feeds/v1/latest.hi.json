@@ -1,17 +1,61 @@
 {
   "version": 1,
   "language": "hi",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:32:05Z",
+  "checkedAt": "2026-12-27T01:32:05Z",
   "items": [
     {
       "topic": "sports",
-      "title": "BBL मैच में मचा हड़कंप, साथी खिलाड़ी से टकराकर लहूलुहान हुए जाफर चौहान, एम्बुलेंस बुलानी पड़ी",
+      "title": "IND W vs SA W: कैच छूटा फिर भी पवेलियन लौटी बल्लेबाज… अजीबोगरीब तरीके से आउट हुईं मारिजाने कैप",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/bbl-2026-27-jafer-chohan-serious-injury-scary-collision-with-lachlan-shaw-ambulance-called-4004156.html",
-      "publishedAt": "2026-12-26T11:26:51Z",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/ind-w-vs-sa-w-1st-t20i-4-run-outs-marizanne-kapp-unlucky-dismissal-shree-charani-4004383.html",
+      "publishedAt": "2026-12-26T18:18:12Z",
       "preview": {
-        "file": "455d26ea9ae8199bef8b0b0e.jpg",
+        "file": "734b55c0cd0cea7fe955e6c8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "IND vs SL 3rd T20: टीम इंडिया की प्लेइंग-11 में होंगे बड़े बदलाव! इन 3 खिलाड़ियों को मिल सकता है मौका",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/ind-vs-sl-3rd-t20i-india-predicted-playing-xi-mohammed-siraj-prabhsimran-singh-shahbaz-ahmed-4004359.html",
+      "publishedAt": "2026-12-26T17:21:59Z",
+      "preview": {
+        "file": "0aeb223ac377e05d45727c30.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "SA vs ENG: जो रूट को क्या हुआ? Live मैच के बीच जाना पड़ा हॉस्पिटल, पर टली बड़ी अनहोनी",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/sa-vs-eng-2nd-test-joe-root-injury-scare-right-elbow-scan-returns-to-field-4004337.html",
+      "publishedAt": "2026-12-26T16:26:19Z",
+      "preview": {
+        "file": "3467956e968e4f455b09ecec.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "अब गांव-गांव पहुंच रहा नेटवर्क! तेजी से बढ़ी डिमांड, नवंबर में जुड़े 38.6 लाख नए कनेक्शन",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/technology/rural-india-added-38-6-lakh-mobile-connections-in-november-4004167.html",
+      "publishedAt": "2026-12-26T13:30:11Z",
+      "preview": {
+        "file": "ad9863dd2f8cc1cf236298a7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "चिनाकुड़ी खदान हादसा: ठेका देने से लेकर सुरक्षा की निगरानी तक उठे सवाल",
+      "source": "मोंगाबे",
+      "url": "https://hindi.mongabay.com/2026/12/26/chinakuri-coal-mine-accident-open-violation-of-safety-standards-and-questions-over-mdo-policy/",
+      "publishedAt": "2026-12-26T10:59:11Z",
+      "preview": {
+        "file": "43893496356fed02f9901af2.jpg",
         "source": "og"
       }
     },
@@ -27,28 +71,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "BBL में IPL बनाम PSL की टक्कर, इस टीम को खरीदने के करीब काव्या मारन, लेकिन रोड़ा बना ये पाकिस्तानी",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/srh-vs-psl-hyderabad-kingsmen-race-to-buy-bbl-team-melbourne-renegades-4004098.html",
-      "publishedAt": "2026-12-26T10:15:51Z",
-      "preview": {
-        "file": "23c53a2f61553ca22fe545e6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "VIDEO: गौतम गंभीर ने की गणपति की पूजा, पंडित ने पढ़े मंत्र, श्रीलंका के खिलाफ पुणे T20 से पहले दिखा ऐसा नजारा",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/gautam-gambhir-performing-ganpati-puja-in-pune-ahead-of-ind-vs-sl-3rd-t20i-video-4004034.html",
-      "publishedAt": "2026-12-26T09:15:27Z",
-      "preview": {
-        "file": "b5fded70b6258d9fba1e36f3.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "हर महीने सस्ता रिचार्ज कराने वालों को झटका, Jio ने हटाया ₹199 प्लान, जानिए अब सस्ते ऑप्शन",
       "source": "TV9 भारतवर्ष",
@@ -56,17 +78,6 @@
       "publishedAt": "2026-12-26T08:43:59Z",
       "preview": {
         "file": "d92d73560b268578e1d523d5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "इलेक्ट्रिक ब्लैंकेट खरीदने से पहले जान लें ये जरूरी बातें, जरा सी लापरवाही पड़ सकती है भारी!",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/technology/electric-blanket-buying-guide-safety-features-types-know-all-details-here-4003890.html",
-      "publishedAt": "2026-12-26T07:12:24Z",
-      "preview": {
-        "file": "0eae4685a465e3bcacd4b7ab.jpg",
         "source": "og"
       }
     },
@@ -89,17 +100,6 @@
       "publishedAt": "2026-12-23T12:53:35Z",
       "preview": {
         "file": "f91d6b0b87da36ef211b7f78.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "बिना ग्रामसभा की अनुमति, आदिवासियों के विरोध के बीच शुरू हुआ छत्तीसगढ़ के नंदराज पहाड़ पर खनन",
-      "source": "मोंगाबे",
-      "url": "https://hindi.mongabay.com/2026/12/22/chhattisgarh-nandraj-hill-mining-without-gram-sabha-consent-amid-tribal-protests/",
-      "publishedAt": "2026-12-22T11:34:42Z",
-      "preview": {
-        "file": "9f89808b0155faddfefb8eee.jpg",
         "source": "og"
       }
     },

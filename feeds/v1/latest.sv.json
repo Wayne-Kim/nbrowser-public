@@ -1,17 +1,39 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:33:26Z",
+  "checkedAt": "2026-12-27T01:33:26Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Lutade tornet i Pisa fick uppleva bisarr tävling: ”Hade varit förbryllat”",
+      "title": "Inzoomat: Bilderna frustrerar experten i JVM: ”Gå, gå, gå”",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/friidrott/lutade-tornet-i-pisa-fick-uppleva-bisarr-tavling-hade-varit-forbryllat",
-      "publishedAt": "2026-12-26T10:38:49Z",
+      "url": "https://www.svt.se/sport/ishockey/inzoomat-bilderna-frustrerar-experten-i-jvm-ga-ga-ga",
+      "publishedAt": "2026-12-27T00:55:23Z",
       "preview": {
-        "file": "f833d29be86823e8269c7d09.jpg",
+        "file": "85d31f39ae56bf244ba3d06b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Love Härenstam knockad av finsk spelare: ”Tappade andan”",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/ishockey/love-harenstam-knockad-av-finsk-spelare-tappade-andan",
+      "publishedAt": "2026-12-27T00:33:25Z",
+      "preview": {
+        "file": "6fdea00872c20c0716d65793.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Experten dömer ut Sveriges medaljchanser",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/ishockey/sveriges-agerande-i-jvm-premiaren-kritiseras-forstar-det-inte",
+      "publishedAt": "2026-12-26T23:06:12Z",
+      "preview": {
+        "file": "a0a67b10b7858c799b81a248.jpg",
         "source": "og"
       }
     },
@@ -23,28 +45,6 @@
       "publishedAt": "2026-12-26T10:00:00Z",
       "preview": {
         "file": "bbc1e0a2a88c4dcbbebc239b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Sant eller falskt med Björn Ferry",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/skidskytte/sant-eller-falskt-med-bjorn-ferry",
-      "publishedAt": "2026-12-26T09:20:38Z",
-      "preview": {
-        "file": "9d95e9ec2e1210042e218f96.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Se Sveriges matcher i junior-VM i ishockey – SVT sänder",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/se-sveriges-matcher-i-junior-vm-i-ishockey-svt-sander",
-      "publishedAt": "2026-12-26T08:01:00Z",
-      "preview": {
-        "file": "a0de92d6fcd6d369f5c2390a.jpg",
         "source": "og"
       }
     },

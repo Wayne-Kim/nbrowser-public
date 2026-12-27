@@ -1,72 +1,86 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:31:29Z",
+  "checkedAt": "2026-12-27T01:31:29Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Serie B: il derby campano Avellino-Juve Stabia apre il 19mo turno",
+      "title": "Addio a Colnago, con le sue bici hanno vinto i più grandi",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/serie-b-il-derby-campano-avellino-juve-stabia-apre-il-19mo-turno_ad0d44f0-a065-44f4-ac80-e4c31b846e42.html",
-      "publishedAt": "2026-12-26T10:28:57Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/ciclismo-morto-a-94-anni-ernesto-colnago-il-geniale-sarto-delle-biciclette_946af898-edfc-47fb-a1f3-65a9be08d255.html",
+      "publishedAt": "2026-12-26T23:05:52Z"
+    },
+    {
+      "topic": "sports",
+      "title": "Moglie Inzaghi \"solo un'appendicite per Simone, tra 4 giorni torna in Arabia\"",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/moglie-inzaghi-solo-unappendicite-per-simone-tra-4-giorni-torna-in-arabia_33a81b3f-4234-4684-a273-cd635b1b2afc.html",
+      "publishedAt": "2026-12-26T22:40:40Z",
       "preview": {
-        "file": "3e5f015badd7613e4e837edb.jpg",
+        "file": "6cf2f8c5f748040df8349768.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "La Premier League in campo per il Boxing Day",
+      "title": "Morto a 94 anni Ernesto Colnago, il geniale sarto delle biciclette",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/26/la-premier-league-in-campo-per-il-boxing-day_7a8d2a4d-e0a8-48d3-8e42-a0c1cab93ac1.html",
-      "publishedAt": "2026-12-26T10:17:41Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/ciclismo/2026/12/26/morto-a-94-anni-ernesto-colnago-il-geniale-sarto-delle-biciclette_bfe30255-18db-4377-a6b3-bdfe1bdb07f1.html",
+      "publishedAt": "2026-12-26T22:34:22Z"
+    },
+    {
+      "topic": "technology",
+      "title": "Sorpresa a Rio, una russa tra le concorrenti a regina del Carnevale",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/26/sorpresa-a-rio-una-russa-tra-le-concorrenti-a-regina-del-carnevale_15f6e93f-cf70-4ab3-9c9e-e6da3c2062fd.html",
+      "publishedAt": "2026-12-26T19:09:32Z",
       "preview": {
-        "file": "7104f90f750bb35ebf9e0c10.jpg",
+        "file": "7cc6a9d851a5cdd7d6e34275.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "sports",
-      "title": "Basket: Nba, LeBron torna in casa dei Lakers da avversario e tifosi lo fischiano",
+      "topic": "technology",
+      "title": "WhatsApp lavora a promemoria via mail per messaggi e chiamate",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/26/basket-nba-lebron-torna-in-casa-dei-lakers-da-avversario-e-tifosi-lo-fischiano_983d50fe-57f3-40d4-984a-a146252270ce.html",
-      "publishedAt": "2026-12-26T10:04:24Z",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/26/whatsapp-lavora-a-promemoria-via-mail-per-messaggi-e-chiamate_f729a2d5-c272-4e13-a698-7df06eab8f0a.html",
+      "publishedAt": "2026-12-26T19:09:24Z",
       "preview": {
-        "file": "3c719feda07e6e9301417062.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Massimiliano Caiazzo attore dell'anno a Capri, Hollywood",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/26/massimiliano-caiazzo-attore-dellanno-a-capri-hollywood_6e9832a2-8a7a-48a8-8144-26b52d5ee5cc.html",
-      "publishedAt": "2026-12-26T09:55:42Z",
-      "preview": {
-        "file": "b9127304afe2759042827d2b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "E' morto il musicista Sergio Bernetti",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/26/e-morto-il-musicista-sergio-bernetti_29100573-5d4b-4669-8907-30807a299421.html",
-      "publishedAt": "2026-12-26T09:40:26Z",
-      "preview": {
-        "file": "621738c9af0eda5a79cf3060.jpg",
+        "file": "042c1245c893f1faef5aeb2a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Vasco Rossi: 'Buon divertimento a tutti e buon 2027, l'anno del Giubileo Rock'",
+      "title": "Bespaloff, l'umanesimo una risposta contro la barbarie",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/25/vasco-rossi-buon-divertimento-a-tutti-e-buon-2027-lanno-del-giubileo_015be01e-1a62-4084-96bc-5587c656d18b.html",
-      "publishedAt": "2026-12-25T17:01:26Z",
+      "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/26/bespaloff-lumanesimo-una-risposta-contro-la-barbarie_04262ec1-075b-44a7-b710-10678ecf4eee.html",
+      "publishedAt": "2026-12-26T19:07:22Z",
       "preview": {
-        "file": "e08005b39d7e7908e5ef39a5.jpg",
+        "file": "bd42075910188e06bf1a41cc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "'Un lapsus di Marc Bloch', esce postumo l'ultimo scritto di Carlo Ginzburg",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/26/un-lapsus-di-marc-bloch-esce-postumo-lultimo-scritto-di-carlo-ginzburg_a69da11d-3820-4ed0-8988-43777054cac6.html",
+      "publishedAt": "2026-12-26T19:07:10Z",
+      "preview": {
+        "file": "0db08d707127451debf71842.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "\"Bentornati al sud\" è il film più visto del 25 dicembre",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/26/bentornati-al-sud-e-il-film-piu-visto-del-25-dicembre_61df391a-1510-44fd-8dca-60d162af3d73.html",
+      "publishedAt": "2026-12-26T19:04:28Z",
+      "preview": {
+        "file": "f209ceb565e8b89d2804fd09.jpg",
         "source": "og"
       }
     },
@@ -78,28 +92,6 @@
       "publishedAt": "2026-12-24T17:04:43Z",
       "preview": {
         "file": "84b1584c7231e1883d060ebf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Tribunale ordina a Meta di interrompere la vendita degli occhiali smart nei Paesi Bassi",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/24/corte-ordina-a-meta-di-interrompere-la-vendita-degli-occhiali-smart-nei-paesi_0a10a57d-fc3f-40f6-9d0d-5ae94b525692.html",
-      "publishedAt": "2026-12-24T14:40:44Z",
-      "preview": {
-        "file": "30ad23672f4e5723d19008d0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Anthropic introdurrà restrizioni nella ricerca con l'intelligenza artificiale",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/24/anthropic-introdurra-restrizioni-nella-ricerca-con-lintelligenza-artificiale_590a4061-8487-4376-92c8-c5ad12560593.html",
-      "publishedAt": "2026-12-24T10:43:46Z",
-      "preview": {
-        "file": "92200d1ba1573325ca1faced.jpg",
         "source": "og"
       }
     },

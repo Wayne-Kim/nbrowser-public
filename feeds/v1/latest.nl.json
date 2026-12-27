@@ -1,17 +1,61 @@
 {
   "version": 1,
   "language": "nl",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:32:58Z",
+  "checkedAt": "2026-12-27T01:32:58Z",
   "items": [
     {
       "topic": "science",
-      "title": "Van plastic afval naar een eiwitreep: wetenschappers krijgen het voor elkaar",
+      "title": "Boötiden zijn terug: waarom deze korte piek je beste kans op vallende sterren is",
       "source": "Scientias",
-      "url": "https://scientias.nl/van-plastic-afval-naar-een-eiwitreep-wetenschappers-krijgen-het-voor-elkaar/",
-      "publishedAt": "2026-12-26T10:00:30Z",
+      "url": "https://scientias.nl/bootiden-zijn-terug-waarom-deze-korte-piek-je-beste-kans-op-vallende-sterren-is/",
+      "publishedAt": "2026-12-26T18:00:56Z",
       "preview": {
-        "file": "c3ec9c7c751f295c486963c9.jpg",
+        "file": "58fe2a676692ce5099a14288.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Wat een honingbij ons kan leren over een keeluitstrijkje",
+      "source": "Scientias",
+      "url": "https://scientias.nl/wat-een-honingbij-ons-kan-leren-over-een-keeluitstrijkje/",
+      "publishedAt": "2026-12-26T16:00:31Z",
+      "preview": {
+        "file": "5503d9f5450f548d7d5f854f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Waarom je wil oppassen als je deze smart home-apparaten koopt",
+      "source": "WANT",
+      "url": "https://www.want.nl/oppassen-smart-home-apparaten-koopt/",
+      "publishedAt": "2026-12-26T14:22:00Z",
+      "preview": {
+        "file": "e61b41d26452854ec197598f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Hoe ontstaat de bijzondere vorm van een sneeuwkristal? Deze nieuwe microscoop biedt meer inzicht",
+      "source": "Scientias",
+      "url": "https://scientias.nl/hoe-ontstaat-de-bijzondere-vorm-van-een-sneeuwkristal-deze-nieuwe-microscoop-biedt-inzicht/",
+      "publishedAt": "2026-12-26T14:00:12Z",
+      "preview": {
+        "file": "b99d5ed9fe0ae37d347042a3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Deze Apple CarPlay-hack is perfect als je samen op pad gaat",
+      "source": "WANT",
+      "url": "https://www.want.nl/apple-carplay-hack-muziek-kiezen/",
+      "publishedAt": "2026-12-26T11:44:26Z",
+      "preview": {
+        "file": "cc36835333e56438a6140f4f.jpg",
         "source": "og"
       }
     },
@@ -27,28 +71,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "Hoe klinkt een gelukkig dier?",
-      "source": "Scientias",
-      "url": "https://scientias.nl/hoe-klinkt-een-gelukkig-dier/",
-      "publishedAt": "2026-12-26T07:30:14Z",
-      "preview": {
-        "file": "ce1003cd822d40e93ad60607.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Deze 5 populaire LEGO-sets kosten nog maar de helft van de prijs",
-      "source": "WANT",
-      "url": "https://www.want.nl/deze-5-populaire-lego-sets-kosten-nog-maar-de-helft-van-de-prijs/",
-      "publishedAt": "2026-12-26T07:15:18Z",
-      "preview": {
-        "file": "77a41e2b6a15c6af4920a3a4.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "food",
       "title": "Nog van alles over van de feestdagen? Met dit weekmenu maak je er elke dag iets lekkers van",
       "source": "Foodies",
@@ -56,28 +78,6 @@
       "publishedAt": "2026-12-26T07:00:00Z",
       "preview": {
         "file": "58741c2ebc334d443e3f56a0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Suikerwater na The Shining: muizen verklappen hoe snel de hersenschors kan leren",
-      "source": "Scientias",
-      "url": "https://scientias.nl/suikerwater-na-the-shining-muizen-verklappen-hoe-snel-de-hersenschors-kan-leren/",
-      "publishedAt": "2026-12-25T18:00:29Z",
-      "preview": {
-        "file": "cacbac57c5c5cdcd23be8514.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Netflix kijken tijdens de kerstvakantie? Hier vind je alle geheime genres en codes",
-      "source": "WANT",
-      "url": "https://www.want.nl/netflix-kijken-geheime-genres-codes/",
-      "publishedAt": "2026-12-25T14:49:00Z",
-      "preview": {
-        "file": "bcdb28e8e95c2249def3da2c.jpg",
         "source": "og"
       }
     },

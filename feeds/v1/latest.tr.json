@@ -1,39 +1,39 @@
 {
   "version": 1,
   "language": "tr",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:31:47Z",
+  "checkedAt": "2026-12-27T01:31:47Z",
   "items": [
     {
       "topic": "technology",
-      "title": "iPhone için ücretsiz GlassCamera, 61 farklı filmin etkisini çekimden önce gösteriyor",
+      "title": "Dolphin 2612 Snapdragon’lu Android telefonlarda oyunların renklerini bozan sorunu çözdü",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/glasscamera-iphone-a-61-film-secenegi-getiriyor/",
-      "publishedAt": "2026-12-26T11:01:00Z",
+      "url": "https://www.teknoblog.com/dolphin-2612-adreno-renk-sorununu-cozdu/",
+      "publishedAt": "2026-12-26T20:55:00Z",
       "preview": {
-        "file": "e618ab7d20f3bb1a4abae27a.jpg",
+        "file": "ffa06112f621b58e459fc30b.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Firefox 162.0.2 boş sayfa ve geçmişi silerken kapanma sorunlarını gideriyor",
+      "title": "Android telefonda dört kanallı kayıt uygulamasıyla 15 dakikadan kısa sürede demo hazırlandı",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/firefox-162-0-2-bos-sayfa-hatasini-duzeltti/",
-      "publishedAt": "2026-12-26T10:44:00Z",
+      "url": "https://www.teknoblog.com/android-telefonda-dort-kanalli-kayit-yapiliyor/",
+      "publishedAt": "2026-12-26T20:41:00Z",
       "preview": {
-        "file": "844ffeb6e988c4ae7659ed31.jpg",
+        "file": "dbfc4896b61e129cd0765ad9.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "YouTube’da bazı kullanıcılar hızlı bağlantıda bile 240p’nin üstüne çıkamadıklarını söylüyor",
+      "title": "iOS 27’de iPhone’a hangi klasörü açacağını rengini söyleyerek anlatmak mümkün",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/youtube-videolari-bazi-hesaplarda-240p-ye-dustu/",
-      "publishedAt": "2026-12-26T10:29:00Z",
+      "url": "https://www.teknoblog.com/ios-27-klasorleri-renkleriyle-acabiliyor/",
+      "publishedAt": "2026-12-26T20:28:00Z",
       "preview": {
-        "file": "a62c4fca31ab131b37a29416.jpg",
+        "file": "8135bcae12a2a67c504c10a7.jpg",
         "source": "og"
       }
     },

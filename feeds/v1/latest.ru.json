@@ -1,17 +1,61 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:31:41Z",
+  "checkedAt": "2026-12-27T01:31:41Z",
   "items": [
     {
-      "topic": "games",
-      "title": "Студия Liquid Swords прекратила своё существование",
-      "source": "StopGame",
-      "url": "https://stopgame.ru/newsdata/74022/studiya_liquid_swords_prekratila_svoe_suschestvovanie",
-      "publishedAt": "2026-12-26T10:39:16Z",
+      "topic": "technology",
+      "title": "SK Hynix обогнала Samsung и Micron: компания запустила в серийное производство память HBM4E",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2026/12/27/sk-hynix-obognala-samsung-i-micron-kompaniia-zapustila-v-seriinoe-proizvodstvo-pamiat-hbm4e.html",
+      "publishedAt": "2026-12-27T00:27:00Z",
       "preview": {
-        "file": "2df1d262ef33dbf34b31621c.jpg",
+        "file": "32419da78fd0334bfe4fa555.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "GPT-6.3 Astra нашла планету чуть больше Земли, на которой может быть жидкая вода",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2026/12/27/gpt-63-astra-nasla-planetu-cut-bolse-zemli-na-kotoroi-mozet-byt-zidkaia-voda.html",
+      "publishedAt": "2026-12-27T00:18:00Z",
+      "preview": {
+        "file": "3dfba5a5d592b1020eccab10.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Samsung Galaxy S27, Galaxy S27 Pro и Galaxy S27 Ultra представят в феврале — раскрыты неожиданные цвета Galaxy S27 Ultra",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2026/12/27/samsung-galaxy-s27-galaxy-s27-pro-i-galaxy-s27-ultra-predstaviat-v-fevrale-raskryty-neozidannye-cveta-galaxy-s27-ultra.html",
+      "publishedAt": "2026-12-27T00:11:00Z",
+      "preview": {
+        "file": "957fd5e825ac72b10178a5a7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Unbeatable можно бесплатно забрать в Epic Games Store",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171006/unbeatable-mozhno-besplatno-zabrat-v-epic-games-store/",
+      "publishedAt": "2026-12-26T16:09:32Z",
+      "preview": {
+        "file": "ccc204d7349e3dc074022584.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Инсайд: Sea of Thieves переносят на Unreal Engine 5",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5",
+      "publishedAt": "2026-12-26T11:33:48Z",
+      "preview": {
+        "file": "9b8fa2406a7aa8d78cc716ae.jpg",
         "source": "og"
       }
     },
@@ -23,50 +67,6 @@
       "publishedAt": "2026-12-26T10:22:39Z",
       "preview": {
         "file": "dad782354639aae369e10914.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "FromSoftware показала атмосферную локацию из The Duskbloods",
-      "source": "StopGame",
-      "url": "https://stopgame.ru/newsdata/74021/fromsoftware_pokazala_atmosfernuyu_lokaciyu_iz_the_duskbloods",
-      "publishedAt": "2026-12-26T09:31:56Z",
-      "preview": {
-        "file": "53f15a3ae20f1c9edfe746a7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Гигантский 52-метровый дата-центр возводят прямо под окнами квартир: жители Японии пошли в суд против стройки",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/26/gigantskii-52-metrovyi-data-centr-vozvodiat-priamo-pod-oknami-kvartir-ziteli-iaponii-posli-v-sud-protiv-stroiki.html",
-      "publishedAt": "2026-12-26T07:54:00Z",
-      "preview": {
-        "file": "68501aff1ca42e015373fa0d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Надолго ли? VK Видео вернулось на iPhone под видом соцсети для рыбаков WatchFlow",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/26/nadolgo-li-vk-video-vernulos-na-iphone-pod-vidom-socseti-dlia-rybakov-watchflow.html",
-      "publishedAt": "2026-12-26T07:36:00Z",
-      "preview": {
-        "file": "3b71ae08bfdaaf1170c3ffe7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Прощай, статус «народного» бренда: цены на смартфоны Redmi в 2027 году достигнут $1200",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/26/proshhai-status-narodnogo-brenda-ceny-na-smartfony-redmi-v-2027-godu-dostignut-1200.html",
-      "publishedAt": "2026-12-26T07:23:00Z",
-      "preview": {
-        "file": "d733345474ba5876ed67ad0a.jpg",
         "source": "og"
       }
     },

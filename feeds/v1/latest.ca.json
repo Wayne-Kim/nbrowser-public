@@ -1,39 +1,39 @@
 {
   "version": 1,
   "language": "ca",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:32:11Z",
+  "checkedAt": "2026-12-27T01:32:11Z",
   "items": [
     {
       "topic": "culture",
-      "title": "[VÍDEO] Alguer Miquel reapareix públicament amb un llibre de poesia i envoltat de cares conegudes",
+      "title": "Preparant Cap d’Any: Cava, Corpinnat, Clàssic Penedès",
       "source": "VilaWeb",
-      "url": "https://www.vilaweb.cat/noticies/video-alguer-miquel-reapareix-publicament-llibre-poesia-acompanyat-moltes-cares-conegudes/",
-      "publishedAt": "2026-12-26T08:12:33Z",
+      "url": "https://www.vilaweb.cat/noticies/preparant-nadal-cava-corpinnat-classic-penedes/",
+      "publishedAt": "2026-12-26T20:40:31Z",
       "preview": {
-        "file": "cf99f44190c7108968ad646a.jpg",
+        "file": "e0f1f4c0fa942bab504252bd.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "El consum de vi per persona cau d’un 18,5% a Catalunya mentre el de cervesa ultrapassa els 15 litres anuals",
+      "title": "El concert de Sant Esteve reivindica la unitat de la llengua catalana i la pau al món",
       "source": "VilaWeb",
-      "url": "https://www.vilaweb.cat/noticies/consum-vi-persona-cau-185-catalunya-cervesa-ultrapassa-15-litres-anuals/",
-      "publishedAt": "2026-12-26T07:49:19Z",
+      "url": "https://www.vilaweb.cat/noticies/el-concert-de-sant-esteve-reivindica-la-unitat-de-la-llengua-catalana-i-la-pau-al-mon/",
+      "publishedAt": "2026-12-26T20:30:16Z",
       "preview": {
-        "file": "0774fec60e5242eac31b04a7.jpg",
+        "file": "60c59cb1f8ce3c4274be0344.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Els veïns de Vallcarca es conjuren per comprar un celler de tota la vida i evitar-ne la desaparició",
+      "title": "[VÍDEOS] Estelades i crits d’independència al concert de Sant Esteve, amb la presència de Puigdemont",
       "source": "VilaWeb",
-      "url": "https://www.vilaweb.cat/noticies/el-prestec-solidari-perque-la-bodega-la-riera-continui-al-barri/",
-      "publishedAt": "2026-12-25T20:40:37Z",
+      "url": "https://www.vilaweb.cat/noticies/videos-estelades-i-crits-dindependencia-en-un-concert-de-sant-esteve-amb-la-presencia-de-puigdemont/",
+      "publishedAt": "2026-12-26T20:04:33Z",
       "preview": {
-        "file": "69f0cf916e8c0578c92aacf7.jpg",
+        "file": "05fbd4b00b97e682f13bb862.jpg",
         "source": "og"
       }
     },

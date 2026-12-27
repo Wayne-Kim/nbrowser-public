@@ -1,61 +1,61 @@
 {
   "version": 1,
   "language": "hr",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-26T14:32:59Z",
+  "updatedAt": "2026-12-27T01:32:36Z",
+  "checkedAt": "2026-12-27T01:32:36Z",
   "items": [
     {
+      "topic": "sports",
+      "title": "Maresca: Donnarumma bi mogao na klupu. Ne možemo primati ovako glupe golove",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/maresca-donnarumma-bi-mogao-na-klupu-ne-mozemo-primati-ovako-glupe-golove/2872985.aspx",
+      "publishedAt": "2026-12-26T22:43:00Z",
+      "preview": {
+        "file": "fda8d12d15e15ad828ef8f20.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "I Jakirović je pretjerao za blagdane 😂",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/jakirovic-se-oglasio-i-nasmijao-fanove-znate-kako-je-to-za-blagdane/2872984.aspx",
+      "publishedAt": "2026-12-26T22:27:00Z",
+      "preview": {
+        "file": "af5b8c05f19a3f56f5b0b7a7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Hrvatski šahist senzacionalno otvorio Svjetsko prvenstvo",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/hrvatski-sahist-senzacionalno-otvorio-svjetsko-prvenstvo/2872980.aspx",
+      "publishedAt": "2026-12-26T22:06:00Z",
+      "preview": {
+        "file": "eacc72f51aacdc4f567a9370.jpg",
+        "source": "og"
+      }
+    },
+    {
       "topic": "technology",
-      "title": "Ništa im nije sveto: Microsoft naplaćuje 20 dolara za Solitaire bez oglasa",
+      "title": "Podatkovni centri sele na pučinu – vjetar ih napaja, more hladi",
       "source": "Bug",
-      "url": "https://www.bug.hr/igre/nista-im-nije-sveto-microsoft-naplacuje-20-dolara-za-solitaire-bez-oglasa-65459",
-      "publishedAt": "2026-12-26T11:00:00Z",
+      "url": "https://www.bug.hr/data-centri/podatkovni-centri-sele-na-pucinu--vjetar-ih-napaja-more-hladi-65481",
+      "publishedAt": "2026-12-26T19:15:00Z",
       "preview": {
-        "file": "094c25dead92f8d3340bd38e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Hrgović: Usik ne može rasprodati ni dnevni boravak. Što kažu brojke?",
-      "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/hrgovic-usik-ne-moze-rasprodati-ni-dnevni-boravak-sto-kazu-brojke/2872805.aspx",
-      "publishedAt": "2026-12-26T10:49:00Z",
-      "preview": {
-        "file": "fb3a39672fe3c8546866e621.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "OD 16:00 Ludnica Boxing Daya, Vuškovićev Brighton lovi drugo mjesto. Evo gdje gledati",
-      "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/od-1600-ludnica-boxing-daya-vuskovicev-brighton-lovi-drugo-mjesto-evo-gdje-gledati/2872803.aspx",
-      "publishedAt": "2026-12-26T10:48:00Z",
-      "preview": {
-        "file": "eaa090c12c7cffd554f20a63.jpg",
+        "file": "23e5a4614d40c52a5dcfd133.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Od početka 2027. godine još stroža pravila za prijenosne baterije u zrakoplovima",
+      "title": "AI agenti planiraju vjenčanje, a papa pita gdje je tu čovjek",
       "source": "Bug",
-      "url": "https://www.bug.hr/propisi/od-pocetka-2027-godine-jos-stroza-pravila-za-prijenosne-baterije-u-zrakoplovima-65460",
-      "publishedAt": "2026-12-26T10:23:00Z",
+      "url": "https://www.bug.hr/dogadjaji/ai-agenti-planiraju-vjencanje-a-papa-pita-gdje-je-tu-covjek-65483",
+      "publishedAt": "2026-12-26T18:33:00Z",
       "preview": {
-        "file": "3544f575684a1401e14abd45.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Hajduk prati 539 igrača, 29 ih je u užem izboru. Evo što planira ove zime",
-      "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/hajduk-prati-539-igraca-29-ih-je-u-uzem-izboru-evo-sto-planira-ove-zime/2872794.aspx",
-      "publishedAt": "2026-12-26T10:16:00Z",
-      "preview": {
-        "file": "d36f8051cb37f0e219fdbda1.jpg",
+        "file": "c707e06c726cce5a5cf4e461.jpg",
         "source": "og"
       }
     },
