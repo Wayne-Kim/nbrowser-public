@@ -55,7 +55,7 @@ class PublishedPreviewTests(unittest.TestCase):
             self.assertEqual(file, publish_feed.feed_path(language))
             if language in publish_feed.CATALOGS:
                 continue
-            code = {'nb': 'no', 'fil': 'tl'}.get(language, language.split('-')[0])
+            code = {'nb': 'no', 'fil': 'tl', 'pa-Arab': 'pnb', 'yue': 'zh-yue'}.get(language, language.split('-')[0])
             section = {'zh-Hans': 'zh-hans', 'zh-Hant': 'zh-hant', 'sr': 'sr-ec',
                        'sr-Latn': 'sr-el'}.get(language, 'wiki')
             with self.subTest(edition=language):

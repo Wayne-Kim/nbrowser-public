@@ -1,0 +1,405 @@
+{
+  "version": 1,
+  "language": "pcm",
+  "updatedAt": "2026-12-27T11:44:47Z",
+  "items": [
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Electricity",
+      "url": "https://pcm.wikipedia.org/wiki/Electricity",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "100ad96a57df330ddd932f4c.jpg"
+      }
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Nigerian Television Authority",
+      "url": "https://pcm.wikipedia.org/wiki/Nigerian_Television_Authority",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Computer Village",
+      "url": "https://pcm.wikipedia.org/wiki/Computer_Village",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Radio wave",
+      "url": "https://pcm.wikipedia.org/wiki/Radio_wave",
+      "publishedAt": null
+    },
+    {
+      "topic": "technology",
+      "source": "Wikipedia",
+      "title": "Transportation",
+      "url": "https://pcm.wikipedia.org/wiki/Transportation",
+      "publishedAt": null
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Sola system",
+      "url": "https://pcm.wikipedia.org/wiki/Sola_system",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ad9bfb2e898d53a48d1d97df.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Mars",
+      "url": "https://pcm.wikipedia.org/wiki/Mars",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "f8eab215aac4a69cefae567c.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Saturn",
+      "url": "https://pcm.wikipedia.org/wiki/Saturn",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "1519c924e53114847173f5cc.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Jupita",
+      "url": "https://pcm.wikipedia.org/wiki/Jupita",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "818a3e5d34b5ff952e721abf.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Moon",
+      "url": "https://pcm.wikipedia.org/wiki/Moon",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ed92f5e37e2cff26fd156864.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Sun",
+      "url": "https://pcm.wikipedia.org/wiki/Sun",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "6df1b991d17a09f3e37a92ff.jpg"
+      }
+    },
+    {
+      "topic": "science",
+      "source": "Wikipedia",
+      "title": "Earth",
+      "url": "https://pcm.wikipedia.org/wiki/Earth",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f3bfa58311aea6b0e74065.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Table tennis",
+      "url": "https://pcm.wikipedia.org/wiki/Table_tennis",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "2591d05f914149b4baae06c1.jpg"
+      }
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Teqball",
+      "url": "https://pcm.wikipedia.org/wiki/Teqball",
+      "publishedAt": null
+    },
+    {
+      "topic": "games",
+      "source": "Wikipedia",
+      "title": "Skipping-rope rhyme",
+      "url": "https://pcm.wikipedia.org/wiki/Skipping-rope_rhyme",
+      "publishedAt": null
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Mount Everest",
+      "url": "https://pcm.wikipedia.org/wiki/Mount_Everest",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "24e136b6ce1e462922ac2a8f.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Afrika",
+      "url": "https://pcm.wikipedia.org/wiki/Afrika",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "8a49bf4afb9e538420789fc3.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Kenya",
+      "url": "https://pcm.wikipedia.org/wiki/Kenya",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "49b02353f53c70dda5dfa2aa.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Moroko",
+      "url": "https://pcm.wikipedia.org/wiki/Moroko",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ec596a167e41d9e83c16e781.jpg"
+      }
+    },
+    {
+      "topic": "travel",
+      "source": "Wikipedia",
+      "title": "Sidni",
+      "url": "https://pcm.wikipedia.org/wiki/Sidni",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "bdb4645ca9fe9d9709616722.jpg"
+      }
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Foodways",
+      "url": "https://pcm.wikipedia.org/wiki/Foodways",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Aadun",
+      "url": "https://pcm.wikipedia.org/wiki/Aadun",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Afang Soup",
+      "url": "https://pcm.wikipedia.org/wiki/Afang_Soup",
+      "publishedAt": null
+    },
+    {
+      "topic": "food",
+      "source": "Wikipedia",
+      "title": "Ofada Rice",
+      "url": "https://pcm.wikipedia.org/wiki/Ofada_Rice",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "House",
+      "url": "https://pcm.wikipedia.org/wiki/House",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "ba8452e83ed47aa74b4af876.jpg"
+      }
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Argungu Fishing Festival",
+      "url": "https://pcm.wikipedia.org/wiki/Argungu_Fishing_Festival",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Rabbits and hares in art",
+      "url": "https://pcm.wikipedia.org/wiki/Rabbits_and_hares_in_art",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Eyo Festival",
+      "url": "https://pcm.wikipedia.org/wiki/Eyo_Festival",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Ojude Oba festival",
+      "url": "https://pcm.wikipedia.org/wiki/Ojude_Oba_festival",
+      "publishedAt": null
+    },
+    {
+      "topic": "culture",
+      "source": "Wikipedia",
+      "title": "Nollywood",
+      "url": "https://pcm.wikipedia.org/wiki/Nollywood",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Baibul",
+      "url": "https://pcm.wikipedia.org/wiki/Baibul",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "65a6a6c8ac1360f8ae1d3619.jpg"
+      }
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Stone Soup",
+      "url": "https://pcm.wikipedia.org/wiki/Stone_Soup",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Storytelling",
+      "url": "https://pcm.wikipedia.org/wiki/Storytelling",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "World Tales",
+      "url": "https://pcm.wikipedia.org/wiki/World_Tales",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Chimamanda Ngozi Adichie",
+      "url": "https://pcm.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie",
+      "publishedAt": null
+    },
+    {
+      "topic": "books",
+      "source": "Wikipedia",
+      "title": "Five laws of library science",
+      "url": "https://pcm.wikipedia.org/wiki/Five_laws_of_library_science",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Cristiano Ronaldo",
+      "url": "https://pcm.wikipedia.org/wiki/Cristiano_Ronaldo",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "112d587488e8d6e317f79d91.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Lionel Messi",
+      "url": "https://pcm.wikipedia.org/wiki/Lionel_Messi",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "94371cd080f4bf1f85e7f5ca.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "FIFA World Cup",
+      "url": "https://pcm.wikipedia.org/wiki/FIFA_World_Cup",
+      "publishedAt": null,
+      "preview": {
+        "source": "article",
+        "file": "15f01efa03a27b1c388041cf.jpg"
+      }
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "2017 - 2018 PGA Tours",
+      "url": "https://pcm.wikipedia.org/wiki/2017_-_2018_PGA_Tours",
+      "publishedAt": null
+    },
+    {
+      "topic": "sports",
+      "source": "Wikipedia",
+      "title": "Nigeria Football Federation",
+      "url": "https://pcm.wikipedia.org/wiki/Nigeria_Football_Federation",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Water in Africa",
+      "url": "https://pcm.wikipedia.org/wiki/Water_in_Africa",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Olumo Rock",
+      "url": "https://pcm.wikipedia.org/wiki/Olumo_Rock",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Riva Naija",
+      "url": "https://pcm.wikipedia.org/wiki/Riva_Naija",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Water Scarcity in Africa",
+      "url": "https://pcm.wikipedia.org/wiki/Water_Scarcity_in_Africa",
+      "publishedAt": null
+    },
+    {
+      "topic": "nature",
+      "source": "Wikipedia",
+      "title": "Soil",
+      "url": "https://pcm.wikipedia.org/wiki/Soil",
+      "publishedAt": null
+    }
+  ]
+}

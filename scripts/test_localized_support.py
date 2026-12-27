@@ -26,10 +26,16 @@ class LocalizedSupportTests(unittest.TestCase):
 
     def test_shared_language_menu_and_page_labels(self):
         menu = table(self.pages['index'], 'labels')
-        self.assertGreaterEqual(len(menu), 106)
+        # Four languages offer a second writing system or regional choice.
+        ranked = (
+            'en zh-Hans zh-Hant hi es es-MX ar fr fr-CA bn pt-BR pt-PT '
+            'id ur ru de ja pcm arz mr vi te sw ha tr pa-Arab fil ta yue wuu fa ko'
+        ).split()
+        self.assertEqual(list(menu), ranked)
+        self.assertEqual(len({tag.split('-')[0] for tag in menu}), 28)
         for name, page in self.pages.items():
             labels = table(page, 'labels')
-            self.assertEqual(set(labels), set(menu), name)
+            self.assertEqual(list(labels), ranked, name)
             keys = set(re.findall(r'data-text="(\w+)"', page))
             for tag, words in labels.items():
                 with self.subTest(page=name, tag=tag):

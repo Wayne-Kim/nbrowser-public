@@ -3,37 +3,41 @@
 (() => {
   const select = document.querySelector('select');
   const catalog = JSON.parse(document.querySelector('#labels').textContent);
-  const has = key => Object.prototype.hasOwnProperty.call(catalog, key);
-  const aliases = {iw:'he',in:'id',ji:'yi',no:'nb',tl:'fil',cmn:'zh',jw:'jv'};
-  function choose(locales) {
-    for (const raw of locales) {
+  function choose(preferences) {
+    const aliases = {in:'id', tl:'fil', tgl:'fil', cmn:'zh', arb:'ar', pes:'fa', swh:'sw', pnb:'pa-Arab', lah:'pa-Arab'};
+    const scripts = {
+      ar:'arab', arz:'arab', fa:'arab', ur:'arab', 'pa-Arab':'arab',
+      bn:'beng', hi:'deva', mr:'deva', ta:'taml', te:'telu', ru:'cyrl',
+      ha:'latn', pcm:'latn', fil:'latn',
+    };
+    for (const raw of preferences) {
       if (!raw || typeof raw !== 'string') continue;
-      if (has(raw)) return raw;
-      const parts = raw.replaceAll('_','-').toLowerCase().split(/-[a-z0-9]-/)[0].split('-');
-      const base = parts.shift();
-      const code = Object.prototype.hasOwnProperty.call(aliases,base) ? aliases[base] : base;
-      const region = parts.find(p => p.length===2 || /^\d{3}$/.test(p));
-      const script = parts.find(p=>p.length===4);
-      const scripts = {pa:'guru',uz:'latn',sd:'arab',az:'latn',mn:'cyrl',ku:'latn',ha:'latn',ug:'arab',kk:'cyrl',tg:'cyrl'};
-      if (script && scripts[code] && script !== scripts[code]) continue;
-      if (!script && ['pa-pk','sd-in','az-ir','mn-cn','uz-af'].includes([code,region].join('-'))) continue;
-      if (code==='sr' && script && !['cyrl','latn'].includes(script)) continue;
-      let tag = code;
-      if (code==='zh' || code==='yue') {
-        tag = (script==='hant' || (script!=='hans' && (code==='yue' || ['tw','hk','mo'].includes(region)))) ? 'zh-Hant' : 'zh-Hans';
-      } else if (code==='pt') tag = (!region || region==='br') ? 'pt-BR' : 'pt-PT';
-      else if (code==='fr' && region==='ca') tag='fr-CA';
-      else if (code==='es' && region && !['es','gq'].includes(region)) tag='es-MX';
-      else if (code==='sr' && (script==='latn' || (!script && region==='me'))) tag='sr-Latn';
-      if (has(tag)) return tag;
-      if (has(code)) return code;
+      const [first, ...parts] = raw.trim().toLowerCase().replaceAll('_','-').split(/-[a-z0-9]-/)[0].split('-');
+      let code = Object.hasOwn(aliases, first) ? aliases[first] : first;
+      const script = parts.find(p => /^[a-z]{4}$/.test(p));
+      const region = parts.find(p => p.length === 2 || /^[0-9]{3}$/.test(p));
+      if (script && scripts[code] && scripts[code] !== script) continue;
+      if (code === 'pa') {
+        if (script !== 'arab' && (script || region !== 'pk')) continue;
+        code = 'pa-Arab';
+      } else if (['zh','yue','wuu'].includes(code)) {
+        if (script && !['hans','hant'].includes(script)) continue;
+        if (code === 'zh' || (code === 'yue' && script === 'hans') || (code === 'wuu' && script === 'hant')) {
+          const traditional = script === 'hant' || (!script && ['tw','hk','mo'].includes(region));
+          code = traditional ? 'zh-Hant' : 'zh-Hans';
+        }
+      }
+      if (code === 'pt') code = !region || region === 'br' ? 'pt-BR' : 'pt-PT';
+      if (code === 'fr' && region === 'ca') code = 'fr-CA';
+      if (code === 'es' && region && !['es','gq'].includes(region)) code = 'es-MX';
+      if (Object.hasOwn(catalog, code)) return code;
     }
     return 'en';
   }
   const requested = new URLSearchParams(location.search).get('lang');
   const locale = choose([requested, ...(navigator.languages || [navigator.language])]);
   const data = catalog[locale];
-  const rtl = /^(ar|fa|he|ur|ps|sd|yi|ug)$/.test(locale);
+  const rtl = /^(ar|arz|fa|pa-Arab|ur)$/.test(locale);
   document.documentElement.lang=locale;
   document.documentElement.dir=rtl?'rtl':'ltr';
   const page=document.body.dataset.page;

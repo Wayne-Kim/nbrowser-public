@@ -2,7 +2,12 @@ const list = document.querySelector('#feed');
 const status = document.querySelector('#feed-status');
 const topics = document.querySelector('fieldset');
 const edition = document.querySelector('#edition');
-const languages = new URLSearchParams(location.search).get('lang');
+// Old links remain usable after a language leaves the menu. Check an explicit
+// supported request against the backup before showing anything else.
+const editions = ['en', 'zh-Hans', 'zh-Hant', 'hi', 'es', 'ar', 'fr', 'bn', 'pt', 'id', 'ur', 'ru', 'de', 'ja', 'pcm', 'arz', 'mr', 'vi', 'te', 'sw', 'ha', 'tr', 'pa-Arab', 'fil', 'ta', 'yue', 'wuu', 'fa', 'ko'];
+const allowed = Object.fromEntries(editions.map(id => [id, true]));
+const requested = new URLSearchParams(location.search).get('lang');
+const languages = chooseLanguage(allowed, [requested]);
 const backup = 'https://raw.githubusercontent.com/Wayne-Kim/nbrowser-public/main/';
 
 // Show every selected topic once before adding the next story from a wire.
@@ -122,26 +127,28 @@ async function readJSON(url, language) {
 // Keep the browser's ordered language preferences and writing systems in sync
 // with the app. Both Portuguese variants share a single reading edition.
 function chooseLanguage(catalog, preferences) {
-  const aliases = { no: 'nb', tl: 'fil', iw: 'he', in: 'id', ji: 'yi', cmn: 'zh', jw: 'jv' };
+  const aliases = {in:'id', tl:'fil', tgl:'fil', cmn:'zh', arb:'ar', pes:'fa', swh:'sw', pnb:'pa-Arab', lah:'pa-Arab'};
   const scripts = {
-    pa: 'guru', uz: 'latn', sd: 'arab', az: 'latn', mn: 'cyrl',
-    ku: 'latn', ha: 'latn', ug: 'arab', kk: 'cyrl', tg: 'cyrl',
+    ar:'arab', arz:'arab', fa:'arab', ur:'arab', 'pa-Arab':'arab',
+    bn:'beng', hi:'deva', mr:'deva', ta:'taml', te:'telu', ru:'cyrl',
+    ha:'latn', pcm:'latn', fil:'latn',
   };
-  for (const tag of preferences) {
-    if (!tag) continue;
-    const [first, ...parts] = tag.trim().toLowerCase().replaceAll('_', '-').split(/-[a-z0-9]-/)[0].split('-');
+  for (const raw of preferences) {
+    if (!raw || typeof raw !== 'string') continue;
+    const [first, ...parts] = raw.trim().toLowerCase().replaceAll('_','-').split(/-[a-z0-9]-/)[0].split('-');
     let code = Object.hasOwn(aliases, first) ? aliases[first] : first;
     const script = parts.find(p => /^[a-z]{4}$/.test(p));
-    const region = parts.find(p => p.length === 2);
-    if (script && Object.hasOwn(scripts, code) && scripts[code] !== script) continue;
-    if (!script && ['pa-pk','sd-in','az-ir','mn-cn','uz-af'].includes(code + '-' + region)) continue;
-    if (code === 'zh' || code === 'yue') {
-      const traditional = script === 'hant' || (script !== 'hans' &&
-        (code === 'yue' || ['tw','hk','mo'].includes(region)));
-      code = traditional ? 'zh-Hant' : 'zh-Hans';
-    } else if (code === 'sr') {
-      if (script && !['latn','cyrl'].includes(script)) continue;
-      if (script === 'latn' || (!script && region === 'me')) code = 'sr-Latn';
+    const region = parts.find(p => p.length === 2 || /^[0-9]{3}$/.test(p));
+    if (script && scripts[code] && scripts[code] !== script) continue;
+    if (code === 'pa') {
+      if (script !== 'arab' && (script || region !== 'pk')) continue;
+      code = 'pa-Arab';
+    } else if (['zh','yue','wuu'].includes(code)) {
+      if (script && !['hans','hant'].includes(script)) continue;
+      if (code === 'zh' || (code === 'yue' && script === 'hans') || (code === 'wuu' && script === 'hant')) {
+        const traditional = script === 'hant' || (!script && ['tw','hk','mo'].includes(region));
+        code = traditional ? 'zh-Hant' : 'zh-Hans';
+      }
     }
     if (Object.hasOwn(catalog, code)) return code;
   }
@@ -149,11 +156,12 @@ function chooseLanguage(catalog, preferences) {
 }
 
 async function start() {
-  const catalog = await readJSON('languages.json');
+  const data = await readJSON('languages.json');
+  const catalog = Object.fromEntries(editions.filter(id => Object.hasOwn(data, id)).map(id => [id, data[id]]));
   const language = chooseLanguage(catalog, languages ? [languages] : navigator.languages || [navigator.language]) || 'en';
   const labels = catalog[language];
   document.documentElement.lang = labels.locale;
-  document.documentElement.dir = ['ar','fa','he','ur','ps','sd','yi','ug'].includes(language) ? 'rtl' : 'ltr';
+  document.documentElement.dir = ['ar', 'ur', 'arz', 'pa-Arab', 'fa'].includes(language) ? 'rtl' : 'ltr';
   if (language !== 'ko') document.title = labels.discover + ' | NBrowser';
   document.querySelector('h1').textContent = labels.heading || labels.discover;
   const introduction = document.querySelector('main > p');
@@ -192,7 +200,7 @@ async function start() {
         if (url.protocol !== 'https:' || url.username || url.password) return false;
         if (item.publishedAt !== null) return true;
         if (language === 'ko' || language === 'en') return false;
-        const wiki = {nb: 'no', fil: 'tl'}[language] || language.split('-')[0];
+        const wiki = {fil: 'tl', 'pa-Arab': 'pnb', yue: 'zh-yue'}[language] || language.split('-')[0];
         const section = {'zh-Hans': 'zh-hans', 'zh-Hant': 'zh-hant', sr: 'sr-ec', 'sr-Latn': 'sr-el'}[language] || 'wiki';
         return url.host === wiki + '.wikipedia.org' && url.pathname.startsWith('/' + section + '/');
       } catch {
