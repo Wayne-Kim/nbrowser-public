@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "ml",
-  "updatedAt": "2026-12-26T14:32:59Z",
-  "checkedAt": "2026-12-27T01:32:48Z",
+  "updatedAt": "2026-12-28T02:12:50Z",
+  "checkedAt": "2026-12-28T02:12:50Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "മുഹമ്മദ് സിറാജിന് ഒരവസരമെങ്കിലും ലഭിക്കുമോ?; ശ്രീലങ്കയ്ക്കെതിരായ മൂന്നാം ടി20ക്കുള്ള ഇന്ത്യയുടെ സാധ്യതാ ഇലവൻ",
+      "topic": "technology",
+      "title": "അന്താരാഷ്ട്ര ബഹിരാകാശ നിലയത്തിലെ തകരാർ; ഇന്നത്തെ ദൗത്യം വിജയം; കേടായ പമ്പ് വിജയകരമായി വേർപ്പെടുത്തി",
       "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/cricket-sports/siraj-or-prabhsimran-in-the-mix-indias-probable-xi-for-3rd-t20i-against-sri-lanka-articleshow-k52ayf9",
-      "publishedAt": "2026-12-26T11:29:07Z",
+      "url": "https://www.asianetnews.com/science-technology/nasa-astronauts-prep-for-spacewalk-to-continue-thermal-repairs-articleshow-gn1zt3b",
+      "publishedAt": "2026-12-27T18:27:02Z",
       "preview": {
-        "file": "8280044b96a46d57b3236bd0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "വിജയ് ഹസാരയില്‍ തുടരെ സെഞ്ചുറികള്‍! ജയ്സ്വാളിനെ ബിസിസിഐ ഇനിയും തഴയുമോ?",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/sports-special/yashasvi-jaiswal-scores-three-tons-in-vht-will-bcci-ignore-him-explained-articleshow-gigwzix",
-      "publishedAt": "2026-12-26T08:31:40Z",
-      "preview": {
-        "file": "599123db56050a76e786ef7f.jpg",
+        "file": "9c117f65b5ca312dbcc70af8.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "വീണുപോകില്ല! രോഹിതും ഹർമനും, ഇന്ത്യൻ ക്രിക്കറ്റിലെ രണ്ട് യാത്രകൾ, ഒരേ പോരാട്ടം",
+      "title": "അടിയുടെ പൊടിപൂരത്തിനൊടുവില്‍ പൊരുതി വീണ് ലങ്ക, 17 റണ്‍സ് ജയവുമായി ടി20 പരമ്പര തൂത്തുവാരി ഇന്ത്യ",
       "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/sports-special/rohit-sharma-and-harmanpreet-kaur-different-journeys-but-the-same-fight-articleshow-7r4eakz",
-      "publishedAt": "2026-12-26T08:26:06Z",
+      "url": "https://www.asianetnews.com/sports/india-seal-t20i-clean-sweep-after-17-run-thriller-against-fighting-sri-lanka-articleshow-bb9kovb",
+      "publishedAt": "2026-12-27T17:11:31Z",
       "preview": {
-        "file": "296d70310ae7e8ba542a4aa8.jpg",
+        "file": "4214cbcb85bb59c8dfcf67bc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "വൈഭവ് വെടിക്കെട്ട്, കത്തിക്കയറി തിലകും ശ്രേയസും, മൂന്നാം ടി20യിൽ ഇന്ത്യക്കെതിരെ ശ്രീലങ്കക്ക് കൂറ്റൻ വിജയലക്ഷ്യം",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/sports/vaibhav-sets-the-tone-tilak-and-shreyas-erupt-as-india-set-massive-target-for-sri-lanka-in-3rd-t20i-articleshow-f3xxyy2",
+      "publishedAt": "2026-12-27T15:19:42Z",
+      "preview": {
+        "file": "b26e9226643ee01e135fd3c0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "ഐ സി സിയുടെ പ്രധാന വരുമാനം ഇന്ത്യ-പാക്‌ മത്സരം,ആളുകള്‍ കാത്തിരിക്കുന്നത്‌ ആ പോരാട്ടം കാണാന്‍, വാണിജ്യപ്രാധാന്യത്തെ കുറിച്ച്‌ വസീം അക്രം",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/cricket-sports/wasim-akram-believes-india-vs-pakistan-rivalry-remains-top-in-cricket-articleshow-kyrvlhg",
+      "publishedAt": "2026-12-27T10:13:11Z",
+      "preview": {
+        "file": "e63c244a205bd986d41c9806.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "ഐഫോൺ ഉപഭോക്താക്കൾക്ക് മുന്നറിയിപ്പുമായി കേന്ദ്ര ആഭ്യന്തര മന്ത്രാലയം",
+      "title": "ജിയോ പേയ്‌മെന്‍റ്സ് ബാങ്കിൽ വൻ സൈബർ തട്ടിപ്പ്",
       "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/india-news/urgent-security-warnings-over-actively-tracked-iphone-vulnerabilities-in-apple-and-cert-articleshow-6vl55oo",
-      "publishedAt": "2026-12-24T06:51:45Z",
+      "url": "https://www.asianetnews.com/web-technology/jio-payments-bank-fraud-articleshow-rr2gopn",
+      "publishedAt": "2026-12-27T10:03:11Z",
       "preview": {
-        "file": "19b70e77d4e569d13f1643a0.jpg",
+        "file": "894fd1b733a899314dd96e61.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "ഐഎംഡി വെബ്‌സൈറ്റിൽ സൈബർ ആക്രമണം; സംഭവിച്ചതെന്ത്?",
+      "title": "2026ൽ ഇൻസ്റ്റഗ്രാമിൽ എത്തിയ മികച്ച ഫീച്ചറുകൾ",
       "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/web-technology/imd-website-cyber-attack-articleshow-eyl80v8",
-      "publishedAt": "2026-12-23T07:02:49Z",
+      "url": "https://www.asianetnews.com/web-technology/new-instagram-features-in-2026-articleshow-0m0alsw",
+      "publishedAt": "2026-12-27T09:55:13Z",
       "preview": {
-        "file": "4b6177c7acfe9766fbf87b18.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "2026-ൽ വിപണി പിടിച്ച മികച്ച അഞ്ച് സ്‍മാർട്ട്ഫോണുകൾ",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/web-technology/best-smartphones-in-2026-articleshow-spegs3w",
-      "publishedAt": "2026-12-22T18:09:41Z",
-      "preview": {
-        "file": "d6db930fcb16cc5bc8123815.jpg",
+        "file": "5e8ba05dce0eca182175d5ab.jpg",
         "source": "og"
       }
     },

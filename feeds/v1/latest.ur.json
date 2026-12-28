@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "ur",
-  "updatedAt": "2026-12-27T01:33:45Z",
-  "checkedAt": "2026-12-27T01:33:45Z",
+  "updatedAt": "2026-12-28T02:13:44Z",
+  "checkedAt": "2026-12-28T02:13:44Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "بھارت نے سری لنکا کو 17 رنز سے شکست دے کر سیریز 0-3 سے جیت لی",
+      "source": "ہم نیوز",
+      "url": "https://www.humnews.pk/news/1001116/",
+      "publishedAt": "2026-12-27T17:22:04Z",
+      "preview": {
+        "file": "4ef73c4af6eb7f9c9eb7514c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "'میرے بچوں کو خوفزدہ کرنا کسی طور قابل قبول نہیں:' کوہلی اپنی فیملی سے بدسلوکی پر برہم",
+      "source": "ہم نیوز",
+      "url": "https://www.humnews.pk/news/1001099/",
+      "publishedAt": "2026-12-27T08:57:59Z",
+      "preview": {
+        "file": "35e6c9d05abb4a44ed7593b1.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "غیر ملکی کرکٹرز پر بھاری سرمایہ کاری، پاکستانی کھلاڑی بُرا محسوس نہ کریں، مالک ملتان سلطانز",
@@ -12,28 +34,6 @@
       "publishedAt": "2026-12-26T13:10:34Z",
       "preview": {
         "file": "3a5ce1af0a18e55ddb281e6f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "بھارتی کرکٹر سمیر رضوی نے ایک اننگز میں زیادہ چھکوں کا ریکارڈ توڑ دیا",
-      "source": "ہم نیوز",
-      "url": "https://www.humnews.pk/news/1001040/",
-      "publishedAt": "2026-12-25T18:44:59Z",
-      "preview": {
-        "file": "6cb46f6a2e3847b1dae564f1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "اے پی ایل میں انگلش کرکٹرز کی شرکت پر پابندی برقرار، افغان بورڈ کا ردعمل بھی آ گیا",
-      "source": "ہم نیوز",
-      "url": "https://www.humnews.pk/news/1001037/",
-      "publishedAt": "2026-12-25T16:01:01Z",
-      "preview": {
-        "file": "7988d4d7c0d3d88cd6a3ceeb.jpg",
         "source": "og"
       }
     },

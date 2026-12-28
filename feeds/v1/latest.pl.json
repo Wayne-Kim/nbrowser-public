@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2026-12-27T01:33:07Z",
-  "checkedAt": "2026-12-27T01:33:07Z",
+  "updatedAt": "2026-12-28T02:13:11Z",
+  "checkedAt": "2026-12-28T02:13:11Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Kolejny fatalny błąd Donnarummy. Tak wygląda tabela Premier League",
+      "title": "Niemcy trąbią o tym, co wydarzyło się w meczu Ratajskiego. \"Przejdzie do historii\"",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/pilka/7,65080,33194583,kolejny-fatalny-blad-donnarummy-tak-wyglada-tabela-premier.html",
-      "publishedAt": "2026-12-26T22:00:00Z",
+      "url": "https://www.sport.pl/inne/7,64998,33195172,niemcy-trabia-o-tym-co-wydarzylo-sie-w-meczu-ratajskiego-przejdzie.html",
+      "publishedAt": "2026-12-27T22:03:00Z",
       "preview": {
-        "file": "b5cf6995a7a4c7e0b832651e.jpg",
+        "file": "a4fd394f1060b2fc597ffa9b.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "30 punktów gwiazdy w hicie Tauron Ligi. Tak wygląda tabela",
+      "title": "Pół roku i koniec? Piłkarz na wylocie z Legii. \"Zrobiło się ciasno\"",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/siatkowka/7,64948,33194577,30-punktow-gwiazdy-w-hicie-tauron-ligi-tak-wyglada-tabela.html",
-      "publishedAt": "2026-12-26T21:49:00Z",
+      "url": "https://www.sport.pl/pilka/7,65039,33195184,pol-roku-i-koniec-pilkarz-na-wylocie-z-legii-zrobilo-sie.html",
+      "publishedAt": "2026-12-27T21:50:00Z",
       "preview": {
-        "file": "98c1c15c8df6868b0704c579.jpg",
+        "file": "dc38c416605149f7b9af0645.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Reprezentant Polski ogłosił tuż po szalonym hicie. \"To była trudna decyzja\"",
+      "title": "Nowe wieści ws. Arkadiusza Milika. Transfer już w styczniu",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/siatkowka/7,64948,33194580,reprezentant-polski-oglosil-tuz-po-szalonym-hicie-to-byla.html",
-      "publishedAt": "2026-12-26T21:32:00Z",
+      "url": "https://www.sport.pl/pilka/7,65083,33195170,nowe-wiesci-ws-arkadiusza-milika-transfer-juz-w-styczniu.html",
+      "publishedAt": "2026-12-27T21:32:00Z",
       "preview": {
-        "file": "25590e28cf050b60caf9c785.jpg",
+        "file": "081952a270690e83f9064d1d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Sztuczny neuron połączył dwie sieci żywych komórek nerwowych. W Azji odbył się futurystyczny eksperyment",
+      "title": "Złote nanocząstki tworzą kryształy, jakich jeszcze nie widzieliśmy. Naukowcy złamali znane zasady",
       "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/sztuczny-neuron-laczy-sieci-komorek-nerwowych",
-      "publishedAt": "2026-12-26T19:57:00Z",
+      "url": "https://www.chip.pl/2026/12/zlote-nanoczastki-nieznane-dotychczas-krysztaly",
+      "publishedAt": "2026-12-27T20:00:35Z",
       "preview": {
-        "file": "3dda34a489a25c76fc17860b.jpg",
+        "file": "b53c2832adadd6f79437a7df.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Kuleczki z dna oceanu nie pasują do Układu Słonecznego. Anomalia izotopowa strontu wskazuje na pochodzenie ze stopionej skały pozasłonecznego świata",
+      "title": "Rekordowe zagęszczenie ultrazimnych neutronów. Źródło SuperSUN przybliża fizyków do rozwikłania zagadki",
       "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/kuleczki-z-dna-oceanu-nie-pasuja-do-ukladu-slonecznego-anomalia-izotopowa-strontu-wskazuje-na-pochodzenie-ze-stopionej-skaly-pozaslonecznego-swiata",
-      "publishedAt": "2026-12-26T19:02:00Z",
+      "url": "https://www.chip.pl/2026/12/rekordowe-zageszczenie-ultrazimnych-neutronow-zrodlo-supersun-przybliza-fizykow-do-rozwiklania-zagadki",
+      "publishedAt": "2026-12-27T19:02:00Z",
       "preview": {
-        "file": "5b575a2dfcff1a8fd6be481a.jpg",
+        "file": "b7f32cb2e83adb12dc3cce65.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "„Jestem w kokpicie sam”. Drugi pilot zasłabł, a do lądowania przyszła stewardesa",
+      "title": "OpenAI twierdzi, że AI rozwiązała cały problem za milion dolarów. Tydzień temu pokazała tylko część",
       "source": "Spider’s Web",
-      "url": "https://spidersweb.pl/2026/12/united-800-z-bostonu-do-denver-drugi-pilot-niezdolny-do-pracy.html",
-      "publishedAt": "2026-12-26T15:20:00Z",
+      "url": "https://spidersweb.pl/2026/12/openai-niewydany-model-udowodnil-pelna-hipoteze-bircha-i-swinnertona-dyera.html",
+      "publishedAt": "2026-12-27T15:34:00Z",
       "preview": {
-        "file": "6bf575ca44621010d9496c7e.jpg",
+        "file": "b5a4f9296cd082919c6cf48b.jpg",
         "source": "og"
       }
     },

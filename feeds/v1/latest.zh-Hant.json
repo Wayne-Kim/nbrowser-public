@@ -1,61 +1,83 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2026-12-27T01:31:15Z",
-  "checkedAt": "2026-12-27T01:31:15Z",
+  "updatedAt": "2026-12-28T02:10:54Z",
+  "checkedAt": "2026-12-28T02:10:54Z",
   "items": [
     {
       "topic": "technology",
-      "title": "AI 寫作助手悄悄改變措辭，也牽動使用者心中的社交距離",
+      "title": "華為專利揭示六重圖案化備案，盼以舊款微影設備逼近 1.4 奈米級密度",
       "source": "科技新報",
-      "url": "https://technews.tw/2026/12/27/ai-could-be-influencing-our-relationships-one-email-at-a-time/",
-      "publishedAt": "2026-12-27T01:30:47Z",
+      "url": "https://technews.tw/2026/12/28/huaweis-unfolded-1-4nm-contingency/",
+      "publishedAt": "2026-12-28T02:10:07Z",
       "preview": {
-        "file": "5a4d9ec4c36e6e8477beb8ea.jpg",
+        "file": "e66e943c134a692021931108.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "康乃爾團隊以頸部電流刺激迷走神經，受試者進食量減少近一成",
+      "title": "AI 真能讓人過得更好？微軟執行長納德拉發長文坦言「時常懷疑」",
       "source": "科技新報",
-      "url": "https://technews.tw/2026/12/27/scientists-discover-a-way-to-eat-less-without-medication-or-conscious-effort/",
-      "publishedAt": "2026-12-27T00:30:12Z",
+      "url": "https://technews.tw/2026/12/28/microsoft-ceo-satya-nadella-doubts-if-ai-improves-life/",
+      "publishedAt": "2026-12-28T02:05:04Z",
       "preview": {
-        "file": "cff0686d95b1ebb2a15fd18a.jpg",
+        "file": "ab5c3b4cf3687e0ec6c776ba.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "「再痛也要值班，因為沒人了！」篩檢量翻倍、待遇凍漲引爆放射師荒，恐衝擊全台醫療量能",
+      "title": "阿波羅八號意外拍下中國氫彈試爆，近 60 年後 AI 揭開謎團",
       "source": "科技新報",
-      "url": "https://technews.tw/2026/12/27/cancer-screening-overwork-radiographer-low-pay/",
-      "publishedAt": "2026-12-27T00:00:02Z",
+      "url": "https://technews.tw/2026/12/28/apollo-8-china-hydrogen-bomb-test-ai-mystery/",
+      "publishedAt": "2026-12-28T02:00:17Z",
       "preview": {
-        "file": "5baf780e432a01279cf57ac7.jpg",
+        "file": "4c56fc388c9be53648345220.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "韓國砸200億韓元研發細胞培養肉！歷時7年取得4大技術成果 下一步瞄準量產與成本降低",
+      "source": "食力",
+      "url": "https://www.foodnext.net/science/machining/paper/6351220899",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "preview": {
+        "file": "9dcabf0fe10efd50843d7352.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Intel Core Ultra 9 4950K再曝Geekbench 6，多核贏對手旗艦、緊追Core Ultra 7 270K Plus",
+      "title": "美國急診醫師學會公開信致Rockstar 要求刪除《GTA6》醫院暴力內容",
       "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84216/intel-core-ultra-9-4950k-at-5-4-ghz-trades-blows-with-core-ultra-7-270k-plus-in-geekbench-leak",
-      "publishedAt": "2026-12-26T20:00:00Z",
+      "url": "https://www.4gamers.com.tw/news/detail/84228/acep-call-on-rockstar-to-remove-hospital-violence-from-gta-6",
+      "publishedAt": "2026-12-27T19:12:08Z",
       "preview": {
-        "file": "c8366bdcb72466d0920c690f.jpg",
+        "file": "a51c590089a792bf53582841.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "EGS一日限免《UNBEATABLE》好評節奏冒險24小時限時免費 在音樂違法的世界盡情叛逆",
+      "title": "EGS一日限免《紀念碑谷3》視錯覺解謎名作系列24小時限時免費",
       "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84215/unbeatable-is-free-to-keep-on-egs-for-24hr",
-      "publishedAt": "2026-12-26T16:41:23Z",
+      "url": "https://www.4gamers.com.tw/news/detail/84227/monument-valley-3-is-free-to-keep-on-epic-games-store-for-24hr",
+      "publishedAt": "2026-12-27T19:02:34Z",
       "preview": {
-        "file": "afb013dd2507010c655c8680.jpg",
+        "file": "502193ce7da599b90ceb23a5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "英國預計2028年禁用食品添加物二氧化鈦！為何白色色素最難取代？烘焙業面臨改配方考驗",
+      "source": "食力",
+      "url": "https://www.foodnext.net/science/additives/colorant/paper/6231220706",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "preview": {
+        "file": "090a834bb62cc365179d766a.jpg",
         "source": "og"
       }
     },
@@ -67,28 +89,6 @@
       "publishedAt": "2026-12-25T00:00:00Z",
       "preview": {
         "file": "98dc453733c080f15e097282.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "【永續酒吧】風味也是一種語言！「Bar Mood」以中西交融的調酒對話、讓世界喝懂台灣",
-      "source": "食力",
-      "url": "https://www.foodnext.net/news/industry/paper/5852998043",
-      "publishedAt": "2026-12-25T00:00:00Z",
-      "preview": {
-        "file": "b51301d36232434cf748a042.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "抹茶熱潮之後輪到焙茶！從咖啡替代飲品到烘焙甜點 味好美揭2027風味商機",
-      "source": "食力",
-      "url": "https://www.foodnext.net/news/newstrack/paper/6971219535",
-      "publishedAt": "2026-12-25T00:00:00Z",
-      "preview": {
-        "file": "ff8d767d2c50494159d62058.jpg",
         "source": "og"
       }
     },

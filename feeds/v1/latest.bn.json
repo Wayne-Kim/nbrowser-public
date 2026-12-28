@@ -1,28 +1,50 @@
 {
   "version": 1,
   "language": "bn",
-  "updatedAt": "2026-12-27T01:32:08Z",
-  "checkedAt": "2026-12-27T01:32:08Z",
+  "updatedAt": "2026-12-28T02:12:12Z",
+  "checkedAt": "2026-12-28T02:12:12Z",
   "items": [
     {
       "topic": "sports",
-      "title": "গাভাসকরকে ‘স্বৈরাচারী’ বলায় শুনতে হয়েছিল ‘নির্বোধ’ কটাক্ষ, এবার জবাব দিলেন বাংলার প্রাক্তন অধিনায়ক",
+      "title": "পুণের স্টেডিয়ামে বৈভব-তাণ্ডব, নিয়ম রক্ষার ম্যাচেও ১৭ রানে হেরে চুনকাম শ্রীলঙ্কা",
       "source": "সংবাদ প্রতিদিন",
-      "url": "https://www.sangbadpratidin.in/sports/cricket/ashok-malhotra-clarifies-sunil-gavaskar-dictator-remark/pid/1492042/",
-      "publishedAt": "2026-12-26T16:05:08Z",
+      "url": "https://www.sangbadpratidin.in/sports/india-beat-sri-lanka-in-3rd-t20-match/pid/1493499/",
+      "publishedAt": "2026-12-27T17:08:08Z",
       "preview": {
-        "file": "e7629f1521bc6fcda3fdfe58.jpg",
+        "file": "9db6b5d4a6eec75a917c7df5.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "‘অবসর ভাতার আশায় ওরা পিএসএলে নাম লিখিয়েছে’, মার্শদের খোঁচা সৌরভের দলের মালিকের",
+      "title": "নিলামে কেনা ভারতীয় ক্রিকেটারই ‘এক্স ফ্যাক্টর’, নাইটদের গেমপ্ল্যান ফাঁস করলেন কোচ নায়ার",
       "source": "সংবাদ প্রতিদিন",
-      "url": "https://www.sangbadpratidin.in/sports/cricket/retirement-package-sourav-gangulys-dc-co-owner-roasts-former-ipl-stars-playing-in-psl/pid/1492012/",
-      "publishedAt": "2026-12-26T16:00:14Z",
+      "url": "https://www.sangbadpratidin.in/sports/cricket/abhishek-nayar-drops-big-hint-on-nehal-wadheras-role-at-kkr/pid/1493352/",
+      "publishedAt": "2026-12-27T15:18:11Z",
       "preview": {
-        "file": "f4eb89caf481e29258fbc4c0.jpg",
+        "file": "3d0fcf3a8639e16de34c4601.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "এক ওভারে ৩৩ রান! ছক্কার ‘সেঞ্চুরি’তে বছর শেষে বিশ্বরেকর্ড বৈভবের",
+      "source": "সংবাদ প্রতিদিন",
+      "url": "https://www.sangbadpratidin.in/sports/cricket/vaibhav-sooryavanshi-makes-history-becomes-1st-teenager-to-hit-100-t20-sixes-in-a-year/pid/1493236/",
+      "publishedAt": "2026-12-27T14:30:14Z",
+      "preview": {
+        "file": "20c8ffcea2f6cfcb3a705f30.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "প্রয়োজন হবে না মানুষের, ২০২৭-এ স্বতন্ত্র সত্ত্বা পাবে এআই! যন্ত্র ‘আগ্রাসনে’ শঙ্কিত মাস্ক",
+      "source": "সংবাদ প্রতিদিন",
+      "url": "https://www.sangbadpratidin.in/lifestyle/tech/by-2027-artificial-intelligence-will-operate-without-human-intervention-elon-musk-expresses-concern/pid/1492624/",
+      "publishedAt": "2026-12-27T09:53:17Z",
+      "preview": {
+        "file": "9573becd43f8d1470a7620cb.jpg",
         "source": "og"
       }
     },
@@ -38,17 +60,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "জিতলেই সাত খুন মাফ! শ্রেয়সের বিশ্রী ফর্ম নিয়ে কী ভাবছে ম্যানেজমেন্ট? ফাঁস করলেন তিলক",
-      "source": "সংবাদ প্রতিদিন",
-      "url": "https://www.sangbadpratidin.in/sports/cricket/tilak-varma-says-shreyas-iyers-form-isnt-an-issue-while-team-india-keep-winning/pid/1491923/",
-      "publishedAt": "2026-12-26T15:11:58Z",
-      "preview": {
-        "file": "4625b30125fa0a9a19bd96bc.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "সাইবার হানায় বিপর্যস্ত হতে পারে ই-ব্যাঙ্কিং পরিষেবা, হাতে নগদ রাখার বার্তা বিশেষজ্ঞদের! বিশ্বজুড়ে বাড়ছে উদ্বেগ",
       "source": "সংবাদ প্রতিদিন",
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-26T05:12:38Z",
       "preview": {
         "file": "f59bd7f5cc6f8cecb390cc3c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "অসফল ইউপিআই লেনদেনে এবার দৈনিক ১০০ টাকা ক্ষতিপূরণ! নয়া নির্দেশ আরবিআইয়ের",
-      "source": "সংবাদ প্রতিদিন",
-      "url": "https://www.sangbadpratidin.in/lifestyle/tech/rbi-mandates-%e2%82%b9100-per-day-compensation-for-delayed/pid/1490367/",
-      "publishedAt": "2026-12-25T13:11:42Z",
-      "preview": {
-        "file": "5809204c99c87d65b525b551.jpg",
         "source": "og"
       }
     },

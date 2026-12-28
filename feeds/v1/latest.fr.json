@@ -1,39 +1,61 @@
 {
   "version": 1,
   "language": "fr",
-  "updatedAt": "2026-12-27T01:31:18Z",
-  "checkedAt": "2026-12-27T01:31:18Z",
+  "updatedAt": "2026-12-28T02:10:59Z",
+  "checkedAt": "2026-12-28T02:10:59Z",
   "items": [
     {
       "topic": "science",
-      "title": "Il y a plus de 6 000 ans, les habitants de l’Italie exploitaient déjà les oliviers : leur histoire commence bien avant celle des grandes civilisations méditerranéennes",
+      "title": "La peur peut nous faire accepter des décisions politiques que nous aurions refusées en temps normal : voici pourquoi",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-il-y-plus-6-000-ans-habitants-italie-exploitaient-deja-oliviers-leur-histoire-commence-bien-avant-celle-grandes-civilisations-mediterraneennes-140364/",
-      "publishedAt": "2026-12-26T20:00:00Z",
+      "url": "https://www.futura-sciences.com/sante/actualites/psychologie-peur-peut-nous-faire-accepter-decisions-politiques-nous-aurions-refusees-temps-normal-voici-140007/",
+      "publishedAt": "2026-12-27T20:00:00Z",
       "preview": {
-        "file": "01c8385282cb67815ec9b92a.jpg",
+        "file": "02aee1d522ef3a17138267db.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "On passe à table avec Frédéric Anton",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-on-passe-%C3%A0-table-avec-fr%C3%A9d%C3%A9ric-anton",
+      "publishedAt": "2026-12-27T19:16:09Z",
+      "preview": {
+        "file": "831b7ab45b4dc9cbd1be0beb.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Patient bizarre : 27 ans après un grave accident de voiture, les médecins découvrent que des morceaux de sa rate vivent dans sa poitrine",
+      "title": "Rétrospective 2026 : les robots humanoïdes ont fait des progrès spectaculaires, mais le véritable saut reste à venir",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/sante/actualites/anatomie-patient-bizarre-27-ans-apres-grave-accident-voiture-medecins-decouvrent-morceaux-rate-vivent-poitrine-140416/",
-      "publishedAt": "2026-12-26T19:01:42Z",
+      "url": "https://www.futura-sciences.com/tech/actualites/robot-retrospective-2026-robots-humanoides-ont-fait-progres-spectaculaires-mais-veritable-saut-reste-venir-140095/",
+      "publishedAt": "2026-12-27T19:01:35Z",
       "preview": {
-        "file": "a4d733cc7bd0529459549374.jpg",
+        "file": "b2ebeaa39f508f4fe3e44029.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Google dans la tourmente : un article supprimé révèle ce que l'entreprise refusait d’admettre sur son IA",
+      "title": "Dans la Silicon Valley, les sorcières s'invitent dans la course à l'intelligence artificielle",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-google-tourmente-article-supprime-revele-ce-entreprise-refusait-admettre-son-ia-140535/",
-      "publishedAt": "2026-12-26T18:00:00Z",
+      "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-silicon-valley-sorcieres-invitent-course-intelligence-artificielle-140548/",
+      "publishedAt": "2026-12-27T18:00:00Z",
       "preview": {
-        "file": "c809dfe9b4ea1caf507c0456.jpg",
+        "file": "36b9cb05c3679fa4926edbda.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "\"Die Hard\" est-il un film de Noël ?",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-die-hard-film-de-no%C3%ABl-ou-pas-cin%C3%A9ma-bruce-willis-culture-prime",
+      "publishedAt": "2026-12-27T16:17:22Z",
+      "preview": {
+        "file": "ed3cda59ac2d57c4cd15cee6.jpg",
         "source": "og"
       }
     },
@@ -45,28 +67,6 @@
       "publishedAt": "2026-12-26T17:38:57Z",
       "preview": {
         "file": "2dd62547632dd9e858fd513d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Sophie Adenot, Deb Haaland, Demi Vollering... Les dix femmes qui ont marqué l'année 2026",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/culture/20261225-sophie-adenot-deb-haaland-demi-vollering-dix-femmes-marqu%C3%A9-ann%C3%A9e-2026",
-      "publishedAt": "2026-12-25T12:49:10Z",
-      "preview": {
-        "file": "617aa81a61da6a9fc5d9423f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "\"Harry Potter\", ou comment traduire des mots imaginaires",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-harry-potter-ou-comment-traduire-des-mots-imaginaires-film-cin%C3%A9ma-litt%C3%A9rature-s%C3%A9rie-hbo-pass-culture-prime",
-      "publishedAt": "2026-12-25T11:42:31Z",
-      "preview": {
-        "file": "311e3ce41878d09b26ba1edf.jpg",
         "source": "og"
       }
     },

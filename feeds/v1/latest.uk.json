@@ -1,17 +1,61 @@
 {
   "version": 1,
   "language": "uk",
-  "updatedAt": "2026-12-27T01:33:34Z",
-  "checkedAt": "2026-12-27T01:33:34Z",
+  "updatedAt": "2026-12-28T02:13:34Z",
+  "checkedAt": "2026-12-28T02:13:34Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Transfermarkt оновив рейтинг найдорожчих українських футболістів",
+      "title": "Лунін захищатиме ворота «Реала» в 1/8 фіналу Кубка Іспанії",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4199221-transfermarkt-onoviv-rejting-najdorozcih-ukrainskih-futbolistiv.html",
-      "publishedAt": "2026-12-27T00:37:00Z",
+      "url": "https://www.ukrinform.ua/rubric-sports/4199439-lunin-zahisatime-vorota-reala-v-18-finalu-kubka-ispanii.html",
+      "publishedAt": "2026-12-28T01:56:00Z",
+      "preview": {
+        "file": "6baf36bb673306f5e263bceb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Українець Забарний увійшов до «Команди року» футбольного чемпіонату Франції",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4199435-ukrainec-zabarnij-uvijsov-do-komandi-roku-futbolnogo-cempionatu-francii.html",
+      "publishedAt": "2026-12-27T21:19:00Z",
       "preview": {
         "file": "019476eea0d68fda5dab4a4c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Чемпіонат України з хокею: «Сокіл» переміг «Кременчук»",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4199429-cempionat-ukraini-z-hokeu-sokil-peremig-kremencuk.html",
+      "publishedAt": "2026-12-27T19:45:00Z",
+      "preview": {
+        "file": "615f707473502eb87f4df46a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "«Ханума» зі Штергресу",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4198941-hanuma-zi-stergresu.html",
+      "publishedAt": "2026-12-27T08:00:00Z",
+      "preview": {
+        "file": "fdeef4ba35542e4cdc6a73cd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Джоан Роулінг високо оцінила серіал про Гаррі Поттера",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4199219-dzoan-rouling-visoko-ocinila-serial-pro-garri-pottera.html",
+      "publishedAt": "2026-12-27T02:12:00Z",
+      "preview": {
+        "file": "0de7fed0ea84f771e44a4f15.jpg",
         "source": "og"
       }
     },
@@ -23,50 +67,6 @@
       "publishedAt": "2026-12-27T00:14:00Z",
       "preview": {
         "file": "776daebab2b5154f74b41708.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Ребров тренуватиме клуб «Аль-Вахда» з ОАЕ",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4199213-rebrov-trenuvatime-klub-alvahda-z-oae.html",
-      "publishedAt": "2026-12-26T21:48:00Z",
-      "preview": {
-        "file": "3cb41952036d2853db209d43.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "В уряді ФРН виступили проти участі спортсменів з Росії та Білорусі у змаганнях до настання миру в Україні",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4199203-v-uradi-frn-vistupili-proti-ucasti-sportsmeniv-z-rf-ta-bilorusi-u-zmagannah-do-nastanna-miru-v-ukraini.html",
-      "publishedAt": "2026-12-26T19:36:00Z",
-      "preview": {
-        "file": "4853604b75f5328c0de4246a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Netflix оголосив дату прем’єри п’ятого сезону «Бріджертонів»",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4199102-netflix-ogolosiv-datu-premeri-patogo-sezonu-bridzertoniv.html",
-      "publishedAt": "2026-12-26T10:27:00Z",
-      "preview": {
-        "file": "f55f9cb5d5fa5095baaf2f09.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "У харківському метро відкрили виставку «Трансформація досвіду війни у силу життя»",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4199059-u-harkivskomu-metro-prezentuvali-vistavku-transformacia-dosvidu-vijni-u-silu-zitta.html",
-      "publishedAt": "2026-12-26T07:58:00Z",
-      "preview": {
-        "file": "259a91595b2bac59e665185e.jpg",
         "source": "og"
       }
     },

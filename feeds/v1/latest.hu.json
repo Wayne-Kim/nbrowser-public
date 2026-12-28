@@ -1,9 +1,75 @@
 {
   "version": 1,
   "language": "hu",
-  "updatedAt": "2026-12-27T01:32:41Z",
-  "checkedAt": "2026-12-27T01:32:41Z",
+  "updatedAt": "2026-12-28T02:12:42Z",
+  "checkedAt": "2026-12-28T02:12:42Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "Több fiatal lányt agyontapostak, 21-en meghaltak egy rapper koncertje előtt Kamerunban",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20261227_tobb-fiatal-lanyt-agyontapostak-21-en-meghaltak-egy-rapper-koncertje-elott-kamerunban",
+      "publishedAt": "2026-12-27T20:04:38Z",
+      "preview": {
+        "file": "39e55190eded2864ff1d8f87.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Egyetlen gramm dollármilliókba kerül, és most kétszer gyorsabban gyárthatják",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20261227_kalifornium252-izotop-eloallitasanak-felgyorsitasa",
+      "publishedAt": "2026-12-27T19:03:00Z",
+      "preview": {
+        "file": "c7238c20e50cdc6a537ee1e8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Angyal betyárbőrben: Kulka János visszatér – Az utolsó betyár forgatásán jártunk",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20261227_kulka-janos-betyar-magyar-film-forgatas-kulissza",
+      "publishedAt": "2026-12-27T19:00:00Z",
+      "preview": {
+        "file": "5854eaff7a2058311d16f1bd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Újabb űrsétát kellett tenni a Nemzetközi Űrállomás váratlan meghibásodása miatt",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20261227_ujabb-ursetat-kellett-tenni-a-nemzetkozi-urallomas-varatlan-meghibasodasa-miatt",
+      "publishedAt": "2026-12-27T17:24:52Z",
+      "preview": {
+        "file": "8ce3f7a78efb6e6e11569dfd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "J. K. Rowling beszólt a Harry Potter-filmek színészeinek, majd újabb botrányt kavart",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20261227_j-k-rowling-beszolt-a-harry-potter-filmek-szineszeinek-majd-ujabb-botranyt-kavart",
+      "publishedAt": "2026-12-27T15:38:10Z",
+      "preview": {
+        "file": "bd163cb5a0c2e163934fb75c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Robot játszik a teniszháló túloldalán, majd kíméletlen véleményt is közöl a játékról",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20261227_acemate-tennis-robot-s10-teiszezo-robot-mesterseges-intelligencia",
+      "publishedAt": "2026-12-27T15:03:00Z",
+      "preview": {
+        "file": "e0751cd9dcfe916427c495c2.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Szoboszlai szöglete gólt hozott a Liverpoolnak",
@@ -12,72 +78,6 @@
       "publishedAt": "2026-12-26T19:45:07Z",
       "preview": {
         "file": "a1d981baaae9fb7724ac21ab.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Jó hírek érkeztek az árak emelkedéséről: talán hamarabb enyhülhet a memóriahiány, mint gondolták",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261226_memoriaarak-alakulasa-elorejelzes",
-      "publishedAt": "2026-12-26T19:03:00Z",
-      "preview": {
-        "file": "197157358f23b853d61e11be.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Az új Harry Potter-sorozatba olyan részletek is belefértek, amiktől egy kicsit jobb lesz nekünk",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261226_harry-potter-sorozat-kritika-hbo-jk-rowling-ebx",
-      "publishedAt": "2026-12-26T19:00:00Z",
-      "preview": {
-        "file": "90cbd362365e90e367cf300e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "A Demjén-film lenyomta a Reszkessetek betörőket",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261226_a-demjen-film-lenyomta-a-reszkessetek-betoroket",
-      "publishedAt": "2026-12-26T17:32:02Z",
-      "preview": {
-        "file": "b04f754ccd557082e85b23c5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Miért nem kell meghosszabbítani a fogaskerekűt?",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261226_fogaskereku-meghosszabbitasa-mernokok-interju-xii-kerulet",
-      "publishedAt": "2026-12-26T17:00:00Z",
-      "preview": {
-        "file": "bb9c2bc480ffd722e3caf68a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Fúró helyett fájdalommentes ecsettel is lehet kezelni a szuvas tejfogakat",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261226_szuvas-tejfogak-kezelese-fajdalommentes-ecsetelessel",
-      "publishedAt": "2026-12-26T15:03:00Z",
-      "preview": {
-        "file": "4a6ee358187e8dacf902bc94.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "„Miféle jelzést küld ezzel Bécs 2027. január 1-jén?” - orosz karmester vezényli a Bécsi Filharmonikusokat",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261226_mifele-jelzest-kuld-ezzel-becs-2027-januar-1-jen-orosz-karmester-vezenyli-a-becsi-filharmonikusokat",
-      "publishedAt": "2026-12-26T14:48:41Z",
-      "preview": {
-        "file": "f590130c2e721432d62ed181.jpg",
         "source": "og"
       }
     },

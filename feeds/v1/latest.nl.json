@@ -1,72 +1,83 @@
 {
   "version": 1,
   "language": "nl",
-  "updatedAt": "2026-12-27T01:32:58Z",
-  "checkedAt": "2026-12-27T01:32:58Z",
+  "updatedAt": "2026-12-28T02:13:02Z",
+  "checkedAt": "2026-12-28T02:13:02Z",
   "items": [
     {
       "topic": "science",
-      "title": "Boötiden zijn terug: waarom deze korte piek je beste kans op vallende sterren is",
+      "title": "Verborgen babysterren in NGC 602: Webb laat zien wat optisch licht verbergt",
       "source": "Scientias",
-      "url": "https://scientias.nl/bootiden-zijn-terug-waarom-deze-korte-piek-je-beste-kans-op-vallende-sterren-is/",
-      "publishedAt": "2026-12-26T18:00:56Z",
+      "url": "https://scientias.nl/verborgen-babysterren-in-ngc-602-webb-laat-zien-wat-optisch-licht-verbergt/",
+      "publishedAt": "2026-12-27T20:00:58Z",
       "preview": {
-        "file": "58fe2a676692ce5099a14288.jpg",
+        "file": "b909ef9b5173d167a0c0097b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Spotify vreet je geheugen op, maar zo stop je dat",
+      "source": "WANT",
+      "url": "https://www.want.nl/spotify-vreet-geheugen-zo-stop-je/",
+      "publishedAt": "2026-12-27T16:08:00Z",
+      "preview": {
+        "file": "df438258aad396da5340676c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Sneller internet thuis: wat is de beste plaats voor je router?",
+      "source": "WANT",
+      "url": "https://www.want.nl/sneller-internet-beste-plaats-router/",
+      "publishedAt": "2026-12-27T14:10:00Z",
+      "preview": {
+        "file": "97a3018fa9cd1365d4b4d220.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Dit zijn de beste VPN’s voor 2027",
+      "source": "WANT",
+      "url": "https://www.want.nl/beste-vpns-voor-2027/",
+      "publishedAt": "2026-12-27T12:21:53Z",
+      "preview": {
+        "file": "b4b152d66d7d2ec0b123c36f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Wat een honingbij ons kan leren over een keeluitstrijkje",
+      "title": "Verraadt een ontsteking in je bloed hoe snel je geheugen achteruitgaat?",
       "source": "Scientias",
-      "url": "https://scientias.nl/wat-een-honingbij-ons-kan-leren-over-een-keeluitstrijkje/",
-      "publishedAt": "2026-12-26T16:00:31Z",
+      "url": "https://scientias.nl/verraadt-een-ontsteking-in-je-bloed-hoe-snel-je-geheugen-achteruitgaat/",
+      "publishedAt": "2026-12-27T12:05:47Z",
       "preview": {
-        "file": "5503d9f5450f548d7d5f854f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Waarom je wil oppassen als je deze smart home-apparaten koopt",
-      "source": "WANT",
-      "url": "https://www.want.nl/oppassen-smart-home-apparaten-koopt/",
-      "publishedAt": "2026-12-26T14:22:00Z",
-      "preview": {
-        "file": "e61b41d26452854ec197598f.jpg",
+        "file": "0df07f477fdbef52b9d89f3c.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Hoe ontstaat de bijzondere vorm van een sneeuwkristal? Deze nieuwe microscoop biedt meer inzicht",
+      "title": "Waarom het goed is om aan het einde van het jaar terug te blikken",
       "source": "Scientias",
-      "url": "https://scientias.nl/hoe-ontstaat-de-bijzondere-vorm-van-een-sneeuwkristal-deze-nieuwe-microscoop-biedt-inzicht/",
-      "publishedAt": "2026-12-26T14:00:12Z",
+      "url": "https://scientias.nl/waarom-het-goed-is-om-aan-het-einde-van-het-jaar-terug-te-blikken/",
+      "publishedAt": "2026-12-27T10:00:42Z",
       "preview": {
-        "file": "b99d5ed9fe0ae37d347042a3.jpg",
+        "file": "0e4fc05e2d57f6016f50dd36.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "technology",
-      "title": "Deze Apple CarPlay-hack is perfect als je samen op pad gaat",
-      "source": "WANT",
-      "url": "https://www.want.nl/apple-carplay-hack-muziek-kiezen/",
-      "publishedAt": "2026-12-26T11:44:26Z",
+      "topic": "food",
+      "title": "Vaker groenten eten in 2027? Met dit vegetarische weekmenu wordt dat een makkie",
+      "source": "Foodies",
+      "url": "https://www.foodiesmagazine.nl/trends/vegetarisch-weekmenu-meer-groenten/",
+      "publishedAt": "2026-12-27T07:00:00Z",
       "preview": {
-        "file": "cc36835333e56438a6140f4f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "De camera van je Samsung Galaxy wordt veel beter als je dit doet",
-      "source": "WANT",
-      "url": "https://www.want.nl/camera-samsung-galaxy-beter/",
-      "publishedAt": "2026-12-26T09:57:00Z",
-      "preview": {
-        "file": "32a0c73dc1e2e00143e054b2.jpg",
+        "file": "460a682d6c554cf730202732.jpg",
         "source": "og"
       }
     },
@@ -89,17 +100,6 @@
       "publishedAt": "2026-12-24T16:00:00Z",
       "preview": {
         "file": "bc7772379705153085aa6f0b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Geroosterde patrijs met cannellinibonen uit één pan",
-      "source": "Foodies",
-      "url": "https://www.foodiesmagazine.nl/recepten/geroosterde-patrijs-met-cannellinibonen-uit-een-pan/",
-      "publishedAt": "2026-12-24T11:40:42Z",
-      "preview": {
-        "file": "49d6afbeb8b690e731448a34.jpg",
         "source": "og"
       }
     },

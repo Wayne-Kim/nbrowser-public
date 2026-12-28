@@ -1,39 +1,61 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-27T01:33:26Z",
-  "checkedAt": "2026-12-27T01:33:26Z",
+  "updatedAt": "2026-12-28T02:13:25Z",
+  "checkedAt": "2026-12-28T02:13:25Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Inzoomat: Bilderna frustrerar experten i JVM: ”Gå, gå, gå”",
+      "title": "Svenskens perfekta manöver hyllas: ”Det är helt otagbart”",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/inzoomat-bilderna-frustrerar-experten-i-jvm-ga-ga-ga",
-      "publishedAt": "2026-12-27T00:55:23Z",
+      "url": "https://www.svt.se/sport/ishockey/svenskens-perfekta-manover-tokhyllas-ar-helt-otagbart",
+      "publishedAt": "2026-12-28T00:22:50Z",
       "preview": {
-        "file": "85d31f39ae56bf244ba3d06b.jpg",
+        "file": "eca1199a75c5e8ac8dbece4e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Love Härenstam knockad av finsk spelare: ”Tappade andan”",
+      "title": "Sascha Boumediennes jättematch: ”Sjukt kul”",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/love-harenstam-knockad-av-finsk-spelare-tappade-andan",
-      "publishedAt": "2026-12-27T00:33:25Z",
+      "url": "https://www.svt.se/sport/ishockey/sascha-boumediennes-jattematch-sjukt-kul",
+      "publishedAt": "2026-12-28T00:05:54Z",
       "preview": {
-        "file": "6fdea00872c20c0716d65793.jpg",
+        "file": "a127dd154fad78d0f13ff94e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Experten dömer ut Sveriges medaljchanser",
+      "title": "Eddie Genborg hattrickhjälte mot Slovakien: ”Magnifikt”",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/sveriges-agerande-i-jvm-premiaren-kritiseras-forstar-det-inte",
-      "publishedAt": "2026-12-26T23:06:12Z",
+      "url": "https://www.svt.se/sport/ishockey/eddie-genborg-hattrickhjalte-mot-slovakien-magnifikt",
+      "publishedAt": "2026-12-27T23:05:36Z",
       "preview": {
-        "file": "a0a67b10b7858c799b81a248.jpg",
+        "file": "64671f9620225bdd01d53566.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Klart: Även Slovenien avstår Eurovision – för dyrt",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/klart-aven-slovenien-avstar-eurovision-for-dyrt",
+      "publishedAt": "2026-12-27T13:08:06Z",
+      "preview": {
+        "file": "f1e375c63998093cfbdf140f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Ett klantarsel förstör musikhistorien i ny tecknad serie",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/ett-klantarsel-forstor-musikhistorien-i-ny-tecknad-serie",
+      "publishedAt": "2026-12-27T04:30:04Z",
+      "preview": {
+        "file": "d123e69e6404512b91bff071.jpg",
         "source": "og"
       }
     },
@@ -82,17 +104,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "Kulturnyheterna träffar de nya Harry Potter-skådespelarna",
-      "source": "SVT",
-      "url": "https://www.svt.se/kultur/kulturnyheterna-traffar-de-nya-harry-potter-skadespelarna",
-      "publishedAt": "2026-12-25T04:30:03Z",
-      "preview": {
-        "file": "ab07d1ecafa6eda49b3b48d8.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Quiz: Vad kan du om film och teknik i juletid?",
       "source": "SweClockers",
@@ -111,17 +122,6 @@
       "publishedAt": "2026-12-24T11:00:00Z",
       "preview": {
         "file": "4ec7ef9ed552e9009d0a0ed0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Recension av ”Tunna blå linjen: julspecial”",
-      "source": "SVT",
-      "url": "https://www.svt.se/kultur/recension-tunna-bla-linjen-julspecial",
-      "publishedAt": "2026-12-24T04:30:02Z",
-      "preview": {
-        "file": "efc6e156648e6e324349a057.jpg",
         "source": "og"
       }
     },

@@ -1,39 +1,72 @@
 {
   "version": 1,
   "language": "tr",
-  "updatedAt": "2026-12-27T01:31:47Z",
-  "checkedAt": "2026-12-27T01:31:47Z",
+  "updatedAt": "2026-12-28T02:11:44Z",
+  "checkedAt": "2026-12-28T02:11:44Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Dolphin 2612 Snapdragon’lu Android telefonlarda oyunların renklerini bozan sorunu çözdü",
+      "title": "World Soccer Champs’te artık rakip takımlar da teknik direktör değiştirebiliyor",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/dolphin-2612-adreno-renk-sorununu-cozdu/",
-      "publishedAt": "2026-12-26T20:55:00Z",
+      "url": "https://www.teknoblog.com/world-soccer-champs-teknik-direktor/",
+      "publishedAt": "2026-12-27T20:55:00Z",
       "preview": {
-        "file": "ffa06112f621b58e459fc30b.jpg",
+        "file": "6c5ed8fcafac24ac9a3b3f76.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Android telefonda dört kanallı kayıt uygulamasıyla 15 dakikadan kısa sürede demo hazırlandı",
+      "title": "QNB Mobil ana ekranı değişti, yurt dışı harcamaları için üç para birimi seçeneği geldi",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/android-telefonda-dort-kanalli-kayit-yapiliyor/",
-      "publishedAt": "2026-12-26T20:41:00Z",
+      "url": "https://www.teknoblog.com/qnb-mobil-ana-ekran-doviz-ekstre/",
+      "publishedAt": "2026-12-27T20:43:00Z",
       "preview": {
-        "file": "dbfc4896b61e129cd0765ad9.jpg",
+        "file": "de1429462d9e537f2caaf348.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "iOS 27’de iPhone’a hangi klasörü açacağını rengini söyleyerek anlatmak mümkün",
+      "title": "Renault Port artık otomobilinizin ikinci el değerini de gösteriyor",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/ios-27-klasorleri-renkleriyle-acabiliyor/",
-      "publishedAt": "2026-12-26T20:28:00Z",
+      "url": "https://www.teknoblog.com/renault-port-ikinci-el-arac-degerleme/",
+      "publishedAt": "2026-12-27T20:35:00Z",
       "preview": {
-        "file": "8135bcae12a2a67c504c10a7.jpg",
+        "file": "47339009d54b4200ff3be66e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Müzelere bu yıl 11 bin 300 eser daha kazandırıldı",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/muzelere-bu-yil-11-bin-300-eser-daha-kazandirildi-968032.html",
+      "publishedAt": "2026-12-27T10:10:00Z",
+      "preview": {
+        "file": "5e39c67b5a1debca9a560881.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Mehmet Akif Ersoy kabri başında anıldı",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/mehmet-akif-ersoy-kabri-basinda-anildi-968031.html",
+      "publishedAt": "2026-12-27T09:47:00Z",
+      "preview": {
+        "file": "3eb9dc24bcbbe9f7e9fb6e81.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Bir dava adamı: Mehmet Akif Ersoy",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html",
+      "publishedAt": "2026-12-27T07:14:00Z",
+      "preview": {
+        "file": "3c88aca20d94b77f4caa9cf7.jpg",
         "source": "og"
       }
     },
@@ -78,39 +111,6 @@
       "publishedAt": "2026-12-25T08:18:00Z",
       "preview": {
         "file": "457a0001b133710814f4542f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Sinema salonları yeniden canlandı: 2026, gişede son on yılın en iyi yılı oldu",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/kultur-sanat/sinema-salonlari-yeniden-canlandi-2026-gisede-son-on-yilin-en-iyi-yili-oldu-967835.html",
-      "publishedAt": "2026-12-25T04:48:00Z",
-      "preview": {
-        "file": "2a117f0d6d3f65435ecfef73.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Eski İstanbul sokaklarına dijital yolculuk",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/kultur-sanat/eski-istanbul-sokaklarina-dijital-yolculuk-967744.html",
-      "publishedAt": "2026-12-24T08:00:00Z",
-      "preview": {
-        "file": "57591649115e71c5a102d38e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "ABD'de müzayedeye çıkarılan İznik çinileri ana vatanına dönüyor",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/kultur-sanat/abdde-muzayedeye-cikarilan-iznik-cinileri-ana-vatanina-donuyor-967628.html",
-      "publishedAt": "2026-12-23T10:47:00Z",
-      "preview": {
-        "file": "997e3ffb22c6ca1abbfcce74.jpg",
         "source": "og"
       }
     },

@@ -1,116 +1,83 @@
 {
   "version": 1,
   "language": "es",
-  "updatedAt": "2026-12-27T01:31:26Z",
-  "checkedAt": "2026-12-27T01:31:26Z",
+  "updatedAt": "2026-12-28T02:11:16Z",
+  "checkedAt": "2026-12-28T02:11:16Z",
   "items": [
     {
       "topic": "games",
-      "title": "GTA 6 puede recuperar uno de los grandes atractivos de GTA 5. Los dueños de Rockstar registran una marca que apunta en esa dirección",
+      "title": "El anime que hizo el director de Ataque a los Titanes después de trabajar en Shingeki cumple 10 años y tendrá un nuevo videojuego",
       "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-podria-recuperar-uno-grandes-atractivos-gta-5-duenos-rockstar-registran-marca-que-apunta-esa-direccion",
-      "publishedAt": "2026-12-26T22:25:00Z",
+      "url": "https://www.3djuegos.com/manga-anime/noticias/anime-que-hizo-director-ataque-a-titanes-despues-trabajar-shingeki-cumple-10-anos-tendra-nuevo-videojuego",
+      "publishedAt": "2026-12-27T21:30:31Z",
       "preview": {
-        "file": "52f6363e53b750bca8a92c97.jpg",
+        "file": "f65ef67cfa782cb9fee79b6d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "En 1998, Barbie tuvo una máquina para enviar mensajes en clave que los niños podían utilizar. Casi nadie se enteró",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/magnet/1998-barbie-tuvo-maquina-para-enviar-mensajes-clave-que-ninos-podian-utilizar-casi-nadie-se-entero",
+      "publishedAt": "2026-12-27T20:00:25Z",
+      "preview": {
+        "file": "0c69a3a6ab6e557265f45b7e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "PS6 podría no ser tan cara como pensamos. Un analista explica qué podría hacer Sony para atraer a los jugadores a su próxima consola",
+      "title": "Antes de crear uno de los juegos cozy más originales, su directora se perdía en la mansión de Lara Croft",
       "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/ps5/noticias/ps6-podria-no-ser-cara-como-pensamos-3-analista-explica-que-podria-hacer-sony-para-atraer-a-jugadores-a-su-proxima-consola",
-      "publishedAt": "2026-12-26T20:21:00Z",
+      "url": "https://www.3djuegos.com/juegos/botany-manor/noticias/antes-crear-uno-juegos-cozy-originales-su-directora-se-perdia-mansion-lara-croft",
+      "publishedAt": "2026-12-27T20:00:25Z",
       "preview": {
-        "file": "d789e8ea3eea9ca38e0ee437.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "En 1966, el ejército de EEUU soltó billones de bacterias en el metro de Nueva York. Un millón de personas las respiró sin saberlo",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/medicina-y-salud/1966-ejercito-eeuu-solto-billones-bacterias-metro-nueva-york-millon-personas-respiro-saberlo",
-      "publishedAt": "2026-12-26T20:00:28Z",
-      "preview": {
-        "file": "4105d95bd3fa8f2a9c0f225f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Europa lanza más cohetes que nunca en los últimos años. Su problema ahora es hacerlo cuando dijo que lo haría",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/espacio/europa-lanza-cohetes-que-nunca-ultimos-anos-su-problema-ahora-hacerlo-cuando-dijo-que-haria",
-      "publishedAt": "2026-12-26T19:00:29Z",
-      "preview": {
-        "file": "de80924a2c440eb36aa67c8e.jpg",
+        "file": "92c22f8155d9c277e1f18573.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "Más del 90% del plástico sigue sin reciclarse: la tecnología con la que las grandes marcas quieren cambiar las reglas del juego",
+      "title": "Esta es la cena con lentejas que preparo cuando quiero cenar caliente y rico sin complicarme demasiado",
       "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/consumidores/90-plastico-sigue-reciclarse-tecnologia-que-grandes-marcas-quieren-cambiar-reglas-juego",
-      "publishedAt": "2026-12-26T19:00:29Z",
+      "url": "https://www.directoalpaladar.com/recetas-vegetarianas/esta-cena-lentejas-que-preparo-cuando-quiero-cenar-caliente-rico-complicarme-demasiado",
+      "publishedAt": "2026-12-27T18:00:33Z",
       "preview": {
-        "file": "7aad0bfb016f79f8c397d7be.jpg",
+        "file": "7490a73dc135de11cba0df41.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Comemos peor que nunca, pero morimos menos por culpa de la dieta. La ciencia tiene una explicación",
+      "title": "Rusia cree haber encontrado un buen sitio para sus centros de datos: las minas de carbón del Ártico",
       "source": "Xataka",
-      "url": "https://www.xataka.com/medicina-y-salud/comemos-peor-que-nunca-morimos-culpa-dieta-ciencia-tiene-explicacion",
-      "publishedAt": "2026-12-26T18:00:31Z",
+      "url": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico",
+      "publishedAt": "2026-12-27T18:00:32Z",
       "preview": {
-        "file": "f4777954c00f4b36d8cef198.jpg",
+        "file": "80a550d5710f1081b800f541.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "La ciencia lleva 25 años desmontando la multitarea. El problema es que a nuestro cerebro le encanta el engaño",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/investigacion/ciencia-lleva-25-anos-desmontando-multitarea-problema-que-a-nuestro-cerebro-le-encanta-engano",
+      "publishedAt": "2026-12-27T17:00:28Z",
+      "preview": {
+        "file": "7b1d1a2bff1e738927662c69.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "Esta receta fácil de Julie Andrieu es la mejor manera de cocinar un salmón jugoso y con solo dos ingredientes",
+      "title": "Pasta con seitán y pimiento: un plato de cuchara irresistible para los días de frío",
       "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/esta-receta-facil-julie-andrieu-mejor-manera-cocinar-salmon-jugoso-solo-dos-ingredientes-1",
-      "publishedAt": "2026-12-26T18:00:31Z",
+      "url": "https://www.directoalpaladar.com/recetas-vegetarianas/pasta-seitan-pimiento-plato-cuchara-irresistible-para-dias-frio",
+      "publishedAt": "2026-12-27T17:00:28Z",
       "preview": {
-        "file": "dc5d29c191958e56369f3894.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Lomo de cerdo al curry de zanahoria y naranja: una receta original, tan fácil como sorprendente",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/lomo-cerdo-al-curry-zanahoria-naranja-receta-original-facil-como-sorprendente",
-      "publishedAt": "2026-12-26T17:00:29Z",
-      "preview": {
-        "file": "0c7260927de90beae210cba3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Derrame minero en el río Mapocho, Chile: expertos advierten efectos «irreparables» y a largo plazo",
-      "source": "Mongabay",
-      "url": "https://es.mongabay.com/2026/12/derrame-minero-en-el-rio-mapocho-chile-expertos-advierten-efectos-irreparables-y-a-largo-plazo/",
-      "publishedAt": "2026-12-26T13:09:08Z",
-      "preview": {
-        "file": "3baa872f95f25b9d687297db.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Perú: científicos y recolectores se unen para monitorear la pérdida de praderas de macroalgas por El Niño",
-      "source": "Mongabay",
-      "url": "https://es.mongabay.com/2026/12/peru-cientificos-recolectores-monitorear-perdida-praderas-macroalgas-el-nino/",
-      "publishedAt": "2026-12-26T12:42:34Z",
-      "preview": {
-        "file": "ffc6961996754f1e07449d2b.jpg",
+        "file": "aa4560f5c740b3d8b85d68c9.jpg",
         "source": "og"
       }
     },
@@ -119,9 +86,42 @@
       "title": "Un felino confundido con un gato doméstico, una «serpiente ciega» y una rana venenosa: seis especies descubiertas en Latinoamérica en 2026",
       "source": "Mongabay",
       "url": "https://es.mongabay.com/2026/12/seis-nuevas-especies-descubiertas-latinoamerica-2026/",
-      "publishedAt": "2026-12-26T11:52:30Z",
+      "publishedAt": "2026-12-27T12:00:30Z",
       "preview": {
         "file": "3a2127ce80e31773eeb58008.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "El futuro de los cactus: entre el 29 % y el 54 % de las especies podría perderse en gran parte de Latinoamérica para 2100 | ESTUDIO",
+      "source": "Mongabay",
+      "url": "https://es.mongabay.com/2026/12/cactus-especies-podria-perderse-gran-parte-latinoamerica-2100-estudio/",
+      "publishedAt": "2026-12-27T11:18:59Z",
+      "preview": {
+        "file": "391b426d51b47bdfe55924dd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Contramuslos de pollo con arándanos, naranja y canela: un giro agridulce para una receta sorprendente",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/contramuslos-pollo-arandanos-naranja-canela-giro-agridulce-para-receta-sorprendente",
+      "publishedAt": "2026-12-27T11:00:33Z",
+      "preview": {
+        "file": "dec4ffd6f01b749e4966c259.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "La faena de la pesca ilegal en 2026: siete historias que dejaron en evidencia la falta de control en los océanos de Latinoamérica",
+      "source": "Mongabay",
+      "url": "https://es.mongabay.com/2026/12/pesca-ilegal-latinoamerica-2026-siete-historias/",
+      "publishedAt": "2026-12-27T10:20:05Z",
+      "preview": {
+        "file": "98b66e33a25a38c9081edafc.jpg",
         "source": "og"
       }
     },

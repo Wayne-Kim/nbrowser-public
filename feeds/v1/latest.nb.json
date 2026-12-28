@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "nb",
-  "updatedAt": "2026-12-27T01:32:56Z",
-  "checkedAt": "2026-12-27T01:32:56Z",
+  "updatedAt": "2026-12-28T02:13:00Z",
+  "checkedAt": "2026-12-28T02:13:00Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Best lest på Digi:Dette var dere aller mest opptatt av i år",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/it-bransjen/dette-var-dere-aller-mest-opptatt-av-i-ar/7193302",
+      "publishedAt": "2026-12-27T13:55:00Z",
+      "preview": {
+        "file": "2019bb0334463691e27024df.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Kunstig intelligens må kunne måles før den kan prises",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-26T06:40:00Z",
       "preview": {
         "file": "716912f78436b487c664659d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "KI-agentene skulle hacke, men ble opptatt med retrospill",
-      "source": "Digi.no",
-      "url": "https://www.digi.no/kunstig-intelligens/ki-agentene-skulle-hacke-men-ble-opptatt-med-retrospill/7195596",
-      "publishedAt": "2026-12-26T04:00:00Z",
-      "preview": {
-        "file": "d1310031237495ffab5f6421.jpg",
         "source": "og"
       }
     },

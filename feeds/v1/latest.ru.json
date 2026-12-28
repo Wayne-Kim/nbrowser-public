@@ -1,50 +1,61 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2026-12-27T01:31:41Z",
-  "checkedAt": "2026-12-27T01:31:41Z",
+  "updatedAt": "2026-12-28T02:11:40Z",
+  "checkedAt": "2026-12-28T02:11:40Z",
   "items": [
     {
       "topic": "technology",
-      "title": "SK Hynix обогнала Samsung и Micron: компания запустила в серийное производство память HBM4E",
+      "title": "Роботы всё больше похожи на людей: AGIBOT показала робота-девушку NORA",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/27/sk-hynix-obognala-samsung-i-micron-kompaniia-zapustila-v-seriinoe-proizvodstvo-pamiat-hbm4e.html",
-      "publishedAt": "2026-12-27T00:27:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/27/roboty-vse-bolse-poxozi-na-liudei-agibot-pokazala-robota-devusku-nora.html",
+      "publishedAt": "2026-12-27T18:22:00Z",
       "preview": {
-        "file": "32419da78fd0334bfe4fa555.jpg",
+        "file": "eceb1d84a7d1b1b1b21bd2bc.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "GPT-6.3 Astra нашла планету чуть больше Земли, на которой может быть жидкая вода",
+      "title": "ChatGPT и Codex помогли разблокировать скрытые возможности OLED-монитора MSI: яркости стало больше, мерцания — меньше",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/27/gpt-63-astra-nasla-planetu-cut-bolse-zemli-na-kotoroi-mozet-byt-zidkaia-voda.html",
-      "publishedAt": "2026-12-27T00:18:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/27/chatgpt-i-codex-pomogli-razblokirovat-skrytye-vozmoznosti-oled-monitora-msi-iarkosti-stalo-bolse-mercaniia-mense.html",
+      "publishedAt": "2026-12-27T18:02:00Z",
       "preview": {
-        "file": "3dfba5a5d592b1020eccab10.jpg",
+        "file": "b1ba7f10cbf4ac562d19da74.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Samsung Galaxy S27, Galaxy S27 Pro и Galaxy S27 Ultra представят в феврале — раскрыты неожиданные цвета Galaxy S27 Ultra",
+      "title": "Intel Crescent Island D270 со 160 ГБ памяти выдает больше 2000 токенов в секунду в Qwen4-35B-A3B — этот ускоритель может «убить» Nvidia RTX PRO 6000 Blackwell",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/27/samsung-galaxy-s27-galaxy-s27-pro-i-galaxy-s27-ultra-predstaviat-v-fevrale-raskryty-neozidannye-cveta-galaxy-s27-ultra.html",
-      "publishedAt": "2026-12-27T00:11:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/27/intel-crescent-island-d270-so-160-gb-pamiati-vydaet-bolse-2000-tokenov-v-sekundu-v-qwen4-35b-a3b-etot-uskoritel-mozet-ubit-nvidia-rtx-pro-6000-blackwell.html",
+      "publishedAt": "2026-12-27T17:42:00Z",
       "preview": {
-        "file": "957fd5e825ac72b10178a5a7.jpg",
+        "file": "5391ed078f89b41ee49566bb.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Unbeatable можно бесплатно забрать в Epic Games Store",
-      "source": "Игромания",
-      "url": "https://www.igromania.ru/news/171006/unbeatable-mozhno-besplatno-zabrat-v-epic-games-store/",
-      "publishedAt": "2026-12-26T16:09:32Z",
+      "title": "Зомби-выживач про «здравый смысл» Zeverland выйдет в раннем доступе 17 февраля 2027-го",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go",
+      "publishedAt": "2026-12-27T16:35:52Z",
       "preview": {
-        "file": "ccc204d7349e3dc074022584.jpg",
+        "file": "3262a30cefa8122e173ae089.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Головоломка Monument Valley 3 стала новой бесплатной игрой в Epic Games Store",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171020/golovolomka-monument-valley-3-stala-novoj-besplatnoj-igroj-v-epic-games-store/",
+      "publishedAt": "2026-12-27T16:04:25Z",
+      "preview": {
+        "file": "64da1139cd505ab6b1232cd4.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-26T11:33:48Z",
       "preview": {
         "file": "9b8fa2406a7aa8d78cc716ae.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Стоящая за Samson — боевиком «в духе GTA 4» соавтора Just Cause и Mad Max — студия закрыла двери",
-      "source": "Игромания",
-      "url": "https://www.igromania.ru/news/171005/stoyaschaya-za-samson-boevikom-v-duhe-gta-4-soavtora-just-cause-i-mad-max-studiya-zakryila-dveri/",
-      "publishedAt": "2026-12-26T10:22:39Z",
-      "preview": {
-        "file": "dad782354639aae369e10914.jpg",
         "source": "og"
       }
     },

@@ -1,15 +1,63 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-27T01:32:14Z",
-  "checkedAt": "2026-12-27T01:32:14Z",
+  "updatedAt": "2026-12-28T02:12:18Z",
+  "checkedAt": "2026-12-28T02:12:18Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Úprava driver_override pro Linux 7.5, první vydání SVT-AV2",
+      "title": "Postřehy z bezpečnosti: útoky na energetiku, zero-click a úniky dat",
       "source": "Root.cz",
-      "url": "https://www.root.cz/clanky/uprava-driver-override-pro-linux-7-5-prvni-vydani-svt-av2/",
-      "publishedAt": "2026-12-26T23:00:00Z"
+      "url": "https://www.root.cz/clanky/postrehy-z-bezpecnosti-utoky-na-energetiku-zero-click-a-uniky-dat/",
+      "publishedAt": "2026-12-27T23:00:10Z",
+      "preview": {
+        "file": "c7d65ba07308da10ebcef53e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Bosch otevírá API tepelných čerpadel, KDE má nový konfigurační nástroj",
+      "source": "Root.cz",
+      "url": "https://www.root.cz/clanky/bosch-otevira-api-tepelnych-cerpadel-kde-ma-novy-konfiguracni-nastroj/",
+      "publishedAt": "2026-12-27T23:00:05Z",
+      "preview": {
+        "file": "c0deb42a37b935b7fd2c362d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Nuda v brance. Český gólman si zpíval a bavil se s fanoušky: Nejtěžší možný zápas",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/hokej-u20-ms-nuda-v-brance-cesky-golman-si-zpival-a-bavil-se-s-fanousky-nejtezsi-mozny-zapas-5602325",
+      "publishedAt": "2026-12-27T22:29:15Z",
+      "preview": {
+        "file": "a3630dbd117394d7be040ded.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Turné zažije revoluci, nechybí Koudelka",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/zimni-sporty-lyzovani-revoluce-tradicni-turne-ceka-milnik-nechybi-koudelka-5602201",
+      "publishedAt": "2026-12-27T20:39:17Z",
+      "preview": {
+        "file": "7c13f4655fc1a8b29968ebf8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Nejlepší nabíječka do pětistovky! Cheotech umí celkem 100 W a má tři porty",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/cheotech-3c1a-nabijecka-sleva-akce-alza/",
+      "publishedAt": "2026-12-27T17:00:00Z",
+      "preview": {
+        "file": "72014e9d062e018d5c73d36f.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "sports",
@@ -19,50 +67,6 @@
       "publishedAt": "2026-12-26T22:52:46Z",
       "preview": {
         "file": "2445b840e9d72c6811f14574.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Hattrick slavil kanadský střelec před mámou. Nejspíš kouzlo Vánoc, culil se",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-extraliga-hattrick-slavil-kanadsky-strelec-pred-mamou-nejspis-kouzlo-vanoc-culil-se-5602079",
-      "publishedAt": "2026-12-26T20:36:05Z",
-      "preview": {
-        "file": "99ba0eff32b86579ab6aa448.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Emotivní gól pro brněnského hrdinu. Poslal ho nahoru, vysvětlil trenér",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-extraliga-emotivni-gol-pro-brnenskeho-hrdinu-poslal-ho-nahoru-vysvetlil-trener-5602062",
-      "publishedAt": "2026-12-26T19:58:56Z",
-      "preview": {
-        "file": "930af10241aae2815c5a6887.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Widgety v aplikaci Claude čerpají limit, i když ji nemáte otevřenou. Odebráním z plochy je nevypnete",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/claude-widgety-limity-predplatne/",
-      "publishedAt": "2026-12-26T16:00:00Z",
-      "preview": {
-        "file": "a4dd7765cddb25656fe062d4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Softwarová sklizeň (23. 12. 2026): linuxový desktop inspirovaný prostředím BeOS",
-      "source": "Root.cz",
-      "url": "https://www.root.cz/clanky/softwarova-sklizen-23-12-2026-linuxovy-desktop-inspirovany-prostredim-beos/",
-      "publishedAt": "2026-12-22T23:00:10Z",
-      "preview": {
-        "file": "e1b926c1fdafa04ab0ccc0f8.jpg",
         "source": "og"
       }
     },

@@ -1,41 +1,48 @@
 {
   "version": 1,
   "language": "th",
-  "updatedAt": "2026-12-27T01:31:49Z",
-  "checkedAt": "2026-12-27T01:31:49Z",
+  "updatedAt": "2026-12-28T02:11:46Z",
+  "checkedAt": "2026-12-28T02:11:46Z",
   "items": [
     {
       "topic": "sports",
-      "title": "อิราโอล่าเดือดจวกผู้ตัดสินทำพลาดปล่อยฮัลล์ทำประตูตีเสมอหงส์",
+      "title": "พอชชมแรชฟอร์ดแข้งคนสำคัญ หลังยิงประตูแรกในรอบ 2 ปี ลั่นไม่ปล่อยนักเตะแมนยูย้ายออกตลาดหน้าหนาว",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6028190",
-      "publishedAt": "2026-12-27T00:10:00Z",
+      "url": "https://www.matichon.co.th/sport/footballinter/news_6029160",
+      "publishedAt": "2026-12-28T01:42:14Z",
       "preview": {
-        "file": "f1b26796fc3845d89dc74ebc.jpg",
+        "file": "7a4206ad2f2465724c370878.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "โดกูซัดชัยพาเรือบุกเฉือนสาลิกา 2-1 คืนรองจ่าฝูง ดอนนารุมม่าพลาดอีกแล้ว",
+      "title": "โมโตจีพี 2027 กับการเปลี่ยนแปลงครั้งใหญ่ เมื่อโลกสองล้อเข้าสู่ยุค 850 ซีซี",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6028184",
-      "publishedAt": "2026-12-26T22:07:22Z",
+      "url": "https://www.matichon.co.th/sport/news_6028582",
+      "publishedAt": "2026-12-28T00:00:12Z",
       "preview": {
-        "file": "39b106a4d50133b14cd677ea.jpg",
+        "file": "1ce6fb6c2679b23e8e77ff08.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "ฮัลล์เปิดบ้านไล่เจ๊าลิเวอร์พูล 1-1 นัดบ๊อกซิ่งเดย์",
+      "title": "โคตรบอล อาร์เซน่อล ได้แค่บุกเจ๊า ‘คริสตัล พาเลซ’ 1-1 นำฝูงต่อ",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6028181",
-      "publishedAt": "2026-12-26T19:35:22Z",
+      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6029117",
+      "publishedAt": "2026-12-27T23:04:52Z",
       "preview": {
-        "file": "a9f29bc2cc86db4ff924308c.jpg",
+        "file": "43c17eaefc7cc6412cab170e.jpg",
         "source": "og"
       }
+    },
+    {
+      "topic": "games",
+      "title": "คณะพันธมิตรแห่งแหวนกลับมาอีกครั้งใน The Lord of the Rings x Fortnite",
+      "source": "GamingDose",
+      "url": "https://www.gamingdose.com/news/%e0%b8%84%e0%b8%93%e0%b8%b0%e0%b8%9e%e0%b8%b1%e0%b8%99%e0%b8%98%e0%b8%a1%e0%b8%b4%e0%b8%95%e0%b8%a3%e0%b9%81%e0%b8%ab%e0%b9%88%e0%b8%87%e0%b9%81%e0%b8%ab%e0%b8%a7%e0%b8%99%e0%b8%81%e0%b8%a5%e0%b8%b1/",
+      "publishedAt": "2026-12-27T04:13:56Z"
     },
     {
       "topic": "games",
@@ -90,17 +97,6 @@
       "preview": {
         "file": "219cd629a7203646e5ad6e86.jpg",
         "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "รีวิว BanG Dream! Our Notes | โน้ตของสองเรา ที่อาจไม่มีวันบรรจบกันอีก",
-      "source": "GamingDose",
-      "url": "https://www.gamingdose.com/feature/review/bang-dream-our-notes/",
-      "publishedAt": "2026-12-25T09:56:02Z",
-      "preview": {
-        "file": "b912747c13ab327889f51798.jpg",
-        "source": "article"
       }
     },
     {

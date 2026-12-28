@@ -1,50 +1,72 @@
 {
   "version": 1,
   "language": "hi",
-  "updatedAt": "2026-12-27T01:32:05Z",
-  "checkedAt": "2026-12-27T01:32:05Z",
+  "updatedAt": "2026-12-28T02:12:08Z",
+  "checkedAt": "2026-12-28T02:12:08Z",
   "items": [
     {
       "topic": "sports",
-      "title": "IND W vs SA W: कैच छूटा फिर भी पवेलियन लौटी बल्लेबाज… अजीबोगरीब तरीके से आउट हुईं मारिजाने कैप",
+      "title": "एडेन मार्करम का समय ही खराब चल रहा है? एक ही मैच में घटी 2 घटनाएं, ICC के निशाने पर आए",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/ind-w-vs-sa-w-1st-t20i-4-run-outs-marizanne-kapp-unlucky-dismissal-shree-charani-4004383.html",
-      "publishedAt": "2026-12-26T18:18:12Z",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/sa-vs-eng-aiden-markram-accidentally-hitting-fan-with-bat-in-anger-issues-apology-what-icc-do-now-4005311.html",
+      "publishedAt": "2026-12-28T01:53:29Z",
       "preview": {
-        "file": "734b55c0cd0cea7fe955e6c8.jpg",
+        "file": "fe908385878865e62e89bce7.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "IND vs SL 3rd T20: टीम इंडिया की प्लेइंग-11 में होंगे बड़े बदलाव! इन 3 खिलाड़ियों को मिल सकता है मौका",
+      "title": "29 जीत… टीम इंडिया ने तोड़ा अपना ही वर्ल्ड रिकॉर्ड, श्रेयस अय्यर ऐसा करने वाले पहले भारतीय कप्तान",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/ind-vs-sl-3rd-t20i-india-predicted-playing-xi-mohammed-siraj-prabhsimran-singh-shahbaz-ahmed-4004359.html",
-      "publishedAt": "2026-12-26T17:21:59Z",
+      "url": "https://www.tv9hindi.com/photo-gallery/cricket-photos/team-india-breaks-world-record-29-t20i-wins-in-2026-shreyas-iyer-3-whitewash-4005233.html",
+      "publishedAt": "2026-12-27T17:57:34Z",
       "preview": {
-        "file": "0aeb223ac377e05d45727c30.jpg",
+        "file": "6eb001c1330bf38574cd039a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "SA vs ENG: जो रूट को क्या हुआ? Live मैच के बीच जाना पड़ा हॉस्पिटल, पर टली बड़ी अनहोनी",
+      "title": "IND vs SL: भारत ने 3-0 से श्रीलंका का किया सूपड़ा साफ, जीत के साथ साल का अंत",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/sa-vs-eng-2nd-test-joe-root-injury-scare-right-elbow-scan-returns-to-field-4004337.html",
-      "publishedAt": "2026-12-26T16:26:19Z",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/ind-vs-sl-3rd-t20i-india-clean-sweep-sri-lanka-by-3-0-vaibhav-sooryavanshi-shreyas-iyer-tilak-varma-4005210.html",
+      "publishedAt": "2026-12-27T17:05:10Z",
       "preview": {
-        "file": "3467956e968e4f455b09ecec.jpg",
+        "file": "9077bb520685aa5933e2427d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "अब गांव-गांव पहुंच रहा नेटवर्क! तेजी से बढ़ी डिमांड, नवंबर में जुड़े 38.6 लाख नए कनेक्शन",
+      "title": "आपके फोन के मैसेज तक पहुंचेगा Google Gemini, जानें क्या पढ़ पाएगा और क्या रहेगा प्राइवेट",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/technology/rural-india-added-38-6-lakh-mobile-connections-in-november-4004167.html",
-      "publishedAt": "2026-12-26T13:30:11Z",
+      "url": "https://www.tv9hindi.com/technology/gemini-can-search-android-texts-what-stays-private-4004856.html",
+      "publishedAt": "2026-12-27T10:22:15Z",
       "preview": {
-        "file": "ad9863dd2f8cc1cf236298a7.jpg",
+        "file": "fdba9af0f7da7b1c8f277e35.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "AI से शॉपिंग करने वालों की पहली पसंद बने स्मार्टफोन, Flipkart पर 28% ऑर्डर वैल्यू फोन के नाम",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/technology/phones-take-28-per-cent-of-flipkart-ai-order-value-4004743.html",
+      "publishedAt": "2026-12-27T08:08:42Z",
+      "preview": {
+        "file": "8e065e113aab4c90d3ab5b7e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "सर्दियों में हीटर-गीजर चलाने का तरीका बदलें, स्मार्टफोन से करें कंट्रोल और स्विच ऑन करने की झंझट भूल जाएं",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/technology/how-to-control-your-room-heater-and-geyser-using-a-smart-plug-and-smartphone-4004228.html",
+      "publishedAt": "2026-12-27T02:30:12Z",
+      "preview": {
+        "file": "5e84b7f2d06ecef8a251300d.jpg",
         "source": "og"
       }
     },
@@ -56,28 +78,6 @@
       "publishedAt": "2026-12-26T10:59:11Z",
       "preview": {
         "file": "43893496356fed02f9901af2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "UPI या ATM ट्रांजैक्शन हुआ फेल तो बैंक देगा ₹100 रोजाना! जानिए RBI का नया नियम",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/technology/failed-upi-transactions-to-earn-customers-rs100-per-day-rbi-makes-automatic-compensation-mandatory-4004095.html",
-      "publishedAt": "2026-12-26T10:46:02Z",
-      "preview": {
-        "file": "c537f6e03e7f778d3a9341e1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "हर महीने सस्ता रिचार्ज कराने वालों को झटका, Jio ने हटाया ₹199 प्लान, जानिए अब सस्ते ऑप्शन",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/technology/jio-discontinues-rs199-plan-what-are-the-cheapest-alternatives-for-users-4003932.html",
-      "publishedAt": "2026-12-26T08:43:59Z",
-      "preview": {
-        "file": "d92d73560b268578e1d523d5.jpg",
         "source": "og"
       }
     },

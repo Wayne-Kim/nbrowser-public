@@ -1,40 +1,51 @@
 {
   "version": 1,
   "language": "fi",
-  "updatedAt": "2026-12-27T01:32:28Z",
-  "checkedAt": "2026-12-27T01:32:28Z",
+  "updatedAt": "2026-12-28T02:12:29Z",
+  "checkedAt": "2026-12-28T02:12:29Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Nuorten Leijonien tähtipelaajat kostivat Ruotsille – Oliver Suvanto, 18, muisteli Ylelle elämänsä pahinta päivää",
+      "title": "Suomen hirmuketjun tehoiltaan lipsahti tilastokömmähdys – Oscar Hemming sai luvan kuittailla Matias Vanhaselle",
       "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20264072?origin=rss",
-      "publishedAt": "2026-12-27T00:55:22Z",
+      "url": "https://yle.fi/a/74-20264116?origin=rss",
+      "publishedAt": "2026-12-27T18:19:45Z",
       "preview": {
-        "file": "8818ea55cb7ed37153ede44f.jpg",
+        "file": "e7a13b7029302dc6960d44c5.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Suomi ilmoittautui kultataistoon nuorten MM-kisoissa – Ruotsi koki harvinaisen nöyryytyksen",
+      "title": "Wallinien elämä myllättiin 12-vuotiaan Eddien unelman takia – perhe asuu kahdessa kaupungissa",
       "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20264068?origin=rss",
-      "publishedAt": "2026-12-26T18:41:34Z",
+      "url": "https://yle.fi/a/74-20263489?origin=rss",
+      "publishedAt": "2026-12-27T17:11:07Z",
       "preview": {
-        "file": "edd771b1a79dca656e3550b4.jpg",
+        "file": "c8943936b08fa4e85e7f28f9.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Mikko Rantanen kävi leikkauksessa – on seuraavat viikot sivussa",
+      "title": "Jori Lehterä palaa kaukaloon – siirtyy itävaltalaiseen Red Bull Salzburgiin",
       "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20264066?origin=rss",
-      "publishedAt": "2026-12-26T18:21:50Z",
+      "url": "https://yle.fi/a/74-20264118?origin=rss",
+      "publishedAt": "2026-12-27T17:09:55Z",
       "preview": {
-        "file": "b00d6c957fc2b7bb877a7d4c.jpg",
+        "file": "5227fcf2d8d92c401ec66ae4.jpg",
         "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Ethän säilytä kanan­munia näin – voivat pilaantua nopeammin",
+      "source": "Ilta-Sanomat",
+      "url": "https://www.is.fi/ruokala/art-2000012472859.html",
+      "publishedAt": "2026-12-27T08:30:00Z",
+      "preview": {
+        "file": "228c878295237650cddad14a.jpg",
+        "source": "article"
       }
     },
     {
@@ -64,17 +75,6 @@
       "preview": {
         "file": "bcca5ddf67d0dd225d177efd.jpg",
         "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Turhin joulu­ruoka on valittu – murskatulos",
-      "source": "Ilta-Sanomat",
-      "url": "https://www.is.fi/ruokala/art-2000012480044.html",
-      "publishedAt": "2026-12-24T09:00:00Z",
-      "preview": {
-        "file": "7ab437308b4aab1fcc6797be.jpg",
-        "source": "article"
       }
     },
     {

@@ -1,22 +1,110 @@
 {
   "version": 1,
   "language": "da",
-  "updatedAt": "2026-12-27T01:32:21Z",
-  "checkedAt": "2026-12-27T01:32:21Z",
+  "updatedAt": "2026-12-28T02:12:23Z",
+  "checkedAt": "2026-12-28T02:12:23Z",
   "items": [
     {
       "topic": "sports",
-      "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
+      "title": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
       "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434",
-      "publishedAt": "2026-12-26T22:33:14Z"
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110804",
+      "publishedAt": "2026-12-27T21:43:43Z"
     },
     {
       "topic": "sports",
-      "title": "Haaland scorer nok engang og sikrer vigtig City-sejr trods nyt stort målmandskoks",
+      "title": "Thomas Franks Crystal Palace tager point mod Arsenal",
       "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105360",
-      "publishedAt": "2026-12-26T22:02:45Z"
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110698",
+      "publishedAt": "2026-12-27T21:03:23Z"
+    },
+    {
+      "topic": "sports",
+      "title": "Manchester United spiller sig over nedrykningsstregen med sjælden sejr",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold",
+      "publishedAt": "2026-12-27T18:23:00Z",
+      "preview": {
+        "file": "862b7103ad6ce6017767b3a3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Ørkenplaneten fra 'Dune' fortæller os en del om muligheden for liv i rummet",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/rummet/hvad-kan-oerkenplaneten-fra-dune-laere-os-om-liv-i-rummet/",
+      "publishedAt": "2026-12-27T16:42:00Z",
+      "preview": {
+        "file": "81515dd0658b6ebfb80e09d5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Zar Paulo har lagt mærke til noget særligt blandt deres publikum i år",
+      "source": "DR",
+      "url": "https://www.dr.dk/nyheder/kultur/zar-paulo-har-lagt-maerke-til-noget-saerligt-blandt-deres-publikum-i-aar",
+      "publishedAt": "2026-12-27T14:02:00Z",
+      "preview": {
+        "file": "f20ad06e0e2ae9c866330914.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Hvorfor skrumper vi, når vi bliver ældre?",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/krop-sundhed/hvorfor-skrumper-vi-naar-vi-bliver-aeldre/",
+      "publishedAt": "2026-12-27T11:57:00Z",
+      "preview": {
+        "file": "b54a74b43c5153a5936af42e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Blogindlæg: PHloggens 2027 Quiz",
+      "source": "Version2",
+      "url": "https://www.version2.dk/holdning/phloggens-2027-quiz",
+      "publishedAt": "2026-12-27T09:10:00Z",
+      "preview": {
+        "file": "e729c90e7dfec7f28d451b1c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Hammerslags-eksperter gætter historisk langt forbi hinanden",
+      "source": "DR",
+      "url": "https://www.dr.dk/nyheder/kultur/reels/hammerslags-eksperter-gaetter-historisk-langt-forbi-hinanden",
+      "publishedAt": "2026-12-27T09:09:00Z",
+      "preview": {
+        "file": "fe306fd5e8db7eb6975f6872.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Google og Apple har MitID i et jerngreb: Styrelse slår nu alarm i Europa",
+      "source": "Version2",
+      "url": "https://www.version2.dk/artikel/google-og-apple-har-mitid-i-et-jerngreb-styrelse-slaar-nu-alarm-i-europa-0",
+      "publishedAt": "2026-12-27T09:00:00Z",
+      "preview": {
+        "file": "4b612dd930795734031a25d1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Denne mus banker mod væggen for at sende beskeder - metoden er overraskende kompleks",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/naturvidenskab/denne-mus-banker-mod-vaeggen-for-at-sende-beskeder-metoden-er-overraskende-kompleks/",
+      "publishedAt": "2026-12-27T08:13:00Z",
+      "preview": {
+        "file": "75d9af55fcb41566325be709.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "culture",
@@ -30,72 +118,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Svensk Liverpool-angriber brænder kæmpe chance i skuffelse mod oprykker",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold",
-      "publishedAt": "2026-12-26T19:28:00Z",
-      "preview": {
-        "file": "862b7103ad6ce6017767b3a3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Kan vi gøre Mars til menneskehedens nye hjem?",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/rummet/kan-vi-goere-mars-til-menneskehedens-nye-hjem/",
-      "publishedAt": "2026-12-26T14:26:00Z",
-      "preview": {
-        "file": "d99e67fe18c4c14709dc27a0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Neandertalerne skar kødet af deres døde – men måske af en anden grund, end vi troede",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/kultur-samfund/neandertalerne-skar-koedet-af-deres-doede-men-maaske-af-en-anden-grund-end-vi-troede/",
-      "publishedAt": "2026-12-26T09:08:00Z",
-      "preview": {
-        "file": "484984b41612789c22d22876.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Birthe Kjær hylder manden bag smølferne",
-      "source": "DR",
-      "url": "https://www.dr.dk/musik/reels/birthe-kjaer-hylder-manden-bag-smoelferne",
-      "publishedAt": "2026-12-26T06:15:00Z",
-      "preview": {
-        "file": "d0dba672a3eaf5c13ef438d9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Her er de kendte navne, der døde i 2026",
-      "source": "DR",
-      "url": "https://www.dr.dk/nyheder/kultur/her-er-de-kendte-navne-der-doede-i-2026",
-      "publishedAt": "2026-12-26T06:02:00Z",
-      "preview": {
-        "file": "0cb251b86140e6acfe2c7abf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Hvorfor udtaler danskerne ordet 'euro' så forskelligt?",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/kultur-samfund/hvorfor-udtaler-danskerne-ordet-euro-saa-forskelligt/",
-      "publishedAt": "2026-12-26T03:30:00Z",
-      "preview": {
-        "file": "8c3a34079da48adc6bdb7c3d.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Minister tog »første skridt« mod Microsoft-uafhængighed: Nu er projektet i al stilhed skrottet",
       "source": "Version2",
@@ -103,28 +125,6 @@
       "publishedAt": "2026-12-25T07:00:00Z",
       "preview": {
         "file": "476a93b4a154e4017c440d66.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Sådan blev open source hverdag for 16.000 ansatte i Østrigs militær: »Vi skal fungere, når intet andet gør«",
-      "source": "Version2",
-      "url": "https://www.version2.dk/artikel/saadan-blev-open-source-hverdag-16000-ansatte-i-oestrigs-militaer-vi-skal-fungere-naar-intet-andet-0",
-      "publishedAt": "2026-12-24T07:00:00Z",
-      "preview": {
-        "file": "aef54a4ddbf70a0262b7eaae.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Han har trukket, Apple, Google og Meta i retten: Nu går topadvokat efter ChatGPT med en sag fra Vordingborg",
-      "source": "Version2",
-      "url": "https://www.version2.dk/artikel/han-har-trukket-apple-google-og-meta-i-retten-nu-gaar-topadvokat-efter-chatgpt-med-en-sag-fra",
-      "publishedAt": "2026-12-23T04:00:00Z",
-      "preview": {
-        "file": "c385a94122edbf7ce3ed44b7.jpg",
         "source": "og"
       }
     },

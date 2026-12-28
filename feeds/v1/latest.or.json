@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "or",
-  "updatedAt": "2026-12-27T01:33:04Z",
-  "checkedAt": "2026-12-27T01:33:04Z",
+  "updatedAt": "2026-12-28T02:13:07Z",
+  "checkedAt": "2026-12-28T02:13:07Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "INDvsSL: ହୃଦୟ ଜିତିଲା ଶ୍ରୀଲଙ୍କା , ୩-୦ରେ ସିରିଜର ଜିତିଲା ଭାରତ",
+      "source": "ଓଡ଼ିଶା ରିପୋର୍ଟର",
+      "url": "https://odishareporter.in/sports/india-won-the-series-12954297",
+      "publishedAt": "2026-12-27T17:09:09Z",
+      "preview": {
+        "file": "ca853f6609318cbf928be3da.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "IND vs SL: ବାରବାଟୀ ଟି-୨୦ରେ ନୂଆ ବିଶ୍ୱ ରେକର୍ଡ କଲେ ଈଶାନ କିଶନ ଓ ଅର୍ଶଦୀପ ସିଂହ",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-25T08:31:25Z",
       "preview": {
         "file": "6243e3badf5c792cbefca082.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "INDvsSL 2nd t20: ବାରବାଟୀରେ ବାଜି ମାରିଲା ଭାରତ; ଜିତିଲା ସିରିଜ",
-      "source": "ଓଡ଼ିଶା ରିପୋର୍ଟର",
-      "url": "https://odishareporter.in/sports/india-won-by-thirty-runs-12945841",
-      "publishedAt": "2026-12-24T17:50:23Z",
-      "preview": {
-        "file": "3dec27c95b4d34cdea6cdbfe.jpg",
         "source": "og"
       }
     },

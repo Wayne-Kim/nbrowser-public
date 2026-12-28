@@ -1,50 +1,149 @@
 {
   "version": 1,
   "language": "vi",
-  "updatedAt": "2026-12-27T01:31:52Z",
-  "checkedAt": "2026-12-27T01:31:52Z",
+  "updatedAt": "2026-12-28T02:11:50Z",
+  "checkedAt": "2026-12-28T02:11:50Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Thủ môn bắt gọn quả phạt đền, nhưng lại để rơi bóng vào lưới sau 'nụ hôn' từ đồng đội",
+      "topic": "culture",
+      "title": "Gặp vị anh hùng của nhà nông và các kỹ sư chế tạo robot, tên lửa Việt Nam",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/thu-mon-bat-gon-qua-phat-den-nhung-lai-de-roi-bong-vao-luoi-sau-nu-hon-tu-dong-doi-100261227063520964.htm",
-      "publishedAt": "2026-12-27T00:09:00Z",
+      "url": "https://tuoitre.vn/gap-vi-anh-hung-cua-nha-nong-va-cac-ki-su-che-tao-robot-ten-lua-viet-nam-100261228072237389.htm",
+      "publishedAt": "2026-12-28T00:53:00Z",
       "preview": {
-        "file": "93d11f8a36a5eb81beac6971.jpg",
+        "file": "044dbc187071fd885062ba7d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Thủ môn Donnarumma mắc sai lầm khó tin, Man City vẫn may mắn giành 3 điểm",
+      "title": "HLV Nottingham Forest 'ghét bản thân' vì để thua Man United",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/thu-mon-donnarumma-mac-sai-lam-kho-tin-man-city-van-may-man-gianh-3-diem-100261227052505833.htm",
-      "publishedAt": "2026-12-26T22:48:00Z",
+      "url": "https://tuoitre.vn/hlv-nottingham-forest-ghet-ban-than-vi-de-thua-man-united-100261228064236126.htm",
+      "publishedAt": "2026-12-27T23:50:00Z",
       "preview": {
-        "file": "84655527ec3d5f46e8cbb368.jpg",
+        "file": "1718a19975345ab05d914d95.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Bóng đá Nhật Bản, Hàn Quốc, Malaysia rời châu Á?",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/bong-da-nhat-ban-han-quoc-malaysia-roi-chau-a-100261227231835908.htm",
+      "publishedAt": "2026-12-27T23:49:00Z",
+      "preview": {
+        "file": "0e891243d98a40410b1eb113.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Đội chót bảng Ngoại hạng Anh khiến vị trí dẫn đầu của Arsenal bị đe dọa",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/doi-chot-bang-ngoai-hang-anh-khien-vi-tri-dan-dau-cua-arsenal-bi-de-doa-100261228054503488.htm",
+      "publishedAt": "2026-12-27T23:48:00Z",
+      "preview": {
+        "file": "ff869cb94ab9d67513a6a1ce.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Quá mệt với KPI, khách Việt chi tiền triệu ‘chữa lành’ dịp Tết dương lịch",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/qua-met-voi-kpi-khach-viet-chi-tieu-trieu-chua-lanh-dip-tet-duong-lich-100261227183919207.htm",
+      "publishedAt": "2026-12-27T12:09:00Z",
+      "preview": {
+        "file": "ea49b285f09177138a4d2532.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Lịch bắn pháo hoa 5 điểm chào năm mới 2027 ở Hà Nội",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/lich-ban-phao-hoa-5-diem-chao-nam-moi-2027-o-ha-noi-100261227174638712.htm",
+      "publishedAt": "2026-12-27T10:57:00Z",
+      "preview": {
+        "file": "0b4899246453dfd0bbf33d63.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Kiến trúc sư Ngô Viết Nam Sơn: 'Ba tôi thường không ủng hộ làm rào các công trình kiến trúc đô thị'",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/kien-truc-su-ngo-viet-nam-son-ba-toi-thuong-khong-ung-ho-lam-rao-cac-cong-trinh-kien-truc-do-thi-100261227160501131.htm",
+      "publishedAt": "2026-12-27T10:51:00Z",
+      "preview": {
+        "file": "a93037ddd9f64c3b448912b6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Nhiều chợ Việt 'chết lâm sàng' vì cứu chưa đúng cách?",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/nhieu-cho-viet-chet-lam-sang-vi-cuu-chua-dung-cach-100261227154850621.htm",
+      "publishedAt": "2026-12-27T10:44:00Z",
+      "preview": {
+        "file": "5f9dfa0e19b2de2d7becd006.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Tỉ phú AI: Gia tài khủng thật hay chỉ là con số trên giấy?",
+      "title": "SpaceX nhận bằng sáng chế dùng tia laser giảm nghẽn mạng 4G",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/ti-phu-ai-gia-tai-khung-that-hay-chi-la-con-so-tren-giay-100261225104334687.htm",
-      "publishedAt": "2026-12-26T22:04:00Z",
+      "url": "https://tuoitre.vn/spacex-nhan-bang-sang-che-dung-tia-laser-giam-nghen-mang-4g-100261227134810753.htm",
+      "publishedAt": "2026-12-27T10:27:00Z",
       "preview": {
-        "file": "81a2b44a1c6f65013e530339.jpg",
+        "file": "cb8285ef85c1c6e44256dbce.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "sports",
-      "title": "Lại Lý Huynh gây thất vọng, Việt Nam vẫn có 1 kỳ thủ tỏa sáng ở Cúp Phương Trang",
+      "topic": "technology",
+      "title": "Điểm mặt 6 công nghệ 'gây rùng mình' nhất năm 2026",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/lai-ly-huynh-gay-that-vong-viet-nam-van-co-1-ky-thu-toa-sang-o-cup-phuong-trang-100261226193511398.htm",
-      "publishedAt": "2026-12-26T17:53:00Z",
+      "url": "https://tuoitre.vn/diem-mat-6-cong-nghe-gay-rung-minh-nhat-nam-2026-100261227001118362.htm",
+      "publishedAt": "2026-12-27T10:11:00Z",
       "preview": {
-        "file": "e50413e0b0ab2c3d95b82819.jpg",
+        "file": "29a536c0846fb8c8de59acfb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Khách Tây thích khám phá đời sống người Khmer ở Vĩnh Long",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/khach-tay-thich-kham-pha-doi-song-nguoi-khmer-o-vinh-long-100261227144101287.htm",
+      "publishedAt": "2026-12-27T10:11:00Z",
+      "preview": {
+        "file": "a30bb4f24db57353fb1e06dd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Bệnh nhân Mỹ giữ được chân nhờ phương pháp dùng vi rút tiêu diệt vi khuẩn kháng thuốc",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/benh-nhan-my-giu-duoc-chan-nho-phuong-phap-dung-vi-rut-tieu-diet-vi-khuan-khang-thuoc-100261226205713868.htm",
+      "publishedAt": "2026-12-27T05:36:00Z",
+      "preview": {
+        "file": "c6baa679ae7b33918ce6af47.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Bệnh viện Nguyễn Tri Phương khắc phục được mã độc tấn công, khám chữa bệnh bình thường",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/benh-vien-nguyen-tri-phuong-khac-phuc-duoc-ma-doc-tan-cong-kham-chua-benh-binh-thuong-100261227113637417.htm",
+      "publishedAt": "2026-12-27T05:06:00Z",
+      "preview": {
+        "file": "72f5aee0577d99e64871ec55.jpg",
         "source": "og"
       }
     },
@@ -60,17 +159,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "Vinh danh đặc biệt chiến dịch Quang Trung thần tốc và 500 ngày đêm",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/vinh-danh-dac-biet-chien-dich-quang-trung-than-toc-va-500-ngay-dem-100261226192125385.htm",
-      "publishedAt": "2026-12-26T12:56:00Z",
-      "preview": {
-        "file": "986ae902c7541a95df38715a.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "Lịch năm 2027 trùng hoàn toàn với năm 2021, vì sao?",
       "source": "Tuổi Trẻ",
@@ -78,94 +166,6 @@
       "publishedAt": "2026-12-26T12:43:00Z",
       "preview": {
         "file": "ea04fafa84f809792ce34e8d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Năm 2027, một người có thể vận hành cả doanh nghiệp nhờ AI?",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nam-2027-mot-nguoi-co-the-van-hanh-ca-doanh-nghiep-nho-ai-100261226173243274.htm",
-      "publishedAt": "2026-12-26T12:37:00Z",
-      "preview": {
-        "file": "41e8d25ddf1d8290c553e7ad.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Ra mắt bộ tem kỷ niệm 50 năm thành phố mang tên Bác",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/ra-mat-bo-tem-ky-niem-50-nam-thanh-pho-mang-ten-bac-100261226184940427.htm",
-      "publishedAt": "2026-12-26T12:04:00Z",
-      "preview": {
-        "file": "3968747514e944e692974f3b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Nhiều địa phương miền Tây đồng loạt cấm nhân nuôi đuông dừa",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/duong-dua-nguy-hiem-ra-sao-ma-nhieu-dia-phuong-mien-tay-cam-nhan-nuoi-100261226173825069.htm",
-      "publishedAt": "2026-12-26T12:03:00Z",
-      "preview": {
-        "file": "bdbbf41974323be94dfe450c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Đa sắc trải nghiệm mùa lễ hội cuối năm cùng Dalattourist",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/da-sac-trai-nghiem-mua-le-hoi-cuoi-nam-cung-dalattourist-100261226180923212.htm",
-      "publishedAt": "2026-12-26T12:00:00Z",
-      "preview": {
-        "file": "68fd1ef6a6224918152cbee8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Quýt hồng Cần Thơ mất mùa vẫn hút khách nhờ mô hình 1 vườn, 2 nguồn thu",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/quyt-hong-can-tho-mat-mua-van-hut-khach-nho-mo-hinh-1-vuon-2-nguon-thu-100261226152347373.htm",
-      "publishedAt": "2026-12-26T11:54:00Z",
-      "preview": {
-        "file": "04098c6f3a29c78dd479c3fc.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Phú Quốc cần gì để bước vào ‘sân chơi du lịch’ toàn cầu sau APEC 2027?",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/phu-quoc-can-gi-de-buoc-vao-san-choi-du-lich-toan-cau-sau-apec-2027-100261226163512956.htm",
-      "publishedAt": "2026-12-26T10:47:00Z",
-      "preview": {
-        "file": "1e26405f9d7aa0d0c121e8cf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Phở ức bò hun khói có gì mà The New York Times nói ngon nhất nước Mỹ?",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/pho-uc-bo-hun-khoi-co-gi-ma-the-new-york-times-noi-ngon-nhat-nuoc-my-100261226172106711.htm",
-      "publishedAt": "2026-12-26T10:43:00Z",
-      "preview": {
-        "file": "2f07595f456d1661c16ca8be.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Samsung Spatial Signage: Giải pháp trưng bày 3D cho không gian bán lẻ",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/samsung-spatial-signage-giai-phap-trung-bay-3d-cho-khong-gian-ban-le-100261226120133362.htm",
-      "publishedAt": "2026-12-26T08:00:00Z",
-      "preview": {
-        "file": "e81f11a1c5e802b7556b8dc0.jpg",
         "source": "og"
       }
     },

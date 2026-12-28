@@ -1,504 +1,614 @@
 {
   "version": 1,
   "language": "ko",
-  "updatedAt": "2026-12-27T01:30:18Z",
-  "checkedAt": "2026-12-27T01:30:18Z",
+  "updatedAt": "2026-12-28T02:09:13Z",
+  "checkedAt": "2026-12-28T02:09:13Z",
   "items": [
     {
-      "topic": "culture",
-      "title": "HD현대중, 취약계층·공익기여자 대상 문화지원 확대",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224099600057",
-      "publishedAt": "2026-12-27T01:10:01Z",
+      "topic": "games",
+      "title": "Xbox를 휴대용으로 개조해 GTA 6 구동한 해외 게이머",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786448",
+      "publishedAt": "2026-12-28T02:05:22Z",
       "preview": {
-        "file": "b016251fbdd0578477896c56.jpg",
+        "file": "10dbb711d4c43dea73a5dd4c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "내 SNS 계정이 카드로, '클론 듀얼' 스팀에 무료 공개",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786465",
+      "publishedAt": "2026-12-28T01:56:51Z",
+      "preview": {
+        "file": "cc20d74f40c83369a4febd45.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "데메크·드래곤즈 도그마 디렉터, 내년 중 신작 공개한다",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786447",
+      "publishedAt": "2026-12-28T01:51:43Z",
+      "preview": {
+        "file": "38867bdffefb980823b33524.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "AI 데이터 센터 짓고 운영하고 주민 협상하는 타이쿤 출시",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786464",
+      "publishedAt": "2026-12-28T01:49:51Z",
+      "preview": {
+        "file": "6014aa03b41397dba7ef0096.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "[신간] 『어울려 이룬 삶』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201029",
+      "publishedAt": "2026-12-28T01:47:13Z",
+      "preview": {
+        "file": "0a2cf6f216332f621e4f85b8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "'39세에 10골' 에드가, K리그1 복귀 대구와 1년 재계약",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228063600007",
+      "publishedAt": "2026-12-28T01:46:59Z",
+      "preview": {
+        "file": "9d7eb96edea46563bb60c95a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "의정부시, 국제스케이트장 유치 추진위원회 출범",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228061600060",
+      "publishedAt": "2026-12-28T01:45:06Z",
+      "preview": {
+        "file": "65118ffadc2bda100ec71e0e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "영국박물관, 아프리카 원정 유물 91% '약탈' 전면 표기 안해",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228021900371",
+      "publishedAt": "2026-12-28T01:43:20Z",
+      "preview": {
+        "file": "8aa4da025f0d187b0756f79f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "간장 양파장아찌 만들기 양파절임 소스 여름 양파지 레시피",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088879",
+      "publishedAt": "2026-12-28T01:41:51Z",
+      "preview": {
+        "file": "b4530afc21d7a19e4f8aef6a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "1위는 GTA 6, 올해 판매량 상위권에 오른 게임은?",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786446",
+      "publishedAt": "2026-12-28T01:40:16Z",
+      "preview": {
+        "file": "8ca94722ec43231fa3f54b7a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "닭가슴살 닭칼국수 만들기 부추 닭칼국수 황금레시피 면요리",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088878",
+      "publishedAt": "2026-12-28T01:38:07Z",
+      "preview": {
+        "file": "6f6b5307048203520dbef93c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "붉은 양의 해 첫 일출은 응봉산에서…성동구 '해맞이 축제'",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228060300004",
+      "publishedAt": "2026-12-28T01:37:29Z",
+      "preview": {
+        "file": "3b4ee034e69c216b191ea8a7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "공사 중인 영덕군민테니스장 지붕막 강풍에 파손…응급조치 마쳐",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228058500053",
+      "publishedAt": "2026-12-28T01:35:00Z",
+      "preview": {
+        "file": "7d05e978256b1c1c901bcd34.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "[신간] 『소심한 사자들에게 니체가』",
+      "source": "독서신문",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201028",
+      "publishedAt": "2026-12-28T01:31:37Z",
+      "preview": {
+        "file": "52312927230cf7ed5820e08e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "설탕 없이 달콤매콤! 무화과 고추장 떡볶이 (무당 떡볶이)",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088877",
+      "publishedAt": "2026-12-28T01:31:02Z",
+      "preview": {
+        "file": "400c9ec0fabf121283d732af.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "베테랑 수비수 연제운, K리그1 강원으로…정경호 감독과 재회",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228058900007",
+      "publishedAt": "2026-12-28T01:30:19Z",
+      "preview": {
+        "file": "8bfd8d6f9be0d2f863aa0be6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "데모 공개했다 AI 복제당할라... 게임업계 두려움 확산",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786457",
+      "publishedAt": "2026-12-28T01:28:15Z",
+      "preview": {
+        "file": "beed73173f831da35cc66022.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "웹소설 원작 '세이렌' 뮤지컬로…박은태·김준수·전동석 캐스팅",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228045800005",
+      "publishedAt": "2026-12-28T01:26:34Z",
+      "preview": {
+        "file": "ad11d92658a2ee8e840fa7ca.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "12세 초등학생이 담배 피우는 드라마…OTT에선 왜 가능할까",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261227026800005",
+      "publishedAt": "2026-12-28T01:24:08Z",
+      "preview": {
+        "file": "b28c22f524cd6fcd59e4cd71.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "소고기 찹스테이크 레시피 소스 하나로 맛이 달라져요!",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088876",
+      "publishedAt": "2026-12-28T01:21:50Z",
+      "preview": {
+        "file": "ef7d63da68171f6ddb5693a0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "양양 낙산해변서 새해맞이 행사…공연·불꽃 쇼로 희망찬 출발",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228056300062",
+      "publishedAt": "2026-12-28T01:19:41Z",
+      "preview": {
+        "file": "0dd0296cfc8776c5af1ab4d5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "알배추 된장국",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088875",
+      "publishedAt": "2026-12-28T01:14:03Z",
+      "preview": {
+        "file": "32c792569b859efc6955d782.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "베이컨 김치볶음밥 레시피 진한 풍미 살려 만드는법",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088874",
+      "publishedAt": "2026-12-28T01:13:48Z",
+      "preview": {
+        "file": "3d298e29c8b399167d18dc15.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "포포비치 호주 축구대표팀 감독 사임…클럽팀 사령탑 복귀 도전",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228054300007",
+      "publishedAt": "2026-12-28T01:11:15Z",
+      "preview": {
+        "file": "4021ef21b5b943ee75a7150d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "바다 향 가득 멍게젓갈 만들기",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088873",
+      "publishedAt": "2026-12-28T01:06:50Z",
+      "preview": {
+        "file": "2085a96fccefe6af702e71c8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "대규모 공연 앞두고 숙박 예약 일방 취소하면 요금 2배 물어줘야",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228037000002",
+      "publishedAt": "2026-12-28T01:00:02Z",
+      "preview": {
+        "file": "d0f3dce8b38c8cd01f81544e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "덮밥요리 삼겹살 부타동 간장삼겹살조림 레시피",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088872",
+      "publishedAt": "2026-12-28T00:58:37Z",
+      "preview": {
+        "file": "dda6ea408f3f3456eda9e7e8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "올림픽 金 7개 배출한 '러시아 피겨 대모' 타라소바 별세",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228047500007",
+      "publishedAt": "2026-12-28T00:50:49Z",
+      "preview": {
+        "file": "721243713d399364c9a7438c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "속초 새해맞이 행사 31일 개최…불꽃놀이·축하 공연 마련",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228046000062",
+      "publishedAt": "2026-12-28T00:48:47Z",
+      "preview": {
+        "file": "bc5067dfb05928782d448416.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "채만식 '탁류' 배경지서 새해 맞자…군산시 해돋이 문화제",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228041300055",
+      "publishedAt": "2026-12-28T00:48:16Z",
+      "preview": {
+        "file": "66a4829f0e7a26da4fa64b8e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "국립현대미술관 학예연구실장에 류지연씨 임명",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228042600005",
+      "publishedAt": "2026-12-28T00:46:30Z",
+      "preview": {
+        "file": "c56ab0695cab9cc1b638b9e2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "달달한 겨울 시금치 시금치나물 레시피",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7088869",
+      "publishedAt": "2026-12-28T00:41:18Z",
+      "preview": {
+        "file": "02b9b5d4bc1347a07d979546.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "원주시·시의회, 만두축제 개선 논의…전통시장 연계 강화",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228042700062",
+      "publishedAt": "2026-12-28T00:40:31Z",
+      "preview": {
+        "file": "8c49517357d439bdabb8c6cc.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
+      "title": "머스크, '그록 4.8' 성능 공개...종합 지능 순위 26위서 6위로 껑충",
       "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218896",
-      "publishedAt": "2026-12-27T00:55:02Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218906",
+      "publishedAt": "2026-12-28T00:35:51Z",
       "preview": {
-        "file": "6968affe9609e418961a4938.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "느타리버섯볶음 레시피, 굴소스로 감칠맛 살린 버섯볶음",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7088809",
-      "publishedAt": "2026-12-27T00:48:44Z",
-      "preview": {
-        "file": "1207eee2ff803e4aaa24d9e1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "밥솥 초코케이크 카스테라와 케이크",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7088808",
-      "publishedAt": "2026-12-27T00:36:43Z",
-      "preview": {
-        "file": "86e7a79b7adc065aefb8f317.jpg",
+        "file": "765081ad45365ff951b54f3f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "밀양시, '문화도시 도약' 시립예술단 창단 추진…시민 의견 조사",
+      "title": "원주한지테마파크, 새해 첫 전시 '비움과 염원 사이'",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224145800052",
-      "publishedAt": "2026-12-27T00:35:00Z",
+      "url": "https://www.yna.co.kr/view/AKR20261228039500062",
+      "publishedAt": "2026-12-28T00:32:59Z",
       "preview": {
-        "file": "e9ba1fb5b11de41477dcc2ad.jpg",
+        "file": "5fbd395a25fb43e356a5a2f8.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "food",
-      "title": "알배추 훈제오리찜",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7088807",
-      "publishedAt": "2026-12-27T00:34:24Z",
+      "topic": "culture",
+      "title": "충주서 40여년 활동 이광주 사진작가, 작품 4천235점 기증",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228033300064",
+      "publishedAt": "2026-12-28T00:24:12Z",
       "preview": {
-        "file": "1803dbca93925bd98675eea2.jpg",
+        "file": "088ed7441a4652573a2628d5.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "'손흥민 넘어선' 맨시티 홀란, EPL 통산 149경기서 128골",
+      "title": "'승점 3에 몰린 빅4' 남자배구, 연말연시에도 선두 혈투",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227014900007",
-      "publishedAt": "2026-12-27T00:08:21Z",
+      "url": "https://www.yna.co.kr/view/AKR20261228034700007",
+      "publishedAt": "2026-12-28T00:22:19Z",
       "preview": {
-        "file": "63f1e6107c4333d7b28322a9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "비엔나소시지 볶음밥 만들기, 알록달록 채소 듬뿍 넣은 초간단 한 그릇 요리",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7088806",
-      "publishedAt": "2026-12-27T00:07:47Z",
-      "preview": {
-        "file": "f8faabc24312901abef1d91f.jpg",
+        "file": "5eb09236340cdf9d3b4bb538.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "다저스, 베테랑 내야수 토로 영입…김혜성 내야 경쟁 가속화",
+      "title": "K리그1 포항, 주전 골키퍼 황인재와 재계약",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227014200007",
-      "publishedAt": "2026-12-27T00:05:42Z",
+      "url": "https://www.yna.co.kr/view/AKR20261228033100007",
+      "publishedAt": "2026-12-28T00:12:49Z",
       "preview": {
-        "file": "56518e085d5d242ada259471.jpg",
+        "file": "74323f5829578869f9e46e50.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "호날두 뺀 알나스르, '골키퍼 알까기'로 ACLE 알와슬전 1-2 패배",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228029700007",
+      "publishedAt": "2026-12-28T00:03:08Z",
+      "preview": {
+        "file": "dc94dc26b2dd6df5af70e38d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "서울에 나타난 고래 월터, 뉴욕으로 향하는 이유",
+      "source": "그린피스",
+      "url": "https://www.greenpeace.org/korea/update/38979/blog-ocean-walterseoul/",
+      "publishedAt": "2026-12-28T00:00:15Z",
+      "preview": {
+        "file": "50b65dd8b0458a79612f7d63.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
+      "title": "[AI리더의 서가] 백엔드 개발자를 위한 시스템 설계 with 클로드 코드",
       "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
-      "publishedAt": "2026-12-27T00:02:00Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218775",
+      "publishedAt": "2026-12-28T00:00:00Z",
       "preview": {
-        "file": "362bfb02359dbc14f866b59e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "강원문화재단, 창립기념일 맞아 소통·화합의 장 마련",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227012300062",
-      "publishedAt": "2026-12-26T23:41:02Z",
-      "preview": {
-        "file": "48ff52f8fd77acf387c93600.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "'전 KIA 거포' 위즈덤, 일본프로야구 한신 입단",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227011900007",
-      "publishedAt": "2026-12-26T23:34:43Z",
-      "preview": {
-        "file": "22f6bf0357439c68f0bc7697.jpg",
+        "file": "7d4e298ad839db65bf872ea8.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "돼지고기육전 만드는법 대패삼겹살육전 만들기",
+      "title": "퍼지지 않는 소고기 떡국 끓이는 법 레시피 사골육수 활용 레시피 새해 음식",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7088805",
-      "publishedAt": "2026-12-26T23:14:18Z",
+      "url": "https://www.10000recipe.com/recipe/7088868",
+      "publishedAt": "2026-12-27T23:56:42Z",
       "preview": {
-        "file": "66b1305183ee82d0bb7fbcff.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "스키즈·한로로부터 마룬5까지…새해 벽두부터 풍성한 콘서트",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226050800005",
-      "publishedAt": "2026-12-26T23:00:00Z",
-      "preview": {
-        "file": "80e64cc19feac7e0a1b247e3.jpg",
+        "file": "294d28e8b50f9e4d6a429800.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "엄지성, 시즌 5호 도움·3경기 연속 공격포인트…스완지 무승부",
+      "title": "156㎞ 던진 MLB 마이애미 19세 유망주, 교통사고로 사망",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227007500007",
-      "publishedAt": "2026-12-26T22:44:40Z",
+      "url": "https://www.yna.co.kr/view/AKR20261228024200007",
+      "publishedAt": "2026-12-27T23:38:07Z",
       "preview": {
-        "file": "cee04de5e877307272a4b35d.jpg",
+        "file": "871a9e83bc633572af3a7700.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "캠퍼스서 싹틔운 사랑…괴물 투수 스킨스, 체조 스타 던과 약혼",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261228024000007",
+      "publishedAt": "2026-12-27T23:37:12Z",
+      "preview": {
+        "file": "bbb44218d108588863726bf8.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "닭가슴살 볶음밥 레시피, 자투리 채소로 만든 야채볶음밥",
+      "title": "당근 1개 기름에 구우면 생기는 일, 영양 흡수율 높이는 당근연근전",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7088804",
-      "publishedAt": "2026-12-26T22:44:12Z",
+      "url": "https://www.10000recipe.com/recipe/7088867",
+      "publishedAt": "2026-12-27T23:32:24Z",
       "preview": {
-        "file": "1ae043a5bcb3ca20ffced7e2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "[신년인터뷰] ⑬ 이원택 전북지사 \"압축성장 기회 잡도록 전심전력 뛰겠다\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224033600055",
-      "publishedAt": "2026-12-26T22:10:34Z",
-      "preview": {
-        "file": "13011f3ceba3cdef19171bdb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "김민수 3경기 연속골 폭발…선두 레인저스, 킬마녹 4-1 완파",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227006300007",
-      "publishedAt": "2026-12-26T22:05:52Z",
-      "preview": {
-        "file": "4bbb2bffe21862ecb3775bae.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "부산박물관, 유물 기증 체험·팔찌 만들기 체험 행사",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261227004900051",
-      "publishedAt": "2026-12-26T21:37:19Z",
-      "preview": {
-        "file": "dbf09447d0e9e7026dd047f1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "◇내일의 경기(28일)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225063900007",
-      "publishedAt": "2026-12-26T21:15:59Z"
-    },
-    {
-      "topic": "sports",
-      "title": "◇오늘의 경기(27일)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261225063800007",
-      "publishedAt": "2026-12-26T21:15:57Z"
-    },
-    {
-      "topic": "games",
-      "title": "SOOP, 내년 콘텐츠·이벤트 지원 총 120억 원으로 확대",
-      "source": "게임메카",
-      "url": "https://www.gamemeca.com/view.php?gid=1786422",
-      "publishedAt": "2026-12-26T17:53:15Z",
-      "preview": {
-        "file": "78e513cefe30bf15e31f703d.jpg",
+        "file": "c937001fcc0117bad3fe9b53.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "도토리가루요리 도토리요리 도토리부침개만들기 쫀득쫀득한도토리부침개 냉이부치무침과함께먹는도토리부침개",
+      "title": "크리스마스 홈파티음식 리스샐러드 만들기",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7088803",
-      "publishedAt": "2026-12-26T14:42:15Z",
+      "url": "https://www.10000recipe.com/recipe/7088866",
+      "publishedAt": "2026-12-27T23:24:30Z",
       "preview": {
-        "file": "0991fb1bd29bdea7265ec041.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "[포토] 유저 참여 공간 가득, SOOP 스트리머 대상 현장",
-      "source": "게임메카",
-      "url": "https://www.gamemeca.com/view.php?gid=1786413",
-      "publishedAt": "2026-12-26T14:34:28Z",
-      "preview": {
-        "file": "10ffbdb0f2905d28b29a55b6.jpg",
+        "file": "ee6a9718321270468378694d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "하프 뛰고 풀코스 행세… 韓인플루언서, 대만 마라톤서 망신",
+      "title": "페드루, 선발 복귀전서 해트트릭…첼시, 코번트리 3-1 제압",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226051000371",
-      "publishedAt": "2026-12-26T13:00:00Z",
+      "url": "https://www.yna.co.kr/view/AKR20261228018500007",
+      "publishedAt": "2026-12-27T23:05:21Z",
       "preview": {
-        "file": "53be2effc26b10ce6f35f40e.jpg",
+        "file": "49b4cb4b7dec4a09f9466d32.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "games",
-      "title": "SOOP 홍기석 부문장 \"플랫폼서 가장 중요한 건 커뮤니티\"",
-      "source": "게임메카",
-      "url": "https://www.gamemeca.com/view.php?gid=1786412",
-      "publishedAt": "2026-12-26T12:37:37Z",
+      "topic": "travel",
+      "title": "달콤한 도시, 홋카이도 오비히로",
+      "source": "트래비 해외여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56372",
+      "publishedAt": "2026-12-27T22:00:00Z",
       "preview": {
-        "file": "8b26ecbf2f938b26eb84d5ea.jpg",
+        "file": "a414e0e78d94228aa82a9957.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "food",
-      "title": "치즈가 쭉 늘어나는 가리비 치즈 그라탕",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7088801",
-      "publishedAt": "2026-12-26T12:08:38Z",
-      "preview": {
-        "file": "5ba7ca1c902097939fae11b7.jpg",
-        "source": "og"
-      }
+      "topic": "science",
+      "title": "2026년 12월 31일 일몰 및 2027년 1월 1일 일출시각 발표",
+      "source": "한국천문연구원",
+      "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/32527",
+      "publishedAt": "2026-12-27T15:00:00Z"
     },
     {
-      "topic": "sports",
-      "title": "세계 2위 안드레예바 vs 3위 사발렌카…'더 식스' 결승 격돌",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226042551007",
-      "publishedAt": "2026-12-26T11:57:49Z",
+      "topic": "science",
+      "title": "2027년도 주목할 천문현상",
+      "source": "한국천문연구원",
+      "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/32526",
+      "publishedAt": "2026-12-27T15:00:00Z"
+    },
+    {
+      "topic": "technology",
+      "title": "클로드, 하네스 스스로 고쳐 성능 향상...AI 7종 모두 자기개선 성공",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218905",
+      "publishedAt": "2026-12-27T10:47:27Z",
       "preview": {
-        "file": "0d68327680479873886dce62.jpg",
+        "file": "09e3bba2db40bf3a2d552a98.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
+      "title": "가와사키 CEO \"공장 양산용 휴머노이드 경쟁은 거의 무의미\"",
       "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
-      "publishedAt": "2026-12-26T11:52:36Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218904",
+      "publishedAt": "2026-12-27T10:20:02Z",
       "preview": {
-        "file": "7fe240b19c900cecc6b07b82.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "(원팬요리) 소고기 잡채",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7088800",
-      "publishedAt": "2026-12-26T11:42:30Z",
-      "preview": {
-        "file": "19f3b5405eec9efe63586b6c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "토마토 맛있게 먹는 방법",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7088799",
-      "publishedAt": "2026-12-26T11:34:22Z",
-      "preview": {
-        "file": "931bfffeebc34102eab7715d.jpg",
+        "file": "f0b142650045cb84ca15f2d1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "젠슨 황 \"네모트론으로 특화 AI 공략...범용 모델과 차별화\"",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
-      "publishedAt": "2026-12-26T11:33:58Z",
+      "title": "삼성전자, 고효율 히트펌프 냉난방시스템 ‘EHS 올인원’ 국내 출시",
+      "source": "삼성전자 뉴스룸",
+      "url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-%ea%b3%a0%ed%9a%a8%ec%9c%a8-%ed%9e%88%ed%8a%b8%ed%8e%8c%ed%94%84-%eb%83%89%eb%82%9c%eb%b0%a9%ec%8b%9c%ec%8a%a4%ed%85%9c-ehs-%ec%98%ac%ec%9d%b8%ec%9b%90-2",
+      "publishedAt": "2026-12-27T10:00:00Z",
       "preview": {
-        "file": "90c850a2e11c25b806e10aa6.jpg",
+        "file": "314684bbf20393f9840dac24.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "food",
-      "title": "맛없는 밤 요리 추천, 찐밤과 꿀만 있으면 완성되는 밤범벅",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7088798",
-      "publishedAt": "2026-12-26T11:25:50Z",
+      "topic": "technology",
+      "title": "[영상] 실외기 한 대로 사계절을, 삼성 EHS 히트펌프",
+      "source": "삼성전자 뉴스룸",
+      "url": "https://news.samsung.com/kr/%ec%98%81%ec%83%81-%ec%8b%a4%ec%99%b8%ea%b8%b0-%ed%95%9c-%eb%8c%80%eb%a1%9c-%ec%82%ac%ea%b3%84%ec%a0%88%ec%9d%84-%ec%82%bc%ec%84%b1-ehs-%ed%9e%88%ed%8a%b8%ed%8e%8c%ed%94%84",
+      "publishedAt": "2026-12-27T10:00:00Z",
       "preview": {
-        "file": "63a6c869286763404338bb8c.jpg",
+        "file": "42109e274d697d685b2194d0.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "food",
-      "title": "시금치무침 레시피 겨울 남해초 나물 다듬기 데치는 시간",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7088797",
-      "publishedAt": "2026-12-26T11:22:41Z",
+      "topic": "science",
+      "title": "[대덕단상]정치 초보들의 반란, '건너가는 사람들' 창당 '찻잔 속 태풍' 혹은 양당 독재를 깰 '태풍의 눈'?",
+      "source": "대덕넷",
+      "url": "https://www.hellodd.com/news/articleView.html?idxno=114359",
+      "publishedAt": "2026-12-27T07:40:00Z",
       "preview": {
-        "file": "b3f1725d62a60bb9ca3fe093.jpg",
+        "file": "bc5dccb9979979fca7a76643.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "culture",
-      "title": "화천산천어축제 서막 '선등거리'·실내얼음조각광장 개장",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226047600062",
-      "publishedAt": "2026-12-26T10:15:11Z",
+      "topic": "science",
+      "title": "[대한민국 기술혁신 명장면] 밥솥의 절대강자 된 쿠쿠전자",
+      "source": "대덕넷",
+      "url": "https://www.hellodd.com/news/articleView.html?idxno=114313",
+      "publishedAt": "2026-12-27T07:20:00Z",
       "preview": {
-        "file": "0690018ed281a258e9675e95.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "프로농구 정관장, 부상 공백 딛고 DB에 역전승…단독 선두로",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226040951007",
-      "publishedAt": "2026-12-26T09:37:56Z",
-      "preview": {
-        "file": "a4ed7980e541205e584aeec3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "캡콤, 바이오하자드 레퀴엠 스팀판 데누보 삭제",
-      "source": "게임메카",
-      "url": "https://www.gamemeca.com/view.php?gid=1786407",
-      "publishedAt": "2026-12-26T09:36:55Z",
-      "preview": {
-        "file": "314f8ddeab1d20725757c126.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "섀도우버스, AI 부정 막으려 대회 참가자 촬영 의무화",
-      "source": "게임메카",
-      "url": "https://www.gamemeca.com/view.php?gid=1786394",
-      "publishedAt": "2026-12-26T09:35:47Z",
-      "preview": {
-        "file": "bebceda22dfcc66c3faa7048.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "일본 질병분류, 게임장애 대신 ‘게임행동증’반영",
-      "source": "게임메카",
-      "url": "https://www.gamemeca.com/view.php?gid=1786393",
-      "publishedAt": "2026-12-26T09:35:10Z",
-      "preview": {
-        "file": "e58f9658994e8df1364a9e58.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "김단비 25점…여자농구 우리은행, 선두그룹에 1경기차 추격",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226040451007",
-      "publishedAt": "2026-12-26T09:07:49Z",
-      "preview": {
-        "file": "1827b00c2c1a43c2c83a2943.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "연말연시 뮤지컬계 대작·스타 총출동…'티켓 파워' 통할까",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226040200005",
-      "publishedAt": "2026-12-26T07:32:09Z",
-      "preview": {
-        "file": "87f157426a9e6f6ad6af3555.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "강유정 \"예술인 자녀돌봄센터 시설 개선…비수도권으로 확대\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226039100005",
-      "publishedAt": "2026-12-26T06:44:36Z",
-      "preview": {
-        "file": "2e84e994182ecc8e7794e955.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "[픽! 임실] 볼거리·먹거리 풍성한 산타축제",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226035200055",
-      "publishedAt": "2026-12-26T05:59:17Z",
-      "preview": {
-        "file": "cbdc0c4d50a93a4184dfb95d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "롤링, 드라마판 '해리포터' 호평…\"새 스네이프 좋아하게 될 것\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261226032700075",
-      "publishedAt": "2026-12-26T04:09:15Z",
-      "preview": {
-        "file": "280bb9b1db2ef9a30d9bb70e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "그라타주 회화 전시 '조종숙 초대전'…2026 울주아트 대미 장식",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224054800057",
-      "publishedAt": "2026-12-26T02:10:01Z",
-      "preview": {
-        "file": "c546059873adf17ca31f450f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "'태백산 눈축제' 내년 1월 30일부터 11일간 개최…포스터 공개",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261224143900062",
-      "publishedAt": "2026-12-26T01:10:00Z",
-      "preview": {
-        "file": "345d97c1c4fec2a00a0643d4.jpg",
+        "file": "9c2c03ca23de1c4f7b54f283.jpg",
         "source": "og"
       }
     },
@@ -510,6 +620,17 @@
       "publishedAt": "2026-12-24T08:00:00Z",
       "preview": {
         "file": "6a10662fa4d4dc7dd54b96bf.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "올해 슬램D 화려한 피날레···8인이 증명한 \"과학은 재밌다!\"",
+      "source": "대덕넷",
+      "url": "https://www.hellodd.com/news/articleView.html?idxno=114357",
+      "publishedAt": "2026-12-24T07:30:00Z",
+      "preview": {
+        "file": "6dfc887446d7651aa43f4d26.jpg",
         "source": "og"
       }
     },
@@ -550,28 +671,6 @@
       "publishedAt": "2026-12-24T06:15:00Z",
       "preview": {
         "file": "d051145ff12976a3899c7423.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "2035년 BCI 상용화 목표···과기정통부, 임상시험 지원 본격화",
-      "source": "대덕넷",
-      "url": "https://www.hellodd.com/news/articleView.html?idxno=114354",
-      "publishedAt": "2026-12-24T06:00:00Z",
-      "preview": {
-        "file": "5a160ac4203164e5f461f3ff.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "반도체로 끊어진 신경망 연결···KAIST, 신경 신호 전달·조절 성공",
-      "source": "대덕넷",
-      "url": "https://www.hellodd.com/news/articleView.html?idxno=114355",
-      "publishedAt": "2026-12-24T05:55:00Z",
-      "preview": {
-        "file": "5a905fed246c05fd45927c36.jpg",
         "source": "og"
       }
     },
@@ -638,13 +737,13 @@
       "publishedAt": "2026-12-24T01:39:19Z"
     },
     {
-      "topic": "science",
-      "title": "'과학기술 리더십' 강조 정당 탄생···'건너가는 사람들' 창당",
-      "source": "대덕넷",
-      "url": "https://www.hellodd.com/news/articleView.html?idxno=114351",
-      "publishedAt": "2026-12-24T01:06:39Z",
+      "topic": "travel",
+      "title": "여행자가 아리타 도자기를 읽는 방법 [일본 사가현 문화 기행 ②]",
+      "source": "트래비 해외여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56343",
+      "publishedAt": "2026-12-24T00:00:00Z",
       "preview": {
-        "file": "b6dc50ddb6400bf39a256d9b.jpg",
+        "file": "458d170a4a3569ab6cf43792.jpg",
         "source": "og"
       }
     },
@@ -656,17 +755,6 @@
       "publishedAt": "2026-12-23T08:00:00Z",
       "preview": {
         "file": "5570fc6ddc740e86ed67d93a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "[인포그래픽] 스마트 TV 10여 년, 삼성전자가 여는 TV의 다음 시대",
-      "source": "삼성전자 뉴스룸",
-      "url": "https://news.samsung.com/kr/%ec%9d%b8%ed%8f%ac%ea%b7%b8%eb%9e%98%ed%94%bd-%ec%8a%a4%eb%a7%88%ed%8a%b8-tv-10%ec%97%ac-%eb%85%84-%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90%ea%b0%80-%ec%97%ac%eb%8a%94-tv%ec%9d%98-%eb%8b%a4%ec%9d%8c",
-      "publishedAt": "2026-12-23T08:00:00Z",
-      "preview": {
-        "file": "3ba113e00b1922f1ef570423.jpg",
         "source": "og"
       }
     },
@@ -689,17 +777,6 @@
       "publishedAt": "2026-12-22T23:00:00Z",
       "preview": {
         "file": "00baeaf7a29063ae19b6eaed.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "[영상] ‘더 퍼스트 룩 2027’에서 만날 새로운 경험의 시작, 비스포크 AI",
-      "source": "삼성전자 뉴스룸",
-      "url": "https://news.samsung.com/kr/%ec%98%81%ec%83%81-%eb%8d%94-%ed%8d%bc%ec%8a%a4%ed%8a%b8-%eb%a3%a9-2027%ec%97%90%ec%84%9c-%eb%a7%8c%eb%82%a0-%ec%83%88%eb%a1%9c%ec%9a%b4-%ea%b2%bd%ed%97%98%ec%9d%98-%ec%8b%9c",
-      "publishedAt": "2026-12-22T11:00:00Z",
-      "preview": {
-        "file": "65ee50374905f8b15d82afa3.jpg",
         "source": "og"
       }
     },
@@ -920,39 +997,6 @@
       "publishedAt": "2026-12-16T05:10:41Z"
     },
     {
-      "topic": "books",
-      "title": "[신간] 『나중엔 다들 반대했었다고 말할 것이다』",
-      "source": "독서신문",
-      "url": "https://www.readersnews.com/news/articleView.html?idxno=200995",
-      "publishedAt": "2026-12-16T02:21:07Z",
-      "preview": {
-        "file": "14a5c71a9b2f50983c72ae11.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "books",
-      "title": "[신간] 『우리의 슬픔은 날개도 지느러미도 없어서』",
-      "source": "독서신문",
-      "url": "https://www.readersnews.com/news/articleView.html?idxno=200994",
-      "publishedAt": "2026-12-16T02:01:06Z",
-      "preview": {
-        "file": "5b2c249b59ecb98643855963.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "그린피스의 새로운 환경감시선, 처음으로 바다에 뜨다",
-      "source": "그린피스",
-      "url": "https://www.greenpeace.org/korea/update/38965/blog-etc-new-ship/",
-      "publishedAt": "2026-12-15T09:01:54Z",
-      "preview": {
-        "file": "cd5f25ceb7f9d800a16ee4a1.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
       "title": "언틸 던 2, 신규 게임플레이 및 사운드트랙 상세 정보 공개",
       "source": "플레이스테이션 블로그",
@@ -1026,28 +1070,6 @@
       "publishedAt": "2026-12-11T04:43:42Z",
       "preview": {
         "file": "9635f98200b9c94d55e40783.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "10년 차 여행 기자가 살아보고 싶은 도시는 어딜까?",
-      "source": "트래비 해외여행",
-      "url": "https://www.travie.com/news/articleView.html?idxno=56291",
-      "publishedAt": "2026-12-11T02:29:19Z",
-      "preview": {
-        "file": "08f1ae5d17050bb4f4049e3f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "덴마크 코펜하겐에 남은 왕실의 시간",
-      "source": "트래비 해외여행",
-      "url": "https://www.travie.com/news/articleView.html?idxno=56290",
-      "publishedAt": "2026-12-09T08:14:44Z",
-      "preview": {
-        "file": "cd3928bff3fc9bc6af328493.jpg",
         "source": "og"
       }
     },
@@ -1129,17 +1151,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "암흑물질은 정말 우리가 생각하는 ‘물질’일까?",
-      "source": "한국천문연구원",
-      "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/32486",
-      "publishedAt": "2026-10-27T15:00:00Z",
-      "preview": {
-        "file": "8e754c4bd0b63aa88074a9b3.jpg",
-        "source": "article"
-      }
-    },
-    {
       "topic": "travel",
       "title": "제주 원도심 야경 산책",
       "source": "트래비 국내여행",
@@ -1159,17 +1170,6 @@
       "preview": {
         "file": "d4fefc8b5aad9f5b51130a46.jpg",
         "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "천문연, 유럽과 손잡고 목성 탐사선 정밀 추적 나선다",
-      "source": "한국천문연구원",
-      "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/32472",
-      "publishedAt": "2026-10-12T15:00:00Z",
-      "preview": {
-        "file": "66b3011865afdedfc255119c.jpg",
-        "source": "article"
       }
     }
   ]

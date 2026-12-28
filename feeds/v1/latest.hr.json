@@ -1,61 +1,61 @@
 {
   "version": 1,
   "language": "hr",
-  "updatedAt": "2026-12-27T01:32:36Z",
-  "checkedAt": "2026-12-27T01:32:36Z",
+  "updatedAt": "2026-12-28T02:12:37Z",
+  "checkedAt": "2026-12-28T02:12:37Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Maresca: Donnarumma bi mogao na klupu. Ne možemo primati ovako glupe golove",
-      "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/maresca-donnarumma-bi-mogao-na-klupu-ne-mozemo-primati-ovako-glupe-golove/2872985.aspx",
-      "publishedAt": "2026-12-26T22:43:00Z",
+      "topic": "technology",
+      "title": "Nova Mreža: Tko nam prijeti i kako to saznati na vrijeme?",
+      "source": "Bug",
+      "url": "https://www.bug.hr/izdavastvo/nova-mreza-tko-nam-prijeti-i-kako-to-saznati-na-vrijeme-65515",
+      "publishedAt": "2026-12-28T00:25:00Z",
       "preview": {
-        "file": "fda8d12d15e15ad828ef8f20.jpg",
+        "file": "fe71d6ea5d46bae2b808dc8c.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "I Jakirović je pretjerao za blagdane 😂",
+      "title": "Arteta: Uvukli su nas u prljavu utakmicu",
       "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/jakirovic-se-oglasio-i-nasmijao-fanove-znate-kako-je-to-za-blagdane/2872984.aspx",
-      "publishedAt": "2026-12-26T22:27:00Z",
+      "url": "https://www.index.hr/sport/clanak/arteta-uvukli-su-nas-u-prljavu-utakmicu/2873244.aspx",
+      "publishedAt": "2026-12-27T22:21:00Z",
       "preview": {
-        "file": "af5b8c05f19a3f56f5b0b7a7.jpg",
+        "file": "f1f375cd35052f5a28f30e26.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Hrvatski šahist senzacionalno otvorio Svjetsko prvenstvo",
+      "title": "Olić o Modriću: Ja sam se smijao, a on nije mogao normalno jesti",
       "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/hrvatski-sahist-senzacionalno-otvorio-svjetsko-prvenstvo/2872980.aspx",
-      "publishedAt": "2026-12-26T22:06:00Z",
+      "url": "https://www.index.hr/sport/clanak/olic-o-modricu-ja-sam-se-smijao-a-on-nije-mogao-normalno-jesti/2873236.aspx",
+      "publishedAt": "2026-12-27T22:07:00Z",
       "preview": {
-        "file": "eacc72f51aacdc4f567a9370.jpg",
+        "file": "dfac9a27c58101306c04b6ed.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Vušković pokazao modricu na oku i otkrio što se dogodilo: Nikad više",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/vuskovic-pokazao-modricu-na-oku-i-otkrio-sto-se-dogodilo-nikad-vise/2873238.aspx",
+      "publishedAt": "2026-12-27T21:54:00Z",
+      "preview": {
+        "file": "c0dff63abd6ab4b79b16dd62.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Podatkovni centri sele na pučinu – vjetar ih napaja, more hladi",
+      "title": "Nakon helikoptera na Marsu stižu dronovi koji \"skaču\" po Mjesecu",
       "source": "Bug",
-      "url": "https://www.bug.hr/data-centri/podatkovni-centri-sele-na-pucinu--vjetar-ih-napaja-more-hladi-65481",
-      "publishedAt": "2026-12-26T19:15:00Z",
+      "url": "https://www.bug.hr/dronovi/nakon-helikoptera-na-marsu-stizu-dronovi-koji-skacu-po-mjesecu-65500",
+      "publishedAt": "2026-12-27T19:01:00Z",
       "preview": {
-        "file": "23e5a4614d40c52a5dcfd133.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "AI agenti planiraju vjenčanje, a papa pita gdje je tu čovjek",
-      "source": "Bug",
-      "url": "https://www.bug.hr/dogadjaji/ai-agenti-planiraju-vjencanje-a-papa-pita-gdje-je-tu-covjek-65483",
-      "publishedAt": "2026-12-26T18:33:00Z",
-      "preview": {
-        "file": "c707e06c726cce5a5cf4e461.jpg",
+        "file": "41b1db6677ad5a550d815f92.jpg",
         "source": "og"
       }
     },

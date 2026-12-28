@@ -1,105 +1,101 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-27T01:33:37Z",
-  "checkedAt": "2026-12-27T01:33:37Z",
+  "updatedAt": "2026-12-28T02:13:36Z",
+  "checkedAt": "2026-12-28T02:13:36Z",
   "items": [
     {
       "topic": "games",
-      "title": "ولو موج جدید محرومیت‌های دائمی بازیکنان متقلب Dota 2 را آغاز کرد",
+      "title": "فناوری Path Tracing به نسخه غیررسمی بازی Bloodborne اضافه شد",
       "source": "گیمفا",
-      "url": "https://gamefa.com/1650152/valve-permanently-bans-dota-2-cheaters/",
-      "publishedAt": "2026-12-27T01:01:56Z",
+      "url": "https://gamefa.com/1650554/bloodborne-path-tracing-mod-public-release/",
+      "publishedAt": "2026-12-28T01:32:31Z",
       "preview": {
-        "file": "d897c0931629618900bc3553.jpg",
+        "file": "0ab098ddc7b441a4321443b1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "تماشا کنید: همکاری فورتنایت و ارباب حلقه‌ها رسماً معرفی شد؛ بازیکنان به مصاف سائورون می‌روند",
+      "title": "پورت غیررسمی Red Dead Redemption 2 با پشتیبانی از ۶۰ فریم‌برثانیه و وضوح 4K بومی برای PS5 منتشر شد",
       "source": "گیمفا",
-      "url": "https://gamefa.com/1650149/fortnite-lord-of-the-rings-crossover-trailer/",
-      "publishedAt": "2026-12-26T23:02:18Z",
+      "url": "https://gamefa.com/1650552/red-dead-redemption-2-unofficial-ps5-port/",
+      "publishedAt": "2026-12-28T01:23:44Z",
       "preview": {
-        "file": "a55e968207c8807e66510f9f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "بیش‌از هزار اعتبارسنج اتریوم پس از رخنه‌ای امنیتی از فعالیت بازماندند",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/cryptocurrency/473804-launchnodes-lido-validators-exit-breach/",
-      "publishedAt": "2026-12-26T23:00:00Z",
-      "preview": {
-        "file": "1332c66aca046f20afaad71a.jpg",
+        "file": "ebf1a26b3952eddc8531b6e0.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "سریال Harry Potter بیشترین بیننده بریتانیایی شبکه HBO را از زمان پایان Game of Thrones به خود اختصاص داد",
+      "title": "تهیه‌کننده Silent Hill پنج بازی برتر سال ۲۰۲۶ را از دیدگاه خود معرفی کرد",
       "source": "گیمفا",
-      "url": "https://gamefa.com/1650144/harry-potter-hbo-uk-viewership-record/",
-      "publishedAt": "2026-12-26T22:42:50Z",
+      "url": "https://gamefa.com/1650550/silent-hill-producer-top-five-games-2026/",
+      "publishedAt": "2026-12-28T01:13:05Z",
       "preview": {
-        "file": "b95dc2f02608616bd329322b.jpg",
+        "file": "451c6f96d911238350d114f0.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "دردسر در مدار عطارد؛ سپر خورشیدی فضاپیمای دو میلیارد دلاری بپی‌کلمبو جدا نشده است",
+      "title": "آنر با یک موبایل عریض از طراحی متداول گوشی‌های هوشمند فاصله می‌گیرد",
       "source": "زومیت",
-      "url": "https://www.zoomit.ir/space/473874-bepicolombo-sunshield-deployment-failure/",
-      "publishedAt": "2026-12-26T20:29:00Z",
+      "url": "https://www.zoomit.ir/mobile/473893-honor-800-wide-screen-leak/",
+      "publishedAt": "2026-12-27T23:10:00Z"
+    },
+    {
+      "topic": "technology",
+      "title": "باتری در حد پاوربانک؛ کیبورد مکانیکی جدید آئولا با شارژدهی چهاربرابری از راه رسید",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/accessories/473889-aula-f75-v2-mechanical-keyboard/",
+      "publishedAt": "2026-12-27T21:45:00Z",
       "preview": {
-        "file": "2b872a699054f7ec7a751117.jpg",
+        "file": "5bfacc6f8054068334170430.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "موفقیت چشمگیر واکسن سرطان معده در موش‌ها؛ گام بعدی آزمایش روی انسان است",
+      "title": "راهنمای رصد آسمان زمستان؛ چگونه ستارگان و صورت‌های فلکی را بدون تلسکوپ پیدا کنیم؟",
       "source": "دیجیاتو",
-      "url": "https://digiato.com/health/experimental-vaccine-may-protect-against-stomach-cancer",
-      "publishedAt": "2026-12-26T19:30:00Z",
+      "url": "https://digiato.com/astronomy/how-to-find-stars-and-constellations-in-winter",
+      "publishedAt": "2026-12-27T19:30:00Z",
       "preview": {
-        "file": "1a96694866a0fbd018d09d66.jpg",
+        "file": "3f47064bb5fae2556058d316.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "کوروش بزرگ در کتاب مقدس یهودیان؛ چرا تنها غیریهودی است که لقب «مسیح خداوند» گرفت؟",
+      "title": "روزی که ایران در نقشه‌ جهان جایگزین پرشیا شد",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/history-art-culture/311929-cyrus-anointed-hebrew-bible/",
-      "publishedAt": "2026-12-26T19:30:00Z",
+      "url": "https://www.kojaro.com/history-art-culture/312212-how-iran-replaced-persia-in-1935/",
+      "publishedAt": "2026-12-27T17:30:00Z",
       "preview": {
-        "file": "0656a912eedd36241dfd0966.jpg",
+        "file": "3be2a18a74d701eb7eaa482e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "محوطه‌ی مقدس و مسجد اتابکی پاسارگاد؛ از نیایشگاه بی‌سقف هخامنشی تا مشهد مادر سلیمان",
+      "title": "شکوفه‌های گیلاس ژاپن در سال ۲۰۲۷ زودتر از همیشه می‌شکفند؛ پیش‌بینی کامل ساکورا",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/history-art-culture/311919-pasargadae-sacred-precinct-and-mosque/",
-      "publishedAt": "2026-12-26T18:30:00Z",
+      "url": "https://www.kojaro.com/news/311722-japan-cherry-blossom-forecast-2027/",
+      "publishedAt": "2026-12-27T16:30:00Z",
       "preview": {
-        "file": "f54a5e236a8b080b4272c846.jpg",
+        "file": "81bade243ab3ec4ff5dec2ce.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "رونمایی از میراث سه‌بعدی کجارو؛ در پنج بنای تاریخی ایران پیش از ویرانی قدم بزنید",
+      "title": "طرح زوج و فرد تهران تمدید شد",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/iran-wonders/312134-kojaro-3d-heritage-launch/",
-      "publishedAt": "2026-12-26T17:30:00Z",
+      "url": "https://www.kojaro.com/news/312211-tehran-odd-even-traffic-restrictions/",
+      "publishedAt": "2026-12-27T15:50:12Z",
       "preview": {
-        "file": "c0ea19d40f881e6f382cea82.jpg",
+        "file": "4fc301ba361010bb6c9b07dc.jpg",
         "source": "og"
       }
     },
