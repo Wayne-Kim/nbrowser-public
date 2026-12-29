@@ -1,50 +1,61 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2026-12-28T02:11:40Z",
-  "checkedAt": "2026-12-28T02:11:40Z",
+  "updatedAt": "2026-12-29T00:06:51Z",
+  "checkedAt": "2026-12-29T00:06:51Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Роботы всё больше похожи на людей: AGIBOT показала робота-девушку NORA",
+      "title": "Смартфон с аппаратными выключателями камеры, микрофона и модема. Представлен необычный Furi Labs FLX1X, он работает на Linux",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/27/roboty-vse-bolse-poxozi-na-liudei-agibot-pokazala-robota-devusku-nora.html",
-      "publishedAt": "2026-12-27T18:22:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/28/smartfon-s-apparatnymi-vykliucateliami-kamery-mikrofona-i-modema-predstavlen-neobycnyi-furi-labs-flx1x-on-rabotaet-na-linux.html",
+      "publishedAt": "2026-12-28T20:40:00Z",
       "preview": {
-        "file": "eceb1d84a7d1b1b1b21bd2bc.jpg",
+        "file": "dd5dc5128b258b3ecce58d69.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "ChatGPT и Codex помогли разблокировать скрытые возможности OLED-монитора MSI: яркости стало больше, мерцания — меньше",
+      "title": "Азербайджан выпустил первые шесть космических стартапов",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/27/chatgpt-i-codex-pomogli-razblokirovat-skrytye-vozmoznosti-oled-monitora-msi-iarkosti-stalo-bolse-mercaniia-mense.html",
-      "publishedAt": "2026-12-27T18:02:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/28/azerbaidzan-vypustil-pervye-sest-kosmiceskix-startapov.html",
+      "publishedAt": "2026-12-28T20:30:00Z",
       "preview": {
-        "file": "b1ba7f10cbf4ac562d19da74.jpg",
+        "file": "4cdb2ebb7ef017b91b22cd67.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Intel Crescent Island D270 со 160 ГБ памяти выдает больше 2000 токенов в секунду в Qwen4-35B-A3B — этот ускоритель может «убить» Nvidia RTX PRO 6000 Blackwell",
+      "title": "IP64, спутниковая связь и больше двух дней на одной зарядке: бюджетный Galaxy A18 5G засветился на сайте Samsung",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/27/intel-crescent-island-d270-so-160-gb-pamiati-vydaet-bolse-2000-tokenov-v-sekundu-v-qwen4-35b-a3b-etot-uskoritel-mozet-ubit-nvidia-rtx-pro-6000-blackwell.html",
-      "publishedAt": "2026-12-27T17:42:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/28/ip64-sputnikovaia-sviaz-i-bolse-dvux-dnei-na-odnoi-zariadke-biudzetnyi-galaxy-a18-5g-zasvetilsia-na-saite-samsung.html",
+      "publishedAt": "2026-12-28T20:28:00Z",
       "preview": {
-        "file": "5391ed078f89b41ee49566bb.jpg",
+        "file": "1d93f3306e1ab521f6b4ea04.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Зомби-выживач про «здравый смысл» Zeverland выйдет в раннем доступе 17 февраля 2027-го",
-      "source": "StopGame",
-      "url": "https://stopgame.ru/newsdata/74024/zombi_vyzhivach_pro_zdravyy_smysl_zeverland_vyydet_v_rannem_dostupe_17_fevralya_2027_go",
-      "publishedAt": "2026-12-27T16:35:52Z",
+      "title": "Средневековая песочница The End of History выйдет из раннего доступа 11 января",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171043/srednevekovaya-pesochnitsa-the-end-of-history-vyijdet-iz-rannego-dostupa-11-yanvarya/",
+      "publishedAt": "2026-12-28T16:54:00Z",
       "preview": {
-        "file": "3262a30cefa8122e173ae089.jpg",
+        "file": "813bdebd0865350898ec1f33.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Анонс Ever Fables — мрачной сказки о спасении животных",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh",
+      "publishedAt": "2026-12-28T15:43:54Z",
+      "preview": {
+        "file": "123c9f903f566a476d392708.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-27T16:04:25Z",
       "preview": {
         "file": "64da1139cd505ab6b1232cd4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Инсайд: Sea of Thieves переносят на Unreal Engine 5",
-      "source": "StopGame",
-      "url": "https://stopgame.ru/newsdata/74023/insayd_sea_of_thieves_perenosyat_na_unreal_engine_5",
-      "publishedAt": "2026-12-26T11:33:48Z",
-      "preview": {
-        "file": "9b8fa2406a7aa8d78cc716ae.jpg",
         "source": "og"
       }
     },

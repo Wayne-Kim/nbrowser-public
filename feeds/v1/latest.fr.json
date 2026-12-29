@@ -1,17 +1,83 @@
 {
   "version": 1,
   "language": "fr",
-  "updatedAt": "2026-12-28T02:10:59Z",
-  "checkedAt": "2026-12-28T02:10:59Z",
+  "updatedAt": "2026-12-29T00:06:22Z",
+  "checkedAt": "2026-12-29T00:06:22Z",
   "items": [
     {
       "topic": "science",
-      "title": "La peur peut nous faire accepter des décisions politiques que nous aurions refusées en temps normal : voici pourquoi",
+      "title": "Après 20 ans d’observations de Hubble, les astronomes découvrent ce que cache cette étrange planète naine en forme d’œuf aux confins du Système solaire",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/sante/actualites/psychologie-peur-peut-nous-faire-accepter-decisions-politiques-nous-aurions-refusees-temps-normal-voici-140007/",
-      "publishedAt": "2026-12-27T20:00:00Z",
+      "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-apres-20-ans-observations-hubble-astronomes-decouvrent-ce-cache-cette-etrange-planete-naine-forme-oeuf-confins-systeme-solaire-140553/",
+      "publishedAt": "2026-12-28T20:08:45Z",
       "preview": {
-        "file": "02aee1d522ef3a17138267db.jpg",
+        "file": "e6b6a93c4fe81ea11c6c0b81.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Une historienne se plonge dans des livres de cuisine du Moyen Âge : elle y retrouve des gestes et des préparations qui rappellent les recettes de nos grands-mères",
+      "source": "Futura",
+      "url": "https://www.futura-sciences.com/sciences/actualites/moyen-age-historienne-plonge-livres-cuisine-moyen-age-elle-y-retrouve-gestes-preparations-rappellent-recettes-nos-grands-meres-140560/",
+      "publishedAt": "2026-12-28T19:07:25Z",
+      "preview": {
+        "file": "7bf1bb479895e7388190524d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Alzheimer : les variants génétiques courants pèsent plus qu'estimé, révèle une étude sur 2,8 millions de personnes",
+      "source": "Futura",
+      "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-alzheimer-variants-genetiques-courants-pesent-plus-questime-revele-etude-28-millions-personnes-k8p9-140468/",
+      "publishedAt": "2026-12-28T17:00:00Z",
+      "preview": {
+        "file": "2025d84ce5d86c01ea1a3324.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Explosion dans une mine souterraine de potasse à Mboukoumassi, au Congo",
+      "source": "Mongabay",
+      "url": "https://fr.mongabay.com/2026/12/explosion-dans-une-mine-souterraine-de-potasse-a-mboukoumassi-au-congo/",
+      "publishedAt": "2026-12-28T16:34:29Z",
+      "preview": {
+        "file": "6e83e20a26432c42b6b45cd8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Comment les jeux indés modernes s’inspirent de l’ère PlayStation originale",
+      "source": "PlayStation.Blog France",
+      "url": "https://blog.fr.playstation.com/2026/12/28/comment-les-jeux-indes-modernes-sinspirent-de-lere-playstation-originale/",
+      "publishedAt": "2026-12-28T16:04:11Z",
+      "preview": {
+        "file": "d8d1964f93849461e6e0708d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Madagascar et Vantara : Un accord de conservation de 10 ans qui fait débat",
+      "source": "Mongabay",
+      "url": "https://fr.mongabay.com/2026/12/madagascar-et-vantara-un-accord-de-conservation-de-10-ans-qui-fait-debat/",
+      "publishedAt": "2026-12-28T12:03:10Z",
+      "preview": {
+        "file": "40190fb14e388c538505f508.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Au Togo, découverte d’un loir potentiellement inconnu avec l’appui des populations locales",
+      "source": "Mongabay",
+      "url": "https://fr.mongabay.com/2026/12/au-togo-decouverte-dun-loir-potentiellement-inconnu-avec-lappui-des-populations-locales/",
+      "publishedAt": "2026-12-28T09:40:53Z",
+      "preview": {
+        "file": "99a6ac593bdfdd17fb1a819d.jpg",
         "source": "og"
       }
     },
@@ -23,28 +89,6 @@
       "publishedAt": "2026-12-27T19:16:09Z",
       "preview": {
         "file": "831b7ab45b4dc9cbd1be0beb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Rétrospective 2026 : les robots humanoïdes ont fait des progrès spectaculaires, mais le véritable saut reste à venir",
-      "source": "Futura",
-      "url": "https://www.futura-sciences.com/tech/actualites/robot-retrospective-2026-robots-humanoides-ont-fait-progres-spectaculaires-mais-veritable-saut-reste-venir-140095/",
-      "publishedAt": "2026-12-27T19:01:35Z",
-      "preview": {
-        "file": "b2ebeaa39f508f4fe3e44029.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Dans la Silicon Valley, les sorcières s'invitent dans la course à l'intelligence artificielle",
-      "source": "Futura",
-      "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-silicon-valley-sorcieres-invitent-course-intelligence-artificielle-140548/",
-      "publishedAt": "2026-12-27T18:00:00Z",
-      "preview": {
-        "file": "36b9cb05c3679fa4926edbda.jpg",
         "source": "og"
       }
     },
@@ -71,39 +115,6 @@
       }
     },
     {
-      "topic": "nature",
-      "title": "Top 5 de nos vidéos qui mettent en lumière des solutions environnementales en 2026",
-      "source": "Mongabay",
-      "url": "https://fr.mongabay.com/2026/12/top-5-de-nos-videos-qui-mettent-en-lumiere-des-solutions-environnementales-en-2026/",
-      "publishedAt": "2026-12-25T08:00:42Z",
-      "preview": {
-        "file": "32950bdb12b8804ad4b99c19.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Congo : Les premières aires marines protégées sous la pression du pétrole offshore",
-      "source": "Mongabay",
-      "url": "https://fr.mongabay.com/2026/12/congo-les-premieres-aires-marines-protegees-sous-la-pression-du-petrole-offshore/",
-      "publishedAt": "2026-12-24T08:30:23Z",
-      "preview": {
-        "file": "1fcb51c6d8f6c3b5b82e6b59.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Top 3 de nos podcasts 2026 à écouter pendant que vous cuisinez vos repas de fêtes",
-      "source": "Mongabay",
-      "url": "https://fr.mongabay.com/2026/12/top-3-de-nos-podcasts-2026-a-ecouter-pendant-que-vous-cuisinez-vos-repas-de-fetes/",
-      "publishedAt": "2026-12-24T08:00:18Z",
-      "preview": {
-        "file": "c15c9dec283a06a67a07721e.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
       "title": "Dans les coulisses d’Échos de Spencer avec le producteur de Resident Evil Requiem, précommandes ouvertes dès aujourd’hui",
       "source": "PlayStation.Blog France",
@@ -122,17 +133,6 @@
       "publishedAt": "2026-12-22T16:01:13Z",
       "preview": {
         "file": "7edc5ecccabd4d5b3a1ab16a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Les mods de S.T.A.L.K.E.R. 2 arrivent sur PS5, et vous pouvez les installer dès aujourd’hui",
-      "source": "PlayStation.Blog France",
-      "url": "https://blog.fr.playstation.com/2026/12/21/les-mods-de-s-t-a-l-k-e-r-2-arrivent-sur-ps5-et-vous-pouvez-les-installer-des-aujourdhui/",
-      "publishedAt": "2026-12-21T15:01:13Z",
-      "preview": {
-        "file": "5446f718d407d92c34f9c07e.jpg",
         "source": "og"
       }
     },

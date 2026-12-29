@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "uk",
-  "updatedAt": "2026-12-28T02:13:34Z",
-  "checkedAt": "2026-12-28T02:13:34Z",
+  "updatedAt": "2026-12-29T00:09:01Z",
+  "checkedAt": "2026-12-29T00:09:01Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Лунін захищатиме ворота «Реала» в 1/8 фіналу Кубка Іспанії",
+      "topic": "culture",
+      "title": "Київський рейтинг «Театральний інфобум - 2026» оголосив переможців",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4199439-lunin-zahisatime-vorota-reala-v-18-finalu-kubka-ispanii.html",
-      "publishedAt": "2026-12-28T01:56:00Z",
+      "url": "https://www.ukrinform.ua/rubric-culture/4199706-kiivskij-rejting-teatralnij-infobum-2026-ogolosiv-peremozciv.html",
+      "publishedAt": "2026-12-28T18:04:00Z",
       "preview": {
-        "file": "6baf36bb673306f5e263bceb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Українець Забарний увійшов до «Команди року» футбольного чемпіонату Франції",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4199435-ukrainec-zabarnij-uvijsov-do-komandi-roku-futbolnogo-cempionatu-francii.html",
-      "publishedAt": "2026-12-27T21:19:00Z",
-      "preview": {
-        "file": "019476eea0d68fda5dab4a4c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Чемпіонат України з хокею: «Сокіл» переміг «Кременчук»",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4199429-cempionat-ukraini-z-hokeu-sokil-peremig-kremencuk.html",
-      "publishedAt": "2026-12-27T19:45:00Z",
-      "preview": {
-        "file": "615f707473502eb87f4df46a.jpg",
+        "file": "0f23578bebc399925e425ec0.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "«Ханума» зі Штергресу",
+      "title": "Довженко, Кисілевська та Мілн: які автори стануть суспільним надбанням у 2027 році",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4198941-hanuma-zi-stergresu.html",
-      "publishedAt": "2026-12-27T08:00:00Z",
+      "url": "https://www.ukrinform.ua/rubric-culture/4199685-dovzenko-kisilevska-ta-miln-aki-avtori-stanut-suspilnim-nadbannam-u-2027-roci.html",
+      "publishedAt": "2026-12-28T16:44:00Z",
       "preview": {
-        "file": "fdeef4ba35542e4cdc6a73cd.jpg",
+        "file": "4ad08533ec4bd21b1724ec05.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Ребров офіційно став головним тренером клубу «Аль-Вахда» з ОАЕ",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4199617-sergij-rebrov-oficijno-stav-golovnim-trenerom-klubu-alvahda-z-oae.html",
+      "publishedAt": "2026-12-28T13:13:00Z",
+      "preview": {
+        "file": "afae7dca8ca94a04b107a10a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Снігур найпереконливіше за всіх у сезоні здобула титул WTA 125",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4199606-snigur-najperekonlivise-za-vsih-u-sezoni-zdobula-titul-wta-125.html",
+      "publishedAt": "2026-12-28T12:47:12Z",
+      "preview": {
+        "file": "6d2bd9279781f9783cebf8cb.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Джоан Роулінг високо оцінила серіал про Гаррі Поттера",
+      "title": "У Франківську вперше показали виставу для немовлят, яку створили за підтримки проєкту «Тисячовесна»",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4199219-dzoan-rouling-visoko-ocinila-serial-pro-garri-pottera.html",
-      "publishedAt": "2026-12-27T02:12:00Z",
+      "url": "https://www.ukrinform.ua/rubric-culture/4199595-u-frankivsku-vperse-pokazali-vistavu-dla-nemovlat-aku-stvorili-za-pidtrimki-proektu-tisacovesna.html",
+      "publishedAt": "2026-12-28T12:21:00Z",
       "preview": {
-        "file": "0de7fed0ea84f771e44a4f15.jpg",
+        "file": "e150a1be1e4614473c4872b7.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "culture",
-      "title": "Українські музейники в межах навчальної програми відвідали культурні установи Польщі й Німеччини",
+      "topic": "sports",
+      "title": "Ксенія Бочек, дворазова призерка чемпіонату Європи-2026 зі стрибків у воду",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4199222-ukrainski-muzejniki-v-mezah-navcalnoi-programi-vidvidali-kulturni-ustanovi-polsi-j-nimeccini.html",
-      "publishedAt": "2026-12-27T00:14:00Z",
+      "url": "https://www.ukrinform.ua/rubric-sports/4199572-ksenia-bocek-dvorazova-prizerka-cempionatu-evropi2026-zi-stribkiv-u-vodu.html",
+      "publishedAt": "2026-12-28T11:48:00Z",
       "preview": {
-        "file": "776daebab2b5154f74b41708.jpg",
+        "file": "a4f09013df2618fd6fe9c286.jpg",
         "source": "og"
       }
     },

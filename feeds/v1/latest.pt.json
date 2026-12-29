@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "pt",
-  "updatedAt": "2026-12-27T01:31:36Z",
-  "checkedAt": "2026-12-28T02:11:36Z",
+  "updatedAt": "2026-12-29T00:06:41Z",
+  "checkedAt": "2026-12-29T00:06:41Z",
   "items": [
+    {
+      "topic": "games",
+      "title": "Como os jogos indies modernos resgatam a era original do PlayStation",
+      "source": "PlayStation.Blog Brasil",
+      "url": "https://blog.br.playstation.com/2026/12/28/como-os-jogos-indies-modernos-resgatam-a-era-original-do-playstation/",
+      "publishedAt": "2026-12-28T16:00:00Z",
+      "preview": {
+        "file": "504be264a6f5ab204aff64f8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Na mira da indústria, colheita de babaçu resiste a desafios no Maranhão",
+      "source": "Mongabay",
+      "url": "https://brasil.mongabay.com/2026/12/na-mira-da-industria-colheita-de-babacu-resiste-a-desafios-no-maranhao/",
+      "publishedAt": "2026-12-28T09:00:02Z",
+      "preview": {
+        "file": "7a97d10d4d30490d6ea6b95a.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "nature",
       "title": "Megaporto ameaça manguezais e golfinhos no litoral de Santa Catarina",
@@ -27,17 +49,6 @@
       }
     },
     {
-      "topic": "nature",
-      "title": "Mongabay conquista Prêmio ARI/Banrisul com série sobre mercúrio na Amazônia",
-      "source": "Mongabay",
-      "url": "https://brasil.mongabay.com/short-article/2026/12/mongabay-conquista-premio-ari-banrisul-com-serie-sobre-mercurio-na-amazonia/",
-      "publishedAt": "2026-12-21T18:58:26Z",
-      "preview": {
-        "file": "745ab92ef6520f402250ec70.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
       "title": "Jogo do Ano de 2026 do PS Blog: os vencedores",
       "source": "PlayStation.Blog Brasil",
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-17T14:26:07Z",
       "preview": {
         "file": "bcf199157a219b98e3f18408.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Astro Bot entra para o Catálogo de Jogos hoje, e fazemos uma retrospectiva PlayStation Plus de 2026",
-      "source": "PlayStation.Blog Brasil",
-      "url": "https://blog.br.playstation.com/2026/12/15/astro-bot-entra-para-o-catalogo-de-jogos-hoje-e-fazemos-uma-retrospectiva-playstation-plus-de-2026/",
-      "publishedAt": "2026-12-15T18:51:11Z",
-      "preview": {
-        "file": "8301bd3845ae03575299c843.jpg",
         "source": "og"
       }
     },

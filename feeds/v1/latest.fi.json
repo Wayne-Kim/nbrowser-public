@@ -1,41 +1,70 @@
 {
   "version": 1,
   "language": "fi",
-  "updatedAt": "2026-12-28T02:12:29Z",
-  "checkedAt": "2026-12-28T02:12:29Z",
+  "updatedAt": "2026-12-29T00:07:44Z",
+  "checkedAt": "2026-12-29T00:07:44Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Suomen hirmuketjun tehoiltaan lipsahti tilastokömmähdys – Oscar Hemming sai luvan kuittailla Matias Vanhaselle",
+      "title": "Ilveksen kasvatti Maksim Stjopin jatkaa uraansa Skotlannin pääsarjassa",
       "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20264116?origin=rss",
-      "publishedAt": "2026-12-27T18:19:45Z",
+      "url": "https://yle.fi/a/74-20264259?origin=rss",
+      "publishedAt": "2026-12-28T21:26:12Z",
       "preview": {
-        "file": "e7a13b7029302dc6960d44c5.jpg",
+        "file": "bec32aec42f84683e07d86d1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Wallinien elämä myllättiin 12-vuotiaan Eddien unelman takia – perhe asuu kahdessa kaupungissa",
+      "title": "Rautakorven Tappara komeassa pisteputkessa – KalPa yllätti liigakärjen",
       "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20263489?origin=rss",
-      "publishedAt": "2026-12-27T17:11:07Z",
+      "url": "https://yle.fi/a/74-20263680?origin=rss",
+      "publishedAt": "2026-12-28T19:18:37Z",
       "preview": {
-        "file": "c8943936b08fa4e85e7f28f9.jpg",
+        "file": "ad85be381517706313b494c6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Jori Lehterä palaa kaukaloon – siirtyy itävaltalaiseen Red Bull Salzburgiin",
+      "title": "Martin Löwström Nyenget joutuu sivuun Tour de Skiltä",
       "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20264118?origin=rss",
-      "publishedAt": "2026-12-27T17:09:55Z",
+      "url": "https://yle.fi/a/74-20264250?origin=rss",
+      "publishedAt": "2026-12-28T16:48:15Z",
       "preview": {
-        "file": "5227fcf2d8d92c401ec66ae4.jpg",
+        "file": "9dc3cb3632c11b2997886912.jpg",
         "source": "og"
       }
+    },
+    {
+      "topic": "food",
+      "title": "Kauppoihin tuli maanantaina yllättävä uutuustuote",
+      "source": "Ilta-Sanomat",
+      "url": "https://www.is.fi/ruokala/art-2000012505184.html",
+      "publishedAt": "2026-12-28T13:15:00Z",
+      "preview": {
+        "file": "4d9bba8ed4cddc87088c9ae9.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Samsung tuo CES 2027 -tapahtumaan 1100 hertsin paneelin ja muita QD-OLED-uutuuksia",
+      "source": "io-tech",
+      "url": "https://www.io-tech.fi/uutinen/samsung-tuo-ces-2027-tapahtumaan-1100-hertsin-qd-oled-nayton-ja-muita-uutuuksia/",
+      "publishedAt": "2026-12-28T12:09:04Z",
+      "preview": {
+        "file": "080253b5c5a66c409b4c8da3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Hollantilaiset yhdistivät salmiakki­kossun ja sinihome­juuston – ”Tämä tuntuu jotenkin väärältä”",
+      "source": "Ilta-Sanomat",
+      "url": "https://www.is.fi/ruokala/art-2000012499437.html",
+      "publishedAt": "2026-12-27T17:25:00Z"
     },
     {
       "topic": "food",
@@ -45,24 +74,6 @@
       "publishedAt": "2026-12-27T08:30:00Z",
       "preview": {
         "file": "228c878295237650cddad14a.jpg",
-        "source": "article"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Tunnistatko hedelmät pelkän muodon perusteella? Testaa – 12/12 on huippu­tulos",
-      "source": "Ilta-Sanomat",
-      "url": "https://www.is.fi/ruokala/art-2000012481800.html",
-      "publishedAt": "2026-12-26T11:00:00Z"
-    },
-    {
-      "topic": "food",
-      "title": "Paras torttutäyte on nyt valittu – täysin selvä voittaja",
-      "source": "Ilta-Sanomat",
-      "url": "https://www.is.fi/ruokala/art-2000012480049.html",
-      "publishedAt": "2026-12-25T14:30:00Z",
-      "preview": {
-        "file": "63a26afaed0beb4a8f7ccfe0.jpg",
         "source": "article"
       }
     },
@@ -85,17 +96,6 @@
       "publishedAt": "2026-12-23T15:36:34Z",
       "preview": {
         "file": "5cb79424baf5a7207e623914.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Samsung julkaisi uuden sukupolven 10-ytimisen Exynos 2700 -järjestelmäpiirin",
-      "source": "io-tech",
-      "url": "https://www.io-tech.fi/uutinen/samsung-julkaisi-10-ytimisen-uuden-sukupolven-exynos-2700-jarjestelmapiirin/",
-      "publishedAt": "2026-12-23T02:24:16Z",
-      "preview": {
-        "file": "a0fbe43d4aa4e935b5a0e016.jpg",
         "source": "og"
       }
     },

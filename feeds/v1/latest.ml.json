@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "ml",
-  "updatedAt": "2026-12-28T02:12:50Z",
-  "checkedAt": "2026-12-28T02:12:50Z",
+  "updatedAt": "2026-12-29T00:08:07Z",
+  "checkedAt": "2026-12-29T00:08:07Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "സഞ്‌ജുവിന്റെ 24 സിക്‌സറുകള്‍, 400 സിക്‌സറുകള്‍ നേടി ഇന്ത്യ, ഇഷാന്‍, വൈഭവ്‌, അഭിഷേക്‌; 2026 ടി20 ഇന്ത്യ തൂക്കി",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/cricket-sports/29-wins-439-sixes-worldcup-glory-and-ishan-kishan-vaibhav-sooryavanshi-headline-indias-historic-t20-year-articleshow-uxw67a3",
+      "publishedAt": "2026-12-28T15:55:55Z",
+      "preview": {
+        "file": "74cab2420b4e5cdc18a5808d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "ഇന്ത്യൻ പര്യടനത്തിന് മുൻപ് നിർണായക പ്രഖ്യാപനത്തിനൊരുങ്ങി സ്റ്റീവ് സ്മിത്ത്; ടെസ്റ്റില്‍ നിന്ന് വിരമിച്ചേക്കുമെന്ന് സൂചന",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/cricket-sports/steve-smith-sparks-retirement-speculation-ahead-of-india-tour-articleshow-lqhdut3",
+      "publishedAt": "2026-12-28T13:51:23Z",
+      "preview": {
+        "file": "471e276319279fec7549953d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "കൂച്ച് ബെഹാർ ട്രോഫി: ഉത്തർപ്രദേശിനെ തകർത്ത് കേരളം, ജയം 7 വിക്കറ്റിന്",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/sports/cooch-behar-trophy-keralam-crush-uttar-pradesh-by-7-wickets-articleshow-13y1ru9",
+      "publishedAt": "2026-12-28T10:51:35Z",
+      "preview": {
+        "file": "8e8c7d72cd1ea3fff0b020d8.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "അന്താരാഷ്ട്ര ബഹിരാകാശ നിലയത്തിലെ തകരാർ; ഇന്നത്തെ ദൗത്യം വിജയം; കേടായ പമ്പ് വിജയകരമായി വേർപ്പെടുത്തി",
@@ -12,39 +45,6 @@
       "publishedAt": "2026-12-27T18:27:02Z",
       "preview": {
         "file": "9c117f65b5ca312dbcc70af8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "അടിയുടെ പൊടിപൂരത്തിനൊടുവില്‍ പൊരുതി വീണ് ലങ്ക, 17 റണ്‍സ് ജയവുമായി ടി20 പരമ്പര തൂത്തുവാരി ഇന്ത്യ",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/sports/india-seal-t20i-clean-sweep-after-17-run-thriller-against-fighting-sri-lanka-articleshow-bb9kovb",
-      "publishedAt": "2026-12-27T17:11:31Z",
-      "preview": {
-        "file": "4214cbcb85bb59c8dfcf67bc.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "വൈഭവ് വെടിക്കെട്ട്, കത്തിക്കയറി തിലകും ശ്രേയസും, മൂന്നാം ടി20യിൽ ഇന്ത്യക്കെതിരെ ശ്രീലങ്കക്ക് കൂറ്റൻ വിജയലക്ഷ്യം",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/sports/vaibhav-sets-the-tone-tilak-and-shreyas-erupt-as-india-set-massive-target-for-sri-lanka-in-3rd-t20i-articleshow-f3xxyy2",
-      "publishedAt": "2026-12-27T15:19:42Z",
-      "preview": {
-        "file": "b26e9226643ee01e135fd3c0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ഐ സി സിയുടെ പ്രധാന വരുമാനം ഇന്ത്യ-പാക്‌ മത്സരം,ആളുകള്‍ കാത്തിരിക്കുന്നത്‌ ആ പോരാട്ടം കാണാന്‍, വാണിജ്യപ്രാധാന്യത്തെ കുറിച്ച്‌ വസീം അക്രം",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/cricket-sports/wasim-akram-believes-india-vs-pakistan-rivalry-remains-top-in-cricket-articleshow-kyrvlhg",
-      "publishedAt": "2026-12-27T10:13:11Z",
-      "preview": {
-        "file": "e63c244a205bd986d41c9806.jpg",
         "source": "og"
       }
     },

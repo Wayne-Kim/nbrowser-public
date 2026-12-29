@@ -1,72 +1,83 @@
 {
   "version": 1,
   "language": "hu",
-  "updatedAt": "2026-12-28T02:12:42Z",
-  "checkedAt": "2026-12-28T02:12:42Z",
+  "updatedAt": "2026-12-29T00:07:57Z",
+  "checkedAt": "2026-12-29T00:07:57Z",
   "items": [
     {
-      "topic": "culture",
-      "title": "Több fiatal lányt agyontapostak, 21-en meghaltak egy rapper koncertje előtt Kamerunban",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261227_tobb-fiatal-lanyt-agyontapostak-21-en-meghaltak-egy-rapper-koncertje-elott-kamerunban",
-      "publishedAt": "2026-12-27T20:04:38Z",
-      "preview": {
-        "file": "39e55190eded2864ff1d8f87.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
-      "title": "Egyetlen gramm dollármilliókba kerül, és most kétszer gyorsabban gyárthatják",
+      "title": "Androidos? Közeleg egy elkerülhetetlen változás, de ezzel csak jól jár majd",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261227_kalifornium252-izotop-eloallitasanak-felgyorsitasa",
-      "publishedAt": "2026-12-27T19:03:00Z",
+      "url": "https://hvg.hu/tudomany/20261228_android-google-uzenetek-valtozas-sms-rcs-atallas",
+      "publishedAt": "2026-12-28T19:03:00Z",
       "preview": {
-        "file": "c7238c20e50cdc6a537ee1e8.jpg",
+        "file": "c9151872ec335c48e7e6f4cc.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Angyal betyárbőrben: Kulka János visszatér – Az utolsó betyár forgatásán jártunk",
+      "title": "Hogyan lett a buhera a hagyományos paraszti társadalom megsemmisülésének, a modernizációnak és a hiánygazdaságnak a torz gyermeke?",
       "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261227_kulka-janos-betyar-magyar-film-forgatas-kulissza",
-      "publishedAt": "2026-12-27T19:00:00Z",
+      "url": "https://hvg.hu/360/20261228_buhera-kadar-korszak-neprajzi-muzeum-kiallitas-teesz-parasztsag",
+      "publishedAt": "2026-12-28T18:30:00Z",
       "preview": {
-        "file": "5854eaff7a2058311d16f1bd.jpg",
+        "file": "4913cef52796855654a56b69.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Újabb űrsétát kellett tenni a Nemzetközi Űrállomás váratlan meghibásodása miatt",
+      "title": "3000%-os növekedés pár hét alatt: brutálisan kilőttek a kibertámadások decemberben",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261227_ujabb-ursetat-kellett-tenni-a-nemzetkozi-urallomas-varatlan-meghibasodasa-miatt",
-      "publishedAt": "2026-12-27T17:24:52Z",
+      "url": "https://hvg.hu/tudomany/20261228_cloudflare-kibertamadasok-veszely-mesterseges-intelligencia",
+      "publishedAt": "2026-12-28T18:03:00Z",
       "preview": {
-        "file": "8ce3f7a78efb6e6e11569dfd.jpg",
+        "file": "ec884fc744d535bd15751a01.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Ijesztő bejelentés egy szakembertől: veszélyeztetheti a repülést az AI",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20261228_repules-legiforgalmi-iranyitas-faa-smart-ai",
+      "publishedAt": "2026-12-28T17:03:00Z",
+      "preview": {
+        "file": "e733a39e33048ec9fe9f9d2c.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "J. K. Rowling beszólt a Harry Potter-filmek színészeinek, majd újabb botrányt kavart",
+      "title": "„Judi, itt Clint Eastwood” – Judi Dench telefonbetyárnak hitte a nemrég elhunyt hollywoodi legendát",
       "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261227_j-k-rowling-beszolt-a-harry-potter-filmek-szineszeinek-majd-ujabb-botranyt-kavart",
-      "publishedAt": "2026-12-27T15:38:10Z",
+      "url": "https://hvg.hu/kultura/20261228_judi-itt-clint-eastwood",
+      "publishedAt": "2026-12-28T13:29:47Z",
       "preview": {
-        "file": "bd163cb5a0c2e163934fb75c.jpg",
+        "file": "3254bdb61e4091bd2456faee.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "science",
-      "title": "Robot játszik a teniszháló túloldalán, majd kíméletlen véleményt is közöl a játékról",
+      "topic": "sports",
+      "title": "Beau Greaves az első nő, aki nyolcaddöntőbe jutott a darts-vb-n",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261227_acemate-tennis-robot-s10-teiszezo-robot-mesterseges-intelligencia",
-      "publishedAt": "2026-12-27T15:03:00Z",
+      "url": "https://hvg.hu/elet/20261228_beau-greaves-elso-no-nyolcaddonto-darts-vilagbajnoksag",
+      "publishedAt": "2026-12-28T12:54:08Z",
       "preview": {
-        "file": "e0751cd9dcfe916427c495c2.jpg",
+        "file": "b57e8af772b55e4f0ffe02d0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "„A fájdalomnak nincs lejárati ideje” – a tíz éve meghalt Carrie Fisherre emlékezik a lánya",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20261228_tiz-eve-halt-meg-carrie-fisher-billie-lourd",
+      "publishedAt": "2026-12-28T11:15:40Z",
+      "preview": {
+        "file": "7e60e9a9f7f260fc6f21a402.jpg",
         "source": "og"
       }
     },
@@ -89,17 +100,6 @@
       "publishedAt": "2026-12-25T16:13:43Z",
       "preview": {
         "file": "9d4c0bd4dba6ca0a5926a8e8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Tagadja az UEFA, hogy negyedik európai klubsorozat elindítására készülne",
-      "source": "HVG",
-      "url": "https://hvg.hu/sport/20261224_tagadja-az-uefa-hogy-negyedik-europai-klubsorozat-elinditasara-keszulne",
-      "publishedAt": "2026-12-24T14:03:04Z",
-      "preview": {
-        "file": "7fb1c472e69fbab545f0c587.jpg",
         "source": "og"
       }
     },

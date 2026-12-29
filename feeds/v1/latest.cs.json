@@ -1,9 +1,53 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-28T02:12:18Z",
-  "checkedAt": "2026-12-28T02:12:18Z",
+  "updatedAt": "2026-12-29T00:07:31Z",
+  "checkedAt": "2026-12-29T00:07:31Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Dezinfekce v překladači GCC C a Clang: detekce chybné práce s pamětí i použití nedefinovaných operací",
+      "source": "Root.cz",
+      "url": "https://www.root.cz/clanky/dezinfekce-v-prekladaci-gcc-c-a-clang-detekce-chybne-prace-s-pameti-i-pouziti-nedefinovanych-operaci/",
+      "publishedAt": "2026-12-28T23:00:10Z",
+      "preview": {
+        "file": "fe209374515d9edbf7d58abe.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Mladá Boleslav přehrála Spartu a je v čele florbalové superligy",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/florbal-mlada-boleslav-prehrala-spartu-a-je-v-cele-florbalove-superligy-5603171",
+      "publishedAt": "2026-12-28T21:59:50Z",
+      "preview": {
+        "file": "4cc5dde5f38d46bd8b27f443.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "První nula a teprve třetí vítězství. Zažívám docela náročnou sezonu, přiznal gólman Furch",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/hokej-extraliga-prvni-nula-a-teprve-treti-vitezstvi-zazivam-docela-narocnou-sezonu-priznal-golman-furch-5603164",
+      "publishedAt": "2026-12-28T20:34:30Z",
+      "preview": {
+        "file": "71b9f3451e8998d090a3fe85.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Alza zlevnila herní stůl na polovinu! Má RGB pod sklem a vejdou se na něj dva monitory",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/rapture-aurora-310-stul-akce-sleva-alza/",
+      "publishedAt": "2026-12-28T17:00:00Z",
+      "preview": {
+        "file": "cb4687f67d6e12449897afc6.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Postřehy z bezpečnosti: útoky na energetiku, zero-click a úniky dat",
@@ -16,17 +60,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "Bosch otevírá API tepelných čerpadel, KDE má nový konfigurační nástroj",
-      "source": "Root.cz",
-      "url": "https://www.root.cz/clanky/bosch-otevira-api-tepelnych-cerpadel-kde-ma-novy-konfiguracni-nastroj/",
-      "publishedAt": "2026-12-27T23:00:05Z",
-      "preview": {
-        "file": "c0deb42a37b935b7fd2c362d.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "Nuda v brance. Český gólman si zpíval a bavil se s fanoušky: Nejtěžší možný zápas",
       "source": "Sport.cz",
@@ -34,39 +67,6 @@
       "publishedAt": "2026-12-27T22:29:15Z",
       "preview": {
         "file": "a3630dbd117394d7be040ded.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Turné zažije revoluci, nechybí Koudelka",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/zimni-sporty-lyzovani-revoluce-tradicni-turne-ceka-milnik-nechybi-koudelka-5602201",
-      "publishedAt": "2026-12-27T20:39:17Z",
-      "preview": {
-        "file": "7c13f4655fc1a8b29968ebf8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Nejlepší nabíječka do pětistovky! Cheotech umí celkem 100 W a má tři porty",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/cheotech-3c1a-nabijecka-sleva-akce-alza/",
-      "publishedAt": "2026-12-27T17:00:00Z",
-      "preview": {
-        "file": "72014e9d062e018d5c73d36f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Děsivý moment. Česká opora po krvavém zranění nedohrála",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-u20-ms-desivy-moment-ceska-opora-po-krvavem-zraneni-nedohrala-5602127",
-      "publishedAt": "2026-12-26T22:52:46Z",
-      "preview": {
-        "file": "2445b840e9d72c6811f14574.jpg",
         "source": "og"
       }
     },

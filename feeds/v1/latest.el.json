@@ -1,39 +1,39 @@
 {
   "version": 1,
   "language": "el",
-  "updatedAt": "2026-12-28T02:12:27Z",
-  "checkedAt": "2026-12-28T02:12:27Z",
+  "updatedAt": "2026-12-29T00:07:41Z",
+  "checkedAt": "2026-12-29T00:07:41Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Δωρεάν για 24 ώρες το Monument Valley 3 μαζί με το expansion The Garden of Life",
-      "source": "Techgear",
-      "url": "https://www.techgear.gr/dorean-gia-24-ores-to-monument-valley-3-mazi-me-to-expansion-the-garden-of-life-51913",
-      "publishedAt": "2026-12-27T20:12:54Z",
-      "preview": {
-        "file": "0229aaf094d63baee1049d2d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Κυβερνοεγκληματίες παραβίασαν την πλατφόρμα torrent EZTV και αντικατέστησαν τις σειρές με Windows malware",
-      "source": "Techgear",
-      "url": "https://www.techgear.gr/kyvernoegklimaties-paraviasan-tin-platforma-torrent-eztv-kai-antikatestisan-tis-seires-me-windows-malware-51912",
-      "publishedAt": "2026-12-27T19:52:00Z",
-      "preview": {
-        "file": "2c4ee1ea7c693df44dfbf1d9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Κόψε τα mobile data σε όποια εφαρμογή Android σού τρώει τα GB",
+      "title": "Αυτό το ρομπότ παίρνει εντολές από τη σκέψη, χωρίς εμφύτευμα",
       "source": "Techblog",
-      "url": "https://techblog.gr/howto/kopse-ta-mobile-data-se-opoia-efarmogi-android-sou-troei-ta-gb/",
-      "publishedAt": "2026-12-27T11:37:08Z",
+      "url": "https://techblog.gr/gadgets/afto-to-robot-pairnei-entoles-apo-ti-skepsi-choris-emfytevma/",
+      "publishedAt": "2026-12-28T20:22:05Z",
       "preview": {
-        "file": "7b361089eea5af71aac4f547.jpg",
+        "file": "57d146d40566f6fe09dfeecf.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Στέλνεις link από το YouTube; Μπορεί να φαίνεται ποιος είσαι",
+      "source": "Techblog",
+      "url": "https://techblog.gr/internet/stelneis-link-apo-to-youtube-borei-na-fainetai-poios-eisai/",
+      "publishedAt": "2026-12-28T20:16:29Z",
+      "preview": {
+        "file": "58c4a3e2802cf00dec2a61b5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Διαθέσιμη η εφαρμογή SPORT FM TV σε τηλεοράσεις LG από το 2021 και νεότερες",
+      "source": "Techgear",
+      "url": "https://www.techgear.gr/diathesimi-i-efarmogi-sport-fm-tv-se-tileoraseis-lg-apo-to-2021-kai-neoteres-51921",
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "preview": {
+        "file": "35c780fb69d66728688b1afc.jpg",
         "source": "og"
       }
     },

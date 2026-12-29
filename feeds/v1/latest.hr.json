@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "hr",
-  "updatedAt": "2026-12-28T02:12:37Z",
-  "checkedAt": "2026-12-28T02:12:37Z",
+  "updatedAt": "2026-12-29T00:07:53Z",
+  "checkedAt": "2026-12-29T00:07:53Z",
   "items": [
     {
+      "topic": "sports",
+      "title": "Jedan od najboljih igrača Rijeke odlazi iz kluba?",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/juric-uzima-rijeci-jednog-od-najboljih-igraca/2873739.aspx",
+      "publishedAt": "2026-12-28T22:55:00Z",
+      "preview": {
+        "file": "d9ab7147553ca5f121f9d1f7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Musk spašava Manchester United?",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/musk-spasava-manchester-united/2873732.aspx",
+      "publishedAt": "2026-12-28T22:33:08Z",
+      "preview": {
+        "file": "80f1aab36396e5edc65ffd07.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Balića su tukli, a danas sude sve? Pogledajte usporedbu s Gidselom",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/gidsel-je-dostigao-balica-u-cemu-je-ipak-razlika/2873720.aspx",
+      "publishedAt": "2026-12-28T22:19:58Z",
+      "preview": {
+        "file": "455d76f191fc80793be3541f.jpg",
+        "source": "og"
+      }
+    },
+    {
       "topic": "technology",
-      "title": "Nova Mreža: Tko nam prijeti i kako to saznati na vrijeme?",
+      "title": "Zdravlje i fitness: Tehnologija za aktivniji i zdraviji početak 2027. godine",
       "source": "Bug",
-      "url": "https://www.bug.hr/izdavastvo/nova-mreza-tko-nam-prijeti-i-kako-to-saznati-na-vrijeme-65515",
-      "publishedAt": "2026-12-28T00:25:00Z",
+      "url": "https://www.bug.hr/izdavastvo/zdravlje-i-fitness-tehnologija-za-aktivniji-i-zdraviji-pocetak-2027-godine-65523",
+      "publishedAt": "2026-12-28T20:22:00Z",
       "preview": {
-        "file": "fe71d6ea5d46bae2b808dc8c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Arteta: Uvukli su nas u prljavu utakmicu",
-      "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/arteta-uvukli-su-nas-u-prljavu-utakmicu/2873244.aspx",
-      "publishedAt": "2026-12-27T22:21:00Z",
-      "preview": {
-        "file": "f1f375cd35052f5a28f30e26.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Olić o Modriću: Ja sam se smijao, a on nije mogao normalno jesti",
-      "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/olic-o-modricu-ja-sam-se-smijao-a-on-nije-mogao-normalno-jesti/2873236.aspx",
-      "publishedAt": "2026-12-27T22:07:00Z",
-      "preview": {
-        "file": "dfac9a27c58101306c04b6ed.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Vušković pokazao modricu na oku i otkrio što se dogodilo: Nikad više",
-      "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/vuskovic-pokazao-modricu-na-oku-i-otkrio-sto-se-dogodilo-nikad-vise/2873238.aspx",
-      "publishedAt": "2026-12-27T21:54:00Z",
-      "preview": {
-        "file": "c0dff63abd6ab4b79b16dd62.jpg",
+        "file": "76a75479a5328663586a26e4.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Nakon helikoptera na Marsu stižu dronovi koji \"skaču\" po Mjesecu",
+      "title": "Besplatna aplikacija PocketNT omogućuje pokretanje Windows programa na Androidu",
       "source": "Bug",
-      "url": "https://www.bug.hr/dronovi/nakon-helikoptera-na-marsu-stizu-dronovi-koji-skacu-po-mjesecu-65500",
-      "publishedAt": "2026-12-27T19:01:00Z",
+      "url": "https://www.bug.hr/mobilne-aplikacije/besplatna-aplikacija-pocketnt-omogucuje-pokretanje-windows-programa-na-androidu-65520",
+      "publishedAt": "2026-12-28T19:55:00Z",
       "preview": {
-        "file": "41b1db6677ad5a550d815f92.jpg",
+        "file": "bd111a5959502c53a026993c.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Kako sam zbog promjena u zakonu obrisao 1000 linija koda",
+      "title": "Otkazi, AI i novi hrvatski jednorog – po čemu pamtimo 2026. godinu",
       "source": "Netokracija",
-      "url": "https://www.netokracija.com/kako-sam-zbog-promjena-u-zakonu-obrisao-1000-linija-koda-250295",
-      "publishedAt": "2026-12-24T07:56:27Z",
+      "url": "https://www.netokracija.com/otkazi-ai-jednorog-2026-250522",
+      "publishedAt": "2026-12-28T10:42:39Z",
       "preview": {
-        "file": "122a46cd45f89d2a59205ff9.jpg",
+        "file": "a968fdd664760c590843b0a5.jpg",
         "source": "article"
       }
     },

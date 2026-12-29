@@ -1,39 +1,39 @@
 {
   "version": 1,
   "language": "nb",
-  "updatedAt": "2026-12-28T02:13:00Z",
-  "checkedAt": "2026-12-28T02:13:00Z",
+  "updatedAt": "2026-12-29T00:08:17Z",
+  "checkedAt": "2026-12-29T00:08:17Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Best lest på Digi:Dette var dere aller mest opptatt av i år",
+      "title": "Hva har to primtall med nettbanken din å gjøre?",
       "source": "Digi.no",
-      "url": "https://www.digi.no/it-bransjen/dette-var-dere-aller-mest-opptatt-av-i-ar/7193302",
-      "publishedAt": "2026-12-27T13:55:00Z",
+      "url": "https://www.digi.no/debatt/hva-har-to-primtall-med-nettbanken-din-a-gjore/7197668",
+      "publishedAt": "2026-12-28T12:52:32Z",
       "preview": {
-        "file": "2019bb0334463691e27024df.jpg",
+        "file": "fd0b11e534bf69859f878dcb.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Kunstig intelligens må kunne måles før den kan prises",
+      "title": "Lovet å signere – nå kaller Trump brikkeloven farlig",
       "source": "Digi.no",
-      "url": "https://www.digi.no/debatt/kunstig-intelligens-ma-kunne-males-for-den-kan-prises/7195411",
-      "publishedAt": "2026-12-26T14:04:00Z",
+      "url": "https://www.digi.no/kunstig-intelligens/lovet-a-signere-na-kaller-trump-brikkeloven-farlig/7198211",
+      "publishedAt": "2026-12-28T12:50:20Z",
       "preview": {
-        "file": "b1c844732b3aeb455ab67928.jpg",
+        "file": "1b37f54a38b7f55f79e8918c.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "– Vi forstår godt at dette kan skape bekymring hos pasientene",
+      "title": "KI har gjort kryptering mindre sikker – nå tar Google grep",
       "source": "Digi.no",
-      "url": "https://www.digi.no/sikkerhet/dataangrep-hos-leverandor-av-sms-tjenester-for-pasienter/7197969",
-      "publishedAt": "2026-12-26T06:40:00Z",
+      "url": "https://www.digi.no/kunstig-intelligens/ki-har-gjort-kryptering-mindre-sikker-google-tar-grep/7198152",
+      "publishedAt": "2026-12-28T10:57:02Z",
       "preview": {
-        "file": "716912f78436b487c664659d.jpg",
+        "file": "999ca774ffe943cf76e3d530.jpg",
         "source": "og"
       }
     },

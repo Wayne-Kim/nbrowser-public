@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "or",
-  "updatedAt": "2026-12-28T02:13:07Z",
-  "checkedAt": "2026-12-28T02:13:07Z",
+  "updatedAt": "2026-12-29T00:08:26Z",
+  "checkedAt": "2026-12-29T00:08:26Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Gautam Gambhir: ବିରାଟ କୋହଲିଙ୍କ ନାଁ ଧରି ଗମ୍ଭୀରଙ୍କୁ ଚିଡ଼ାଇଲେ ଦର୍ଶକ, ଆଉ ତା’ପରେ...",
+      "source": "ଓଡ଼ିଶା ରିପୋର୍ଟର",
+      "url": "https://odishareporter.in/sports/cricket/gautam-gambhir-jeered-by-virat-kohli-chants-again-12956583",
+      "publishedAt": "2026-12-28T08:38:34Z",
+      "preview": {
+        "file": "5106fcaa0228b1be12199351.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "INDvsSL: ହୃଦୟ ଜିତିଲା ଶ୍ରୀଲଙ୍କା , ୩-୦ରେ ସିରିଜର ଜିତିଲା ଭାରତ",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-25T09:05:41Z",
       "preview": {
         "file": "eefb57c49e8164663e2cc5fb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Ajit Agarkar: କାର୍ଯ୍ୟକାଳ ଶେଷ ହେବା ପରେ ପ୍ରଥମଥର ସୂର୍ଯ୍ୟ କୁମାରଙ୍କୁ ନେଇ ଏମିତି କହିଲେ ଅଗରକର",
-      "source": "ଓଡ଼ିଶା ରିପୋର୍ଟର",
-      "url": "https://odishareporter.in/sports/cricket/ajit-agarkar-makes-big-suryakumar-yadav-revelation-12947341",
-      "publishedAt": "2026-12-25T08:31:25Z",
-      "preview": {
-        "file": "6243e3badf5c792cbefca082.jpg",
         "source": "og"
       }
     },

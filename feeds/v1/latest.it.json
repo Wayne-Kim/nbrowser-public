@@ -1,61 +1,138 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2026-12-28T02:11:29Z",
-  "checkedAt": "2026-12-28T02:11:29Z",
+  "updatedAt": "2026-12-29T00:06:32Z",
+  "checkedAt": "2026-12-29T00:06:32Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Calcio: Guinea, il ct Duarte lascia denunciando il mancato pagamento degli stipendi",
+      "title": "Tennis: Musetti superlativo al Six Kings Slam, batte Alcaraz e vola in finale contro Djokovic",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-guinea-il-ct-duarte-lascia-denunciando-il-mancato-pagamento-degli-stipendi_210e8e16-0186-4f9e-be43-197788023e24.html",
-      "publishedAt": "2026-12-28T01:00:06Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-impresa-di-musetti-al-six-kings-slam-batte-alcaraz-ed-e-in-finale_160daab4-73d8-443d-8607-385b828ba633.html",
+      "publishedAt": "2026-12-28T20:33:58Z",
       "preview": {
-        "file": "420c4f0400a60f6f3be616dd.jpg",
+        "file": "18ab109c41504e22681d9e2d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Six Kings Slam: Zverev batte Ruud, in semifinale trova Djokovic",
+      "title": "Tennis: Six Kings Slam, Djokovic in finale contro Musetti",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/27/six-kings-slam-zverev-batte-ruud-in-semifinale-trova-djokovic_fa71a680-4f0a-4d22-9d52-bbeff5043ce6.html",
-      "publishedAt": "2026-12-27T21:57:31Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-six-kings-slam-djokovic-in-finale-contro-musetti_23904b98-52dc-4a7b-879a-9b389ddd847d.html",
+      "publishedAt": "2026-12-28T20:30:10Z",
       "preview": {
-        "file": "990aefe223dd170303621e91.jpg",
+        "file": "1ad628485b330a337dc27bbc.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "In Premier League Manchester City e Brighton avvicinano l'Arsenal",
+      "title": "Calcio: a Mbappé il Globe Soccer Award 2026, CR7 il migliore di sempre",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/27/premier-league-il-manchester-united-vince-ed-esce-dalla-zona-retrocessione_ab0c1ab8-5696-40dc-8136-df8f0946cd52.html",
-      "publishedAt": "2026-12-27T21:32:29Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-mbappe-vince-il-globe-soccer-award-2026-come-miglior-giocatore_16af670d-5f6e-4209-8cd2-3be926492f8c.html",
+      "publishedAt": "2026-12-28T19:48:32Z",
       "preview": {
-        "file": "f842ae65f0a0dffadc9e6fd8.jpg",
+        "file": "b69f85870197ecd6e989656f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Muore ex tenore Dario Meneghetti, era malato di Sla",
+      "title": "Hit parade, Sfera Ebbasta risale in classifica e scalza Mengoni",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/27/muore-ex-tenore-dario-meneghetti-era-malato-di-sla_3ab12f89-7742-432a-9fca-02be096c90db.html",
-      "publishedAt": "2026-12-27T20:19:41Z",
+      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/28/hit-parade-sfera-ebbasta-risale-in-classifica-e-scalza-mengoni_dfcd2266-78cb-4dd0-8396-784dc9381bf7.html",
+      "publishedAt": "2026-12-28T19:37:51Z",
       "preview": {
-        "file": "d683c9d8d339dd8d28484ad6.jpg",
+        "file": "9cf65252e5ab17e2faff5c34.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Capri, Hollywood premia il cast di The Odyssey e de L'estranea",
+      "title": "Enrico Ruggeri, il 29 gennaio esce Fuoco e Cenere primo album live da 25 anni",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/capri-hollywood-premia-il-cast-di-the-odyssey-e-de-lestranea_e7bebdd1-fa1f-4caf-be1e-4908c5ef9db2.html",
-      "publishedAt": "2026-12-27T19:03:59Z",
+      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/28/enrico-ruggeri-il-29-gennaio-esce-fuoco-e-cenere-primo-album-live-da-25-anni_0f959c4e-9328-4455-b804-3038d5f8c655.html",
+      "publishedAt": "2026-12-28T19:35:03Z",
       "preview": {
-        "file": "771908e1211ecc51465c6468.jpg",
+        "file": "cd57f09635f3488976027dda.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Cesare Cremonini, terza data dell''Amatour' alla Venice Arena in aprile",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/28/cesare-cremonini-terza-data-dellamatour-alla-venice-arena-in-aprile_1bc9b0c0-d3da-4347-ab4e-9adc0b20d17a.html",
+      "publishedAt": "2026-12-28T19:34:48Z",
+      "preview": {
+        "file": "c54ca56380b863d1ba92c75c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Quasi quattro italiani su dieci pessimisti per l'impatto dell'IA sulla società",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/quasi-quattro-italiani-su-dieci-pessimisti-per-limpatto-dellia-sulla-societa_bb7881bb-8e91-452a-980b-4e07bf4bbc20.html",
+      "publishedAt": "2026-12-28T19:32:01Z",
+      "preview": {
+        "file": "30441a7d6bc6ab95d5df209d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Google mette dei freni a Gemini per proteggere la sicurezza di internet",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/google-mette-dei-freni-a-gemini-per-proteggere-la-sicurezza-di-internet_0c6fbf35-8bf8-46b4-a786-2d3eaf34f1b0.html",
+      "publishedAt": "2026-12-28T19:31:58Z",
+      "preview": {
+        "file": "fca359ecec9f30e8fd5d319c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Come i giochi indie moderni si ispirano all’era della PlayStation originale",
+      "source": "PlayStation.Blog Italia",
+      "url": "https://blog.it.playstation.com/2026/12/28/come-i-giochi-indie-moderni-si-ispirano-allera-della-playstation-originale/",
+      "publishedAt": "2026-12-28T16:05:00Z",
+      "preview": {
+        "file": "d8d1964f93849461e6e0708d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Influenza in fase iniziale, Covid più diffuso ma non più grave",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/28/influenza-in-fase-iniziale-covid-piu-diffuso-ma-non-piu-grave_aa23174a-a591-4410-aa07-f293ca62c2b3.html",
+      "publishedAt": "2026-12-28T15:46:12Z",
+      "preview": {
+        "file": "54762c644709c637b89460b0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Visto un misterioso anello cosmico nascosto dietro la Via Lattea",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/visto-un-misterioso-anello-cosmico-nascosto-dietro-la-via-lattea-_3278f61d-f62b-4ebc-9c16-9ae5d704e008.html",
+      "publishedAt": "2026-12-28T15:19:35Z",
+      "preview": {
+        "file": "d1d184cb64cea6557b91aa78.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Lanciati altri sei satelliti della costellazione italiana Iride",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/lanciati-altri-sei-satelliti-della-costellazione-italiana-iride_cc2582c2-4add-4e95-9700-ff756386cd34.html",
+      "publishedAt": "2026-12-28T15:10:32Z",
+      "preview": {
+        "file": "b618e63945156df98f132737.jpg",
         "source": "og"
       }
     },
@@ -67,72 +144,6 @@
       "publishedAt": "2026-12-27T17:53:10Z",
       "preview": {
         "file": "5010ea6b8c4ccee7d9788e0f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Da Dante a Kafka, da Goethe a Foster Wallace, quante curiosità biografiche",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/27/da-dante-a-kafka-da-goethe-a-foster-wallace-quante-curiosita-biografiche_6a5330b9-dd9b-49fe-a3be-ff47e187a239.html",
-      "publishedAt": "2026-12-27T17:46:16Z",
-      "preview": {
-        "file": "a99bbde7dc74d9af480a7c42.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Da Nvidia il supercomputer per la costellazione Starmind di SpaceX",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/27/da-nvidia-il-supercomputer-per-la-costellazione-starmind-di-spacex_2e2fed84-960c-4c0e-a7cc-842567be8c92.html",
-      "publishedAt": "2026-12-27T08:26:25Z",
-      "preview": {
-        "file": "b5513806ec0d44d1c5fecc61.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "L'utero materno illuminato come una notte con la luna",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/27/lutero-materno-illuminato-come-una-notte-con-la-luna-_c7fef350-18bd-4b76-b307-40bd3de1b2a7.html",
-      "publishedAt": "2026-12-27T08:24:20Z",
-      "preview": {
-        "file": "a7e01a7035204cc1a248b99c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Cellule di un pesce da acquario sono state trasformate in laser",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/frontiere/2026/12/27/cellule-di-un-pesce-da-acquario-sono-state-trasformate-in-laser_7b42b901-80d4-4ffc-85cd-8219db8031a8.html",
-      "publishedAt": "2026-12-27T08:10:57Z",
-      "preview": {
-        "file": "59d4521136d8e865447de488.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "WhatsApp lavora a promemoria via mail per messaggi e chiamate",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/26/whatsapp-lavora-a-promemoria-via-mail-per-messaggi-e-chiamate_f729a2d5-c272-4e13-a698-7df06eab8f0a.html",
-      "publishedAt": "2026-12-27T07:14:01Z",
-      "preview": {
-        "file": "042c1245c893f1faef5aeb2a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Sorpresa a Rio, una russa tra le concorrenti a regina del Carnevale",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/26/sorpresa-a-rio-una-russa-tra-le-concorrenti-a-regina-del-carnevale_15f6e93f-cf70-4ab3-9c9e-e6da3c2062fd.html",
-      "publishedAt": "2026-12-26T19:09:32Z",
-      "preview": {
-        "file": "7cc6a9d851a5cdd7d6e34275.jpg",
         "source": "og"
       }
     },
@@ -155,17 +166,6 @@
       "publishedAt": "2026-12-22T14:18:57Z",
       "preview": {
         "file": "1a45dc4a0053ade54a11d2eb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Intervista per il 25° anniversario di Final Fantasy X",
-      "source": "PlayStation.Blog Italia",
-      "url": "https://blog.it.playstation.com/2026/12/22/intervista-per-il-25-anniversario-di-final-fantasy-x/",
-      "publishedAt": "2026-12-22T10:25:04Z",
-      "preview": {
-        "file": "7e84f8ad04da662802c8ad03.jpg",
         "source": "og"
       }
     },

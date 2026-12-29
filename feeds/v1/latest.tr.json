@@ -1,72 +1,94 @@
 {
   "version": 1,
   "language": "tr",
-  "updatedAt": "2026-12-28T02:11:44Z",
-  "checkedAt": "2026-12-28T02:11:44Z",
+  "updatedAt": "2026-12-29T00:06:58Z",
+  "checkedAt": "2026-12-29T00:06:58Z",
   "items": [
     {
       "topic": "technology",
-      "title": "World Soccer Champs’te artık rakip takımlar da teknik direktör değiştirebiliyor",
+      "title": "OpenAI Codex Cloud Xcode kurmadan canlı iPhone önizlemesi açtı",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/world-soccer-champs-teknik-direktor/",
-      "publishedAt": "2026-12-27T20:55:00Z",
+      "url": "https://www.teknoblog.com/codex-cloud-ile-xcode-olmadan-iphone-uygulamasi-gelistirme/",
+      "publishedAt": "2026-12-28T21:38:00Z",
       "preview": {
-        "file": "6c5ed8fcafac24ac9a3b3f76.jpg",
+        "file": "9c371bd80761bc0fa4d2ec7e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "QNB Mobil ana ekranı değişti, yurt dışı harcamaları için üç para birimi seçeneği geldi",
+      "title": "Apple Music Club yılbaşı gecesi 12 özel DJ setini abonelik istemeden yayınlayacak",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/qnb-mobil-ana-ekran-doviz-ekstre/",
-      "publishedAt": "2026-12-27T20:43:00Z",
+      "url": "https://www.teknoblog.com/apple-music-club-yilbasi-ucretsiz-dj/",
+      "publishedAt": "2026-12-28T20:55:00Z",
       "preview": {
-        "file": "de1429462d9e537f2caaf348.jpg",
+        "file": "e4aa97259ad1ff898db54070.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Renault Port artık otomobilinizin ikinci el değerini de gösteriyor",
+      "title": "TrueSky yaşadığınız şehirde 2026 boyunca havanın nasıl değiştiğini 50 saniyede gösteriyor",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/renault-port-ikinci-el-arac-degerleme/",
-      "publishedAt": "2026-12-27T20:35:00Z",
+      "url": "https://www.teknoblog.com/truesky-2026-hava-durumu-ozeti/",
+      "publishedAt": "2026-12-28T20:38:00Z",
       "preview": {
-        "file": "47339009d54b4200ff3be66e.jpg",
+        "file": "f5c41c7faaf311a452969f37.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Claude'un uygulamasında bilgisayarları inceleyen yerleşik modül bulunduğu iddiası",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/bilim-teknoloji/claudeun-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi-968173.html",
+      "publishedAt": "2026-12-28T20:10:00Z",
+      "preview": {
+        "file": "9f91821f687c2fd82dd10694.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Müzelere bu yıl 11 bin 300 eser daha kazandırıldı",
+      "title": "Müşterek sergisi 31 Aralık'a kadar ziyaretçileri ağırlayacak",
       "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/kultur-sanat/muzelere-bu-yil-11-bin-300-eser-daha-kazandirildi-968032.html",
-      "publishedAt": "2026-12-27T10:10:00Z",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/musterek-sergisi-31-aralika-kadar-ziyaretcileri-agirlayacak-968170.html",
+      "publishedAt": "2026-12-28T18:13:00Z",
       "preview": {
-        "file": "5e39c67b5a1debca9a560881.jpg",
+        "file": "b8e38612fe668a18619190ff.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Türkiye Kupası'nda son 16 turu heyecanı 12 Ocak'ta başlayacak",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/spor/turkiye-kupasinda-son-16-turu-heyecani-12-ocakta-baslayacak-968154.html",
+      "publishedAt": "2026-12-28T13:47:00Z",
+      "preview": {
+        "file": "2631636d93855ad1fc57c747.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Mehmet Akif Ersoy kabri başında anıldı",
+      "title": "Meşariku'lEnvari'nNebeviyye eserinin tıpkıbasımı tanıtıldı",
       "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/kultur-sanat/mehmet-akif-ersoy-kabri-basinda-anildi-968031.html",
-      "publishedAt": "2026-12-27T09:47:00Z",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/mesarikul-envarin-nebeviyye-eserinin-tipkibasimi-tanitildi-968138.html",
+      "publishedAt": "2026-12-28T10:55:00Z",
       "preview": {
-        "file": "3eb9dc24bcbbe9f7e9fb6e81.jpg",
+        "file": "bf96351cfbdf67e8f35932e0.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Bir dava adamı: Mehmet Akif Ersoy",
+      "title": "Türkiye 2026'da dünya sahnelerinin önemli isimlerini ağırladı",
       "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/kultur-sanat/bir-dava-adami-mehmet-akif-ersoy-968017.html",
-      "publishedAt": "2026-12-27T07:14:00Z",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/turkiye-2026da-dunya-sahnelerinin-onemli-isimlerini-agirladi-968118.html",
+      "publishedAt": "2026-12-28T09:01:00Z",
       "preview": {
-        "file": "3c88aca20d94b77f4caa9cf7.jpg",
+        "file": "cfd8114e160b054e337e2655.jpg",
         "source": "og"
       }
     },
@@ -104,17 +126,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "BİLGE'den yeni yapay zeka modelleri doğacak",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/bilim-teknoloji/bilgeden-yeni-yapay-zeka-modelleri-dogacak-967855.html",
-      "publishedAt": "2026-12-25T08:18:00Z",
-      "preview": {
-        "file": "457a0001b133710814f4542f.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "TFF'de 19 Haziran'da Genel Kurul yapılacak",
       "source": "TRT Haber",
@@ -122,17 +133,6 @@
       "publishedAt": "2026-12-22T12:14:00Z",
       "preview": {
         "file": "a0ee0d87bbcf171f3cb9d87e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Trabzonspor'da puan kayıpları sürdü",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/spor/trabzonsporda-puan-kayiplari-surdu-967385.html",
-      "publishedAt": "2026-12-21T23:29:00Z",
-      "preview": {
-        "file": "9c2f2666f42f85a104f99c34.jpg",
         "source": "og"
       }
     },

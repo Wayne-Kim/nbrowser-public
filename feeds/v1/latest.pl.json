@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2026-12-28T02:13:11Z",
-  "checkedAt": "2026-12-28T02:13:11Z",
+  "updatedAt": "2026-12-29T00:08:30Z",
+  "checkedAt": "2026-12-29T00:08:30Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Niemcy trąbią o tym, co wydarzyło się w meczu Ratajskiego. \"Przejdzie do historii\"",
+      "title": "Co tam się działo?! Oto, co Bednarek zrobił w meczu Porto. Można złapać się za głowę",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/inne/7,64998,33195172,niemcy-trabia-o-tym-co-wydarzylo-sie-w-meczu-ratajskiego-przejdzie.html",
-      "publishedAt": "2026-12-27T22:03:00Z",
+      "url": "https://www.sport.pl/pilka/7,64946,33196430,co-tam-sie-dzialo-oto-co-bednarek-zrobil-w-meczu-porto-mozna.html",
+      "publishedAt": "2026-12-28T22:40:00Z",
       "preview": {
-        "file": "a4fd394f1060b2fc597ffa9b.jpg",
+        "file": "663746c5302d98e14eba3c2a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Pół roku i koniec? Piłkarz na wylocie z Legii. \"Zrobiło się ciasno\"",
+      "title": "Tyle zarobią kobiety i mężczyźni w TCS. Skoczkini mówi wprost, co o tym myśli",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/pilka/7,65039,33195184,pol-roku-i-koniec-pilkarz-na-wylocie-z-legii-zrobilo-sie.html",
-      "publishedAt": "2026-12-27T21:50:00Z",
+      "url": "https://www.sport.pl/skoki/7,65074,33196433,tyle-zarobia-kobiety-i-mezczyzni-w-tcs-skoczkini-mowi-wprost.html",
+      "publishedAt": "2026-12-28T22:17:00Z",
       "preview": {
-        "file": "dc38c416605149f7b9af0645.jpg",
+        "file": "5bebde00390b366679d22855.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Nowe wieści ws. Arkadiusza Milika. Transfer już w styczniu",
+      "title": "Kosmiczne pieniądze nie dla Alcaraza i Zvereva. Djoković już zaciera ręce",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/pilka/7,65083,33195170,nowe-wiesci-ws-arkadiusza-milika-transfer-juz-w-styczniu.html",
-      "publishedAt": "2026-12-27T21:32:00Z",
+      "url": "https://www.sport.pl/tenis/7,64987,33196434,szalone-pieniadze-nie-dla-alcaraza-i-zvereva-tyle-nie-zarobil.html",
+      "publishedAt": "2026-12-28T21:56:00Z",
       "preview": {
-        "file": "081952a270690e83f9064d1d.jpg",
+        "file": "bf9c5f2604156de1e459fc2a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Złote nanocząstki tworzą kryształy, jakich jeszcze nie widzieliśmy. Naukowcy złamali znane zasady",
+      "title": "Złoża złota dostarczyły przełomowych informacji. Chińczycy wiedzą już, gdzie czekają rekordowe pokłady",
       "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/zlote-nanoczastki-nieznane-dotychczas-krysztaly",
-      "publishedAt": "2026-12-27T20:00:35Z",
+      "url": "https://www.chip.pl/2026/12/chiny-zloza-zlota-ujawniaja-rekordowe-poklady",
+      "publishedAt": "2026-12-28T20:04:04Z",
       "preview": {
-        "file": "b53c2832adadd6f79437a7df.jpg",
+        "file": "af3219cc2d0460300257a72e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Rekordowe zagęszczenie ultrazimnych neutronów. Źródło SuperSUN przybliża fizyków do rozwikłania zagadki",
-      "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/rekordowe-zageszczenie-ultrazimnych-neutronow-zrodlo-supersun-przybliza-fizykow-do-rozwiklania-zagadki",
-      "publishedAt": "2026-12-27T19:02:00Z",
-      "preview": {
-        "file": "b7f32cb2e83adb12dc3cce65.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "OpenAI twierdzi, że AI rozwiązała cały problem za milion dolarów. Tydzień temu pokazała tylko część",
+      "title": "\"Groźny dron bojowy\" z Kuby to hobbystyczny samolot z pianki. Można go kupić w sieci",
       "source": "Spider’s Web",
-      "url": "https://spidersweb.pl/2026/12/openai-niewydany-model-udowodnil-pelna-hipoteze-bircha-i-swinnertona-dyera.html",
-      "publishedAt": "2026-12-27T15:34:00Z",
+      "url": "https://spidersweb.pl/2026/12/skywalker-x8-kuba-amerykanskie-wojsko.html",
+      "publishedAt": "2026-12-28T19:55:00Z",
       "preview": {
-        "file": "b5a4f9296cd082919c6cf48b.jpg",
+        "file": "d5e2d27a16c37fceca400682.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Xiaomi szykuje nowy dodatek do telefonu. Tym razem nie będą to słuchawki ani zegarek",
+      "source": "CHIP",
+      "url": "https://www.chip.pl/2026/12/xiaomi-szykuje-nowy-dodatek-do-telefonu-tym-razem-nie-beda-to-sluchawki-ani-zegarek",
+      "publishedAt": "2026-12-28T19:00:00Z",
+      "preview": {
+        "file": "def32f928f292bedd07bb0ff.jpg",
         "source": "og"
       }
     },

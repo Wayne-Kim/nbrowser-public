@@ -1,64 +1,97 @@
 {
   "version": 1,
   "language": "da",
-  "updatedAt": "2026-12-28T02:12:23Z",
-  "checkedAt": "2026-12-28T02:12:23Z",
+  "updatedAt": "2026-12-29T00:07:37Z",
+  "checkedAt": "2026-12-29T00:07:37Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
+      "topic": "culture",
+      "title": "Ny Harry Potter-serie slår seerrekord efter bare tre dage",
       "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110804",
-      "publishedAt": "2026-12-27T21:43:43Z"
-    },
-    {
-      "topic": "sports",
-      "title": "Thomas Franks Crystal Palace tager point mod Arsenal",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110698",
-      "publishedAt": "2026-12-27T21:03:23Z"
-    },
-    {
-      "topic": "sports",
-      "title": "Manchester United spiller sig over nedrykningsstregen med sjælden sejr",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold",
-      "publishedAt": "2026-12-27T18:23:00Z",
+      "url": "https://www.dr.dk/nyheder/kultur/film/ny-harry-potter-serie-slaar-seerrekord-efter-bare-tre-dage",
+      "publishedAt": "2026-12-28T22:14:56Z",
       "preview": {
-        "file": "862b7103ad6ce6017767b3a3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Ørkenplaneten fra 'Dune' fortæller os en del om muligheden for liv i rummet",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/rummet/hvad-kan-oerkenplaneten-fra-dune-laere-os-om-liv-i-rummet/",
-      "publishedAt": "2026-12-27T16:42:00Z",
-      "preview": {
-        "file": "81515dd0658b6ebfb80e09d5.jpg",
+        "file": "b808268df01b860edd35e61e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Zar Paulo har lagt mærke til noget særligt blandt deres publikum i år",
+      "title": "Tommy Kenter har tømt sin skuffe for idéer – men han har en enkelt tilbage i hovedet",
       "source": "DR",
-      "url": "https://www.dr.dk/nyheder/kultur/zar-paulo-har-lagt-maerke-til-noget-saerligt-blandt-deres-publikum-i-aar",
-      "publishedAt": "2026-12-27T14:02:00Z",
+      "url": "https://www.dr.dk/nyheder/kultur/tommy-kenter-har-toemt-sin-skuffe-ideer-men-han-har-en-enkelt-tilbage-i-hovedet",
+      "publishedAt": "2026-12-28T20:09:00Z",
       "preview": {
-        "file": "f20ad06e0e2ae9c866330914.jpg",
+        "file": "98216aa6f61ed7063e4c85fe.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Frank Ocean giver endelig lyd fra sig igen, men dansk fan tør næsten ikke håbe på mere",
+      "source": "DR",
+      "url": "https://www.dr.dk/nyheder/kultur/frank-ocean-giver-endelig-lyd-fra-sig-igen-men-dansk-fan-toer-naesten-ikke-haabe-paa-mere",
+      "publishedAt": "2026-12-28T19:45:00Z",
+      "preview": {
+        "file": "35d4c7aed224a884d8bec890.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Flyvende landsholdsfløj efter 10 mål på 18 minutter: 'Det var lidt voldsomt'",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=13115433",
+      "publishedAt": "2026-12-28T18:58:16Z"
+    },
+    {
+      "topic": "sports",
+      "title": "Vanvittigt Odense-comeback er en realitet",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/haandbold/storklubber-brager-sammen-i-kamp-om-finaleplads",
+      "publishedAt": "2026-12-28T18:45:00Z",
+      "preview": {
+        "file": "067113378d00ac70e74ce591.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Første finaleplads i 11 år: Viborg er klar til pokalfinalen ved Final 4",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold",
+      "publishedAt": "2026-12-28T18:28:00Z"
+    },
+    {
+      "topic": "science",
+      "title": "Måske mangler du et putte-ritual i din aftenrutine",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/krop-sundhed/maaske-mangler-du-et-putte-ritual-i-din-aftenrutine/",
+      "publishedAt": "2026-12-28T16:17:00Z",
+      "preview": {
+        "file": "54cf12d4d57c9fb0a997957d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Hvorfor skrumper vi, når vi bliver ældre?",
+      "title": "Ny Lego-rekord allerede slået: Så mange kombinationer kan man lave med 14 legoklodser",
       "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/krop-sundhed/hvorfor-skrumper-vi-naar-vi-bliver-aeldre/",
-      "publishedAt": "2026-12-27T11:57:00Z",
+      "url": "https://videnskab.dk/naturvidenskab/ny-lego-rekord-allerede-slaaet-saa-mange-kombinationer-kan-man-lave-med-14-legoklodser/",
+      "publishedAt": "2026-12-28T13:07:06Z",
       "preview": {
-        "file": "b54a74b43c5153a5936af42e.jpg",
+        "file": "616f972eba46831533116bc7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Hvad lærte vi af Messerschmidts sag mod Lidegaard?",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/kultur-samfund/hvad-laerte-vi-af-messerschmidts-sag-mod-lidegaard/",
+      "publishedAt": "2026-12-28T11:56:00Z",
+      "preview": {
+        "file": "4dcc2fc196f7f1cf3f609fe8.jpg",
         "source": "og"
       }
     },
@@ -74,17 +107,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "Hammerslags-eksperter gætter historisk langt forbi hinanden",
-      "source": "DR",
-      "url": "https://www.dr.dk/nyheder/kultur/reels/hammerslags-eksperter-gaetter-historisk-langt-forbi-hinanden",
-      "publishedAt": "2026-12-27T09:09:00Z",
-      "preview": {
-        "file": "fe306fd5e8db7eb6975f6872.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Google og Apple har MitID i et jerngreb: Styrelse slår nu alarm i Europa",
       "source": "Version2",
@@ -92,28 +114,6 @@
       "publishedAt": "2026-12-27T09:00:00Z",
       "preview": {
         "file": "4b612dd930795734031a25d1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Denne mus banker mod væggen for at sende beskeder - metoden er overraskende kompleks",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/naturvidenskab/denne-mus-banker-mod-vaeggen-for-at-sende-beskeder-metoden-er-overraskende-kompleks/",
-      "publishedAt": "2026-12-27T08:13:00Z",
-      "preview": {
-        "file": "75d9af55fcb41566325be709.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Jane skrev satiriske historier om kærlighed og ægteskab, der efter 200 år stadig tiltrækker nye fans",
-      "source": "DR",
-      "url": "https://www.dr.dk/nyheder/kultur/jane-skrev-satiriske-historier-om-kaerlighed-og-aegteskab-der-efter-200-aar-stadig-tiltraekker-nye",
-      "publishedAt": "2026-12-26T20:29:00Z",
-      "preview": {
-        "file": "33c3d65cd26c60ff91d624a6.jpg",
         "source": "og"
       }
     },

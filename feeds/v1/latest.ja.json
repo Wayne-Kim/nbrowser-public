@@ -1,39 +1,138 @@
 {
   "version": 1,
   "language": "ja",
-  "updatedAt": "2026-12-28T02:10:29Z",
-  "checkedAt": "2026-12-28T02:10:29Z",
+  "updatedAt": "2026-12-29T00:06:02Z",
+  "checkedAt": "2026-12-29T00:06:02Z",
   "items": [
     {
       "topic": "technology",
-      "title": "3COINSのシリコンホルダー。雨天時に車へ荷物を積み込むときの救世主だった",
+      "title": "屋根の上で2年間雨ざらし。1990年発売のMacがまさかの耐久性を見せつける",
       "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2612-3coins-silicone-umbrella-holder/",
-      "publishedAt": "2026-12-28T02:00:00Z",
+      "url": "https://www.gizmodo.jp/article/2612-macintosh-classic-roof-2-years-durability/",
+      "publishedAt": "2026-12-29T00:00:00Z",
       "preview": {
-        "file": "12bfc5ddae3aa2c062a8b112.jpg",
+        "file": "11250798f15f6fdda8ea230b.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "ChatGPTが音を操る。効果音もBGMもプロンプト生成する時代に",
+      "title": "Google、来年は検索結果に会話形式で広告を入れてくるやも？",
       "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/chatgpt_sound_generation/",
-      "publishedAt": "2026-12-28T01:30:00Z",
+      "url": "https://www.gizmodo.jp/article/2612-google-conversational-ads-ai-search/",
+      "publishedAt": "2026-12-28T23:00:00Z",
       "preview": {
-        "file": "516220bcc48efe45ece8c007.jpg",
+        "file": "9e738f83e66c6482973d8b35.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "【ロピア】100g230円！藁焼きの香ばしさに感動！かまいたち濱家さんも絶賛『カツオのたたき』",
+      "source": "オレンジページ",
+      "url": "https://www.orangepage.net/news-daily/354920",
+      "publishedAt": "2026-12-28T21:00:00Z",
+      "preview": {
+        "file": "30575db8833b6151c4228c6f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "いつものお米が餅米に変身！切り餅1個でもちもちのおこわを作る裏ワザ／炊飯器で炊くだけ",
+      "source": "オレンジページ",
+      "url": "https://www.orangepage.net/news-daily/356869",
+      "publishedAt": "2026-12-28T21:00:00Z",
+      "preview": {
+        "file": "8e786abd185363bc20dd6832.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "初代PlayStation®時代の魅力を受け継ぐインディーゲーム特集！",
+      "source": "PlayStation.Blog 日本",
+      "url": "https://blog.ja.playstation.com/2026/12/29/20261229-deep-dive-feature-indie-o/",
+      "publishedAt": "2026-12-28T16:05:00Z",
+      "preview": {
+        "file": "d8d1964f93849461e6e0708d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "iPhone X、おつかれさま。メガバンク3行がiOS 18未満への対応を終了へ",
+      "title": "｢TSMCが来た町｣で壮絶な光景を見た",
       "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2612-megabank-ends-ios18-support-iphone-x/",
-      "publishedAt": "2026-12-28T01:15:00Z",
+      "url": "https://www.gizmodo.jp/article/2612-tsmc-kumamoto-kikuyo-fab-report/",
+      "publishedAt": "2026-12-28T14:00:00Z",
       "preview": {
-        "file": "29eef78fc64f4ae3ec3e244c.jpg",
+        "file": "067c886561eec3af5e9d3f80.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "全国高校サッカー選手権が開幕 決勝は来月11日に",
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de99000",
+      "publishedAt": "2026-12-28T09:08:00Z",
+      "preview": {
+        "file": "c60c7c866db8c21e7c60805b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "「年寄りの冷や水」という言葉を思い出させてやる｜忍風！ 肉とめし(9)・吉田戦車",
+      "source": "オレンジページ",
+      "url": "https://www.orangepage.net/comic/series-comic/nikutomesi/346904",
+      "publishedAt": "2026-12-28T09:00:00Z",
+      "preview": {
+        "file": "89b1b3851b84c384680a6750.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "バスケ全国高校選手権女子決勝 激戦制し東海大福岡が初優勝",
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98938",
+      "publishedAt": "2026-12-28T08:35:00Z",
+      "preview": {
+        "file": "ab950a5a2339d867f76b5c58.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "別府市に新しい役職「アートメイヤー」とは？Chim↑Pom from Smappa!Groupが探る、アートと社会の新しい関係",
+      "source": "CINRA",
+      "url": "https://www.cinra.net/article/202612-gensenhook_imgwykcl",
+      "publishedAt": "2026-12-28T08:00:01Z",
+      "preview": {
+        "file": "7692eed779be3a897671027e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "2027年発売のPS5®厳選10タイトル──注目ポイントをチェック！",
+      "source": "PlayStation.Blog 日本",
+      "url": "https://blog.ja.playstation.com/2026/12/28/20261228-ps5-editorial-feature-s/",
+      "publishedAt": "2026-12-28T08:00:00Z",
+      "preview": {
+        "file": "3bdc642500af6bc9aeb86789.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "こんなに「本当のこと」が描かれた小説を、僕は他に知らない。――小川哲が評す、村上龍『69 sixty nine』 『69 sixty nine』（村上 龍）",
+      "source": "本の話",
+      "url": "https://books.bunshun.jp/articles/-/11607",
+      "publishedAt": "2026-12-28T03:00:00Z",
+      "preview": {
+        "file": "eb8c63788e048b1740174a2f.jpg",
         "source": "og"
       }
     },
@@ -49,39 +148,6 @@
       }
     },
     {
-      "topic": "food",
-      "title": "人参とあえるのは大根じゃなくて“いかくん”！？市販のいかの燻製がおせちの新定番サラダに",
-      "source": "オレンジページ",
-      "url": "https://www.orangepage.net/news-daily/350113",
-      "publishedAt": "2026-12-27T21:00:00Z",
-      "preview": {
-        "file": "9e1efbf08c22e902a4ea2960.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "5人家族で【食費月3万円台】節約主婦が「スーパーで絶対買う！野菜3選」万能すぎて売場へ一直線",
-      "source": "オレンジページ",
-      "url": "https://www.orangepage.net/news-daily/350963",
-      "publishedAt": "2026-12-27T21:00:00Z",
-      "preview": {
-        "file": "684093e6ff743f87756bc236.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "【お正月】おせちは食べられるお守り！？料理に込められた新年の願い",
-      "source": "オレンジページ",
-      "url": "https://www.orangepage.net/opeditor/theme/354327",
-      "publishedAt": "2026-12-27T21:00:00Z",
-      "preview": {
-        "file": "fc236faa15f99b9b7b3b8c8d.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
       "source": "NHK",
@@ -89,28 +155,6 @@
       "publishedAt": "2026-12-27T16:15:23Z",
       "preview": {
         "file": "4b435a0a9eb5b4768e104c47.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "フィギュア 世界選手権代表に中井亜美 島田麻央 住吉りをん",
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98701",
-      "publishedAt": "2026-12-27T15:16:00Z",
-      "preview": {
-        "file": "6e2299fa06b8f51b2a087812.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "フィギュア全日本 男子シングルは21歳の三浦佳生が初優勝",
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98671",
-      "publishedAt": "2026-12-27T13:43:30Z",
-      "preview": {
-        "file": "8694953607eeff38403c6657.jpg",
         "source": "og"
       }
     },
@@ -148,17 +192,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "本は「狭く届ける」メディアになった？ 中島佑介、岡本太玖斗、持田剛と考えるアートブックのこれから",
-      "source": "CINRA",
-      "url": "https://www.cinra.net/article/202612_parcobooktalkevent_ysdkrcl",
-      "publishedAt": "2026-12-25T10:04:00Z",
-      "preview": {
-        "file": "7a37626d4a04cb44775176ba.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
       "title": "PlayStation®Plus「ゲームカタログ」最新おすすめガイド 2026 Winter",
       "source": "PlayStation.Blog 日本",
@@ -192,17 +225,6 @@
       }
     },
     {
-      "topic": "books",
-      "title": "【ネタバレあり】「忘れられない読書体験になりました」「言葉で表せないほど圧倒されました」「深く心に迫ってくるような作品」／絶賛の声多数！ 一穂ミチ『希望の子』書店員感想⑤ 『希望の子』（一穂 ミチ）",
-      "source": "本の話",
-      "url": "https://books.bunshun.jp/articles/-/11613",
-      "publishedAt": "2026-12-25T03:00:00Z",
-      "preview": {
-        "file": "984e2475485264461ed945d8.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "山本憲二郎：耐震をコストから価値へ、研究者から転じた起業家の現在",
       "source": "MITテクノロジーレビュー",
@@ -221,28 +243,6 @@
       "publishedAt": "2026-12-24T21:51:13Z",
       "preview": {
         "file": "b8925d1f1c8cb10961b7278e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "2026年発売のPS5®ソフトをジャンル別に総まとめ！──③アドベンチャー／シミュレーションほか編",
-      "source": "PlayStation.Blog 日本",
-      "url": "https://blog.ja.playstation.com/2026/12/23/20261223-adventure-simulation-etc-editorial-feature-s/",
-      "publishedAt": "2026-12-23T08:00:00Z",
-      "preview": {
-        "file": "566693988653dc6ee0177e3f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "2026年12月に発売・配信されたPS VR2タイトルはコレだ！（12月1日～23日）",
-      "source": "PlayStation.Blog 日本",
-      "url": "https://blog.ja.playstation.com/2026/12/23/20261223-psvr2-monthly-release-roundup-s/",
-      "publishedAt": "2026-12-23T05:00:00Z",
-      "preview": {
-        "file": "df047f3b5c72b6a291e62035.jpg",
         "source": "og"
       }
     },

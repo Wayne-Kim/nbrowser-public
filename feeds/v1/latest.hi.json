@@ -1,72 +1,94 @@
 {
   "version": 1,
   "language": "hi",
-  "updatedAt": "2026-12-28T02:12:08Z",
-  "checkedAt": "2026-12-28T02:12:08Z",
+  "updatedAt": "2026-12-29T00:07:21Z",
+  "checkedAt": "2026-12-29T00:07:21Z",
   "items": [
     {
       "topic": "sports",
-      "title": "एडेन मार्करम का समय ही खराब चल रहा है? एक ही मैच में घटी 2 घटनाएं, ICC के निशाने पर आए",
+      "title": "World Rapid Chess Championship: शतरंज में भारत का ऐतिहासिक परचम, वी प्रणव बने वर्ल्ड रेपिड चेस चैंपियन, ऐसा करने वाले दूसरे भारतीय",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/sa-vs-eng-aiden-markram-accidentally-hitting-fan-with-bat-in-anger-issues-apology-what-icc-do-now-4005311.html",
-      "publishedAt": "2026-12-28T01:53:29Z",
+      "url": "https://www.tv9hindi.com/sports/v-pranav-wins-world-rapid-chess-championship-beats-r-praggnanandhaa-4006280.html",
+      "publishedAt": "2026-12-28T18:10:38Z",
       "preview": {
-        "file": "fe908385878865e62e89bce7.jpg",
+        "file": "3261f2c97cfe543ea5fdc405.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "29 जीत… टीम इंडिया ने तोड़ा अपना ही वर्ल्ड रिकॉर्ड, श्रेयस अय्यर ऐसा करने वाले पहले भारतीय कप्तान",
+      "title": "2000 करोड़… बिग बैश लीग में गूंजेगा IPL फ्रेंचाइजी का डंका! मेलबर्न रेनेगेड्स को मिलेगा नया मालिक",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/photo-gallery/cricket-photos/team-india-breaks-world-record-29-t20i-wins-in-2026-shreyas-iyer-3-whitewash-4005233.html",
-      "publishedAt": "2026-12-27T17:57:34Z",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/bbl-melbourne-renegades-ipl-owners-mukesh-ambani-kavya-maran-delhi-capitals-200-million-deal-4006248.html",
+      "publishedAt": "2026-12-28T17:04:42Z",
       "preview": {
-        "file": "6eb001c1330bf38574cd039a.jpg",
+        "file": "4d1bc77b4ec58bcb7bbca6fc.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "IND vs SL: भारत ने 3-0 से श्रीलंका का किया सूपड़ा साफ, जीत के साथ साल का अंत",
+      "title": "सचिन तेंदुलकर से क्यों हुई टेम्बा बावुमा की तुलना? बल्लेबाजी देख दिग्गज हुए मुरीद",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/ind-vs-sl-3rd-t20i-india-clean-sweep-sri-lanka-by-3-0-vaibhav-sooryavanshi-shreyas-iyer-tilak-varma-4005210.html",
-      "publishedAt": "2026-12-27T17:05:10Z",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/mark-nicholls-compares-temba-bavuma-batting-technique-to-sachin-tendulkar-4006225.html",
+      "publishedAt": "2026-12-28T16:23:25Z",
       "preview": {
-        "file": "9077bb520685aa5933e2427d.jpg",
+        "file": "34b3b308d09ca856e79f180e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "छत्तीसगढ़ विधानसभा की दीवारों तक क्यों पहुंची आदिवासियों की 26 साल की बेचैनी?",
+      "source": "मोंगाबे",
+      "url": "https://hindi.mongabay.com/2026/12/28/chhattisgarh-26-years-mining-and-tribal-rights/",
+      "publishedAt": "2026-12-28T13:44:41Z",
+      "preview": {
+        "file": "f8b9b942e3698285c473fb02.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "आपके फोन के मैसेज तक पहुंचेगा Google Gemini, जानें क्या पढ़ पाएगा और क्या रहेगा प्राइवेट",
+      "title": "भारत में Meta की बढ़ी मुश्किलें! FB-Insta पर 54 लाख पोस्ट हटाने पोस्ट हटाने पर सरकार ने लगाई फटकार",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/technology/gemini-can-search-android-texts-what-stays-private-4004856.html",
-      "publishedAt": "2026-12-27T10:22:15Z",
+      "url": "https://www.tv9hindi.com/technology/meta-faces-government-slams-india-over-removal-54-lakh-facebook-instagram-posts-4005968.html",
+      "publishedAt": "2026-12-28T11:58:20Z",
       "preview": {
-        "file": "fdba9af0f7da7b1c8f277e35.jpg",
+        "file": "f486091a4bf60f2e29bf7624.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "AI से शॉपिंग करने वालों की पहली पसंद बने स्मार्टफोन, Flipkart पर 28% ऑर्डर वैल्यू फोन के नाम",
+      "title": "विदेश जाते हैं या दो SIM चलाते हैं तो क्या होगा? नए SIM Binding नियम पर राघव चड्ढा ने पूछे सवाल",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/technology/phones-take-28-per-cent-of-flipkart-ai-order-value-4004743.html",
-      "publishedAt": "2026-12-27T08:08:42Z",
+      "url": "https://www.tv9hindi.com/technology/dot-sim-binding-rules-2027-raghav-chadha-raises-questions-whatsapp-user-impact-4005838.html",
+      "publishedAt": "2026-12-28T09:53:24Z",
       "preview": {
-        "file": "8e065e113aab4c90d3ab5b7e.jpg",
+        "file": "fff91a538d26628ec720785c.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "सर्दियों में हीटर-गीजर चलाने का तरीका बदलें, स्मार्टफोन से करें कंट्रोल और स्विच ऑन करने की झंझट भूल जाएं",
+      "title": "Vivo का नया सरप्राइज! 8000mAh बैटरी, 50MP कैमरा और 120Hz डिस्प्ले वाला फोन लॉन्च, कीमत…",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/technology/how-to-control-your-room-heater-and-geyser-using-a-smart-plug-and-smartphone-4004228.html",
-      "publishedAt": "2026-12-27T02:30:12Z",
+      "url": "https://www.tv9hindi.com/technology/vivo-y32-5g-launched-massive-battery-50mp-camera-and-120hz-display-know-price-4005799.html",
+      "publishedAt": "2026-12-28T09:14:32Z",
       "preview": {
-        "file": "5e84b7f2d06ecef8a251300d.jpg",
+        "file": "938023a9219e850820146aef.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "अल-नीनो: भारत में जलवायु तैयारियों की अग्निपरीक्षा [संपादक की समीक्षा]",
+      "source": "मोंगाबे",
+      "url": "https://hindi.mongabay.com/2026/12/28/el-nino-puts-indias-climate-readiness-to-the-test-editors-review/",
+      "publishedAt": "2026-12-28T08:20:22Z",
+      "preview": {
+        "file": "09c81cd9f1a19100941f6372.jpg",
         "source": "og"
       }
     },
@@ -78,28 +100,6 @@
       "publishedAt": "2026-12-26T10:59:11Z",
       "preview": {
         "file": "43893496356fed02f9901af2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "रणथंभौर के बीहड़ों में दुर्लभ जंगली बिल्ली कैराकल के संरक्षण की उम्मीद",
-      "source": "मोंगाबे",
-      "url": "https://hindi.mongabay.com/2026/12/24/caracal-habitat-ravines-scrublands-ranthambore/",
-      "publishedAt": "2026-12-24T11:07:31Z",
-      "preview": {
-        "file": "2961e5d7e568df78e3ba9516.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "संरक्षित क्षेत्रों के बाहर स्थित हैं मगरमच्छों के मुख्य आवास",
-      "source": "मोंगाबे",
-      "url": "https://hindi.mongabay.com/2026/12/23/mugger-key-habitats-are-outside-protected-areas/",
-      "publishedAt": "2026-12-23T12:53:35Z",
-      "preview": {
-        "file": "f91d6b0b87da36ef211b7f78.jpg",
         "source": "og"
       }
     },

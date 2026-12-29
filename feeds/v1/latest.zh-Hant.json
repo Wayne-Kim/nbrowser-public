@@ -1,39 +1,72 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2026-12-28T02:10:54Z",
-  "checkedAt": "2026-12-28T02:10:54Z",
+  "updatedAt": "2026-12-29T00:06:16Z",
+  "checkedAt": "2026-12-29T00:06:16Z",
   "items": [
     {
-      "topic": "technology",
-      "title": "華為專利揭示六重圖案化備案，盼以舊款微影設備逼近 1.4 奈米級密度",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/28/huaweis-unfolded-1-4nm-contingency/",
-      "publishedAt": "2026-12-28T02:10:07Z",
+      "topic": "food",
+      "title": "柑橘、香草供應不穩牽動食品配方！從天然香料調配到發酵技術 原料大廠如何維持風味一致性？",
+      "source": "食力",
+      "url": "https://www.foodnext.net/science/machining/paper/6971219335",
+      "publishedAt": "2026-12-29T00:00:00Z",
       "preview": {
-        "file": "e66e943c134a692021931108.jpg",
+        "file": "2d96afe7aa386970ca9d7cf7.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "AI 真能讓人過得更好？微軟執行長納德拉發長文坦言「時常懷疑」",
+      "title": "AI 產品展示為何都愛木質自然風？設計師揭兩大關鍵：沖淡不安感與同溫層效應",
       "source": "科技新報",
-      "url": "https://technews.tw/2026/12/28/microsoft-ceo-satya-nadella-doubts-if-ai-improves-life/",
-      "publishedAt": "2026-12-28T02:05:04Z",
+      "url": "https://technews.tw/2026/12/29/ai-advertising-warm-aesthetic/",
+      "publishedAt": "2026-12-28T23:40:45Z",
       "preview": {
-        "file": "ab5c3b4cf3687e0ec6c776ba.jpg",
+        "file": "d82492e8d9701e964d370d45.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "阿波羅八號意外拍下中國氫彈試爆，近 60 年後 AI 揭開謎團",
+      "title": "瑞典團隊開發 3 分鐘檢測法，快速估算退役電動車電池剩餘容量",
       "source": "科技新報",
-      "url": "https://technews.tw/2026/12/28/apollo-8-china-hydrogen-bomb-test-ai-mystery/",
-      "publishedAt": "2026-12-28T02:00:17Z",
+      "url": "https://technews.tw/2026/12/29/a-3-minute-test-could-give-old-ev-batteries-a-second-life/",
+      "publishedAt": "2026-12-28T23:20:10Z",
       "preview": {
-        "file": "4c56fc388c9be53648345220.jpg",
+        "file": "5c9154329dc0274425a4bba1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "微軟推出 Windows XP 經典桌布致敬版，全程沒用生成式 AI",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/29/microsoft-unveils-windows-xp-wallpaper-tribute-created-without-generative-ai/",
+      "publishedAt": "2026-12-28T23:10:26Z",
+      "preview": {
+        "file": "820b3b8990375879e8bce7ac.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "英國零售商曝Intel Core Ultra 4000系列BFC處理器售價，起售價低於Ryzen 9 9950X3D",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84261/uk-retailer-lambdatek-has-listed-two-upcoming-intel-core-ultra-4000-desktop-processors",
+      "publishedAt": "2026-12-28T20:40:47Z",
+      "preview": {
+        "file": "b93e12e26538ae77f43d7cfc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "EGS一日限免《異形：孤立》經典科幻生存恐怖名作24小時限時免費",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84260/alien-isolation-is-free-to-claim-on-epic-games-store",
+      "publishedAt": "2026-12-28T17:00:05Z",
+      "preview": {
+        "file": "8ff07b525719c29546176483.jpg",
         "source": "og"
       }
     },
@@ -49,46 +82,13 @@
       }
     },
     {
-      "topic": "games",
-      "title": "美國急診醫師學會公開信致Rockstar 要求刪除《GTA6》醫院暴力內容",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84228/acep-call-on-rockstar-to-remove-hospital-violence-from-gta-6",
-      "publishedAt": "2026-12-27T19:12:08Z",
-      "preview": {
-        "file": "a51c590089a792bf53582841.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "EGS一日限免《紀念碑谷3》視錯覺解謎名作系列24小時限時免費",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84227/monument-valley-3-is-free-to-keep-on-epic-games-store-for-24hr",
-      "publishedAt": "2026-12-27T19:02:34Z",
-      "preview": {
-        "file": "502193ce7da599b90ceb23a5.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "food",
-      "title": "英國預計2028年禁用食品添加物二氧化鈦！為何白色色素最難取代？烘焙業面臨改配方考驗",
+      "title": "餐飲業不能再靠員工忍耐來維持顧客滿意度！從土城麥當勞員工遭潑飲料事件看勞動尊嚴與缺工困境",
       "source": "食力",
-      "url": "https://www.foodnext.net/science/additives/colorant/paper/6231220706",
-      "publishedAt": "2026-12-27T00:00:00Z",
+      "url": "https://www.foodnext.net/column/columnist/paper/6971221732",
+      "publishedAt": "2026-12-28T00:00:00Z",
       "preview": {
-        "file": "090a834bb62cc365179d766a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "收購案接連破局、外送成本增加！foodpanda如何突破價格競爭、尋找成熟市場的新成長動能？",
-      "source": "食力",
-      "url": "https://www.foodnext.net/news/industry/paper/6471221582",
-      "publishedAt": "2026-12-25T00:00:00Z",
-      "preview": {
-        "file": "98dc453733c080f15e097282.jpg",
+        "file": "be65f1a965e6e0ea88efadca.jpg",
         "source": "og"
       }
     },

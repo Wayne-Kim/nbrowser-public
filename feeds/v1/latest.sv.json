@@ -1,105 +1,127 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-28T02:13:25Z",
-  "checkedAt": "2026-12-28T02:13:25Z",
+  "updatedAt": "2026-12-29T00:08:49Z",
+  "checkedAt": "2026-12-29T00:08:49Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Svenskens perfekta manöver hyllas: ”Det är helt otagbart”",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/svenskens-perfekta-manover-tokhyllas-ar-helt-otagbart",
-      "publishedAt": "2026-12-28T00:22:50Z",
+      "topic": "games",
+      "title": "Recension på Fail Fail Succeed",
+      "source": "FZ",
+      "url": "https://www.fz.se/spelklubb/303912-recension-pa-fail-fail-succeed",
+      "publishedAt": "2026-12-28T22:41:13Z",
       "preview": {
-        "file": "eca1199a75c5e8ac8dbece4e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Sascha Boumediennes jättematch: ”Sjukt kul”",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/sascha-boumediennes-jattematch-sjukt-kul",
-      "publishedAt": "2026-12-28T00:05:54Z",
-      "preview": {
-        "file": "a127dd154fad78d0f13ff94e.jpg",
+        "file": "1e96f8d06abe049bd0c17a40.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Eddie Genborg hattrickhjälte mot Slovakien: ”Magnifikt”",
+      "title": "Experten förklarar hemligheten bakom det svenska målvaktsfenomenet",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/eddie-genborg-hattrickhjalte-mot-slovakien-magnifikt",
-      "publishedAt": "2026-12-27T23:05:36Z",
+      "url": "https://www.svt.se/sport/ishockey/experten-forklarar-hemligheten-bakom-det-svenska-malvaktsfenomenet",
+      "publishedAt": "2026-12-28T21:41:22Z",
       "preview": {
-        "file": "64671f9620225bdd01d53566.jpg",
+        "file": "7471313e2fd7c8509f864b9c.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "culture",
-      "title": "Klart: Även Slovenien avstår Eurovision – för dyrt",
+      "topic": "sports",
+      "title": "Här tvingas Hugo Blixt leta efter sina tänder",
       "source": "SVT",
-      "url": "https://www.svt.se/kultur/klart-aven-slovenien-avstar-eurovision-for-dyrt",
-      "publishedAt": "2026-12-27T13:08:06Z",
+      "url": "https://www.svt.se/sport/ishockey/har-tvingas-hugo-blixt-leta-efter-sina-tander",
+      "publishedAt": "2026-12-28T20:49:27Z",
       "preview": {
-        "file": "f1e375c63998093cfbdf140f.jpg",
+        "file": "736af399e635d7962dcbe706.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "culture",
-      "title": "Ett klantarsel förstör musikhistorien i ny tecknad serie",
+      "topic": "sports",
+      "title": "Rögles Kellman blev knockad av egna lagkamraten: ”Groggy”",
       "source": "SVT",
-      "url": "https://www.svt.se/kultur/ett-klantarsel-forstor-musikhistorien-i-ny-tecknad-serie",
-      "publishedAt": "2026-12-27T04:30:04Z",
+      "url": "https://www.svt.se/sport/ishockey/rogles-kellman-blev-knockad-av-egna-lagkamraten-groggy",
+      "publishedAt": "2026-12-28T20:32:52Z",
       "preview": {
-        "file": "d123e69e6404512b91bff071.jpg",
+        "file": "392fea264aafe2c166d5ca54.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "POST Nyårskrönikan 2026: X3D, DLSS 5 och dyra minnen",
+      "source": "SweClockers",
+      "url": "https://www.sweclockers.com/artikel/43615-post-nyarskronikan-2026-x3d-dlss-5-och-dyra-minnen",
+      "publishedAt": "2026-12-28T18:00:00Z",
+      "preview": {
+        "file": "e0902ddc8a94963fd032bbb9.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Diskutera – Vad ska du spela under julledigheten?",
+      "title": "Spana in trailern för animéserien Sekiro: No Defeat",
       "source": "FZ",
-      "url": "https://www.fz.se/artikel/303906-diskutera-vad-ska-du-spela-under-julledigheten",
-      "publishedAt": "2026-12-26T10:00:00Z",
+      "url": "https://www.fz.se/nyhet/303911-spana-in-trailern-for-animeserien-sekiro-no-defeat",
+      "publishedAt": "2026-12-28T15:04:00Z",
       "preview": {
-        "file": "bbc1e0a2a88c4dcbbebc239b.jpg",
+        "file": "245a4277b92dfac8c764103f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Filmredaktören listar – årets elva bästa filmer",
+      "title": "Tre miljoner såg Kalle Anka på julafton",
       "source": "SVT",
-      "url": "https://www.svt.se/kultur/filmredaktoren-listar-arets-elva-basta-filmer",
-      "publishedAt": "2026-12-26T04:30:04Z",
+      "url": "https://www.svt.se/kultur/tre-miljoner-sag-kalle-anka-pa-julafton",
+      "publishedAt": "2026-12-28T15:03:49Z",
       "preview": {
-        "file": "4f9fdddade18fe0a929328ee.jpg",
+        "file": "df8987f2f12089e8b01ebdfe.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Fina betyg för Path of Exile 2",
+      "title": "Zombiesandlådan Zeverland early access-släpps den 17 februari",
       "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303905-fina-betyg-for-path-of-exile-2",
-      "publishedAt": "2026-12-25T16:01:00Z",
+      "url": "https://www.fz.se/nyhet/303910-zombiesandladan-zeverland-early-access-slapps-den-17-februari",
+      "publishedAt": "2026-12-28T13:05:00Z",
       "preview": {
-        "file": "83174547ce58c58f4ea9b8a9.jpg",
+        "file": "dd708d2d2ca93efc26d7b497.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "games",
-      "title": "CIG snackar om nysläppta 5.0-uppdateringen till Star Citizen",
-      "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303904-cig-snackar-om-nyslappta-5-0-uppdateringen-till-star-citizen",
-      "publishedAt": "2026-12-25T15:03:00Z",
+      "topic": "culture",
+      "title": "Minst 21 döda i konsertolycka i Kamerun",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/minst-21-doda-i-konsertolycka-i-kamerun",
+      "publishedAt": "2026-12-28T11:57:05Z",
       "preview": {
-        "file": "d078cb6d8889d0c4a8388ca3.jpg",
+        "file": "ab536ef47d684bb6f292f456.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Snabbkoll: Fick du någon datorpryl i julklapp?",
+      "source": "SweClockers",
+      "url": "https://www.sweclockers.com/artikel/43612-snabbkoll-fick-du-nagon-datorpryl-i-julklapp",
+      "publishedAt": "2026-12-28T11:00:00Z",
+      "preview": {
+        "file": "26afbd0fa29891090aaad055.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Frank Ocean bryter tystnaden – med jullåt",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/frank-ocean-bryter-tystnaden-med-jullat",
+      "publishedAt": "2026-12-28T07:48:41Z",
+      "preview": {
+        "file": "ee912d1b4a6a155dfb148ee2.jpg",
         "source": "og"
       }
     },
@@ -111,28 +133,6 @@
       "publishedAt": "2026-12-24T13:00:00Z",
       "preview": {
         "file": "c93656d62dde61f4169ef6eb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Lucka 24: Lös monsterrebusen och vinn komponenter till julbygget",
-      "source": "SweClockers",
-      "url": "https://www.sweclockers.com/artikel/43558-lucka-24-los-monsterrebusen-och-vinn-komponenter-till-julbygget",
-      "publishedAt": "2026-12-24T11:00:00Z",
-      "preview": {
-        "file": "4ec7ef9ed552e9009d0a0ed0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Omstart 2027: Windows-programmen att installera först",
-      "source": "SweClockers",
-      "url": "https://www.sweclockers.com/artikel/40174-omstart-2027-windows-programmen-att-installera-forst",
-      "publishedAt": "2026-12-23T18:00:00Z",
-      "preview": {
-        "file": "a3fc82d3c987dbaba1e50b75.jpg",
         "source": "og"
       }
     },

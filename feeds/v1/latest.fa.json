@@ -1,101 +1,105 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-28T02:13:36Z",
-  "checkedAt": "2026-12-28T02:13:36Z",
+  "updatedAt": "2026-12-29T00:09:06Z",
+  "checkedAt": "2026-12-29T00:09:06Z",
   "items": [
     {
-      "topic": "games",
-      "title": "فناوری Path Tracing به نسخه غیررسمی بازی Bloodborne اضافه شد",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1650554/bloodborne-path-tracing-mod-public-release/",
-      "publishedAt": "2026-12-28T01:32:31Z",
-      "preview": {
-        "file": "0ab098ddc7b441a4321443b1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "پورت غیررسمی Red Dead Redemption 2 با پشتیبانی از ۶۰ فریم‌برثانیه و وضوح 4K بومی برای PS5 منتشر شد",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1650552/red-dead-redemption-2-unofficial-ps5-port/",
-      "publishedAt": "2026-12-28T01:23:44Z",
-      "preview": {
-        "file": "ebf1a26b3952eddc8531b6e0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "تهیه‌کننده Silent Hill پنج بازی برتر سال ۲۰۲۶ را از دیدگاه خود معرفی کرد",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1650550/silent-hill-producer-top-five-games-2026/",
-      "publishedAt": "2026-12-28T01:13:05Z",
-      "preview": {
-        "file": "451c6f96d911238350d114f0.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
-      "title": "آنر با یک موبایل عریض از طراحی متداول گوشی‌های هوشمند فاصله می‌گیرد",
+      "title": "فراتر از فیلم و سریال؛ سامسونگ آینده متفاوتی برای تلویزیون‌های هوشمند ترسیم کرد",
       "source": "زومیت",
-      "url": "https://www.zoomit.ir/mobile/473893-honor-800-wide-screen-leak/",
-      "publishedAt": "2026-12-27T23:10:00Z"
+      "url": "https://www.zoomit.ir/tv/473952-samsung-tv-agentic-ai-privacy/",
+      "publishedAt": "2026-12-28T23:10:00Z",
+      "preview": {
+        "file": "7f09a27b44c9a9ffbbbfd729.jpg",
+        "source": "og"
+      }
     },
     {
-      "topic": "technology",
-      "title": "باتری در حد پاوربانک؛ کیبورد مکانیکی جدید آئولا با شارژدهی چهاربرابری از راه رسید",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/accessories/473889-aula-f75-v2-mechanical-keyboard/",
-      "publishedAt": "2026-12-27T21:45:00Z",
+      "topic": "games",
+      "title": "توسعه‌دهنده‌ای مدعی بازکامپایل کامل کدهای GTA 6 برای ساخت پورت بومی کامپیوتر شد",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1650988/gta-6-native-pc-port-code-recompiled/",
+      "publishedAt": "2026-12-28T22:24:47Z",
       "preview": {
-        "file": "5bfacc6f8054068334170430.jpg",
+        "file": "287e8b328ae9186ecbd1c2e3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "کپکام برای طراحی مبارزات Onimusha: Way of the Sword بیش از ۱۶۰ ساعت ضبط حرکت انجام داد",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1650971/onimusha-way-sword-160-hours-motion-capture/",
+      "publishedAt": "2026-12-28T22:13:00Z",
+      "preview": {
+        "file": "17c3b56737c7e1d5bd24c292.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "پورت غیررسمی Ghost of Yotei با پشتیبانی از DLSS و رهگیری پرتو برای کامپیوتر منتشر شد",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1650980/ghost-of-yotei-unofficial-pc-port-released/",
+      "publishedAt": "2026-12-28T22:06:33Z",
+      "preview": {
+        "file": "ac0f7e1b51e4a4585acd5371.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "راهنمای رصد آسمان زمستان؛ چگونه ستارگان و صورت‌های فلکی را بدون تلسکوپ پیدا کنیم؟",
+      "title": "ناسا می‌گوید فضانوردان در ماه نیازمند حفاظت نظامی خواهند بود",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/space/474004-nasa-moon-base-military-protection/",
+      "publishedAt": "2026-12-28T20:29:00Z",
+      "preview": {
+        "file": "24a63db1fbfe7bb77d2f4db2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "برداشت میلیونی گل نرگس در دل کویر",
+      "source": "کجارو",
+      "url": "https://www.kojaro.com/news/312225-khusf-narcissus-flower-harvest-tourism/",
+      "publishedAt": "2026-12-28T20:00:00Z",
+      "preview": {
+        "file": "f7ed5320838ba61bac2125dc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "محققان: گرانش در دنیای کوانتومی شاید به‌جای جذب بتواند ذرات را دفع کند",
       "source": "دیجیاتو",
-      "url": "https://digiato.com/astronomy/how-to-find-stars-and-constellations-in-winter",
-      "publishedAt": "2026-12-27T19:30:00Z",
+      "url": "https://digiato.com/interdisciplinary/quantum-gravity-repulsive-force-study",
+      "publishedAt": "2026-12-28T19:30:00Z",
       "preview": {
-        "file": "3f47064bb5fae2556058d316.jpg",
+        "file": "8deb263f7ef0d700085b25fe.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "روزی که ایران در نقشه‌ جهان جایگزین پرشیا شد",
+      "title": "بازگشت جادویی هری پاتر، فرصتی تازه برای رونق گردشگری بریتانیا",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/history-art-culture/312212-how-iran-replaced-persia-in-1935/",
-      "publishedAt": "2026-12-27T17:30:00Z",
+      "url": "https://www.kojaro.com/tourism/312204-harry-potter-tourism-uk/",
+      "publishedAt": "2026-12-28T17:30:00Z",
       "preview": {
-        "file": "3be2a18a74d701eb7eaa482e.jpg",
+        "file": "d5d44155d77be812f3e34eca.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "شکوفه‌های گیلاس ژاپن در سال ۲۰۲۷ زودتر از همیشه می‌شکفند؛ پیش‌بینی کامل ساکورا",
+      "title": "مهم‌ترین اتفاقات دنیای پرحادثه سفر در سال ۲۰۲۶؛ از اختلال پروازها تا خورشیدگرفتگی کامل",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/news/311722-japan-cherry-blossom-forecast-2027/",
-      "publishedAt": "2026-12-27T16:30:00Z",
+      "url": "https://www.kojaro.com/travel/312214-biggest-travel-news-stories-2026/",
+      "publishedAt": "2026-12-28T16:00:00Z",
       "preview": {
-        "file": "81bade243ab3ec4ff5dec2ce.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "طرح زوج و فرد تهران تمدید شد",
-      "source": "کجارو",
-      "url": "https://www.kojaro.com/news/312211-tehran-odd-even-traffic-restrictions/",
-      "publishedAt": "2026-12-27T15:50:12Z",
-      "preview": {
-        "file": "4fc301ba361010bb6c9b07dc.jpg",
+        "file": "653492e3511685ea4d90dc9a.jpg",
         "source": "og"
       }
     },
