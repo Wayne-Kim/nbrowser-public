@@ -1,39 +1,72 @@
 {
   "version": 1,
   "language": "hu",
-  "updatedAt": "2026-12-29T12:40:02Z",
-  "checkedAt": "2026-12-29T12:40:02Z",
+  "updatedAt": "2026-12-29T22:17:51Z",
+  "checkedAt": "2026-12-29T22:17:51Z",
   "items": [
     {
       "topic": "science",
-      "title": "Készítene saját alkalmazásokat az iPhone-jára? A ChatGPT-vel már ezt is megteheti",
+      "title": "Nem mindegy, hogy hányszor megy ki éjjel a mosdóba",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261229_openai-chatgpt-codex-iphone-alkalmazasok-keszitese",
-      "publishedAt": "2026-12-29T12:03:00Z",
+      "url": "https://hvg.hu/tudomany/20261229_ejszakai-mosdolatogatasok-okai-veszelyei",
+      "publishedAt": "2026-12-29T19:03:00Z",
       "preview": {
-        "file": "7ffb4bf7569b7d2ce6cf8ead.jpg",
+        "file": "b3487f6e129626ac0db32a7f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Ugrópókok szeme adta az ötletet az új szuperkamerához",
+      "title": "Ígéretes a gyomorráknak megálljt parancsoló kísérleti vakcina",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261229_szuperhatekony-kamera-ugropok-szeme",
-      "publishedAt": "2026-12-29T11:03:00Z",
+      "url": "https://hvg.hu/tudomany/20261229_gyomorrak-megelozese-kiserleti-vakcina-sved-kutatok-bakterium-antitestek",
+      "publishedAt": "2026-12-29T18:03:00Z",
       "preview": {
-        "file": "e43c2a7169fe444e3e373d93.jpg",
+        "file": "d7d2ef81ab3f04ee23465c2e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Ezekkel a magyar filmekkel rúghatjuk be 2027-et",
+      "title": "Gauguin nyomában – már százezren látták a Szépművészeti kiállítását",
       "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261229_magyar-filmek-megjelenes-2027-pogany-indulo-egyke-zajkapitany",
-      "publishedAt": "2026-12-29T10:29:37Z",
+      "url": "https://hvg.hu/kultura/20261229_gauguin-nyomaban-cezanne-arnyekaban-szazezren-lattak-a-szepmuveszeti-kiallitasat",
+      "publishedAt": "2026-12-29T17:50:00Z",
       "preview": {
-        "file": "29616a43f6bc9e648378e208.jpg",
+        "file": "8795de3edb2e77e7867d1d8b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Rendkívül hatékonyan pusztítja a betegséget egy baktérium, amire a földben bukkantak",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20261229_talajbakteriumbol-keszult-tbc-elleni-antibiotikum",
+      "publishedAt": "2026-12-29T17:03:00Z",
+      "preview": {
+        "file": "1381c3a64c4137bf99b10b82.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Csődvédelmi eljárást indít saját maga ellen az Akvárium Klub, hogy elkerüljék a bezáratást",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20261229_akvarium-klub-csodvedelmi-eljaras-budapest-szorakozohely-koncert",
+      "publishedAt": "2026-12-29T16:36:16Z",
+      "preview": {
+        "file": "0ea08803331529d8d1ccd414.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Befejeződött az Operettszínház átvilágítása, végleg menesztették Kiss-B. Atilla főigazgatót",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20261229_operettszinhaz-atvilagitas-kiss-b-attila-foigazgato-vegleg-menesztettek",
+      "publishedAt": "2026-12-29T13:44:58Z",
+      "preview": {
+        "file": "02c8f3cb80577cb8c8b2195b.jpg",
         "source": "og"
       }
     },
@@ -45,39 +78,6 @@
       "publishedAt": "2026-12-29T09:46:09Z",
       "preview": {
         "file": "0731298bd70c1f2cf2b52ea9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Megtaláltak egy fontos magyar képzőművészeti archívumot, amely váratlanul szublimált az internetről",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261229_megtalaltak-az-artportal-eltunt-irasait",
-      "publishedAt": "2026-12-29T09:13:40Z",
-      "preview": {
-        "file": "0f2fd69babda4973fcc1bcfa.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Életre kel a gyógyító tapasz, ha fellángol az ekcéma",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261229_ekcema-kezelese-okostapasz",
-      "publishedAt": "2026-12-29T09:03:00Z",
-      "preview": {
-        "file": "697078928ffb378c715b9b0e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Kész a leltár! – dalban kívánnak boldog új évet a gyöngyösi könyvtárosok",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261229_kesz-a-leltar-dalban-kivannak-boldog-uj-evet-a-gyongyosi-konyvtarosok",
-      "publishedAt": "2026-12-29T07:36:00Z",
-      "preview": {
-        "file": "823ad22025174395510f822f.jpg",
         "source": "og"
       }
     },

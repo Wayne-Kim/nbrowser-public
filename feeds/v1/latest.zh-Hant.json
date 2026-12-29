@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2026-12-29T12:38:25Z",
-  "checkedAt": "2026-12-29T12:38:25Z",
+  "updatedAt": "2026-12-29T22:16:27Z",
+  "checkedAt": "2026-12-29T22:16:27Z",
   "items": [
+    {
+      "topic": "games",
+      "title": "大阪寶可夢中心2027年2月停業搬遷，3月重新開幕",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84285/pokemon-center-osaka-to-reopen-at-march-2027",
+      "publishedAt": "2026-12-29T19:55:59Z",
+      "preview": {
+        "file": "d97078c1283129c6b48298ef.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "傳Intel暫無計畫推出代號Druid的Xe4架構遊戲顯卡",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84284/intel-reportedly-has-no-plans-for-arc-xe4-druid-gaming-gpus",
+      "publishedAt": "2026-12-29T19:24:10Z",
+      "preview": {
+        "file": "ecc618533286839fb2d4e50f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "世界最小聖誕樹只有一個分子，39 個碳原子拼出「聖誕烯」",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/29/christmascene/",
+      "publishedAt": "2026-12-29T14:10:41Z",
+      "preview": {
+        "file": "31a65a335cd868e5415b9a8f.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
@@ -16,17 +49,6 @@
       }
     },
     {
-      "topic": "games",
-      "title": "性能高超又好看，致態TiPro9000 SSD吹雪聯名版動手玩",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84208/zhitai-tipro9000-ssd-review",
-      "publishedAt": "2026-12-29T10:43:44Z",
-      "preview": {
-        "file": "6b8ab6ec4762f8488219c2f0.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "白宮指北京利用古巴為據點，監控美國敏感軍事通信和活動",
       "source": "科技新報",
@@ -34,39 +56,6 @@
       "publishedAt": "2026-12-29T10:40:13Z",
       "preview": {
         "file": "33c2294c8d31cfef449e09b7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "《GTA6》通關後回到最終任務前 Rockstar：不想讓傑森跟露西亞陷《GTA4》的空虛無奈",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84281/gta-6-postgame-gta-4-purgatory-niko-bellic-return-rockstar-rob-nelson",
-      "publishedAt": "2026-12-29T09:55:21Z",
-      "preview": {
-        "file": "ae87c58822fd697d612716c9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "眾達-KY 估 CPO 量產仍待 2028 年，馬國新廠明上半年逐步放量",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/29/pcl-financial-report/",
-      "publishedAt": "2026-12-29T09:46:31Z",
-      "preview": {
-        "file": "f005418217eb833dfb97a2eb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "把營運數據變成行動、把第一線經驗變成經營能力！WiXtar星益欣打造餐飲智慧營運新模式",
-      "source": "食力",
-      "url": "https://www.foodnext.net/news/industry/paper/6971220332",
-      "publishedAt": "2026-12-29T00:00:00Z",
-      "preview": {
-        "file": "812b39a87fab7677b04c0267.jpg",
         "source": "og"
       }
     },
@@ -83,12 +72,23 @@
     },
     {
       "topic": "food",
-      "title": "韓國砸200億韓元研發細胞培養肉！歷時7年取得4大技術成果 下一步瞄準量產與成本降低",
+      "title": "把營運數據變成行動、把第一線經驗變成經營能力！WiXtar星益欣打造餐飲智慧營運新模式",
       "source": "食力",
-      "url": "https://www.foodnext.net/science/machining/paper/6351220899",
-      "publishedAt": "2026-12-28T00:00:00Z",
+      "url": "https://www.foodnext.net/news/industry/paper/6971220332",
+      "publishedAt": "2026-12-29T00:00:00Z",
       "preview": {
-        "file": "9dcabf0fe10efd50843d7352.jpg",
+        "file": "812b39a87fab7677b04c0267.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "印度調味醬半年2批違規、不合格率4.8％皆因蘇丹色素！秘魯鮮藍莓也驗出違規農藥 涉事進口商改為100％逐批查驗",
+      "source": "食力",
+      "url": "https://www.foodnext.net/news/newssafe/paper/6971221837",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "preview": {
+        "file": "d0afba715e3654e19b0fe98a.jpg",
         "source": "og"
       }
     },

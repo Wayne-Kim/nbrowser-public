@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "ms",
-  "updatedAt": "2026-12-29T12:40:22Z",
-  "checkedAt": "2026-12-29T12:40:22Z",
+  "updatedAt": "2026-12-29T22:18:01Z",
+  "checkedAt": "2026-12-29T22:18:01Z",
   "items": [
     {
       "topic": "technology",
@@ -39,23 +39,23 @@
     },
     {
       "topic": "food",
+      "title": "Gulai Daging Kelantan Dan Lauk Kenduri",
+      "source": "Azie Kitchen",
+      "url": "https://www.aziekitchen.com/2026/12/gulai-daging-kelantan-dan-lauk-kenduri.html",
+      "publishedAt": "2026-12-29T06:45:26Z",
+      "preview": {
+        "file": "10fb982cbb04e5358a28c363.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
       "title": "Sambal Ikan Bilis Tempe Dan Bab Zakat",
       "source": "Azie Kitchen",
       "url": "https://www.aziekitchen.com/2026/12/sambal-ikan-bilis-tempe-dan-bab-zakat.html",
       "publishedAt": "2026-12-26T09:20:28Z",
       "preview": {
         "file": "7586549837deb9ec39adb335.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Gulai Ayam Kelantan Dan Adab Dalam ECRL",
-      "source": "Azie Kitchen",
-      "url": "https://www.aziekitchen.com/2026/12/gulai-ayam-kelantan-dan-adab-dalam-ecrl.html",
-      "publishedAt": "2026-12-24T14:00:07Z",
-      "preview": {
-        "file": "3c8b9c2842951200be7d4b1e.jpg",
         "source": "og"
       }
     },

@@ -1,17 +1,94 @@
 {
   "version": 1,
   "language": "vi",
-  "updatedAt": "2026-12-29T12:39:11Z",
-  "checkedAt": "2026-12-29T12:39:11Z",
+  "updatedAt": "2026-12-29T22:17:14Z",
+  "checkedAt": "2026-12-29T22:17:14Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Trịnh Thu Vinh vượt Nguyễn Đình Bắc, trở thành VĐV tiêu biểu năm 2026",
+      "topic": "travel",
+      "title": "Biến lưới vụn thành sản phẩm thời trang thu hút nhiều du khách",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/trinh-thu-vinh-vuot-nguyen-dinh-bac-tro-thanh-vdv-tieu-bieu-nam-2026-100261229183423208.htm",
-      "publishedAt": "2026-12-29T11:48:00Z",
+      "url": "https://tuoitre.vn/bien-luoi-vun-thanh-san-pham-du-lich-100261229193810457.htm",
+      "publishedAt": "2026-12-29T13:26:00Z",
       "preview": {
-        "file": "ec769fb7b1f5aa216cbd7623.jpg",
+        "file": "a7b3c76df1bf0a16dc45a267.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Trao 45 giải cuộc thi Podcast 'Đưa nghị quyết của Đảng vào cuộc sống'",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/trao-45-giai-cuoc-thi-podcast-dua-nghi-quyet-cua-dang-vao-cuoc-song-100261229195120851.htm",
+      "publishedAt": "2026-12-29T13:21:00Z",
+      "preview": {
+        "file": "c9c0dccf6e775941ea050c87.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "HLV Kim Sang Sik dự kiến ký hợp đồng 3 năm với VFF trong tháng 1-2027",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/hlv-kim-sang-sik-du-kien-ky-hop-dong-3-nam-voi-vff-trong-thang-1-2027-100261229195601721.htm",
+      "publishedAt": "2026-12-29T13:15:00Z",
+      "preview": {
+        "file": "95103ebee0f7fce70959930d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Chủ tịch UEFA gặp chủ tịch VFF, ấn tượng về 2 sân vận động đang xây tại Việt Nam",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/chu-tich-uefa-gap-chu-tich-vff-an-tuong-ve-2-san-van-dong-dang-xay-tai-viet-nam-100261229193621598.htm",
+      "publishedAt": "2026-12-29T12:50:00Z",
+      "preview": {
+        "file": "a7472f52ef2fb8a3a29ed0db.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Messi gửi quà cứu trợ cho các nạn nhân lũ lụt, sau khi nhận được thư từ một cô bé",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/messi-gui-qua-cuu-tro-cho-cac-nan-nhan-lu-lut-sau-khi-nhan-duoc-thu-tu-mot-co-be-100261229192838754.htm",
+      "publishedAt": "2026-12-29T12:43:00Z",
+      "preview": {
+        "file": "0265b7c0912196e1b64b26bd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Tham quan miễn phí Văn Miếu - Quốc Tử Giám và 16 di tích ở Hà Nội ngày Tết dương lịch",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/tham-quan-mien-phi-van-mieu-quoc-tu-giam-va-16-di-tich-o-ha-noi-ngay-tet-duong-lich-100261229192753482.htm",
+      "publishedAt": "2026-12-29T12:42:00Z",
+      "preview": {
+        "file": "336a053b085f4a8d7e4ff191.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Nghị quyết 80, nhiều phim hơn trăm tỉ vào bình chọn 15 sự kiện tiêu biểu",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/nghi-quyet-80-nhieu-phim-hon-tram-ti-vao-binh-chon-15-su-kien-tieu-bieu-10026122919134906.htm",
+      "publishedAt": "2026-12-29T12:39:00Z",
+      "preview": {
+        "file": "744fe6e37a90c201394938cb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Lần đầu trình diễn jetski, flyboard trên hồ Xuân Hương đón năm mới 2027",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/lan-dau-trinh-dien-jetski-flyboard-tren-ho-xuan-huong-don-nam-moi-2027-10026122917055195.htm",
+      "publishedAt": "2026-12-29T11:53:00Z",
+      "preview": {
+        "file": "c272b07125b8a36c4e59d0d1.jpg",
         "source": "og"
       }
     },
@@ -49,28 +126,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "'Xây Tết 2027' trao 45.000 phần quà cho hơn 35.000 công nhân ở nhiều nơi",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/xay-tet-2027-trao-45000-phan-qua-cho-hon-35000-cong-nhan-o-nhieu-noi-100261229165504999.htm",
-      "publishedAt": "2026-12-29T10:56:00Z",
-      "preview": {
-        "file": "a4480d55755199fa66a69e39.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Top 5 điểm đến được khách Việt yêu thích dịp Tết Dương lịch, Đà Lạt đứng đầu",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/top-5-diem-den-duoc-khach-viet-yeu-thich-dip-tet-duong-lich-da-lat-dung-dau-100261229162338411.htm",
-      "publishedAt": "2026-12-29T10:41:00Z",
-      "preview": {
-        "file": "bd1ed680a9f154f8fb9ea947.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "NASA chi 750.000 USD nghiên cứu ngủ đông, hướng tới đưa phi hành gia lên sao Hỏa",
       "source": "Tuổi Trẻ",
@@ -78,39 +133,6 @@
       "publishedAt": "2026-12-29T10:34:00Z",
       "preview": {
         "file": "106f131a12000d46a128da04.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Tuấn Anh, Văn Toàn ở lại CLB Nam Định thêm 3 năm",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/tuan-anh-van-toan-o-lai-clb-nam-dinh-them-3-nam-100261229164503788.htm",
-      "publishedAt": "2026-12-29T10:24:00Z",
-      "preview": {
-        "file": "ba7a7b394b94fc65ed7d12eb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Công bố mức giá dịch vụ mới khi tham quan Di sản văn hóa thế giới Mỹ Sơn",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/cong-bo-muc-gia-dich-vu-moi-khi-tham-quan-di-san-van-hoa-the-gioi-my-son-100261229151241968.htm",
-      "publishedAt": "2026-12-29T10:20:00Z",
-      "preview": {
-        "file": "cf44aff69c6e6602969dff04.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Lợi dụng danh nghĩa sáng tạo nghệ thuật để lồng ghép các hành vi vi phạm: Cần bị ngăn chặn và xử lý nghiêm",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/loi-dung-danh-nghia-sang-tao-nghe-thuat-de-long-ghep-cac-hanh-vi-vi-pham-can-bi-ngan-chan-va-xu-ly-nghiem-1002612291542542.htm",
-      "publishedAt": "2026-12-29T09:02:00Z",
-      "preview": {
-        "file": "fca17b0ce4518b422441415a.jpg",
         "source": "og"
       }
     },
@@ -126,17 +148,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Bóng chuyền nữ Việt Nam hóa giải nỗi lo chuyền hai thế nào?",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/bong-chuyen-nu-viet-nam-hoa-giai-noi-lo-chuyen-hai-the-nao-100261229145101552.htm",
-      "publishedAt": "2026-12-29T08:40:00Z",
-      "preview": {
-        "file": "8e79c89611baaaee48154c1a.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "Não người học cách dùng ngón tay thứ sáu chỉ sau 7 ngày",
       "source": "Tuổi Trẻ",
@@ -144,17 +155,6 @@
       "publishedAt": "2026-12-29T07:52:00Z",
       "preview": {
         "file": "a8734001252d6ec14bd084b8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Thủ tướng Lê Minh Hưng: 'Phải xem văn hóa là động lực tăng trưởng mới'",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-phai-xem-van-hoa-la-dong-luc-tang-truong-moi-100261229135114867.htm",
-      "publishedAt": "2026-12-29T07:41:00Z",
-      "preview": {
-        "file": "6a9a8055c9a1b5bdfd1894c2.jpg",
         "source": "og"
       }
     },

@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2026-12-29T12:40:37Z",
-  "checkedAt": "2026-12-29T12:40:37Z",
+  "updatedAt": "2026-12-29T22:18:11Z",
+  "checkedAt": "2026-12-29T22:18:11Z",
   "items": [
     {
-      "topic": "technology",
-      "title": "Nastaw budzik na 4 stycznia. Nad Polską rozbłysną spadające gwiazdy",
-      "source": "Spider’s Web",
-      "url": "https://spidersweb.pl/2026/12/kwadrantydy-styczen-2027.html",
-      "publishedAt": "2026-12-29T12:30:00Z",
+      "topic": "sports",
+      "title": "Kadra niemieckiego województwa lepsza od polskich juniorów. Dramat",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/reczna/7,64983,33197675,kadra-niemieckiego-wojewodztwa-lepsza-od-polskich-juniorow.html",
+      "publishedAt": "2026-12-29T21:54:00Z",
       "preview": {
-        "file": "362ee829c9a91e1d7102f8c4.jpg",
+        "file": "5a6e0face9eb370db60f556e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Ćwierćfinał Pucharu Polski: ZAKSA - GKS Katowice. O której? [TRANSMISJA]",
+      "title": "Michniewicz przemówił po powrocie do Ekstraklasy. Już wie, czego potrzebuje",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/siatkowka/7,64948,33196955,cwiercfinal-pucharu-polski-zaksa-gks-katowice-o-ktorej.html",
-      "publishedAt": "2026-12-29T12:11:00Z",
+      "url": "https://www.sport.pl/pilka/7,65039,33197663,michniewicz-przemowil-po-powrocie-do-ekstraklasy-juz-wie-czego.html",
+      "publishedAt": "2026-12-29T21:42:00Z",
       "preview": {
-        "file": "834fa03ca13e9a37fbb15586.jpg",
+        "file": "2975e56ef0094c5c0d557b1a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Misja Francisco Roiga, powrót niespełnionej gwiazdy i najgorszy wywiad 2026 roku",
+      "title": "Spełni się czarny scenariusz ws. Rosji? Tak powinna zareagować Polska",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/tenis/7,64987,33197026,misja-francisco-roiga-powrot-niespelnionej-gwiazdy-i-najgorszy.html",
-      "publishedAt": "2026-12-29T12:11:00Z",
+      "url": "https://www.sport.pl/zimowe/7,79264,33197661,spelni-sie-czarny-scenariusz-ws-rosji-tak-powinna-zareagowac.html",
+      "publishedAt": "2026-12-29T21:30:00Z",
       "preview": {
-        "file": "a7d1540a411a3c4d434a8d08.jpg",
+        "file": "a20f0511f23dc4baf15c19ec.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Claude to szpieg? Anthropic odpiera zarzuty wobec swojego AI",
+      "title": "Elektrony odtworzyły obiekt, którego nigdy nie dotknęły. Szalony eksperyment stał się faktem",
       "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/claude-desktop-szpieguje-aplikacja-pobiera-dane",
-      "publishedAt": "2026-12-29T12:00:00Z",
+      "url": "https://www.chip.pl/2026/12/elektrony-odtworzyly-obiekt-ktorego-nie-dotknely",
+      "publishedAt": "2026-12-29T20:01:42Z",
       "preview": {
-        "file": "99a8ad759110ba57a96eb903.jpg",
+        "file": "6edb77f33b78c8c44fc684d0.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Zbudował procesor tylko do Dooma. I dał lekcję całej branży",
+      "title": "Sony karmi AI danymi graczy PlayStation. Zapomniało tylko zapytać o zgodę",
       "source": "Spider’s Web",
-      "url": "https://spidersweb.pl/2026/12/zbudowal-procesor-tylko-do-dooma.html",
-      "publishedAt": "2026-12-29T11:50:00Z",
+      "url": "https://spidersweb.pl/2026/12/playstation-trenowanie-ai-dane-graczy.html",
+      "publishedAt": "2026-12-29T19:32:00Z",
       "preview": {
-        "file": "5936687ff19f169b53d02fbd.jpg",
+        "file": "b9493248084716d06dfd30b8.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "sports",
-      "title": "Polska siatkówka w żałobie. Nie żyje Edward Superlak",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/siatkowka/7,64948,33196938,polska-siatkowka-w-zalobie-nie-zyje-edward-superlak.html",
-      "publishedAt": "2026-12-29T11:50:00Z",
+      "topic": "technology",
+      "title": "Google wywala z Gmaila dwie przydatne funkcje. Wielu to się nie spodoba",
+      "source": "CHIP",
+      "url": "https://www.chip.pl/2026/12/google-wywala-z-gmaila-dwie-przydatne-funkcje-wielu-to-sie-nie-spodoba",
+      "publishedAt": "2026-12-29T19:00:00Z",
       "preview": {
-        "file": "4938898b8c7a02e60d7c4cc3.jpg",
+        "file": "980e5dec049e6beba7977bfb.jpg",
         "source": "og"
       }
     },

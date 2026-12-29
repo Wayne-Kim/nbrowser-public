@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "id",
-  "updatedAt": "2026-12-29T12:39:30Z",
-  "checkedAt": "2026-12-29T12:39:30Z",
+  "updatedAt": "2026-12-29T22:17:27Z",
+  "checkedAt": "2026-12-29T22:17:27Z",
   "items": [
+    {
+      "topic": "nature",
+      "title": "Cerita Komunitas Dayak Desa Berdaulat Hidup dari Jaga Hutan",
+      "source": "Mongabay Indonesia",
+      "url": "https://mongabay.co.id/2026/12/29/cerita-komunitas-dayak-desa-berdaulat-hidup-dari-jaga-hutan/",
+      "publishedAt": "2026-12-29T14:06:31Z",
+      "preview": {
+        "file": "4affb9442e1c558cb0530781.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "nature",
       "title": "Dari Leluhur untuk Konservasi: Kisah Hutan Kelekak yang Bertahan di Pulau Timah",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-29T06:03:58Z",
       "preview": {
         "file": "a28c0ab8b5ab973a826b8023.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Jonathan, Kura-kura Berusia 194 Tahun yang Masih Hidup hingga Sekarang",
-      "source": "Mongabay Indonesia",
-      "url": "https://mongabay.co.id/2026/12/29/jonathan-kura-kura-berusia-194-tahun-yang-masih-hidup-hingga-sekarang/",
-      "publishedAt": "2026-12-29T04:10:19Z",
-      "preview": {
-        "file": "1cca151c0b964aa5b3825775.jpg",
         "source": "og"
       }
     },

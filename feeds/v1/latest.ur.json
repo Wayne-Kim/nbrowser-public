@@ -1,39 +1,39 @@
 {
   "version": 1,
   "language": "ur",
-  "updatedAt": "2026-12-29T12:41:19Z",
-  "checkedAt": "2026-12-29T12:41:19Z",
+  "updatedAt": "2026-12-29T22:18:43Z",
+  "checkedAt": "2026-12-29T22:18:43Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "’کبھی دھویا ہی نہیں‘، کیوی بیٹر کی جانب سے سنچری کے بعد تولیہ لہرانے کی کہانی سامنے آگئی",
+      "source": "ہم نیوز",
+      "url": "https://www.humnews.pk/news/1001209/",
+      "publishedAt": "2026-12-29T18:49:08Z",
+      "preview": {
+        "file": "b321b1ad0eb3d1c04909c3d3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "بنگلہ دیش کے زیرِ حراست سابق کپتان مشرفی مرتضیٰ پر الزامات سامنے آ گئے",
+      "source": "ہم نیوز",
+      "url": "https://www.humnews.pk/news/1001198/",
+      "publishedAt": "2026-12-29T14:27:06Z",
+      "preview": {
+        "file": "d4f824c3ffd35a76e0d92112.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "بیٹ پھینکنے کا واقعہ، آئی سی سی نے ایڈن مارکرم پر جرمانہ عائد کر دیا",
       "source": "ہم نیوز",
       "url": "https://www.humnews.pk/news/1001195/",
-      "publishedAt": "2026-12-29T12:31:26Z",
+      "publishedAt": "2026-12-29T12:54:38Z",
       "preview": {
         "file": "bfb8937a96fc990848f4f3ee.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ایک ہزار گول کا خواب پورا ہوگا یا نہیں؟ رونالڈو کی بے چینی بڑھنے لگی",
-      "source": "ہم نیوز",
-      "url": "https://www.humnews.pk/news/1001169/",
-      "publishedAt": "2026-12-28T19:12:37Z",
-      "preview": {
-        "file": "57c4d9ef1e4ac0cac35a465d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "بنگلہ دیش کرکٹ ٹیم کے سابق کپتان مشرفی مرتضیٰ والد سمیت گرفتار",
-      "source": "ہم نیوز",
-      "url": "https://www.humnews.pk/news/1001163/",
-      "publishedAt": "2026-12-28T17:39:55Z",
-      "preview": {
-        "file": "7cdc1de4d13511cc389ab765.jpg",
         "source": "og"
       }
     },

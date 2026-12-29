@@ -1,9 +1,75 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-29T12:41:11Z",
-  "checkedAt": "2026-12-29T12:41:11Z",
+  "updatedAt": "2026-12-29T22:18:35Z",
+  "checkedAt": "2026-12-29T22:18:35Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "گلکسی استودیو؛ هدفون دورگوشی سامسونگ پیش از رونمایی لو رفت",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/headset/474025-samsung-galaxy-studio-buds-active-leak/",
+      "publishedAt": "2026-12-29T21:40:00Z",
+      "preview": {
+        "file": "d79e186994225703fb202a9b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "تصاویر دن هاوزر، بنیان‌گذاران راکستار، هنگام کمک به افراد بی‌خانمان منتشر شد",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1651376/dan-houser-volunteering-helo-homeless-shelters/",
+      "publishedAt": "2026-12-29T20:59:08Z",
+      "preview": {
+        "file": "43b4ef5549da47aaf90e05c1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "رئیس سابق پلی‌ استیشن: بازی Clair Obscur: Expedition 33 نشان داد با بودجه کمتر و خلاقیت بیشتر چه دستاوردهایی می‌توان رقم زد",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1651370/clair-obscur-expedition-33-do-lower-budget/",
+      "publishedAt": "2026-12-29T20:35:33Z",
+      "preview": {
+        "file": "d281278cac62cdee7153c13d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "جهان اولیه شاید میزبان «ماشین‌های زمان» ناپایدار بوده است",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/space/474082-early-universe-time-machines/",
+      "publishedAt": "2026-12-29T20:25:00Z",
+      "preview": {
+        "file": "f0fad9d6849d2def16c8656f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "تصاویر جدید اسباب‌بازی‌های Godzilla x Kong: Supernova تحول گودزیلا را نشان می‌دهند",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1651357/picture-godzilla-kong-supernova-funko-pops/",
+      "publishedAt": "2026-12-29T20:11:50Z",
+      "preview": {
+        "file": "44f4ef97ea07552dd1eeeb94.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "آزمایش دنیای واقعی؛ ربات انسان‌نمای NEO پنج دقیقه بی‌وقفه در نمکزار ایالت یوتا دوید [تماشا کنید]",
+      "source": "دیجیاتو",
+      "url": "https://digiato.com/robotics/1x-neo-humanoid-robot-five-minute-run-utah",
+      "publishedAt": "2026-12-29T19:30:00Z",
+      "preview": {
+        "file": "76d1c2eb23016f4cfa3fd469.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "travel",
       "title": "فوران ۲۰۰ متری گدازه از آتشفشان کیلاویا",
@@ -12,35 +78,6 @@
       "publishedAt": "2026-12-29T12:40:10Z",
       "preview": {
         "file": "da9714ce8796fa076471f94d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "مهاجرانی: جنگ به زیرساخت‌های اقتصاد دیجیتال ۳۴ هزار میلیارد تومان خسارت وارد کرد",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/iran-news/474062-iran-digital-economy-internet-disruption-losses/",
-      "publishedAt": "2026-12-29T12:40:00Z",
-      "preview": {
-        "file": "a54b351978adfbaf5d07daba.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "هوش مصنوعی و فروش در سوشال‌کامرس؛ پلت چگونه فروش را هوشمند می‌کند؟",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/pr/474064-palette-ai-social-commerce-sales/",
-      "publishedAt": "2026-12-29T12:34:15Z"
-    },
-    {
-      "topic": "technology",
-      "title": "رکوردشکنی «شاهنامه» در بازار کتاب؛ دانش‌نامه شاهنامه دیجی‌کالا صدرنشین فروش در بلک فرایدی شد",
-      "source": "دیجیاتو",
-      "url": "https://digiato.com/articles/record-sales-for-the-shahnameh-on-black-friday",
-      "publishedAt": "2026-12-29T12:34:12Z",
-      "preview": {
-        "file": "f913cd548137907a357867ac.jpg",
         "source": "og"
       }
     },
@@ -56,17 +93,6 @@
       }
     },
     {
-      "topic": "games",
-      "title": "پایان تایپ کردن و صحبت کردن؛ هوش مصنوعی مستقیماً به مغز انسان متصل می‌شود",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1651180/ai-brain-computer-interface-future/",
-      "publishedAt": "2026-12-29T12:11:32Z",
-      "preview": {
-        "file": "952aba008304257b332f3efc.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "travel",
       "title": "هتل قدیم رامسر تغییر مالک داد؛ تکلیف مرمت و اشایای تاریخی چه می‌شود؟",
       "source": "کجارو",
@@ -74,28 +100,6 @@
       "publishedAt": "2026-12-29T12:00:00Z",
       "preview": {
         "file": "bd9611a9fd1af3301b29f778.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "از مسابقات رالی تا ماجراجویی زیر آب؛ ۵۸ بازی ساخته‌شده با هوش مصنوعی در گیت‌هاب منتشر شد",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1651167/github-compiled-games-claude-opus-5-6/",
-      "publishedAt": "2026-12-29T11:56:45Z",
-      "preview": {
-        "file": "d4b6512a6bd71f2b810e5809.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "بهترین سلاح‌ها برای مأموریت‌های مخفی‌کاری در GTA 6 کدامند؟",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1651150/gta-6-best-weapons-for-stealth-missions/",
-      "publishedAt": "2026-12-29T11:47:43Z",
-      "preview": {
-        "file": "bad3d13b02d70a4d0332e7ff.jpg",
         "source": "og"
       }
     },

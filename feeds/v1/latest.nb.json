@@ -1,12 +1,23 @@
 {
   "version": 1,
   "language": "nb",
-  "updatedAt": "2026-12-29T12:40:25Z",
-  "checkedAt": "2026-12-29T12:40:25Z",
+  "updatedAt": "2026-12-29T22:18:03Z",
+  "checkedAt": "2026-12-29T22:18:03Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Studie: Derfor bør du ikke bruke KI-tjenestene til medisinske råd",
+      "title": "Derfor haster det med kvantesikker kryptering",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/sikkerhet/derfor-haster-det-med-kvantesikker-kryptering/7193046",
+      "publishedAt": "2026-12-29T15:19:13Z",
+      "preview": {
+        "file": "7097857745cdd16011534932.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Studie: Du bør ikke bruke KI-tjenestene til medisinske råd",
       "source": "Digi.no",
       "url": "https://www.digi.no/kunstig-intelligens/studie-derfor-bor-du-ikke-bruke-ki-tjenestene-til-medisinske-rad/7198364",
       "publishedAt": "2026-12-29T11:09:06Z",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-29T04:00:00Z",
       "preview": {
         "file": "e9baf765cf77c56afe20988b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Hva har to primtall med nettbanken din å gjøre?",
-      "source": "Digi.no",
-      "url": "https://www.digi.no/debatt/hva-har-to-primtall-med-nettbanken-din-a-gjore/7197668",
-      "publishedAt": "2026-12-28T12:52:32Z",
-      "preview": {
-        "file": "fd0b11e534bf69859f878dcb.jpg",
         "source": "og"
       }
     },

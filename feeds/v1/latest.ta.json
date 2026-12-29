@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "ta",
-  "updatedAt": "2026-12-29T12:40:59Z",
-  "checkedAt": "2026-12-29T12:40:59Z",
+  "updatedAt": "2026-12-29T22:18:27Z",
+  "checkedAt": "2026-12-29T22:18:27Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "475 கிராம் எடை, 11 இன்ச் டிஸ்பிளே.. ஸ்டைலஸ், கீபோர்டுடன் புது விவோ டேப்லெட்!",
+      "source": "கிஸ்பாட்",
+      "url": "https://tamil.gizbot.com/gadgets/vivo-pad-6-and-vivo-pad-se-2-launch-on-january-5-2027-design-and-features-revealed-075077.html",
+      "publishedAt": "2026-12-29T12:58:35Z",
+      "preview": {
+        "file": "3e392313a50370054a69fd8e.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "ரூ.20,000 வரை உயரப்போகும் ஐபோன் விலை? இப்போதே வாங்கலாமா அல்லது வெயிட் பண்ணலாமா?",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-29T11:12:48Z",
       "preview": {
         "file": "7cb487157fc7449f978b023e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "பந்தன் வங்கியில் சைபர் தாக்குதல்? UPI, மொபைல் பேங்கிங் சேவைகள் குறித்து வங்கி முக்கிய விளக்கம்!",
-      "source": "கிஸ்பாட்",
-      "url": "https://tamil.gizbot.com/news/bandhan-bank-detects-cybersecurity-incident-digital-banking-and-payment-services-unaffected-075071.html",
-      "publishedAt": "2026-12-29T09:25:11Z",
-      "preview": {
-        "file": "daa6c88a4ba8ab5163da1f5e.jpg",
         "source": "og"
       }
     },

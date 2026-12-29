@@ -1,40 +1,51 @@
 {
   "version": 1,
   "language": "fi",
-  "updatedAt": "2026-12-29T12:39:48Z",
-  "checkedAt": "2026-12-29T12:39:48Z",
+  "updatedAt": "2026-12-29T22:17:40Z",
+  "checkedAt": "2026-12-29T22:17:40Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Rosa Pohjolainen laski avauskierroksella radalta ulos",
+      "title": "Anthony Davis siirtyy Golden Stateen, Draymond Green Washingtoniin NBA-jättikaupassa",
       "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20264333?origin=rss",
-      "publishedAt": "2026-12-29T10:53:08Z",
+      "url": "https://yle.fi/a/74-20264413?origin=rss",
+      "publishedAt": "2026-12-29T19:53:54Z",
       "preview": {
-        "file": "e0032d23509e09b91d1e558c.jpg",
+        "file": "64eb30915de6f06e6faa72c0.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Alisa Vainion ex-valmentajalle tunnustusta – Jarmo Viskari nimettiin vuoden valmentajaksi",
+      "title": "Ilkka Paananen: SM-liigan kanssa ei sovittu vielä mitään",
       "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20264331?origin=rss",
-      "publishedAt": "2026-12-29T10:34:26Z",
+      "url": "https://yle.fi/a/74-20264412?origin=rss",
+      "publishedAt": "2026-12-29T19:44:55Z",
       "preview": {
-        "file": "269134bdd7a6f9302c39e48f.jpg",
+        "file": "b99e80eceac5b43ddfa266ae.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Ristomatti Hakola ja Tiia Olkkonen eivät lähde Tour de Ski -kiertueelle",
+      "title": "Nuoret Leijonat Somervuoren maalilla tasatilanteessa – Yle seuraa lohkon kärkipeliä USA:ta vastaan",
       "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20264295?origin=rss",
-      "publishedAt": "2026-12-29T08:04:37Z",
+      "url": "https://yle.fi/a/74-20264410?origin=rss",
+      "publishedAt": "2026-12-29T19:27:14Z",
       "preview": {
-        "file": "2b03fcddb3d749989d8b4314.jpg",
+        "file": "43a9ae0910b7f9048bc43e09.jpg",
         "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Tämä suomalaisten tapa hedelmä­osastolla teettää kassalla turhaa työtä",
+      "source": "Ilta-Sanomat",
+      "url": "https://www.is.fi/ruokala/art-2000012479142.html",
+      "publishedAt": "2026-12-29T13:15:00Z",
+      "preview": {
+        "file": "5f71b55d2c90bbb163f2e72b.jpg",
+        "source": "article"
       }
     },
     {
@@ -65,17 +76,6 @@
       "source": "Ilta-Sanomat",
       "url": "https://www.is.fi/ruokala/art-2000012499437.html",
       "publishedAt": "2026-12-27T17:25:00Z"
-    },
-    {
-      "topic": "food",
-      "title": "Ethän säilytä kanan­munia näin – voivat pilaantua nopeammin",
-      "source": "Ilta-Sanomat",
-      "url": "https://www.is.fi/ruokala/art-2000012472859.html",
-      "publishedAt": "2026-12-27T08:30:00Z",
-      "preview": {
-        "file": "228c878295237650cddad14a.jpg",
-        "source": "article"
-      }
     },
     {
       "topic": "technology",

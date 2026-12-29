@@ -1,50 +1,72 @@
 {
   "version": 1,
   "language": "he",
-  "updatedAt": "2026-12-29T12:38:54Z",
-  "checkedAt": "2026-12-29T12:38:54Z",
+  "updatedAt": "2026-12-29T22:17:03Z",
+  "checkedAt": "2026-12-29T22:17:03Z",
   "items": [
     {
+      "topic": "sports",
+      "title": "ת\"א אדומה, גם בכדורסל: הפועל ניצחה בדרבי היורוליג בתום דרמה גדולה",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/israelibasketball/article/rjg9g11bfxg",
+      "publishedAt": "2026-12-29T21:10:07Z",
+      "preview": {
+        "file": "314bc471251006e5ae52e36b.jpg",
+        "source": "og"
+      }
+    },
+    {
       "topic": "culture",
-      "title": "האיחוד של כוכבי \"הסמויה\" הסתיים בעימות עם שכנה שהזמינה משטרה",
+      "title": "טוביה צפיר נפל רגע לפני ההצגה - והופיע על הבמה בכיסא גלגלים",
       "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/sjzhsg11fql",
-      "publishedAt": "2026-12-29T12:05:42Z",
+      "url": "https://www.ynet.co.il/entertainment/article/sksjpqwfxg",
+      "publishedAt": "2026-12-29T20:44:14Z",
       "preview": {
-        "file": "704ece9f65288954ca66b3dd.jpg",
+        "file": "0c5c5856fb3beea998f5da9c.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "\"מכבי ת\"א נואשת, הפועל יכולה לזכות ביורוליג\" | ריאיון בלעדי",
+      "title": "חזרה למסלול: בית\"ר ירושלים ניצחה 0:2 את בני סכנין",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/rj6yl4lzxl",
-      "publishedAt": "2026-12-29T12:01:29Z",
+      "url": "https://www.ynet.co.il/sport/israelisoccer/article/b1fb6lbfqe",
+      "publishedAt": "2026-12-29T19:56:19Z",
       "preview": {
-        "file": "a4093fbdb4d57f4cc42e7764.jpg",
+        "file": "2b273a198feabe4484d82ce7.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "בשל עניין רפואי אישי: לופטון ייעדר גם ממשחקה של הפועל ירושלים ביורוקאפ",
+      "title": "קריאות גזעניות, דגל \"כך\" ובובת חזיר עם כאפייה ביציעי בית\"ר ירושלים",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/israelibasketball/article/hkewbfwgqg",
-      "publishedAt": "2026-12-29T11:12:07Z",
+      "url": "https://www.ynet.co.il/sport/israelisoccer/article/hkufzybf7l",
+      "publishedAt": "2026-12-29T18:53:20Z",
       "preview": {
-        "file": "88eb2d19b34aaef817bff935.jpg",
+        "file": "57c04b933d51d690a13b3951.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "sports",
-      "title": "הגיע הזמן לקחת את אסטון וילה ברצינות | תוכן גולשים",
-      "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/by49h9rbqg",
-      "publishedAt": "2026-12-29T11:06:45Z",
+      "topic": "culture",
+      "title": "סוקי יוארס, ממייסדות להקת מאזי סטאר, הלכה לעולמה בגיל 66",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/hjm200dzfml",
+      "publishedAt": "2026-12-29T17:22:50Z",
       "preview": {
-        "file": "b057b896b7ce869cf06e32c4.jpg",
+        "file": "555931921ef8aaaaa4eda2c9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "השחקנית נינט דינר הלכה לעולמה בגיל 98",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/rjwzlrzgme",
+      "publishedAt": "2026-12-29T14:19:36Z",
+      "preview": {
+        "file": "283ab9ca05b98ab608509707.jpg",
         "source": "og"
       }
     },
@@ -67,28 +89,6 @@
       "publishedAt": "2026-12-29T09:34:52Z",
       "preview": {
         "file": "4cc74bd2689d22283fb6438f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "\"ואהבת\" הוא הציווי האחרון של ניצן גלעדי, שמקבל משמעות עמוקה יותר לאחר מותו",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/skhnv0efme",
-      "publishedAt": "2026-12-29T07:23:56Z",
-      "preview": {
-        "file": "e49ce811eb4938d5835be7da.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "\"70 זה צוציקית. את עדיין הילדה הכי יפה בגן\": המוזיקאים מברכים את יהודית רביץ",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/sywxpcjgme",
-      "publishedAt": "2026-12-29T06:01:52Z",
-      "preview": {
-        "file": "3c636827fc5259a061d9be12.jpg",
         "source": "og"
       }
     },

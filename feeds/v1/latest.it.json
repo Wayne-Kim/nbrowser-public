@@ -1,105 +1,83 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2026-12-29T12:38:43Z",
-  "checkedAt": "2026-12-29T12:38:43Z",
+  "updatedAt": "2026-12-29T22:16:53Z",
+  "checkedAt": "2026-12-29T22:16:53Z",
   "items": [
     {
-      "topic": "science",
-      "title": "Luna, razzo di Artemis III sulla rampa di lancio per il test a terra di gennaio",
+      "topic": "culture",
+      "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
       "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/luna-razzo-di-artemis-iii-sulla-rampa-di-lancio-per-il-test-a-terra_af007f95-7293-45bc-8dd8-f643bf817304.html",
-      "publishedAt": "2026-12-29T12:11:44Z",
+      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
+      "publishedAt": "2026-12-29T20:14:06Z",
       "preview": {
-        "file": "66b6dba89ac608053e7922db.jpg",
+        "file": "ef6f01cbf7b9d5399f7f888e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Bebe Vio scrive per l'ANSA: 'L'anno che vorrei? Imparare a correre e una visita di Mattarella...'",
+      "title": "Sci: da Coppa Europa a 10 anni Oberholz,al via programma tra sport e cultura Obereggen",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/29/bebe-vio-scrive-per-lansa-lanno-che-vorrei-imparare-a-correre_ce46b7c7-f059-408c-bd45-d344d2b5594d.html",
-      "publishedAt": "2026-12-29T12:07:04Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/29/sci-da-coppa-europa-a-10-anni-oberholzal-via-programma-tra-sport-e-cultura_aa25394c-e766-4786-8620-9a25d470c911.html",
+      "publishedAt": "2026-12-29T20:07:42Z",
       "preview": {
-        "file": "59702dd6b80918c132c1c47a.jpg",
+        "file": "064707f148572557569ed28d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Serie A: rivoluzione Cagliari, subito via Mina, Nzola e Kevin Carlos",
+      "title": "Basket: Schio vince la Supercoppa femminile, battuta Venezia 74-62",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/calcio-rivoluzione-cagliari-subito-via-mina-nzola-e-kevin-carlos_b059d26b-b33a-45e9-ac33-8d638496369c.html",
-      "publishedAt": "2026-12-29T12:04:37Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/29/basket-schio-vince-la-supercoppa-femminile-battuta-venezia-74-62_3631dfa2-ab1c-47ce-90e7-10aa3a43d004.html",
+      "publishedAt": "2026-12-29T19:33:07Z",
       "preview": {
-        "file": "9895e25019e28d3332a6fd74.jpg",
+        "file": "d45baff6eb024bca2345b20e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Premier: la scelta di Maresca, Donnarumma fuori dopo gli ultimi errori",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/premier-la-scelta-di-maresca-donnarumma-fuori-dopo-gli-ultimi-errori_39d605bb-7e52-4397-9f49-2d1ecf6ec7e9.html",
+      "publishedAt": "2026-12-29T19:20:18Z",
+      "preview": {
+        "file": "06d7f7112b3822b9ea162fec.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Debutto boom per la serie Hbo su Harry Potter, l'esordio più alto di sempre",
+      "title": "Capri Hollywood, forfait di Mara Venier ma arriva Martone",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/29/debutto-boom-per-la-serie-hbo-su-harry-potter-lesordio-piu-alto_d0cd978f-40e1-4802-9959-01048318ff18.html",
-      "publishedAt": "2026-12-29T12:00:57Z",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/29/capri-hollywood-forfait-di-mara-venier-ma-arriva-martone_e6c4e1e2-9fed-4b17-acac-6203de26372a.html",
+      "publishedAt": "2026-12-29T18:27:21Z",
       "preview": {
-        "file": "68d40bdca1cc297ca02ed288.jpg",
+        "file": "964a0737ef3f7c4430b8ad1b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Loredana Bertè, 'torno come coach a The Voice Kids'",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/29/loredana-berte-torno-come-coach-a-the-voice-kids_a241ca77-61ec-4974-88fc-6bac09f32534.html",
+      "publishedAt": "2026-12-29T18:24:02Z",
+      "preview": {
+        "file": "bd2fd09be6b4ae3828c2c165.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Nasce Freenet 1.0, l'alternativa a internet gestita dagli utenti",
+      "title": "Nadella (Microsoft), 'l'IA deve migliorare la vita delle persone già oggi'",
       "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/29/nasce-freenet-1.0-lalternativa-a-internet-gestita-dagli-utenti_2d8de038-a04d-4bca-b1e7-1191b6c5afb3.html",
-      "publishedAt": "2026-12-29T12:00:54Z",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/29/nadella-microsoft-sullia-deve-migliorare-la-vita-delle-persone-gia-oggi_707958fe-cc15-45ff-8412-f46c9e329962.html",
+      "publishedAt": "2026-12-29T17:42:31Z",
       "preview": {
-        "file": "8a76243dfa9022312aca7bbf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Un'antenna Starlink hackerata per la prima volta da remoto",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/antenna-starlink-hackerata-per-la-prima-volta-da-remoto-da-2-studenti_36e60bfb-f1ce-4ef0-b654-029c501c69f2.html",
-      "publishedAt": "2026-12-29T11:59:23Z",
-      "preview": {
-        "file": "6b166d1327ca4c4e19963324.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Treccani, l'Ulisse omerico tra i personaggi dell'anno, insieme a Nolan e Kim Antonelli",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/29/treccani-lulisse-omerico-tra-i-personaggi-dellanno-insieme-a-nolan-e-kim-antonelli_b5f0eaf9-b2a6-4ff0-8f17-8d68ec06b897.html",
-      "publishedAt": "2026-12-29T11:43:27Z",
-      "preview": {
-        "file": "bbc660b6994c81985203b1bb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "È Santina Cosetta l'esordiente italiana dell'anno 2026",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/29/e-santina-cosetta-lesordiente-italiana-dellanno-2026_37d0a420-3484-4f04-81e5-7c8d17a3986f.html",
-      "publishedAt": "2026-12-29T11:42:27Z",
-      "preview": {
-        "file": "2dd10a3e9e199a112e49bc45.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Bebe Vio,\"L'anno che vorrei? Imparare a correre e una visita di Mattarella...\"",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/29/bebe-violanno-che-vorrei-imparare-a-correre-e-una-visita-di-mattarella..._c3859afc-524d-49c5-8199-e784a26aca66.html",
-      "publishedAt": "2026-12-29T11:34:52Z",
-      "preview": {
-        "file": "15b2f897e323dd03e5dfb294.jpg",
+        "file": "0b76b729aa528e499dea02f6.jpg",
         "source": "og"
       }
     },
@@ -108,7 +86,7 @@
       "title": "Google mette dei freni a Gemini per proteggere la sicurezza di internet",
       "source": "ANSA",
       "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/google-mette-dei-freni-a-gemini-per-proteggere-la-sicurezza-di-internet_0c6fbf35-8bf8-46b4-a786-2d3eaf34f1b0.html",
-      "publishedAt": "2026-12-29T11:10:43Z",
+      "publishedAt": "2026-12-29T17:42:05Z",
       "preview": {
         "file": "fca359ecec9f30e8fd5d319c.jpg",
         "source": "og"
@@ -116,23 +94,45 @@
     },
     {
       "topic": "technology",
-      "title": "Nadella (Microsoft) sull'IA, 'deve migliorare la vita delle persone già oggi'",
+      "title": "Nasce Freenet 1.0, l'alternativa a internet gestita dagli utenti",
       "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/29/nadella-microsoft-sullia-deve-migliorare-la-vita-delle-persone-gia-oggi_707958fe-cc15-45ff-8412-f46c9e329962.html",
-      "publishedAt": "2026-12-29T11:00:47Z",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/29/nasce-freenet-1.0-lalternativa-a-internet-gestita-dagli-utenti_2d8de038-a04d-4bca-b1e7-1191b6c5afb3.html",
+      "publishedAt": "2026-12-29T17:41:52Z",
       "preview": {
-        "file": "0b76b729aa528e499dea02f6.jpg",
+        "file": "8a76243dfa9022312aca7bbf.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "L'interno del pianeta Haumea simile a quello di un uovo",
+      "title": "Nuovo record per Curiosity, è la missione più longeva sulla superficie di Marte",
       "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/linterno-del-pianeta-haumea-simile-a-quello-di-un-uovo_45fbd319-91f6-4553-925a-36a02826a41b.html",
-      "publishedAt": "2026-12-29T07:56:07Z",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/nuovo-record-per-curiosity-e-la-missione-piu-longeva-sulla-superficie-di-marte_46fe5c5f-cbe0-4ddc-a754-9e78018ba210.html",
+      "publishedAt": "2026-12-29T17:26:15Z",
       "preview": {
-        "file": "532accee111d9c30f3b4c6af.jpg",
+        "file": "3da7757b9e802e33354e1086.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Il genio e la follia",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/libri/2026/12/29/il-genio-e-la-follia_789f29e3-4501-4b8b-b427-a03000ad683a.html",
+      "publishedAt": "2026-12-29T16:50:04Z",
+      "preview": {
+        "file": "e55f2369ef66102256e6bb64.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Luna, razzo di Artemis III sulla rampa di lancio per il test a terra di gennaio",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/luna-razzo-di-artemis-iii-sulla-rampa-di-lancio-per-il-test-a-terra_af007f95-7293-45bc-8dd8-f643bf817304.html",
+      "publishedAt": "2026-12-29T12:11:44Z",
+      "preview": {
+        "file": "66b6dba89ac608053e7922db.jpg",
         "source": "og"
       }
     },

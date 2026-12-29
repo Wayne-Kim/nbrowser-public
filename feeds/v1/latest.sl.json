@@ -1,28 +1,94 @@
 {
   "version": 1,
   "language": "sl",
-  "updatedAt": "2026-12-29T12:40:50Z",
-  "checkedAt": "2026-12-29T12:40:50Z",
+  "updatedAt": "2026-12-29T22:18:20Z",
+  "checkedAt": "2026-12-29T22:18:20Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Slovenci brez točk, Haaser dobil tudi drugi superveleslalom",
+      "title": "Leeds napolnil mrežo Hulla, priložnost tudi za Bijola (VIDEO)",
       "source": "Sportklub",
-      "url": "https://sportklub.si/zimski-sporti/alpsko-smucanje/slovenci-brez-tock-haaser-dobil-tudi-drugi-superveleslalom/",
-      "publishedAt": "2026-12-29T12:32:08Z",
+      "url": "https://sportklub.si/nogomet/premier-liga/anglesko-prvenstvo-18-krog-2/",
+      "publishedAt": "2026-12-29T21:46:31Z",
       "preview": {
-        "file": "a279aab5fb386256aa40eb4a.jpg",
+        "file": "aaa90efa07d76b9e1ee02acc.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Zimska kraljica po koncu kariere v veselem pričakovanju",
+      "title": "Joksimovićeva Baskonia leto sklenila s porazom (VIDEO)",
       "source": "Sportklub",
-      "url": "https://sportklub.si/zimski-sporti/zimska-kraljica-po-koncu-kariere-v-veselem-pricakovanju/",
-      "publishedAt": "2026-12-29T12:31:12Z",
+      "url": "https://sportklub.si/kosarka/evroliga/evroliga-20-krog-2026-27/",
+      "publishedAt": "2026-12-29T21:30:25Z",
       "preview": {
-        "file": "17170de3d9f721117754808a.jpg",
+        "file": "5ac0b99734826d1cdbeb7fcd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Josip Iličić namignil konec kariere",
+      "source": "Sportklub",
+      "url": "https://sportklub.si/nogomet/prva-liga/josip-ilicic-napovedal-konec-kariere-koper/",
+      "publishedAt": "2026-12-29T21:15:56Z",
+      "preview": {
+        "file": "d671ca7c3db92f273a8de128.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Božični rop v kriptosvetu",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/bozicni-rop-v-kriptosvetu/255030/",
+      "publishedAt": "2026-12-29T19:00:00Z",
+      "preview": {
+        "file": "8aeb15ea0c0fed445c5f1447.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Sony PlayStation v Nemčiji ne ve, da matično podjetje ukinja fizične igre?",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/sony-playstation-v-nemciji-ne-ve-da-maticno-podjetje-ukinja-fizicne-igre/255029/",
+      "publishedAt": "2026-12-29T18:00:00Z",
+      "preview": {
+        "file": "d775da5ed42043f68e266117.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Posledice hekerskega napada na DBS in Hranilnico Lon še trajajo",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/posledice-hekerskega-napada-na-dbs-in-hranilnico-lon-se-trajajo/255027/",
+      "publishedAt": "2026-12-29T17:00:00Z",
+      "preview": {
+        "file": "0b7e7eccc734620ba801ef1f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Na Reki mogoče raziskovati Titovo plavajočo rezidenco",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/na-reki-mogoce-raziskovati-titovo-plavajoco-rezidenco/804634",
+      "publishedAt": "2026-12-29T14:08:41Z",
+      "preview": {
+        "file": "bafc1e88237d8fe852d4ebc6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Prizma bo nov album praznovala s koncertom",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/prizma-bo-nov-album-praznovala-s-koncertom/804639",
+      "publishedAt": "2026-12-29T13:48:21Z",
+      "preview": {
+        "file": "665142526d6c77de5744aea3.jpg",
         "source": "og"
       }
     },
@@ -34,72 +100,6 @@
       "publishedAt": "2026-12-29T12:27:50Z",
       "preview": {
         "file": "ad3e4833ac2f30d4cb784fae.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Pogačar, pozor! Olimpijski prvak že preizkuša tlakovce",
-      "source": "Sportklub",
-      "url": "https://sportklub.si/kolesarstvo/pogacar-pozor-olimpijski-prvak-ze-preizkusa-tlakovce/",
-      "publishedAt": "2026-12-29T12:24:39Z",
-      "preview": {
-        "file": "5f5e74e24f420476f90b028b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Frank Ocean po več letih oboževalce presenetil z novo pesmijo",
-      "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/frank-ocean-po-vec-letih-obozevalce-presenetil-z-novo-pesmijo/804604",
-      "publishedAt": "2026-12-29T11:39:59Z",
-      "preview": {
-        "file": "14e9ccb7de2f9a001fe062b7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Emma Watson na Oxfordu magistrirala iz kreativnega pisanja",
-      "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/emma-watson-na-oxfordu-magistrirala-iz-kreativnega-pisanja/804594",
-      "publishedAt": "2026-12-29T09:01:07Z",
-      "preview": {
-        "file": "4ac8e51841e19cb5fea3dfcd.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Pametna tehtnica pove, ali izgubljamo maščobo ali mišice",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/pametna-tehtnica-pove-ali-izgubljamo-mascobo-ali-misice/254954/",
-      "publishedAt": "2026-12-29T09:00:00Z",
-      "preview": {
-        "file": "784b3af35d7fbdfae2b668ef.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "OLED-zasloni še niso za vse!",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/clanek/oled-zasloni-se-niso-za-vse/254905/",
-      "publishedAt": "2026-12-29T08:59:59Z",
-      "preview": {
-        "file": "22c3b28b948246096f9fbc5f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Izšel je januarski Monitor",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/izsel-je-januarski-monitor/254925/",
-      "publishedAt": "2026-12-28T23:01:00Z",
-      "preview": {
-        "file": "1d184456db4d46cf593eaa93.jpg",
         "source": "og"
       }
     },

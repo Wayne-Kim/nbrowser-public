@@ -1,39 +1,50 @@
 {
   "version": 1,
   "language": "ml",
-  "updatedAt": "2026-12-29T12:40:12Z",
-  "checkedAt": "2026-12-29T12:40:12Z",
+  "updatedAt": "2026-12-29T22:17:56Z",
+  "checkedAt": "2026-12-29T22:17:56Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "വിജയ് ഹസാരെ ട്രോഫി: അവസാന മത്സരത്തില്‍ പോണ്ടിച്ചേരിക്കെതിരെ ജയിച്ചിട്ടും കേരളം ക്വാര്‍ട്ടര്‍ കാണാതെ പുറത്ത്",
+      "topic": "technology",
+      "title": "ഗൂഗിളിന് നേരെ സൈബർ ആക്രമണം: 'ഹൈഡ്രജൻ, കാർബൺ' എ.ഐ മോഡലുകളുടെ കോഡ് മോഷ്ടിക്കാൻ ശ്രമം; ഉപയോക്താക്കളുടെ വിവരങ്ങൾ സുരക്ഷിതം",
       "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/sports/winning-was-not-enough-keralams-vijay-hazare-quarterfinal-dream-ends-in-heartbreak-articleshow-mcdmlbu",
-      "publishedAt": "2026-12-29T12:37:19Z",
+      "url": "https://www.asianetnews.com/technology/google-confirms-hackers-stole-gemini-4-ai-model-code-in-christmas-cyberattack-says-report-articleshow-oyiyggl",
+      "publishedAt": "2026-12-29T20:16:49Z",
       "preview": {
-        "file": "71e58bcb63af1cc28b1e9975.jpg",
+        "file": "93bbc5765a6260f3b56a6e8d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "ആരാധന സ്വകാര്യതയിലേക്ക് കടന്നുകയറാനുള്ള ലൈസൻസല്ല! ഒരു അതിര് വേണ്ടേ?",
+      "title": "യശസ്വി ജയ്‌സ്വാളിന് നാലാം സെഞ്ചുറി; ഹരിയാനയെ വീഴ്ത്തി മുംബൈ വിജയ് ഹസാരെ ക്വാർട്ടറിൽ",
       "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/sports-special/fandom-is-not-a-right-to-breach-personal-space-explained-virat-kohli-anushka-sharma-articleshow-sz3wsvh",
-      "publishedAt": "2026-12-29T09:35:48Z",
+      "url": "https://www.asianetnews.com/cricket-sports/jaiswal-hits-fourth-century-as-mumbai-beat-haryana-to-reach-vijay-hazare-quarterfinals-articleshow-cngmlqi",
+      "publishedAt": "2026-12-29T15:53:40Z",
       "preview": {
-        "file": "c7442094d981f028bb57f083.jpg",
+        "file": "954a7ad837a685ba6a169c57.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "ഇന്ത്യക്കെതിരെ ടെസ്റ്റ് പരമ്പരയ്‌ക്കൊരുങ്ങുന്ന ഓസീസിന് തിരിച്ചടി; കോറി റോച്ചിചിയോളിക്ക് ആദ്യ രണ്ട് മത്സരങ്ങള്‍ നഷ്ടമായേക്കും",
+      "title": "കേരള സംസ്ഥാന അന്തർജില്ലാ ബീച്ച്‌ സോക്കര്‍ ലീഗ്‌: മലപ്പുറവും തിരുവനന്തപുരവും സെമിയിൽ",
       "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/cricket-sports/australia-rookie-spinner-corey-rocchiccioli-likely-to-miss-first-two-tests-against-india-articleshow-iqlxwzt",
-      "publishedAt": "2026-12-29T07:02:11Z",
+      "url": "https://www.asianetnews.com/other-sports/kerala-state-inter-district-beach-soccer-league-malappuram-and-thiruvananthapuram-in-the-semis-articleshow-28qyt0w",
+      "publishedAt": "2026-12-29T15:15:31Z",
       "preview": {
-        "file": "c66b43c27273366ec4c6eae2.jpg",
+        "file": "50f168dda84a72f0ecd2424e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "അടുത്ത ജെയിംസ്‌ ബോണ്ട്‌ ആകുമോ ക്രിസ്‌റ്റിയാനോ റൊണാള്‍ഡോ? ഭാവിയില്‍ സിനിമയില്‍ കാണാമെന്ന്‌ സൂപ്പര്‍താരം",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/football-sports/will-cristiano-ronaldo-become-the-next-james-bond-the-superstar-hints-that-he-might-appear-in-movies-in-the-future-articleshow-b84obg0",
+      "publishedAt": "2026-12-29T14:50:32Z",
+      "preview": {
+        "file": "1f7ce2e1101864ec5505b687.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-27T10:03:11Z",
       "preview": {
         "file": "894fd1b733a899314dd96e61.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "2026ൽ ഇൻസ്റ്റഗ്രാമിൽ എത്തിയ മികച്ച ഫീച്ചറുകൾ",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/web-technology/new-instagram-features-in-2026-articleshow-0m0alsw",
-      "publishedAt": "2026-12-27T09:55:13Z",
-      "preview": {
-        "file": "5e8ba05dce0eca182175d5ab.jpg",
         "source": "og"
       }
     },

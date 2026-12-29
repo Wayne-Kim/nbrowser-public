@@ -1,28 +1,94 @@
 {
   "version": 1,
   "language": "te",
-  "updatedAt": "2026-12-29T12:41:00Z",
-  "checkedAt": "2026-12-29T12:41:00Z",
+  "updatedAt": "2026-12-29T22:18:27Z",
+  "checkedAt": "2026-12-29T22:18:27Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Aiden Markram: కోపంతో బ్యాట్ విసిరిన మార్క్రమ్.. అది ఫ్యాన్‌కు తగలడంతో ఐసీసీ భారీ జరిమానా",
+      "title": "రోహిత్ శర్మ Vs విరాట్ కోహ్లీ.. 2026లో ఎవరిది పైచేయి? పూర్తి లెక్కలు ఇవే!",
       "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/sports/cricket-news/aiden-markram-fined-20-match-fee-after-bat-hits-england-fan-1990831.html",
-      "publishedAt": "2026-12-29T12:23:45Z",
+      "url": "https://tv9telugu.com/videos/sports-videos/rohit-sharma-vs-virat-kohli-who-dominated-odi-cricket-in-2026-video-tv9d-1991034.html",
+      "publishedAt": "2026-12-29T16:19:14Z",
       "preview": {
-        "file": "a01455d3a3e3b73c08908d73.jpg",
+        "file": "6c513684aa2943b8f37bc303.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "అమెజాన్ పేడే సేల్ ముగింపు: ఫోన్ కొనే ముందు ఈ 5 తప్పులు చేయకండి.. లేదంటే భారీ నష్టం!",
+      "title": "₹23,999 బడ్జెట్‌లో నథింగ్ ఫోన్ (4c): ఈ ఫోన్ కొనే ముందు మీరు తెలుసుకోవాల్సిన అసలు నిజాలు ఇవే!",
       "source": "గిజ్‌బాట్",
-      "url": "https://telugu.gizbot.com/news/amazon-payday-sale-2026-avoid-billing-traps-before-buying-smartphone-011-51765.html",
-      "publishedAt": "2026-12-29T12:12:09Z",
+      "url": "https://telugu.gizbot.com/mobile/nothing-phone-4c-review-is-it-worth-buying-at-23999-011-51777.html",
+      "publishedAt": "2026-12-29T16:12:25Z",
       "preview": {
-        "file": "1bd2168cc885e0de015b4d68.jpg",
+        "file": "a941b617dcbf1e1895c53b05.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "మీ కారులో ఏసీని మార్చమని చెప్పే సంకేతాలు ఇవే!",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/videos/technology-videos/car-ac-not-cooling-properly-check-the-cabin-air-filter-before-refilling-gas-video-tv9d-1991007.html",
+      "publishedAt": "2026-12-29T15:56:34Z",
+      "preview": {
+        "file": "1df1500c42855b6b836eacde.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "జనవరి 5న వాబుల్ స్పీడ్ 5G ఎంట్రీ: రూ. 15 వేల లోపు దొరుకుతుందా? ఫీచర్లు ఇవే!",
+      "source": "గిజ్‌బాట్",
+      "url": "https://telugu.gizbot.com/mobile/wobble-speed-5g-launch-expected-price-specs-features-2027-011-51771.html",
+      "publishedAt": "2026-12-29T15:37:21Z",
+      "preview": {
+        "file": "baad2286da729fd4c70c0203.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Mashrafe Mortaza: కాలేజీలో లవ్.. 22 ఏళ్లకే పెళ్లి..ఇంట్రెస్టింగ్‎గా బంగ్లాదేశ్ మాజీ కెప్టెన్ ముర్తజా లవ్ స్టోరీ",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/sports/cricket-news/mashrafe-mortaza-love-story-college-romance-that-led-to-marriage-at-22-1990945.html",
+      "publishedAt": "2026-12-29T15:27:36Z",
+      "preview": {
+        "file": "f204b876395e7cc9055ea6f8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "భోజనం చేసిన వెంటనే పడుకుంటున్నారా? ఈ అలవాట్లతో ఆరోగ్యం దెబ్బతినే ప్రమాదం",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/photo-gallery/things-to-avoid-after-dinner-at-night-these-common-habits-that-may-affect-your-health-1990970.html",
+      "publishedAt": "2026-12-29T15:25:39Z",
+      "preview": {
+        "file": "cd586d199618289d824d1de1.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "కొత్త ఏడాది వేడుకల్లో స్వీట్ మ్యాజిక్.. రోజ్ రసమలై ఫిర్నీతో అందరినీ ఫిదా చేసేయండి!",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/photo-gallery/new-year-special-rose-rasmalai-phirni-recipe-creamy-and-delicious-glass-jar-dessert-at-home-1990766.html",
+      "publishedAt": "2026-12-29T14:56:37Z",
+      "preview": {
+        "file": "0b6f66653c89e2cba3e12a3c.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "షమీ పొలిటికల్ ఎంట్రీతో సంచలన ట్విస్ట్..! పోటీకి సిద్ధమవుతున్న షమీ మాజీ భార్య హసీన్ జహాన్?",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/national/hasin-jahan-may-challenge-mohammed-shami-in-uttar-pradesh-assembly-elections-2027-1990940.html",
+      "publishedAt": "2026-12-29T14:47:36Z",
+      "preview": {
+        "file": "ee20e21b9952b690b096a506.jpg",
         "source": "og"
       }
     },
@@ -36,68 +102,6 @@
         "file": "bac8ff2ee11e39a93ae18d22.jpg",
         "source": "og"
       }
-    },
-    {
-      "topic": "food",
-      "title": "ఘుమఘుమలాడే హోటల్ స్టైల్ చిన్న ఉల్లిపాయల పులుసు.. రుచి చూస్తే వదలరు",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/photo-gallery/hotel-style-baby-onion-curry-chinna-ullipaya-pulusu-recipe-in-telugu-traditional-onion-pulusu-1990799.html",
-      "publishedAt": "2026-12-29T11:56:06Z",
-      "preview": {
-        "file": "a805494460c57478ff1de878.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "New Year Party Snacks: పిల్లలు, పెద్దలు అందరూ లొట్టలేసుకుని తింటారు.. న్యూ ఇయర్ పార్టీ కోసం ఈ స్నాక్స్ ట్రై చేయండి!",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/lifestyle/food/5-restaurant-style-new-year-party-snacks-recipes-at-home-details-in-telugu-1990796.html",
-      "publishedAt": "2026-12-29T11:51:29Z",
-      "preview": {
-        "file": "4cef44bc83057f2dae16f03b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ICC Rankings: మళ్లీ అగ్రపీఠం స్మృతిదే.. ఐసీసీ ర్యాంకింగ్స్‌లో మెరిసిన భారత స్టార్లు",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/sports/cricket-news/smriti-mandhana-retains-no-1-odi-rank-shafali-verma-climbs-to-no-2-in-t20is-1990772.html",
-      "publishedAt": "2026-12-29T11:30:41Z",
-      "preview": {
-        "file": "8217f9a498923cac34927e02.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Vivo నుంచి మరో 5G సెన్సేషన్.. కిర్రాక్ ఫీచర్లతో ఇండియాలోకి గ్రాండ్ ఎంట్రీ !",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/technology/vivo-t6-lite-5g-teaser-released-in-india-with-6500mah-battery-and-more-details-to-be-revealed-on-december-31-1990722.html",
-      "publishedAt": "2026-12-29T11:06:55Z",
-      "preview": {
-        "file": "6ab0b00b723f5990d61cce21.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Team India: ఆస్ట్రేలియాతో ఐదు టెస్టులు.. పాకిస్థాన్‌తో ప్రపంచకప్ పోరు.. 2027లో టీమిండియా బిజీ బిజీ",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/sports/cricket-news/team-india-2027-schedule-full-fixtures-from-january-to-world-cup-1990714.html",
-      "publishedAt": "2026-12-29T10:43:39Z",
-      "preview": {
-        "file": "afb498cb25fe1494f1fd380f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "జనవరి 1 నుంచి గూగుల్ పిక్సెల్ 11 ధరలు పెంపు.. కొనే ముందు ఈ 3 విషయాలు మర్చిపోకండి!",
-      "source": "గిజ్‌బాట్",
-      "url": "https://telugu.gizbot.com/mobile/google-pixel-11-price-hike-india-best-time-to-buy-before-january-2027-011-51763.html",
-      "publishedAt": "2026-12-29T10:22:19Z"
     },
     {
       "topic": "technology",

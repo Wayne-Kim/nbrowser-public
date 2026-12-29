@@ -1,33 +1,77 @@
 {
   "version": 1,
   "language": "da",
-  "updatedAt": "2026-12-29T12:39:42Z",
-  "checkedAt": "2026-12-29T12:39:42Z",
+  "updatedAt": "2026-12-29T22:17:36Z",
+  "checkedAt": "2026-12-29T22:17:36Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Ronaldo nærmer sig 1000 mål: 'Bedre end Champions League og Ballon d'Or'",
+      "title": "Midlertidig cheftræner afleverer nøglerne sammen med pokal",
       "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13118966",
-      "publishedAt": "2026-12-29T11:43:41Z"
-    },
-    {
-      "topic": "sports",
-      "title": "Kan stød give amatør fordel mod professionel tennisspiller?",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/tennis/reels/kan-stoed-give-amatoer-fordel-mod-professionel-tennisspiller",
-      "publishedAt": "2026-12-29T10:00:00Z",
+      "url": "https://www.dr.dk/sporten/haandbold/reels/midlertidig-cheftraener-afleverer-noeglerne-sammen-med-pokal",
+      "publishedAt": "2026-12-29T22:05:34Z",
       "preview": {
-        "file": "eca0546f6d1c3147d2a41ea8.jpg",
+        "file": "1b620e516de23fa0e4c3ea27.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Dorgu oplevede stor forandring med ny United-manager",
+      "title": "Trine Østergaard: 'Det brænder indvendigt'",
       "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold",
-      "publishedAt": "2026-12-29T09:48:00Z"
+      "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=13122735",
+      "publishedAt": "2026-12-29T21:24:00Z"
+    },
+    {
+      "topic": "sports",
+      "title": "Vikar jubler over pokal: 'Odense Håndbold er sat i verden for at vinde titler'",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=13122578",
+      "publishedAt": "2026-12-29T20:59:00Z"
+    },
+    {
+      "topic": "culture",
+      "title": "Vil du opleve de store filmstjerner? Så skal du i teatret i 2027",
+      "source": "DR",
+      "url": "https://www.dr.dk/nyheder/kultur/vil-du-opleve-de-store-filmstjerner-saa-skal-du-i-teatret-i-2027",
+      "publishedAt": "2026-12-29T18:32:00Z",
+      "preview": {
+        "file": "ec20f3c278ab2c4787301099.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Gammel gåde om en forunderlig reaktion i kroppen kan være løst",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/krop-sundhed/gammel-gaade-om-en-forunderlig-reaktion-i-kroppen-kan-vaere-loest/",
+      "publishedAt": "2026-12-29T17:49:00Z",
+      "preview": {
+        "file": "c982a441f7f67e9c1860c577.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Fermenterede, proteinrige fødevarer kan gavne tarmen, men gør de også musklerne stærkere?",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/krop-sundhed/fermenterede-proteinrige-foedevarer-kan-gavne-tarmen-men-goer-de-ogsaa-musklerne-staerkere/",
+      "publishedAt": "2026-12-29T13:54:00Z",
+      "preview": {
+        "file": "6a7a8aad45276f6a3ead1dee.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Anthropic erkender: Høstede data om Claude-bruger med skjult modul",
+      "source": "Version2",
+      "url": "https://www.version2.dk/artikel/anthropic-erkender-hoestede-data-om-claude-bruger-med-skjult-modul",
+      "publishedAt": "2026-12-29T12:58:40Z",
+      "preview": {
+        "file": "8f270f323b3f112fe894efc4.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "science",
@@ -41,17 +85,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "Puslespil: Hvor meget på afveje kan man komme?",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/naturvidenskab/puslespil-hvor-meget-paa-afveje-kan-man-komme/",
-      "publishedAt": "2026-12-29T07:00:00Z",
-      "preview": {
-        "file": "f3f62ea7c4ede5a5d26adce4.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Dansk kvinde delte »sortliste« med 42 mænd og fik et femårigt polititilhold: I dag er hun ambassadør for center mod vold",
       "source": "Version2",
@@ -59,17 +92,6 @@
       "publishedAt": "2026-12-29T04:00:00Z",
       "preview": {
         "file": "c38e8b624bf9a2dc4a3340c7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "»Meget fascinerende«: Forsker kobler syv vikingespænder til støbeforme fra Ribe",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/kultur-samfund/meget-fascinerende-forsker-kobler-syv-vikingespaender-til-stoebeforme-fra-ribe/",
-      "publishedAt": "2026-12-29T03:30:00Z",
-      "preview": {
-        "file": "0d897b1b9e629b52e4993bf8.jpg",
         "source": "og"
       }
     },
@@ -96,17 +118,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "Frank Ocean giver endelig lyd fra sig igen, men dansk fan tør næsten ikke håbe på mere",
-      "source": "DR",
-      "url": "https://www.dr.dk/nyheder/kultur/frank-ocean-giver-endelig-lyd-fra-sig-igen-men-dansk-fan-toer-naesten-ikke-haabe-paa-mere",
-      "publishedAt": "2026-12-28T19:45:00Z",
-      "preview": {
-        "file": "35d4c7aed224a884d8bec890.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Blogindlæg: PHloggens 2027 Quiz",
       "source": "Version2",
@@ -114,17 +125,6 @@
       "publishedAt": "2026-12-27T09:10:00Z",
       "preview": {
         "file": "e729c90e7dfec7f28d451b1c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Google og Apple har MitID i et jerngreb: Styrelse slår nu alarm i Europa",
-      "source": "Version2",
-      "url": "https://www.version2.dk/artikel/google-og-apple-har-mitid-i-et-jerngreb-styrelse-slaar-nu-alarm-i-europa-0",
-      "publishedAt": "2026-12-27T09:00:00Z",
-      "preview": {
-        "file": "4b612dd930795734031a25d1.jpg",
         "source": "og"
       }
     },

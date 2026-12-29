@@ -1,61 +1,72 @@
 {
   "version": 1,
   "language": "th",
-  "updatedAt": "2026-12-29T12:39:05Z",
-  "checkedAt": "2026-12-29T12:39:05Z",
+  "updatedAt": "2026-12-29T22:17:12Z",
+  "checkedAt": "2026-12-29T22:17:12Z",
   "items": [
     {
       "topic": "sports",
-      "title": "เครื่องบินตกที่ไนจีเรียดับ 4 ราย โอโคชา ตำนานแข้งทีมชาติ เกือบต้องขึ้นลำนี้",
+      "title": "เปิดปฏิทินใหม่! PMYC วางโปรแกรมดวลแข้ง 4 Stage จากรอบอำเภอสู่เวทีชิงแชมป์ประเทศ เริ่ม 9 ม.ค.",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/sport-inter/news_6031083",
-      "publishedAt": "2026-12-29T12:00:21Z",
+      "url": "https://www.matichon.co.th/sport/footballlocal/news_6030982",
+      "publishedAt": "2026-12-29T17:05:45Z",
       "preview": {
-        "file": "d4ee8edaa324808e02300c1e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "เอฟเวอร์ตันอาจปลดมอยส์ถ้าพ้นไม่ดีขึ้น เล็งฮาวคุมแทน",
-      "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/footballinter/news_6030912",
-      "publishedAt": "2026-12-29T11:24:04Z",
-      "preview": {
-        "file": "6a3d48d20faf3451c0afe771.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "‘บัวขาว’ พ่าย ‘ไทโอ อาซาฮิสะ’ ปิดฉาก K-1 ไฟต์สุดท้ายบนสังเวียนญี่ปุ่น",
-      "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/boxing/news_6031047",
-      "publishedAt": "2026-12-29T10:55:51Z",
-      "preview": {
-        "file": "40e4357173014d1c4a576865.jpg",
+        "file": "ce328998db2b8063f8a9952d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Phantom Blade Zero เกมระดับ “สุดขั้วยุทธภพ” สำหรับเกมเมอร์เลือดจอมยุทธ์",
+      "title": "Yoko Taro เผยคำขอพรปีใหม่ 2027 อยากให้สงครามจบลงเร็ว ๆ และไม่มีเด็กคนไหนต้องตายอีก",
       "source": "GamingDose",
-      "url": "https://www.gamingdose.com/feature/phantom-blade-zero-%e0%b9%80%e0%b8%81%e0%b8%a1%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a-%e0%b8%aa%e0%b8%b8%e0%b8%94%e0%b8%82%e0%b8%b1%e0%b9%89%e0%b8%a7%e0%b8%a2%e0%b8%b8%e0%b8%97%e0%b8%98/",
-      "publishedAt": "2026-12-29T04:59:17Z",
+      "url": "https://www.gamingdose.com/news/yoko-taro-%e0%b9%80%e0%b8%9c%e0%b8%a2%e0%b8%84%e0%b8%b3%e0%b8%82%e0%b8%ad%e0%b8%9e%e0%b8%a3%e0%b8%9b%e0%b8%b5%e0%b9%83%e0%b8%ab%e0%b8%a1%e0%b9%88-2027-%e0%b8%ad%e0%b8%a2%e0%b8%b2%e0%b8%81%e0%b9%83/",
+      "publishedAt": "2026-12-29T16:33:07Z",
       "preview": {
-        "file": "1e80a4365854e1df7eb472f9.jpg",
+        "file": "cb441237d321226970cf02ac.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "สรุปผู้ชนะทั้ง 10 สาขาของ THE BEST 2026",
+      "title": "Cailee Spaeny นักแสดงหนัง Elden Ring ชี้ ตัวหนังจะมีกลิ่นอายของหนัง David Lynch",
       "source": "GamingDose",
-      "url": "https://www.gamingdose.com/feature/winner-list-the-best-2026/",
-      "publishedAt": "2026-12-29T03:00:51Z",
+      "url": "https://www.gamingdose.com/news/elden-ring-movie-lynchian/",
+      "publishedAt": "2026-12-29T15:51:04Z",
       "preview": {
-        "file": "c0f7131b4b698c61a7e4c160.jpg",
+        "file": "79a8814d6c15b58af9234ca6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "นี่คือ “ผู้ที่เป็นแรงบันดาลใจให้กับทุกคนในวงการเกม”, อดีตหัวหน้า PlayStation ยกย่องผู้สร้าง Mario",
+      "source": "GamingDose",
+      "url": "https://www.gamingdose.com/news/all-road-lead-from-shigeru-miyamoto/",
+      "publishedAt": "2026-12-29T15:04:08Z",
+      "preview": {
+        "file": "62d8d7e9d5061a055cec138e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "ตำนานมวยโลกบุกไทย! ฟลอยด์ เมย์เวทเทอร์ จูเนียร์ ถึงไทยแจกลายเซ็นสุดเป็นกันเอง ก่อนระเบิดศึกใหญ่",
+      "source": "มติชน",
+      "url": "https://www.matichon.co.th/sport/boxing/news_6030957",
+      "publishedAt": "2026-12-29T15:00:50Z",
+      "preview": {
+        "file": "9ca92841cadb77e7973cac50.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "กลุ่มพลังใหม่จัดตั้งสนามมวย และยิมฝึกซ้อม ลาวโกลด์สปอร์ต ที่กรุงเวียงจันทน์",
+      "source": "มติชน",
+      "url": "https://www.matichon.co.th/sport/boxing/news_6030931",
+      "publishedAt": "2026-12-29T13:00:20Z",
+      "preview": {
+        "file": "611bd7fc4daf643ed9e3c187.jpg",
         "source": "og"
       }
     },
@@ -69,13 +80,6 @@
         "file": "8c6bba4ea93393daaec653a3.jpg",
         "source": "og"
       }
-    },
-    {
-      "topic": "games",
-      "title": "คณะพันธมิตรแห่งแหวนกลับมาอีกครั้งใน The Lord of the Rings x Fortnite",
-      "source": "GamingDose",
-      "url": "https://www.gamingdose.com/news/%e0%b8%84%e0%b8%93%e0%b8%b0%e0%b8%9e%e0%b8%b1%e0%b8%99%e0%b8%98%e0%b8%a1%e0%b8%b4%e0%b8%95%e0%b8%a3%e0%b9%81%e0%b8%ab%e0%b9%88%e0%b8%87%e0%b9%81%e0%b8%ab%e0%b8%a7%e0%b8%99%e0%b8%81%e0%b8%a5%e0%b8%b1/",
-      "publishedAt": "2026-12-27T04:13:56Z"
     },
     {
       "topic": "technology",

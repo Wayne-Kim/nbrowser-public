@@ -1,72 +1,105 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-29T12:40:55Z",
-  "checkedAt": "2026-12-29T12:40:55Z",
+  "updatedAt": "2026-12-29T22:18:24Z",
+  "checkedAt": "2026-12-29T22:18:24Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Stjärnorna stod i kö för att tacka av Alex Ovetjkin: ”Respekt”",
+      "title": "AIK föll mot Vimmerby – efter hattrick från Lejon",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/stjarnorna-stod-i-ko-for-att-tacka-av-alex-ovetjkin-respekt",
-      "publishedAt": "2026-12-29T11:58:35Z",
+      "url": "https://www.svt.se/sport/ishockey/aik-foll-mot-vimmerby-efter-hattrick-fran-lejon",
+      "publishedAt": "2026-12-29T20:51:42Z",
       "preview": {
-        "file": "a13dd76786c8633934a8e39f.jpg",
+        "file": "a0b5992de082d8784f0a50c2.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Eddie Genborg om kaptensrollen på JVM: ”Drömde om det här”",
+      "title": "Trendbrott för Karlskoga – besegrade serieledaren Kalmar",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/eddie-genborg-om-kaptensrollen-pa-jvm-dromde-om-det-har",
-      "publishedAt": "2026-12-29T11:23:09Z",
+      "url": "https://www.svt.se/sport/ishockey/trendbrott-for-karlskoga-besegrade-serieledaren-kalmar",
+      "publishedAt": "2026-12-29T20:41:52Z",
       "preview": {
-        "file": "9fd3842a33dc62d4975eeb81.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Det soloutvecklade skräckspelet Chordosis är till slut släppt",
-      "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303915-det-soloutvecklade-skrackspelet-chordosis-ar-till-slut-slappt",
-      "publishedAt": "2026-12-29T11:02:00Z",
-      "preview": {
-        "file": "cbe60ea86a58bb25b7374849.jpg",
+        "file": "fc9e30e82425eebb5aff2cbc.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Christer Gardells miljonbidrag till svensk basket: ”80 miljoner”",
+      "title": "Skellefteås damer gjorde det igen – när Luleåspelarna tappade huvudet",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/basket/christer-gardells-miljonbidrag-till-svensk-basket-80-miljoner",
-      "publishedAt": "2026-12-29T10:02:39Z",
+      "url": "https://www.svt.se/sport/ishockey/skellefteas-damer-gjorde-det-igen-nar-luleaspelarna-tappade-huvudet",
+      "publishedAt": "2026-12-29T20:05:58Z",
       "preview": {
-        "file": "12acac5ea2f658861694b858.jpg",
+        "file": "166dcbb23b74b933a4cf13f0.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Lira Unreal Tournament gratis i webbläsaren",
+      "title": "Djupdykning: Vad har Fail Fail Succeed gemensamt med Roy Andersson och Den lille prinsen?",
       "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303918-lira-unreal-tournament-gratis-i-webblasaren",
-      "publishedAt": "2026-12-29T10:00:00Z",
+      "url": "https://www.fz.se/spelklubb/303920-djupdykning-vad-har-fail-fail-succeed-gemensamt-med-roy-andersson-och-den-lille-prinsen",
+      "publishedAt": "2026-12-29T19:50:25Z",
       "preview": {
-        "file": "63ada6a2eed6e15cd72cb910.jpg",
+        "file": "516e8bfd37d68edcb7999f39.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Nationalmuseet anade spöken – anlitade healer",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/nationalmuseet-anade-spoken-anlitade-healer",
+      "publishedAt": "2026-12-29T19:20:29Z",
+      "preview": {
+        "file": "e1c85a9f2f9ad9d05d7d63a3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Wienfilharmonikerna försvarar val av rysk dirigent",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/wienfilharmonikerna-forsvarar-val-av-rysk-dirigent",
+      "publishedAt": "2026-12-29T18:18:22Z",
+      "preview": {
+        "file": "bd685069c9eb19c68777b243.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Knip Alien: Isolation gratis hos Epic",
+      "title": "Company of Heroes - Definitive Edition jämförs med originalet i ny trailer",
       "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303917-knip-alien-isolation-gratis-hos-epic",
-      "publishedAt": "2026-12-29T09:03:00Z",
+      "url": "https://www.fz.se/nyhet/303914-company-of-heroes-definitive-edition-jamfors-med-originalet-i-ny-trailer",
+      "publishedAt": "2026-12-29T15:03:00Z",
       "preview": {
-        "file": "cb8c4208310b3d15447c1529.jpg",
+        "file": "f5de7008976fc67b672c32c5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Community Challenge: Pricka 2027",
+      "source": "SweClockers",
+      "url": "https://www.sweclockers.com/artikel/43623-community-challenge-pricka-2027",
+      "publishedAt": "2026-12-29T15:00:00Z",
+      "preview": {
+        "file": "a234a39618c0561e0c8cdb8f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Nio minuter från Martian Isolation – överlevnad på Mars",
+      "source": "FZ",
+      "url": "https://www.fz.se/nyhet/303916-nio-minuter-fran-martian-isolation-overlevnad-pa-mars",
+      "publishedAt": "2026-12-29T13:01:00Z",
+      "preview": {
+        "file": "031c2ee3793c38a9bd7d815d.jpg",
         "source": "og"
       }
     },
@@ -78,28 +111,6 @@
       "publishedAt": "2026-12-29T08:53:17Z",
       "preview": {
         "file": "6c044f606283434d34e93d9c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Suki Ewers död – var medlem i Mazzy Star",
-      "source": "SVT",
-      "url": "https://www.svt.se/kultur/suki-ewers-dod-var-medlem-i-mazzy-star",
-      "publishedAt": "2026-12-29T08:44:02Z",
-      "preview": {
-        "file": "12aa7519baa8dcf1172916d2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Nya Harry Potter-serien sätter tittarrekord",
-      "source": "SVT",
-      "url": "https://www.svt.se/kultur/nya-harry-potter-serien-satter-tittarrekord",
-      "publishedAt": "2026-12-29T07:27:12Z",
-      "preview": {
-        "file": "5ae8821b2bc0649621ccb0ba.jpg",
         "source": "og"
       }
     },
@@ -122,17 +133,6 @@
       "publishedAt": "2026-12-28T11:00:00Z",
       "preview": {
         "file": "26afbd0fa29891090aaad055.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Quiz: Vad kan du om film och teknik i juletid?",
-      "source": "SweClockers",
-      "url": "https://www.sweclockers.com/artikel/43605-quiz-vad-kan-du-om-film-och-teknik-i-juletid",
-      "publishedAt": "2026-12-24T13:00:00Z",
-      "preview": {
-        "file": "c93656d62dde61f4169ef6eb.jpg",
         "source": "og"
       }
     },

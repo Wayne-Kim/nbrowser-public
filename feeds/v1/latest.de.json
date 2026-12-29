@@ -1,9 +1,75 @@
 {
   "version": 1,
   "language": "de",
-  "updatedAt": "2026-12-29T12:38:34Z",
-  "checkedAt": "2026-12-29T12:38:34Z",
+  "updatedAt": "2026-12-29T22:16:35Z",
+  "checkedAt": "2026-12-29T22:16:35Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579",
+      "publishedAt": "2026-12-29T20:58:00Z",
+      "preview": {
+        "file": "0915a99ef97eda6cfcac05ee.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Tugan Sokhiev: Wiener Philharmoniker verteidigen Wahl von russischem Dirigenten für Neujahrskonzert",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/kultur/tugan-sokhiev-wiener-philharmoniker-verteidigen-wahl-von-russischem-dirigenten-fuer-neujahrskonzert-a-53e4c15d-4769-44fc-a577-058afbe0c2ee",
+      "publishedAt": "2026-12-29T19:11:00Z",
+      "preview": {
+        "file": "5110c5bd32fca1f2ec375577.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Vierschanzentournee in Oberstdorf: Marius Lindvik siegt vor Domen Prevc, DSV-Adler historisch schlecht",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-marius-lindvik-siegt-vor-domen-prevc-dsv-adler-historisch-schlecht-a-4c0bf4e5-ec57-434c-a7b0-23a6e4250fba",
+      "publishedAt": "2026-12-29T18:51:00Z",
+      "preview": {
+        "file": "70bddad99b66a5cab03497de.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Google-KI Gemini: Angreifer stiehlt Code von Hydrogen und Carbon",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/netzwelt/google-ki-gemini-angreifer-stiehlt-code-von-hydrogen-und-carbon-a-7eae1428-9340-4491-bdeb-edd19875e493",
+      "publishedAt": "2026-12-29T18:01:00Z",
+      "preview": {
+        "file": "feaf5d879b9d766448cf45f1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Literaturagentin Lianne Kolf: Warum sie ihre Agentur verkauft hat",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/kultur/literaturagentin-lianne-kolf-warum-sie-ihre-agentur-verkauft-hat-a-f7540172-73ad-4c4c-ad96-328e522be4fd",
+      "publishedAt": "2026-12-29T16:17:00Z",
+      "preview": {
+        "file": "e8d9ed5c8af691635a09b312.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Silvester: Wie Hunde den Jahreswechsel mit Böllern besser überstehen",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/wissenschaft/mensch/der-hund-leidet-an-silvester-eine-tieraerztin-gibt-tipps-a-c02b6de3-6653-40b3-adcf-024ab5ac640c",
+      "publishedAt": "2026-12-29T13:48:00Z",
+      "preview": {
+        "file": "f78af80fc0b4c1de87435829.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Leichtathletik: Rekordjagd im Laufsport und die Grenzen der Leistungsfähigkeit",
@@ -17,7 +83,7 @@
     },
     {
       "topic": "culture",
-      "title": "Charlie Sheen: Raucherkarriere begann bei »Platoon« – wegen Johnny Depp",
+      "title": "Charlie Sheen: Wegen Johnny Depp griff er am »Platoon«-Set zur Zigarette",
       "source": "DER SPIEGEL",
       "url": "https://www.spiegel.de/kultur/kino/charlie-sheen-raucherkarriere-begann-bei-platoon-wegen-johnny-depp-a-3f0b1a4b-1e3a-4450-ab94-3b9cb5f92c65",
       "publishedAt": "2026-12-29T11:50:00Z",
@@ -27,41 +93,8 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "Für Samantha Morton hat sich durch Christopher Nolans »Die Odyssee« ihr Leben geändert",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/kultur/kino/fuer-samantha-morton-hat-sich-durch-christopher-nolans-die-odyssee-ihr-leben-geaendert-a-1c445fb5-720a-46f0-aaf4-2eeb65bd0644",
-      "publishedAt": "2026-12-29T11:47:00Z",
-      "preview": {
-        "file": "885b1a936c14d84b03137660.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Clint Eastwood, Rita Süssmuth und Co.: Von diesen Prominenten mussten wir uns verabschieden",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/kultur/clint-eastwood-rita-suessmuth-und-co-von-diesen-prominenten-mussten-wir-uns-verabschieden-a-d97c0275-7e0f-4605-813b-da7198022134",
-      "publishedAt": "2026-12-29T11:31:00Z",
-      "preview": {
-        "file": "70617cea0a49e32da98580e6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Ski alpin: Emma Aicher erlebt bitteren Jahresabschluss mit zwei Ausfällen",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/sport/wintersport/ski-alpin-emma-aicher-erlebt-bitteren-jahresabschluss-mit-zwei-ausfaellen-a-09d06d08-b120-48ab-bfca-568f55200811",
-      "publishedAt": "2026-12-29T10:52:00Z",
-      "preview": {
-        "file": "1ab3d0c42e7b447db842e3e4.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
-      "title": "Seoul: Geheimdienst NIS meldet Rekordbeute von Kim Jong Uns Hackern",
+      "title": "Nordkorea: Geheimdienste melden Rekordbeute bei Kryptohacks",
       "source": "DER SPIEGEL",
       "url": "https://www.spiegel.de/netzwelt/netzpolitik/seoul-geheimdienst-nis-meldet-rekordbeute-von-kim-jong-uns-hackern-a-6b74aaed-14f1-4c40-a554-afaf62ef82ea",
       "publishedAt": "2026-12-29T10:30:00Z",
@@ -78,17 +111,6 @@
       "publishedAt": "2026-12-29T10:14:00Z",
       "preview": {
         "file": "0a7e8922ff14dc588fa55fac.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Schnellschach-WM: Magnus Carlsen verpasst Titel – Pranav Venkatesh trumphiert",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/sport/schach/schnellschach-wm-magnus-carlsen-verpasst-titel-pranav-venkatesh-trumphiert-a-ad986a5a-fc4e-4dbf-9df3-a5924e6b400a",
-      "publishedAt": "2026-12-29T09:04:00Z",
-      "preview": {
-        "file": "67474dc5268b646fe77c5d18.jpg",
         "source": "og"
       }
     },
@@ -115,17 +137,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "KI-Probleme in der Arbeitswelt: Warum Firmen von KI ernüchtert sind",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind-a-0a0e99d4-1639-4a23-911a-49b171ae4fc3",
-      "publishedAt": "2026-12-28T17:13:00Z",
-      "preview": {
-        "file": "99d2df924a5c9d4b41c4a00d.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
       "title": "Wie moderne Indie-Games die frühe PlayStation-Ära einfangen",
       "source": "PlayStation.Blog Deutschland",
@@ -133,17 +144,6 @@
       "publishedAt": "2026-12-28T16:00:00Z",
       "preview": {
         "file": "d8d1964f93849461e6e0708d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "KI: Warum medizinische Rückfragen Chatbots schnell überfordern",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/wissenschaft/medizin/ki-von-openai-anthropic-und-google-in-der-medizin-bei-ratschlaegen-knicken-sprachmodelle-schnell-ein-a-847c920e-a0d4-4536-b0f2-efa850b1f6a2",
-      "publishedAt": "2026-12-28T13:08:00Z",
-      "preview": {
-        "file": "c7824a72f16cf8be8ac0ed25.jpg",
         "source": "og"
       }
     },

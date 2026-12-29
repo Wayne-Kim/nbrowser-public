@@ -1,61 +1,61 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-29T12:39:36Z",
-  "checkedAt": "2026-12-29T12:39:36Z",
+  "updatedAt": "2026-12-29T22:17:31Z",
+  "checkedAt": "2026-12-29T22:17:31Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Geniální! Anglii okouzlil výstavní gól",
+      "title": "Tottenham s Kinským jen remizoval s Brightonem",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/fotbal-premier-league-genialita-kapitana-anglii-okouzlil-vystavni-gol-5603184",
-      "publishedAt": "2026-12-29T11:45:19Z",
+      "url": "https://www.sport.cz/clanek/fotbal-premier-league-kinskeho-tottenham-ctvrtou-vyhru-v-rade-nepridal-5603339",
+      "publishedAt": "2026-12-29T21:27:24Z",
       "preview": {
-        "file": "1b1bb65f8a40e97a702c1768.jpg",
+        "file": "c53b5b5ac171a0c8c6b3eea6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Zlatý míč má po podzimu jasného lídra",
+      "title": "Šlágr první ligy ovládla po nájezdech Jihlava. Rezerva Pardubic přejela Litoměřice",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/fotbal-zlaty-mic-ma-po-podzimu-jasneho-lidra-5603191",
-      "publishedAt": "2026-12-29T11:03:12Z",
+      "url": "https://www.sport.cz/clanek/hokej-ceska-1-liga-slagr-prvni-ligy-ovladla-po-najezdech-jihlava-rezerva-pardubic-prejela-litomerice-5603304",
+      "publishedAt": "2026-12-29T20:01:58Z",
       "preview": {
-        "file": "22f0f56796cd071a3466bca1.jpg",
+        "file": "c30e147a9c1c1f9b1d95af43.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "České lyžařky v Gosau do druhého kola slalomu nepostoupily",
+      "title": "Trest pro libereckého obránce. Za krosček do hlavy dostal stopku",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/zimni-sporty-lyzovani-ceske-lyzarky-v-gosau-do-druheho-kola-slalomu-nepostoupily-5603190",
-      "publishedAt": "2026-12-29T10:49:37Z",
+      "url": "https://www.sport.cz/clanek/hokej-extraliga-trest-pro-libereckeho-obrance-za-kroscek-do-hlavy-dostal-stopku-5603253",
+      "publishedAt": "2026-12-29T18:44:49Z",
       "preview": {
-        "file": "d743d581e0729f7e39e2cf91.jpg",
+        "file": "4be3978e26d923d8ec829c32.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Z účtů klientů české banky hackeři odčerpali 32 milionů korun. Banka je vrátila",
+      "title": "Hacker se o Vánocích naboural do Googlu. Ukradl kódy dvou AI modelů",
       "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/jt-banka-kyberutok-51-klientu/",
-      "publishedAt": "2026-12-29T09:39:50Z",
+      "url": "https://www.svetandroida.cz/google-kyberutok-odcizeny-kod-gemini-vanoce/",
+      "publishedAt": "2026-12-29T17:00:25Z",
       "preview": {
-        "file": "60cda54fc62d73f763a61964.jpg",
+        "file": "3e75ce69641475aee608a0d6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Oneplay od února zdraží a spustí tarif s reklamou. Známe nové ceny",
+      "title": "Opletený USB-C kabel AlzaPower zvládne 100 W, 4K obraz i 20 Gb/s. Nyní zlevnil pod tři stovky!",
       "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/oneplay-zdrazuje-tarif-s-reklamou/",
-      "publishedAt": "2026-12-29T07:00:00Z",
+      "url": "https://www.svetandroida.cz/alzapower-alucore-usb-c-100w-20gbps-sleva-alza/",
+      "publishedAt": "2026-12-29T17:00:00Z",
       "preview": {
-        "file": "beb40cfe559ef7f658fa20fa.jpg",
+        "file": "11a0776a19716ddbe8caacbb.jpg",
         "source": "og"
       }
     },

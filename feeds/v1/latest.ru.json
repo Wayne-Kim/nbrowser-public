@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2026-12-29T12:38:56Z",
-  "checkedAt": "2026-12-29T12:38:56Z",
+  "updatedAt": "2026-12-29T22:17:04Z",
+  "checkedAt": "2026-12-29T22:17:04Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Google начала ограничивать Gemini в задачах по взлому шифрования",
+      "title": "Учёные создали съедобные батарейки в форме спагетти — они питают медицинские импланты изнутри организма",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/29/google-nacala-ogranicivat-gemini-v-zadacax-po-vzlomu-sifrovaniia.html",
-      "publishedAt": "2026-12-29T11:35:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/29/ucenye-sozdali-sieedobnye-batareiki-v-forme-spagetti-oni-pitaiut-medicinskie-implanty-iznutri-organizma.html",
+      "publishedAt": "2026-12-29T20:23:00Z",
       "preview": {
-        "file": "89c2b2f94318ed252b90cb9a.jpg",
+        "file": "3d86e431a8eb4f8ac6126f85.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "20 минут мультиплеерного мода для Final Fantasy 7 Rebirth показали в сети",
-      "source": "Игромания",
-      "url": "https://www.igromania.ru/news/171069/20-minut-multipleernogo-moda-dlya-final-fantasy-7-rebirth-pokazali-v-seti/",
-      "publishedAt": "2026-12-29T11:33:05Z",
-      "preview": {
-        "file": "500457c61c0d759860d8d178.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Больше не нужно гадать, сколько электричества «съедает» обогреватель: умная розетка Xiaomi с цветным экраном и Wi-Fi 6 выдерживает до 2500 Вт",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/29/bolse-ne-nuzno-gadat-skolko-elektricestva-sieedaet-obogrevatel-xiaomi-vypustila-umnuiu-rozetku-smart-socket-4-pro-s-cvetnym-ekranom-i-wi-fi-6.html",
-      "publishedAt": "2026-12-29T11:29:00Z",
-      "preview": {
-        "file": "560d01af263ba4f2977ca720.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Второй экран, как у флагманов, и батарея на 7000 мА·ч — дешевле $200: представлен Honor X6f",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/29/vtoroi-ekran-kak-u-flagmanov-i-batareia-na-7000-mac-desevle-200-predstavlen-honor-x6f.html",
-      "publishedAt": "2026-12-29T11:26:00Z",
-      "preview": {
-        "file": "18065738fc73ed27b1330260.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Средневековая песочница The End of History выйдет из раннего доступа 11 января",
-      "source": "Игромания",
-      "url": "https://www.igromania.ru/news/171043/srednevekovaya-pesochnitsa-the-end-of-history-vyijdet-iz-rannego-dostupa-11-yanvarya/",
-      "publishedAt": "2026-12-28T16:54:00Z",
-      "preview": {
-        "file": "813bdebd0865350898ec1f33.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Анонс Ever Fables — мрачной сказки о спасении животных",
+      "title": "Авторы Marbles on Stream не откажутся от ИИ, несмотря на бойкот стримеров и негативные отзывы в Steam",
       "source": "StopGame",
-      "url": "https://stopgame.ru/newsdata/74027/anons_ever_fables_mrachnoy_skazki_o_spasenii_zhivotnyh",
-      "publishedAt": "2026-12-28T15:43:54Z",
+      "url": "https://stopgame.ru/newsdata/74031/avtory_marbles_on_stream_ne_otkazhutsya_ot_ii_nesmotrya_na_boykot_strimerov_i_negativnye_otzyvy_v_steam",
+      "publishedAt": "2026-12-29T20:18:26Z",
       "preview": {
-        "file": "123c9f903f566a476d392708.jpg",
+        "file": "13c3f80cd009d56482bef624.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "NASA профинансировало разработку системы для погружения астронавтов в спячку по пути на Марс: проект STASH перешёл ко второй фазе",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2026/12/29/nasa-profinansirovalo-razrabotku-sistemy-dlia-pogruzeniia-astronavtov-v-spiacku-po-puti-na-mars-proekt-stash-peresel-ko-vtoroi-faze.html",
+      "publishedAt": "2026-12-29T20:02:00Z",
+      "preview": {
+        "file": "2025e628c8cf3fbae8834494.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Resident Evil Requiem, Subnautica 2 и Slay the Spire 2 вошли в топ самых успешных игр 2026 года в Steam",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171078/resident-evil-requiem-subnautica-2-i-slay-the-spire-2-voshli-v-top-samyih-uspeshnyih-igr-2026-goda-v-steam/",
+      "publishedAt": "2026-12-29T20:02:00Z",
+      "preview": {
+        "file": "8c3d23a39180bc07f3bad63c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Чёрная дыра разогнала облака газа почти на 30 световых лет. Астрономы впервые проследили такой выброс у микроквазара",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2026/12/29/cernaia-dyra-razognala-oblaka-gaza-pocti-30-svetovyx-let-astronomy-vpervye-prosledili-takoi-vybros-u-mikrokvazara.html",
+      "publishedAt": "2026-12-29T19:53:00Z",
+      "preview": {
+        "file": "2cb6dfbaa430f20bb61d6df5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "EA Sports FC 27 опередила Elden Ring в распродажном чарте Steam",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/74030/ea_sports_fc_27_operedila_elden_ring_v_rasprodazhnom_charte_steam",
+      "publishedAt": "2026-12-29T16:55:50Z",
+      "preview": {
+        "file": "ab440db33dcef3df00b6fd09.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,53 @@
 {
   "version": 1,
   "language": "fr",
-  "updatedAt": "2026-12-29T12:38:32Z",
-  "checkedAt": "2026-12-29T12:38:32Z",
+  "updatedAt": "2026-12-29T22:16:31Z",
+  "checkedAt": "2026-12-29T22:16:31Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "L’histoire secrète de ces îles perdues au milieu de l’océan que Donald Trump refuse d’abandonner et qui cachent un lourd héritage de la guerre froide",
+      "source": "Futura",
+      "url": "https://www.futura-sciences.com/sciences/actualites/histoire-histoire-secrete-ces-iles-perdues-milieu-ocean-donald-trump-refuse-abandonner-cachent-lourd-heritage-guerre-froide-140583/",
+      "publishedAt": "2026-12-29T19:03:59Z",
+      "preview": {
+        "file": "39b0253c8fcc45629d34b31e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "On pensait que la retraite isolait les seniors : une étude sur 7 434 personnes suivies près de 20 ans le dément",
+      "source": "Futura",
+      "url": "https://www.futura-sciences.com/sante/actualites/psychologie-on-pensait-retraite-isolait-seniors-etude-7-434-personnes-suivies-pres-20-ans-dement-k8p9-140496/",
+      "publishedAt": "2026-12-29T17:00:00Z",
+      "preview": {
+        "file": "e9d585ead378858600b2b818.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Des chercheurs du MIT ont fabriqué des barres protéinées avec des ingrédients issus de déchets plastiques !",
+      "source": "Futura",
+      "url": "https://www.futura-sciences.com/sciences/actualites/chimie-chercheurs-mit-ont-fabrique-barres-proteinees-ingredients-issus-dechets-plastiques-140563/",
+      "publishedAt": "2026-12-29T16:07:18Z",
+      "preview": {
+        "file": "3f722e43b873de97f963ae46.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "RDC : À Idjwi, un enseignant plante des avocatiers pour reverdir son village",
+      "source": "Mongabay",
+      "url": "https://fr.mongabay.com/2026/12/rdc-a-idjwi-un-enseignant-plante-des-avocatiers-pour-reverdir-son-village/",
+      "publishedAt": "2026-12-29T14:21:38Z",
+      "preview": {
+        "file": "2d65a4c67a2bba1f921d3baa.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "nature",
       "title": "RDC : À Ingende, Mwasi Móko Bolinga initie les femmes à la pisciculture",
@@ -12,39 +56,6 @@
       "publishedAt": "2026-12-29T12:14:50Z",
       "preview": {
         "file": "0a77215f7d06ffac87f665aa.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Foie gras, saumon fumé, huîtres… Avant le réveillon, découvrez comment être prévenu dès qu’un produit est rappelé",
-      "source": "Futura",
-      "url": "https://www.futura-sciences.com/sante/actualites/alimentation-foie-gras-saumon-fume-huitres-avant-reveillon-decouvrez-etre-prevenu-quun-produit-rappele-140571/",
-      "publishedAt": "2026-12-29T12:03:50Z",
-      "preview": {
-        "file": "75739df6ec274c1705305716.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Au large du Brésil, des chercheurs cartographient une forêt d'algues de 14 500 km² : c'est la plus grande forêt marine tropicale du monde, plus vaste que l'Île-de-France",
-      "source": "Futura",
-      "url": "https://www.futura-sciences.com/planete/actualites/bresil-chercheurs-cartographient-foret-algues-14-500-km2-cest-plus-grande-foret-marine-tropicale-monde-plus-vaste-ile-france-prf21-140225/",
-      "publishedAt": "2026-12-29T10:27:39Z",
-      "preview": {
-        "file": "d39774c7a69e4aca51fb4569.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "LEGO One Piece : revivez l’arc de Drum avec six personnages emblématiques",
-      "source": "Futura",
-      "url": "https://www.futura-sciences.com/conso/bons-plans/guides-gaming-lego-piece-revivez-arc-drum-six-personnages-emblematiques-12234/",
-      "publishedAt": "2026-12-29T09:00:00Z",
-      "preview": {
-        "file": "d5af0cec1de1b4b54f580372.jpg",
         "source": "og"
       }
     },
@@ -67,17 +78,6 @@
       "publishedAt": "2026-12-28T16:04:11Z",
       "preview": {
         "file": "d8d1964f93849461e6e0708d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Madagascar et Vantara : Un accord de conservation de 10 ans qui fait débat",
-      "source": "Mongabay",
-      "url": "https://fr.mongabay.com/2026/12/madagascar-et-vantara-un-accord-de-conservation-de-10-ans-qui-fait-debat/",
-      "publishedAt": "2026-12-28T12:03:10Z",
-      "preview": {
-        "file": "40190fb14e388c538505f508.jpg",
         "source": "og"
       }
     },
