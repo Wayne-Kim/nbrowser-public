@@ -1,61 +1,314 @@
 {
   "version": 1,
   "language": "en",
-  "updatedAt": "2026-12-29T00:05:57Z",
-  "checkedAt": "2026-12-29T00:05:57Z",
+  "updatedAt": "2026-12-29T12:37:56Z",
+  "checkedAt": "2026-12-29T12:37:56Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Australia v New Zealand: third men’s Test, day four – live",
+      "title": "South Africa set England target of 409 to win second men’s cricket Test, day four – live",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
-      "publishedAt": "2026-12-28T23:52:48Z",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live",
+      "publishedAt": "2026-12-29T12:31:41Z",
       "preview": {
-        "file": "a86ec79d68625b521911cca9.jpg",
+        "file": "0a312033654f3d03ee46ab21.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Gurney fights back to stun second seed Van Veen while Humphries sails through",
+      "title": "Horse racing: updates from Newbury, Leopardstown and more – live",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
-      "publishedAt": "2026-12-28T23:34:11Z",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/29/horse-racing-updates-newbury-leopardstown-latest-news",
+      "publishedAt": "2026-12-29T12:12:05Z",
       "preview": {
-        "file": "598329eb24c11017bdf45ba9.jpg",
+        "file": "6df118cff537899ab16e69f8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Brazil’s offshore wind push raises concerns for traditional fishing communities",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
+      "publishedAt": "2026-12-29T12:06:25Z",
+      "preview": {
+        "file": "a1083d3b060b74d029bbac05.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-      "publishedAt": "2026-12-28T23:18:38Z",
-      "preview": {
-        "file": "c93d680e93e86dd8f81268dc.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-      "publishedAt": "2026-12-28T23:14:29Z",
-      "preview": {
-        "file": "b7842697df82266c7d7537c7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Second seed Van Veen out after superb Gurney comeback",
+      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T23:10:35Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T11:39:58Z",
       "preview": {
-        "file": "ceacbbffa6cd8d268d579201.jpg",
+        "file": "12c0df3aa0b1de3106ce6b80.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Lions hold off late Giants surge for 17-10 victory",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/american-football/videos/cw2334g7y0xko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T11:23:14Z",
+      "preview": {
+        "file": "7eac1f8e4e9c5533f2f4d031.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Can NI and Republic of Ireland book Euros returns in 2027?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/articles/cqgm30kymzvro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T11:11:31Z",
+      "preview": {
+        "file": "42813768dd69fff7f24fab5c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
+      "publishedAt": "2026-12-29T10:58:53Z",
+      "preview": {
+        "file": "3ebd0ebf161691750aea7feb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T10:34:07Z",
+      "preview": {
+        "file": "b1aba9b2b8f2c99b987fc436.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Konate on Liverpool exit and wanting to become best in the world",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T10:11:39Z",
+      "preview": {
+        "file": "982a60139ae1f959bcf1b809.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+      "publishedAt": "2026-12-29T10:00:46Z",
+      "preview": {
+        "file": "310e5c17f5afb6e25ac2b5b8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "David Squires on … football’s memorable moments and notable people from 2026",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/picture/2026/dec/29/david-squires-on-footballs-memorable-moments-and-notable-people-from-2026",
+      "publishedAt": "2026-12-29T10:00:45Z",
+      "preview": {
+        "file": "ea3d561d86fe0b76c09ed348.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Australian rules player Impey dies in boat accident",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T09:48:37Z",
+      "preview": {
+        "file": "549c7c3aec397fb25a576d5c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Mongabay’s most-read Southeast Asia stories of 2026",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
+      "publishedAt": "2026-12-29T09:12:42Z",
+      "preview": {
+        "file": "1652abd9f95b6609dcb2dd90.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "The Phantom Mind by Baland Jalal review – the science of nightmares",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/books/2026/dec/29/the-phantom-mind-by-baland-jalal-review-the-science-of-nightmares",
+      "publishedAt": "2026-12-29T09:00:44Z",
+      "preview": {
+        "file": "e44e74ef00bc90eb498f4e25.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Watch Mongabay’s top videos of 2026",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026/",
+      "publishedAt": "2026-12-29T08:30:31Z",
+      "preview": {
+        "file": "4fbcdbbef6e68df90f9c5f94.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Tom Jenkins’s best sport photographs of 2026",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/29/tom-jenkinss-best-sport-photographs-of-2026",
+      "publishedAt": "2026-12-29T08:00:43Z",
+      "preview": {
+        "file": "1d9371d9a3691a205c303dc8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+      "publishedAt": "2026-12-29T08:00:43Z",
+      "preview": {
+        "file": "46b1b0384b682c5c5d26bbee.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "‘Diverse and a tad eccentric’: the distinctive charms of Groningen, the Netherlands",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/travel/2026/dec/29/city-break-groningen-netherlands-holland",
+      "publishedAt": "2026-12-29T07:00:42Z",
+      "preview": {
+        "file": "5413c085ca70babe1af62bbb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "Compensation by Augustine Cerf review – a savagely funny debut about surrogacy",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/books/2026/dec/29/compensation-by-augustine-cerf-review-a-savagely-funny-debut-about-surrogacy",
+      "publishedAt": "2026-12-29T07:00:42Z",
+      "preview": {
+        "file": "8e7e97dc3967256283a4d2a4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Sacred forests are often rich in biodiversity. But many are shrinking",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking/",
+      "publishedAt": "2026-12-29T06:17:55Z",
+      "preview": {
+        "file": "aa1bd11706cb073f1c34aa6a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Climate change amplified most extreme weather events studied in 2026",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
+      "publishedAt": "2026-12-29T05:12:19Z",
+      "preview": {
+        "file": "568e2d91b936f3c22e7b49ab.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "publishedAt": "2026-12-29T05:05:00Z",
+      "preview": {
+        "file": "58338719c1b5f04f8cb44b3f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Counting Down to 2027: Three",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "publishedAt": "2026-12-29T05:00:00Z",
+      "preview": {
+        "file": "586c2d5d93a5160e0b5d4e22.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Mongabay mercury contamination series wins top Brazilian journalism award",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/mongabay-mercury-contamination-series-wins-top-brazilian-journalism-award/",
+      "publishedAt": "2026-12-29T04:59:48Z",
+      "preview": {
+        "file": "f92a310b9b92df678b29bc54.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Bali community leaders renew opposition to planned offshore LNG terminal",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/bali-community-leaders-renew-opposition-to-planned-offshore-lng-terminal/",
+      "publishedAt": "2026-12-29T03:42:27Z",
+      "preview": {
+        "file": "2c0299a7f5c2ba79964e8b1f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Study in Rwanda and Tanzania develops a ‘more equitable’ way to count trees",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/",
+      "publishedAt": "2026-12-29T02:53:44Z",
+      "preview": {
+        "file": "7add07a39467b7c583d38d89.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+      "publishedAt": "2026-12-29T01:41:18Z",
+      "preview": {
+        "file": "b7887ace3fdffdd79ebc7de5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Mongabay’s 10 most-read stories of 2026",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/mongabays-10-most-read-stories-of-2026/",
+      "publishedAt": "2026-12-29T00:02:21Z",
+      "preview": {
+        "file": "df3a897fbee5c94f9b57c558.jpg",
         "source": "og"
       }
     },
@@ -71,17 +324,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
-      "publishedAt": "2026-12-28T21:00:29Z",
-      "preview": {
-        "file": "c22329b97299026745289e18.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
       "source": "NASA",
@@ -93,28 +335,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T20:08:37Z",
-      "preview": {
-        "file": "401489a0effbd4358340629c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "McParland hat-trick helps Northampton past Quins",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T19:47:10Z",
-      "preview": {
-        "file": "b5d35f70aec579aea4b79869.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "Scientists turned fish cells into lasers",
       "source": "Ars Technica",
@@ -122,50 +342,6 @@
       "publishedAt": "2026-12-28T19:35:02Z",
       "preview": {
         "file": "84ebd8b53ca8c3e5e467c5ab.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T19:25:37Z",
-      "preview": {
-        "file": "d8c9488bf949dd5b68690456.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Stokesian Sonny shows he can handle the heat",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T19:06:37Z",
-      "preview": {
-        "file": "4672f4bd50897b48f03e5dfe.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
-      "publishedAt": "2026-12-28T18:05:30Z",
-      "preview": {
-        "file": "929defa382c48859546e1221.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T17:40:29Z",
-      "preview": {
-        "file": "5188885f013744c33aef99d2.jpg",
         "source": "og"
       }
     },
@@ -236,17 +412,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-      "publishedAt": "2026-12-28T15:13:01Z",
-      "preview": {
-        "file": "b909ef9b5173d167a0c0097b.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "food",
       "title": "5 Minute Nacho Cheese Sauce",
       "source": "Budget Bytes",
@@ -258,39 +423,6 @@
       }
     },
     {
-      "topic": "nature",
-      "title": "Women farmers in India revive threatened Himalayan medicinal plants",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
-      "publishedAt": "2026-12-28T13:51:10Z",
-      "preview": {
-        "file": "90dd20db17b40305f09c94cb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
-      "publishedAt": "2026-12-28T13:30:36Z",
-      "preview": {
-        "file": "2e3a2d494439bb4be5c5c44d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Anglo American avoids class action over alleged lead poisoning at Zambian mine",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/anglo-american-avoids-class-action-over-alleged-lead-poisoning-at-zambian-mine/",
-      "publishedAt": "2026-12-28T13:20:28Z",
-      "preview": {
-        "file": "45d8b1d7f3a045c87ea822a0.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "2026 was the year that AI changed security forever",
       "source": "Ars Technica",
@@ -298,39 +430,6 @@
       "publishedAt": "2026-12-28T13:00:38Z",
       "preview": {
         "file": "5b4709f7f4a604eec4293856.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Bolivia’s lithium gamble faces fresh questions over technology and community consent",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/bolivias-lithium-gamble-faces-fresh-questions-over-technology-and-community-consent/",
-      "publishedAt": "2026-12-28T11:37:31Z",
-      "preview": {
-        "file": "0180c2b7cd03be864493cad3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Bug splats show large-scale insect decline in the UK",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
-      "publishedAt": "2026-12-28T11:16:37Z",
-      "preview": {
-        "file": "419522e6e7dde6e6823790c6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Conservation storytelling: lessons from the field",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/",
-      "publishedAt": "2026-12-28T10:20:19Z",
-      "preview": {
-        "file": "e70f38a9120df672bda464e3.jpg",
         "source": "og"
       }
     },
@@ -364,28 +463,6 @@
       "publishedAt": "2026-12-28T07:00:13Z",
       "preview": {
         "file": "980a0de746d7c610881deb29.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-      "publishedAt": "2026-12-28T05:05:00Z",
-      "preview": {
-        "file": "60122bd9e5e54f1869adeacd.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Fungi show low-cost, eco-friendly potential to boost tigernut yields",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/",
-      "publishedAt": "2026-12-28T04:37:16Z",
-      "preview": {
-        "file": "d4f93abafe30c797b4bde7eb.jpg",
         "source": "og"
       }
     },
@@ -518,28 +595,6 @@
       }
     },
     {
-      "topic": "nature",
-      "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
-      "publishedAt": "2026-12-25T14:50:45Z",
-      "preview": {
-        "file": "169e3a77e7ceab2cefefb01d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
-      "publishedAt": "2026-12-25T14:43:02Z",
-      "preview": {
-        "file": "b1c6c2e618017eb88a7e7805.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "food",
       "title": "Slow Cooker Meatballs",
       "source": "Budget Bytes",
@@ -558,50 +613,6 @@
       "publishedAt": "2026-12-25T12:11:01Z",
       "preview": {
         "file": "db0a2c5f938d2c5b994530c1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "books",
-      "title": "Children’s and teens roundup – the best new picture books and novels",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
-      "publishedAt": "2026-12-25T12:00:51Z",
-      "preview": {
-        "file": "756c1f7cb0f92c0aa4194af1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "In 2026, tigers grab headlines among big cats in Nepal",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
-      "publishedAt": "2026-12-25T11:25:47Z",
-      "preview": {
-        "file": "fab69767b38d0bc2898fb328.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Congo’s endangered gorillas get a ray of hope",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
-      "publishedAt": "2026-12-25T09:22:07Z",
-      "preview": {
-        "file": "e616c70ca27f77a9110d2834.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "books",
-      "title": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist",
-      "publishedAt": "2026-12-25T07:00:48Z",
-      "preview": {
-        "file": "6c712adfcecf19b8801ec749.jpg",
         "source": "og"
       }
     },
@@ -1005,17 +1016,6 @@
       "publishedAt": "2026-12-18T12:30:00Z",
       "preview": {
         "file": "dd9e8167810c6877a44db216.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "‘It was like stumbling upon an old Hollywood set’: readers’ favourite travel discoveries of 2026",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/travel/2026/dec/18/readers-favourite-travel-discoveries-of-2026",
-      "publishedAt": "2026-12-18T07:00:01Z",
-      "preview": {
-        "file": "b180e3c0c3e80c83299b1fe4.jpg",
         "source": "og"
       }
     },

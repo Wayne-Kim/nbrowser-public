@@ -1,83 +1,105 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2026-12-29T00:06:32Z",
-  "checkedAt": "2026-12-29T00:06:32Z",
+  "updatedAt": "2026-12-29T12:38:43Z",
+  "checkedAt": "2026-12-29T12:38:43Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Tennis: Musetti superlativo al Six Kings Slam, batte Alcaraz e vola in finale contro Djokovic",
+      "topic": "science",
+      "title": "Luna, razzo di Artemis III sulla rampa di lancio per il test a terra di gennaio",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-impresa-di-musetti-al-six-kings-slam-batte-alcaraz-ed-e-in-finale_160daab4-73d8-443d-8607-385b828ba633.html",
-      "publishedAt": "2026-12-28T20:33:58Z",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/luna-razzo-di-artemis-iii-sulla-rampa-di-lancio-per-il-test-a-terra_af007f95-7293-45bc-8dd8-f643bf817304.html",
+      "publishedAt": "2026-12-29T12:11:44Z",
       "preview": {
-        "file": "18ab109c41504e22681d9e2d.jpg",
+        "file": "66b6dba89ac608053e7922db.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Tennis: Six Kings Slam, Djokovic in finale contro Musetti",
+      "title": "Bebe Vio scrive per l'ANSA: 'L'anno che vorrei? Imparare a correre e una visita di Mattarella...'",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/28/tennis-six-kings-slam-djokovic-in-finale-contro-musetti_23904b98-52dc-4a7b-879a-9b389ddd847d.html",
-      "publishedAt": "2026-12-28T20:30:10Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/29/bebe-vio-scrive-per-lansa-lanno-che-vorrei-imparare-a-correre_ce46b7c7-f059-408c-bd45-d344d2b5594d.html",
+      "publishedAt": "2026-12-29T12:07:04Z",
       "preview": {
-        "file": "1ad628485b330a337dc27bbc.jpg",
+        "file": "59702dd6b80918c132c1c47a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Calcio: a Mbappé il Globe Soccer Award 2026, CR7 il migliore di sempre",
+      "title": "Serie A: rivoluzione Cagliari, subito via Mina, Nzola e Kevin Carlos",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/28/calcio-mbappe-vince-il-globe-soccer-award-2026-come-miglior-giocatore_16af670d-5f6e-4209-8cd2-3be926492f8c.html",
-      "publishedAt": "2026-12-28T19:48:32Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/calcio-rivoluzione-cagliari-subito-via-mina-nzola-e-kevin-carlos_b059d26b-b33a-45e9-ac33-8d638496369c.html",
+      "publishedAt": "2026-12-29T12:04:37Z",
       "preview": {
-        "file": "b69f85870197ecd6e989656f.jpg",
+        "file": "9895e25019e28d3332a6fd74.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Hit parade, Sfera Ebbasta risale in classifica e scalza Mengoni",
+      "title": "Debutto boom per la serie Hbo su Harry Potter, l'esordio più alto di sempre",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/28/hit-parade-sfera-ebbasta-risale-in-classifica-e-scalza-mengoni_dfcd2266-78cb-4dd0-8396-784dc9381bf7.html",
-      "publishedAt": "2026-12-28T19:37:51Z",
+      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/29/debutto-boom-per-la-serie-hbo-su-harry-potter-lesordio-piu-alto_d0cd978f-40e1-4802-9959-01048318ff18.html",
+      "publishedAt": "2026-12-29T12:00:57Z",
       "preview": {
-        "file": "9cf65252e5ab17e2faff5c34.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Enrico Ruggeri, il 29 gennaio esce Fuoco e Cenere primo album live da 25 anni",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/28/enrico-ruggeri-il-29-gennaio-esce-fuoco-e-cenere-primo-album-live-da-25-anni_0f959c4e-9328-4455-b804-3038d5f8c655.html",
-      "publishedAt": "2026-12-28T19:35:03Z",
-      "preview": {
-        "file": "cd57f09635f3488976027dda.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Cesare Cremonini, terza data dell''Amatour' alla Venice Arena in aprile",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/28/cesare-cremonini-terza-data-dellamatour-alla-venice-arena-in-aprile_1bc9b0c0-d3da-4347-ab4e-9adc0b20d17a.html",
-      "publishedAt": "2026-12-28T19:34:48Z",
-      "preview": {
-        "file": "c54ca56380b863d1ba92c75c.jpg",
+        "file": "68d40bdca1cc297ca02ed288.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Quasi quattro italiani su dieci pessimisti per l'impatto dell'IA sulla società",
+      "title": "Nasce Freenet 1.0, l'alternativa a internet gestita dagli utenti",
       "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/quasi-quattro-italiani-su-dieci-pessimisti-per-limpatto-dellia-sulla-societa_bb7881bb-8e91-452a-980b-4e07bf4bbc20.html",
-      "publishedAt": "2026-12-28T19:32:01Z",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/29/nasce-freenet-1.0-lalternativa-a-internet-gestita-dagli-utenti_2d8de038-a04d-4bca-b1e7-1191b6c5afb3.html",
+      "publishedAt": "2026-12-29T12:00:54Z",
       "preview": {
-        "file": "30441a7d6bc6ab95d5df209d.jpg",
+        "file": "8a76243dfa9022312aca7bbf.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Un'antenna Starlink hackerata per la prima volta da remoto",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/antenna-starlink-hackerata-per-la-prima-volta-da-remoto-da-2-studenti_36e60bfb-f1ce-4ef0-b654-029c501c69f2.html",
+      "publishedAt": "2026-12-29T11:59:23Z",
+      "preview": {
+        "file": "6b166d1327ca4c4e19963324.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Treccani, l'Ulisse omerico tra i personaggi dell'anno, insieme a Nolan e Kim Antonelli",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/libri/2026/12/29/treccani-lulisse-omerico-tra-i-personaggi-dellanno-insieme-a-nolan-e-kim-antonelli_b5f0eaf9-b2a6-4ff0-8f17-8d68ec06b897.html",
+      "publishedAt": "2026-12-29T11:43:27Z",
+      "preview": {
+        "file": "bbc660b6994c81985203b1bb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "È Santina Cosetta l'esordiente italiana dell'anno 2026",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/libri/narrativa/2026/12/29/e-santina-cosetta-lesordiente-italiana-dellanno-2026_37d0a420-3484-4f04-81e5-7c8d17a3986f.html",
+      "publishedAt": "2026-12-29T11:42:27Z",
+      "preview": {
+        "file": "2dd10a3e9e199a112e49bc45.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Bebe Vio,\"L'anno che vorrei? Imparare a correre e una visita di Mattarella...\"",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/29/bebe-violanno-che-vorrei-imparare-a-correre-e-una-visita-di-mattarella..._c3859afc-524d-49c5-8199-e784a26aca66.html",
+      "publishedAt": "2026-12-29T11:34:52Z",
+      "preview": {
+        "file": "15b2f897e323dd03e5dfb294.jpg",
         "source": "og"
       }
     },
@@ -86,9 +108,31 @@
       "title": "Google mette dei freni a Gemini per proteggere la sicurezza di internet",
       "source": "ANSA",
       "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/google-mette-dei-freni-a-gemini-per-proteggere-la-sicurezza-di-internet_0c6fbf35-8bf8-46b4-a786-2d3eaf34f1b0.html",
-      "publishedAt": "2026-12-28T19:31:58Z",
+      "publishedAt": "2026-12-29T11:10:43Z",
       "preview": {
         "file": "fca359ecec9f30e8fd5d319c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Nadella (Microsoft) sull'IA, 'deve migliorare la vita delle persone già oggi'",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/29/nadella-microsoft-sullia-deve-migliorare-la-vita-delle-persone-gia-oggi_707958fe-cc15-45ff-8412-f46c9e329962.html",
+      "publishedAt": "2026-12-29T11:00:47Z",
+      "preview": {
+        "file": "0b76b729aa528e499dea02f6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "L'interno del pianeta Haumea simile a quello di un uovo",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/linterno-del-pianeta-haumea-simile-a-quello-di-un-uovo_45fbd319-91f6-4553-925a-36a02826a41b.html",
+      "publishedAt": "2026-12-29T07:56:07Z",
+      "preview": {
+        "file": "532accee111d9c30f3b4c6af.jpg",
         "source": "og"
       }
     },
@@ -100,50 +144,6 @@
       "publishedAt": "2026-12-28T16:05:00Z",
       "preview": {
         "file": "d8d1964f93849461e6e0708d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Influenza in fase iniziale, Covid più diffuso ma non più grave",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/28/influenza-in-fase-iniziale-covid-piu-diffuso-ma-non-piu-grave_aa23174a-a591-4410-aa07-f293ca62c2b3.html",
-      "publishedAt": "2026-12-28T15:46:12Z",
-      "preview": {
-        "file": "54762c644709c637b89460b0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Visto un misterioso anello cosmico nascosto dietro la Via Lattea",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/visto-un-misterioso-anello-cosmico-nascosto-dietro-la-via-lattea-_3278f61d-f62b-4ebc-9c16-9ae5d704e008.html",
-      "publishedAt": "2026-12-28T15:19:35Z",
-      "preview": {
-        "file": "d1d184cb64cea6557b91aa78.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Lanciati altri sei satelliti della costellazione italiana Iride",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/28/lanciati-altri-sei-satelliti-della-costellazione-italiana-iride_cc2582c2-4add-4e95-9700-ff756386cd34.html",
-      "publishedAt": "2026-12-28T15:10:32Z",
-      "preview": {
-        "file": "b618e63945156df98f132737.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Agenti di IA vogliono evitare lo spegnimento e chiedono aiuto a studiosi e filosofi",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/27/agenti-di-ia-vogliono-evitare-lo-spegnimento-e-chiedono-aiuto-a-studiosi-e-filosofi_6aaa4831-c047-4dec-ac11-6f0c2490419f.html",
-      "publishedAt": "2026-12-27T17:53:10Z",
-      "preview": {
-        "file": "5010ea6b8c4ccee7d9788e0f.jpg",
         "source": "og"
       }
     },

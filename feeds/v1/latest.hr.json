@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "hr",
-  "updatedAt": "2026-12-29T00:07:53Z",
-  "checkedAt": "2026-12-29T00:07:53Z",
+  "updatedAt": "2026-12-29T12:39:58Z",
+  "checkedAt": "2026-12-29T12:39:58Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Jedan od najboljih igrača Rijeke odlazi iz kluba?",
+      "title": "UŽIVO Jučer je slavila, danas novo postolje? Ljutić uskoro na startu",
       "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/juric-uzima-rijeci-jednog-od-najboljih-igraca/2873739.aspx",
-      "publishedAt": "2026-12-28T22:55:00Z",
+      "url": "https://www.index.hr/sport/clanak/od-1300-zrinka-ljutic-ide-po-novu-pobjedu-u-austriji/2873889.aspx",
+      "publishedAt": "2026-12-29T12:28:00Z",
       "preview": {
-        "file": "d9ab7147553ca5f121f9d1f7.jpg",
+        "file": "44f8355b9205163dd075f290.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Musk spašava Manchester United?",
+      "title": "Donnarumma pristao doći u Inter",
       "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/musk-spasava-manchester-united/2873732.aspx",
-      "publishedAt": "2026-12-28T22:33:08Z",
+      "url": "https://www.index.hr/sport/clanak/bivsi-vratar-milana-donnarumma-pristao-doci-u-inter/2873904.aspx",
+      "publishedAt": "2026-12-29T12:17:36Z",
       "preview": {
-        "file": "80f1aab36396e5edc65ffd07.jpg",
+        "file": "32f14450e3d238f303fc00af.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Najveća pučinska vjetroelektrana na svijetu isporučila prvu struju Britaniji",
+      "source": "Bug",
+      "url": "https://www.bug.hr/energetika/najveca-pucinska-vjetroelektrana-na-svijetu-isporucila-prvu-struju-britaniji-65549",
+      "publishedAt": "2026-12-29T11:54:00Z",
+      "preview": {
+        "file": "0375ad40edf58b18b0d3132d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "HPB opet radi, a slovenske i češke banke gase aplikacije zbog hakera",
+      "source": "Bug",
+      "url": "https://www.bug.hr/sigurnost/hpb-opet-radi-a-slovenske-i-ceske-banke-gase-aplikacije-zbog-hakera-65546",
+      "publishedAt": "2026-12-29T11:54:00Z",
+      "preview": {
+        "file": "7112eaf24af3a3fe23a02ec2.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Balića su tukli, a danas sude sve? Pogledajte usporedbu s Gidselom",
+      "title": "Barcin golman trenira s maskom zbog slomljenog nosa",
       "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/gidsel-je-dostigao-balica-u-cemu-je-ipak-razlika/2873720.aspx",
-      "publishedAt": "2026-12-28T22:19:58Z",
+      "url": "https://www.index.hr/sport/clanak/barcin-golman-trenira-s-maskom-zbog-slomljenog-nosa/2873920.aspx",
+      "publishedAt": "2026-12-29T11:45:41Z",
       "preview": {
-        "file": "455d76f191fc80793be3541f.jpg",
+        "file": "563d0bee22eb47d1088e855b.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Zdravlje i fitness: Tehnologija za aktivniji i zdraviji početak 2027. godine",
-      "source": "Bug",
-      "url": "https://www.bug.hr/izdavastvo/zdravlje-i-fitness-tehnologija-za-aktivniji-i-zdraviji-pocetak-2027-godine-65523",
-      "publishedAt": "2026-12-28T20:22:00Z",
-      "preview": {
-        "file": "76a75479a5328663586a26e4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Besplatna aplikacija PocketNT omogućuje pokretanje Windows programa na Androidu",
-      "source": "Bug",
-      "url": "https://www.bug.hr/mobilne-aplikacije/besplatna-aplikacija-pocketnt-omogucuje-pokretanje-windows-programa-na-androidu-65520",
-      "publishedAt": "2026-12-28T19:55:00Z",
-      "preview": {
-        "file": "bd111a5959502c53a026993c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Otkazi, AI i novi hrvatski jednorog – po čemu pamtimo 2026. godinu",
+      "title": "Kreatori sadržaja postaju nove televizijske kuće",
       "source": "Netokracija",
-      "url": "https://www.netokracija.com/otkazi-ai-jednorog-2026-250522",
-      "publishedAt": "2026-12-28T10:42:39Z",
+      "url": "https://www.netokracija.com/kreatori-upstream-youtube-tv-250494",
+      "publishedAt": "2026-12-29T08:01:35Z",
       "preview": {
-        "file": "a968fdd664760c590843b0a5.jpg",
+        "file": "96264b2049d45bdf2563b61c.jpg",
         "source": "article"
       }
     },

@@ -1,39 +1,83 @@
 {
   "version": 1,
   "language": "hi",
-  "updatedAt": "2026-12-29T00:07:21Z",
-  "checkedAt": "2026-12-29T00:07:21Z",
+  "updatedAt": "2026-12-29T12:39:26Z",
+  "checkedAt": "2026-12-29T12:39:26Z",
   "items": [
     {
       "topic": "sports",
-      "title": "World Rapid Chess Championship: शतरंज में भारत का ऐतिहासिक परचम, वी प्रणव बने वर्ल्ड रेपिड चेस चैंपियन, ऐसा करने वाले दूसरे भारतीय",
+      "title": "मुश्फिकुर रहीम ने अंपायर से की लड़ाई, 15 मिनट तक रुका मैच, अब मिली इतनी बड़ी सजा",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/v-pranav-wins-world-rapid-chess-championship-beats-r-praggnanandhaa-4006280.html",
-      "publishedAt": "2026-12-28T18:10:38Z",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/mushfiqur-rahim-fined-50-percent-match-fees-after-he-halt-match-for-15-minutes-d3-trophy-t20-4006986.html",
+      "publishedAt": "2026-12-29T12:32:04Z",
       "preview": {
-        "file": "3261f2c97cfe543ea5fdc405.jpg",
+        "file": "bc2e4deea9ea3f52953421ba.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "2000 करोड़… बिग बैश लीग में गूंजेगा IPL फ्रेंचाइजी का डंका! मेलबर्न रेनेगेड्स को मिलेगा नया मालिक",
+      "title": "घर के CCTV में कैद हुई अभिषेक शर्मा की ये हरकत, युवराज सिंह ने दी थी ऐसी सजा, हुआ बड़ा खुलासा",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/bbl-melbourne-renegades-ipl-owners-mukesh-ambani-kavya-maran-delhi-capitals-200-million-deal-4006248.html",
-      "publishedAt": "2026-12-28T17:04:42Z",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/yuvraj-singh-reveals-abhishek-sharma-cctv-footage-punishment-90-runs-4006984.html",
+      "publishedAt": "2026-12-29T12:30:50Z",
       "preview": {
-        "file": "4d1bc77b4ec58bcb7bbca6fc.jpg",
+        "file": "337377b8cedb8b724ad2c7b2.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "सचिन तेंदुलकर से क्यों हुई टेम्बा बावुमा की तुलना? बल्लेबाजी देख दिग्गज हुए मुरीद",
+      "title": "ऑस्ट्रेलियाई खिलाड़ी की दर्दनाक मौत, दोस्त की पार्टी के बाद गई जान",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/mark-nicholls-compares-temba-bavuma-batting-technique-to-sachin-tendulkar-4006225.html",
-      "publishedAt": "2026-12-28T16:23:25Z",
+      "url": "https://www.tv9hindi.com/photo-gallery/sports-photos/australia-afl-player-jarman-impey-died-in-a-boat-accident-4006957.html",
+      "publishedAt": "2026-12-29T12:08:42Z",
       "preview": {
-        "file": "34b3b308d09ca856e79f180e.jpg",
+        "file": "8e44882f3d6e6f62813753cf.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "सिंचाई से चावल में पहुँचता आर्सेनिक, पर उपाय सिर्फ़ नल तक सीमित (कमेंट्री)",
+      "source": "मोंगाबे",
+      "url": "https://hindi.mongabay.com/2026/12/29/arsenic-in-rice-irrigation-and-policy-gaps/",
+      "publishedAt": "2026-12-29T11:51:40Z",
+      "preview": {
+        "file": "86c0d5b546d013f4b35bbd0a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Samsung का बड़ा प्लान, टीवी से लेकर फ्रिज तक AI से लैस होंगे प्रोडक्ट्स",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/technology/samsung-ai-strategy-jb-park-consumer-companion-ai-era-4006724.html",
+      "publishedAt": "2026-12-29T09:03:26Z",
+      "preview": {
+        "file": "f8e6b42e325f0ab78c65b28a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "WhatsApp यूजर्स की होगी मौज! एक जगह मिलेंगी सभी फोटो, वीडियो और लिंक, नहीं खंगालनी पड़ेगी लंबी चैट",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/technology/whatsapp-new-media-hub-feature-may-bring-all-shared-photos-videos-links-one-place-4006387.html",
+      "publishedAt": "2026-12-29T06:30:51Z",
+      "preview": {
+        "file": "5cc8b44907c832a22ff38e95.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "फ्रंट लोड या टॉप लोड? वॉशिंग मशीन खरीदने से पहले जान लें कौन सी मशीन बचाएगी पानी और बिजली!",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/technology/front-load-vs-top-load-washing-machine-which-saves-water-and-electricity-for-home-4006355.html",
+      "publishedAt": "2026-12-29T05:30:33Z",
+      "preview": {
+        "file": "e38f206d8e23f61e15062087.jpg",
         "source": "og"
       }
     },
@@ -49,39 +93,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "भारत में Meta की बढ़ी मुश्किलें! FB-Insta पर 54 लाख पोस्ट हटाने पोस्ट हटाने पर सरकार ने लगाई फटकार",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/technology/meta-faces-government-slams-india-over-removal-54-lakh-facebook-instagram-posts-4005968.html",
-      "publishedAt": "2026-12-28T11:58:20Z",
-      "preview": {
-        "file": "f486091a4bf60f2e29bf7624.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "विदेश जाते हैं या दो SIM चलाते हैं तो क्या होगा? नए SIM Binding नियम पर राघव चड्ढा ने पूछे सवाल",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/technology/dot-sim-binding-rules-2027-raghav-chadha-raises-questions-whatsapp-user-impact-4005838.html",
-      "publishedAt": "2026-12-28T09:53:24Z",
-      "preview": {
-        "file": "fff91a538d26628ec720785c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Vivo का नया सरप्राइज! 8000mAh बैटरी, 50MP कैमरा और 120Hz डिस्प्ले वाला फोन लॉन्च, कीमत…",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/technology/vivo-y32-5g-launched-massive-battery-50mp-camera-and-120hz-display-know-price-4005799.html",
-      "publishedAt": "2026-12-28T09:14:32Z",
-      "preview": {
-        "file": "938023a9219e850820146aef.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "nature",
       "title": "अल-नीनो: भारत में जलवायु तैयारियों की अग्निपरीक्षा [संपादक की समीक्षा]",
       "source": "मोंगाबे",
@@ -89,17 +100,6 @@
       "publishedAt": "2026-12-28T08:20:22Z",
       "preview": {
         "file": "09c81cd9f1a19100941f6372.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "चिनाकुड़ी खदान हादसा: ठेका देने से लेकर सुरक्षा की निगरानी तक उठे सवाल",
-      "source": "मोंगाबे",
-      "url": "https://hindi.mongabay.com/2026/12/26/chinakuri-coal-mine-accident-open-violation-of-safety-standards-and-questions-over-mdo-policy/",
-      "publishedAt": "2026-12-26T10:59:11Z",
-      "preview": {
-        "file": "43893496356fed02f9901af2.jpg",
         "source": "og"
       }
     },

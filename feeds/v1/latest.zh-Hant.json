@@ -1,9 +1,75 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2026-12-29T00:06:16Z",
-  "checkedAt": "2026-12-29T00:06:16Z",
+  "updatedAt": "2026-12-29T12:38:25Z",
+  "checkedAt": "2026-12-29T12:38:25Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
+      "publishedAt": "2026-12-29T10:50:28Z",
+      "preview": {
+        "file": "ceff2f91a1779bf4a6906d6b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "性能高超又好看，致態TiPro9000 SSD吹雪聯名版動手玩",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84208/zhitai-tipro9000-ssd-review",
+      "publishedAt": "2026-12-29T10:43:44Z",
+      "preview": {
+        "file": "6b8ab6ec4762f8488219c2f0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "白宮指北京利用古巴為據點，監控美國敏感軍事通信和活動",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/29/white-house-beijing-cuba-base-monitor-us-military-communications/",
+      "publishedAt": "2026-12-29T10:40:13Z",
+      "preview": {
+        "file": "33c2294c8d31cfef449e09b7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "《GTA6》通關後回到最終任務前 Rockstar：不想讓傑森跟露西亞陷《GTA4》的空虛無奈",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84281/gta-6-postgame-gta-4-purgatory-niko-bellic-return-rockstar-rob-nelson",
+      "publishedAt": "2026-12-29T09:55:21Z",
+      "preview": {
+        "file": "ae87c58822fd697d612716c9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "眾達-KY 估 CPO 量產仍待 2028 年，馬國新廠明上半年逐步放量",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/29/pcl-financial-report/",
+      "publishedAt": "2026-12-29T09:46:31Z",
+      "preview": {
+        "file": "f005418217eb833dfb97a2eb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "把營運數據變成行動、把第一線經驗變成經營能力！WiXtar星益欣打造餐飲智慧營運新模式",
+      "source": "食力",
+      "url": "https://www.foodnext.net/news/industry/paper/6971220332",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "preview": {
+        "file": "812b39a87fab7677b04c0267.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "food",
       "title": "柑橘、香草供應不穩牽動食品配方！從天然香料調配到發酵技術 原料大廠如何維持風味一致性？",
@@ -16,61 +82,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "AI 產品展示為何都愛木質自然風？設計師揭兩大關鍵：沖淡不安感與同溫層效應",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/29/ai-advertising-warm-aesthetic/",
-      "publishedAt": "2026-12-28T23:40:45Z",
-      "preview": {
-        "file": "d82492e8d9701e964d370d45.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "瑞典團隊開發 3 分鐘檢測法，快速估算退役電動車電池剩餘容量",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/29/a-3-minute-test-could-give-old-ev-batteries-a-second-life/",
-      "publishedAt": "2026-12-28T23:20:10Z",
-      "preview": {
-        "file": "5c9154329dc0274425a4bba1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "微軟推出 Windows XP 經典桌布致敬版，全程沒用生成式 AI",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/29/microsoft-unveils-windows-xp-wallpaper-tribute-created-without-generative-ai/",
-      "publishedAt": "2026-12-28T23:10:26Z",
-      "preview": {
-        "file": "820b3b8990375879e8bce7ac.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "英國零售商曝Intel Core Ultra 4000系列BFC處理器售價，起售價低於Ryzen 9 9950X3D",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84261/uk-retailer-lambdatek-has-listed-two-upcoming-intel-core-ultra-4000-desktop-processors",
-      "publishedAt": "2026-12-28T20:40:47Z",
-      "preview": {
-        "file": "b93e12e26538ae77f43d7cfc.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "EGS一日限免《異形：孤立》經典科幻生存恐怖名作24小時限時免費",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84260/alien-isolation-is-free-to-claim-on-epic-games-store",
-      "publishedAt": "2026-12-28T17:00:05Z",
-      "preview": {
-        "file": "8ff07b525719c29546176483.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "food",
       "title": "韓國砸200億韓元研發細胞培養肉！歷時7年取得4大技術成果 下一步瞄準量產與成本降低",
       "source": "食力",
@@ -78,17 +89,6 @@
       "publishedAt": "2026-12-28T00:00:00Z",
       "preview": {
         "file": "9dcabf0fe10efd50843d7352.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "餐飲業不能再靠員工忍耐來維持顧客滿意度！從土城麥當勞員工遭潑飲料事件看勞動尊嚴與缺工困境",
-      "source": "食力",
-      "url": "https://www.foodnext.net/column/columnist/paper/6971221732",
-      "publishedAt": "2026-12-28T00:00:00Z",
-      "preview": {
-        "file": "be65f1a965e6e0ea88efadca.jpg",
         "source": "og"
       }
     },

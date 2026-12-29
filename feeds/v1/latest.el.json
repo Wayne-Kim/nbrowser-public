@@ -1,39 +1,39 @@
 {
   "version": 1,
   "language": "el",
-  "updatedAt": "2026-12-29T00:07:41Z",
-  "checkedAt": "2026-12-29T00:07:41Z",
+  "updatedAt": "2026-12-29T12:39:45Z",
+  "checkedAt": "2026-12-29T12:39:45Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Αυτό το ρομπότ παίρνει εντολές από τη σκέψη, χωρίς εμφύτευμα",
-      "source": "Techblog",
-      "url": "https://techblog.gr/gadgets/afto-to-robot-pairnei-entoles-apo-ti-skepsi-choris-emfytevma/",
-      "publishedAt": "2026-12-28T20:22:05Z",
-      "preview": {
-        "file": "57d146d40566f6fe09dfeecf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Στέλνεις link από το YouTube; Μπορεί να φαίνεται ποιος είσαι",
-      "source": "Techblog",
-      "url": "https://techblog.gr/internet/stelneis-link-apo-to-youtube-borei-na-fainetai-poios-eisai/",
-      "publishedAt": "2026-12-28T20:16:29Z",
-      "preview": {
-        "file": "58c4a3e2802cf00dec2a61b5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Διαθέσιμη η εφαρμογή SPORT FM TV σε τηλεοράσεις LG από το 2021 και νεότερες",
+      "title": "House of the Dragon: Η πιο «πειρατική» σειρά του 2026 στα torrents με το Netflix εκτός δεκάδας",
       "source": "Techgear",
-      "url": "https://www.techgear.gr/diathesimi-i-efarmogi-sport-fm-tv-se-tileoraseis-lg-apo-to-2021-kai-neoteres-51921",
-      "publishedAt": "2026-12-28T12:00:00Z",
+      "url": "https://www.techgear.gr/house-of-the-dragon-i-pio-peiratiki-seira-toy-2026-sta-torrents-me-to-netflix-ektos-dekadas-51924",
+      "publishedAt": "2026-12-29T11:43:00Z",
       "preview": {
-        "file": "35c780fb69d66728688b1afc.jpg",
+        "file": "9c622455b5529b693cc06b04.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Γιορτινά δώρα Samsung για τους αγαπημένους σας",
+      "source": "Techgear",
+      "url": "https://www.techgear.gr/giortina-dora-samsung-gia-toys-agapimenoys-sas-51923",
+      "publishedAt": "2026-12-29T09:26:00Z",
+      "preview": {
+        "file": "282fd081fa12d01f8b5fc54d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Χτύπησαν την τράπεζά σου; Πότε οφείλει να σου το πει",
+      "source": "Techblog",
+      "url": "https://techblog.gr/internet/chtypisan-tin-trapeza-sou-pote-ofeilei-na-sou-to-pei/",
+      "publishedAt": "2026-12-29T08:38:40Z",
+      "preview": {
+        "file": "40613d0824ec03a5c81d49c5.jpg",
         "source": "og"
       }
     },

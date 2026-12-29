@@ -1,105 +1,101 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-29T00:09:06Z",
-  "checkedAt": "2026-12-29T00:09:06Z",
+  "updatedAt": "2026-12-29T12:41:11Z",
+  "checkedAt": "2026-12-29T12:41:11Z",
   "items": [
     {
-      "topic": "technology",
-      "title": "فراتر از فیلم و سریال؛ سامسونگ آینده متفاوتی برای تلویزیون‌های هوشمند ترسیم کرد",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/tv/473952-samsung-tv-agentic-ai-privacy/",
-      "publishedAt": "2026-12-28T23:10:00Z",
-      "preview": {
-        "file": "7f09a27b44c9a9ffbbbfd729.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "توسعه‌دهنده‌ای مدعی بازکامپایل کامل کدهای GTA 6 برای ساخت پورت بومی کامپیوتر شد",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1650988/gta-6-native-pc-port-code-recompiled/",
-      "publishedAt": "2026-12-28T22:24:47Z",
-      "preview": {
-        "file": "287e8b328ae9186ecbd1c2e3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "کپکام برای طراحی مبارزات Onimusha: Way of the Sword بیش از ۱۶۰ ساعت ضبط حرکت انجام داد",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1650971/onimusha-way-sword-160-hours-motion-capture/",
-      "publishedAt": "2026-12-28T22:13:00Z",
-      "preview": {
-        "file": "17c3b56737c7e1d5bd24c292.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "پورت غیررسمی Ghost of Yotei با پشتیبانی از DLSS و رهگیری پرتو برای کامپیوتر منتشر شد",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1650980/ghost-of-yotei-unofficial-pc-port-released/",
-      "publishedAt": "2026-12-28T22:06:33Z",
-      "preview": {
-        "file": "ac0f7e1b51e4a4585acd5371.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "ناسا می‌گوید فضانوردان در ماه نیازمند حفاظت نظامی خواهند بود",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/space/474004-nasa-moon-base-military-protection/",
-      "publishedAt": "2026-12-28T20:29:00Z",
-      "preview": {
-        "file": "24a63db1fbfe7bb77d2f4db2.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "travel",
-      "title": "برداشت میلیونی گل نرگس در دل کویر",
+      "title": "فوران ۲۰۰ متری گدازه از آتشفشان کیلاویا",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/news/312225-khusf-narcissus-flower-harvest-tourism/",
-      "publishedAt": "2026-12-28T20:00:00Z",
+      "url": "https://www.kojaro.com/news/312242-kilauea-volcano-episode-59-eruption/",
+      "publishedAt": "2026-12-29T12:40:10Z",
       "preview": {
-        "file": "f7ed5320838ba61bac2125dc.jpg",
+        "file": "da9714ce8796fa076471f94d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "محققان: گرانش در دنیای کوانتومی شاید به‌جای جذب بتواند ذرات را دفع کند",
+      "title": "مهاجرانی: جنگ به زیرساخت‌های اقتصاد دیجیتال ۳۴ هزار میلیارد تومان خسارت وارد کرد",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/iran-news/474062-iran-digital-economy-internet-disruption-losses/",
+      "publishedAt": "2026-12-29T12:40:00Z",
+      "preview": {
+        "file": "a54b351978adfbaf5d07daba.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "هوش مصنوعی و فروش در سوشال‌کامرس؛ پلت چگونه فروش را هوشمند می‌کند؟",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/pr/474064-palette-ai-social-commerce-sales/",
+      "publishedAt": "2026-12-29T12:34:15Z"
+    },
+    {
+      "topic": "technology",
+      "title": "رکوردشکنی «شاهنامه» در بازار کتاب؛ دانش‌نامه شاهنامه دیجی‌کالا صدرنشین فروش در بلک فرایدی شد",
       "source": "دیجیاتو",
-      "url": "https://digiato.com/interdisciplinary/quantum-gravity-repulsive-force-study",
-      "publishedAt": "2026-12-28T19:30:00Z",
+      "url": "https://digiato.com/articles/record-sales-for-the-shahnameh-on-black-friday",
+      "publishedAt": "2026-12-29T12:34:12Z",
       "preview": {
-        "file": "8deb263f7ef0d700085b25fe.jpg",
+        "file": "f913cd548137907a357867ac.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "بازگشت جادویی هری پاتر، فرصتی تازه برای رونق گردشگری بریتانیا",
+      "title": "پرونده جشنواره اسبدوانی رازوجرگلان در مسیر ثبت ملی قرار گرفت",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/tourism/312204-harry-potter-tourism-uk/",
-      "publishedAt": "2026-12-28T17:30:00Z",
+      "url": "https://www.kojaro.com/news/312241-north-khorasan-horse-tourism-plan/",
+      "publishedAt": "2026-12-29T12:30:00Z",
       "preview": {
-        "file": "d5d44155d77be812f3e34eca.jpg",
+        "file": "fee8cdc89fce758233d8a378.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "پایان تایپ کردن و صحبت کردن؛ هوش مصنوعی مستقیماً به مغز انسان متصل می‌شود",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1651180/ai-brain-computer-interface-future/",
+      "publishedAt": "2026-12-29T12:11:32Z",
+      "preview": {
+        "file": "952aba008304257b332f3efc.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "مهم‌ترین اتفاقات دنیای پرحادثه سفر در سال ۲۰۲۶؛ از اختلال پروازها تا خورشیدگرفتگی کامل",
+      "title": "هتل قدیم رامسر تغییر مالک داد؛ تکلیف مرمت و اشایای تاریخی چه می‌شود؟",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/travel/312214-biggest-travel-news-stories-2026/",
-      "publishedAt": "2026-12-28T16:00:00Z",
+      "url": "https://www.kojaro.com/news/312240-ramsar-parsian-hotels-bank-shahr/",
+      "publishedAt": "2026-12-29T12:00:00Z",
       "preview": {
-        "file": "653492e3511685ea4d90dc9a.jpg",
+        "file": "bd9611a9fd1af3301b29f778.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "از مسابقات رالی تا ماجراجویی زیر آب؛ ۵۸ بازی ساخته‌شده با هوش مصنوعی در گیت‌هاب منتشر شد",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1651167/github-compiled-games-claude-opus-5-6/",
+      "publishedAt": "2026-12-29T11:56:45Z",
+      "preview": {
+        "file": "d4b6512a6bd71f2b810e5809.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "بهترین سلاح‌ها برای مأموریت‌های مخفی‌کاری در GTA 6 کدامند؟",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1651150/gta-6-best-weapons-for-stealth-missions/",
+      "publishedAt": "2026-12-29T11:47:43Z",
+      "preview": {
+        "file": "bad3d13b02d70a4d0332e7ff.jpg",
         "source": "og"
       }
     },

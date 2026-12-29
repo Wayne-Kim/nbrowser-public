@@ -1,9 +1,64 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-29T00:07:31Z",
-  "checkedAt": "2026-12-29T00:07:31Z",
+  "updatedAt": "2026-12-29T12:39:36Z",
+  "checkedAt": "2026-12-29T12:39:36Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Geniální! Anglii okouzlil výstavní gól",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/fotbal-premier-league-genialita-kapitana-anglii-okouzlil-vystavni-gol-5603184",
+      "publishedAt": "2026-12-29T11:45:19Z",
+      "preview": {
+        "file": "1b1bb65f8a40e97a702c1768.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Zlatý míč má po podzimu jasného lídra",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/fotbal-zlaty-mic-ma-po-podzimu-jasneho-lidra-5603191",
+      "publishedAt": "2026-12-29T11:03:12Z",
+      "preview": {
+        "file": "22f0f56796cd071a3466bca1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "České lyžařky v Gosau do druhého kola slalomu nepostoupily",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/zimni-sporty-lyzovani-ceske-lyzarky-v-gosau-do-druheho-kola-slalomu-nepostoupily-5603190",
+      "publishedAt": "2026-12-29T10:49:37Z",
+      "preview": {
+        "file": "d743d581e0729f7e39e2cf91.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Z účtů klientů české banky hackeři odčerpali 32 milionů korun. Banka je vrátila",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/jt-banka-kyberutok-51-klientu/",
+      "publishedAt": "2026-12-29T09:39:50Z",
+      "preview": {
+        "file": "60cda54fc62d73f763a61964.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Oneplay od února zdraží a spustí tarif s reklamou. Známe nové ceny",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/oneplay-zdrazuje-tarif-s-reklamou/",
+      "publishedAt": "2026-12-29T07:00:00Z",
+      "preview": {
+        "file": "beb40cfe559ef7f658fa20fa.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Dezinfekce v překladači GCC C a Clang: detekce chybné práce s pamětí i použití nedefinovaných operací",
@@ -12,61 +67,6 @@
       "publishedAt": "2026-12-28T23:00:10Z",
       "preview": {
         "file": "fe209374515d9edbf7d58abe.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Mladá Boleslav přehrála Spartu a je v čele florbalové superligy",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/florbal-mlada-boleslav-prehrala-spartu-a-je-v-cele-florbalove-superligy-5603171",
-      "publishedAt": "2026-12-28T21:59:50Z",
-      "preview": {
-        "file": "4cc5dde5f38d46bd8b27f443.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "První nula a teprve třetí vítězství. Zažívám docela náročnou sezonu, přiznal gólman Furch",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-extraliga-prvni-nula-a-teprve-treti-vitezstvi-zazivam-docela-narocnou-sezonu-priznal-golman-furch-5603164",
-      "publishedAt": "2026-12-28T20:34:30Z",
-      "preview": {
-        "file": "71b9f3451e8998d090a3fe85.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Alza zlevnila herní stůl na polovinu! Má RGB pod sklem a vejdou se na něj dva monitory",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/rapture-aurora-310-stul-akce-sleva-alza/",
-      "publishedAt": "2026-12-28T17:00:00Z",
-      "preview": {
-        "file": "cb4687f67d6e12449897afc6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Postřehy z bezpečnosti: útoky na energetiku, zero-click a úniky dat",
-      "source": "Root.cz",
-      "url": "https://www.root.cz/clanky/postrehy-z-bezpecnosti-utoky-na-energetiku-zero-click-a-uniky-dat/",
-      "publishedAt": "2026-12-27T23:00:10Z",
-      "preview": {
-        "file": "c7d65ba07308da10ebcef53e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Nuda v brance. Český gólman si zpíval a bavil se s fanoušky: Nejtěžší možný zápas",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-u20-ms-nuda-v-brance-cesky-golman-si-zpival-a-bavil-se-s-fanousky-nejtezsi-mozny-zapas-5602325",
-      "publishedAt": "2026-12-27T22:29:15Z",
-      "preview": {
-        "file": "a3630dbd117394d7be040ded.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,78 @@
 {
   "version": 1,
   "language": "da",
-  "updatedAt": "2026-12-29T00:07:37Z",
-  "checkedAt": "2026-12-29T00:07:37Z",
+  "updatedAt": "2026-12-29T12:39:42Z",
+  "checkedAt": "2026-12-29T12:39:42Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Ronaldo nærmer sig 1000 mål: 'Bedre end Champions League og Ballon d'Or'",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13118966",
+      "publishedAt": "2026-12-29T11:43:41Z"
+    },
+    {
+      "topic": "sports",
+      "title": "Kan stød give amatør fordel mod professionel tennisspiller?",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/tennis/reels/kan-stoed-give-amatoer-fordel-mod-professionel-tennisspiller",
+      "publishedAt": "2026-12-29T10:00:00Z",
+      "preview": {
+        "file": "eca0546f6d1c3147d2a41ea8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Dorgu oplevede stor forandring med ny United-manager",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold",
+      "publishedAt": "2026-12-29T09:48:00Z"
+    },
+    {
+      "topic": "science",
+      "title": "Årsagerne til traumatiske hjerneskader varierer meget på verdensplan",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/krop-sundhed/aarsagerne-til-traumatiske-hjerneskader-varierer-meget-paa-verdensplan/",
+      "publishedAt": "2026-12-29T09:04:00Z",
+      "preview": {
+        "file": "654f87adb8b2bf5e3abe6386.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Puslespil: Hvor meget på afveje kan man komme?",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/naturvidenskab/puslespil-hvor-meget-paa-afveje-kan-man-komme/",
+      "publishedAt": "2026-12-29T07:00:00Z",
+      "preview": {
+        "file": "f3f62ea7c4ede5a5d26adce4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Dansk kvinde delte »sortliste« med 42 mænd og fik et femårigt polititilhold: I dag er hun ambassadør for center mod vold",
+      "source": "Version2",
+      "url": "https://www.version2.dk/artikel/dansk-kvinde-delte-sortliste-med-42-maend-og-fik-et-femaarigt-polititilhold-i-dag-er-hun-ambassadoer",
+      "publishedAt": "2026-12-29T04:00:00Z",
+      "preview": {
+        "file": "c38e8b624bf9a2dc4a3340c7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "»Meget fascinerende«: Forsker kobler syv vikingespænder til støbeforme fra Ribe",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/kultur-samfund/meget-fascinerende-forsker-kobler-syv-vikingespaender-til-stoebeforme-fra-ribe/",
+      "publishedAt": "2026-12-29T03:30:00Z",
+      "preview": {
+        "file": "0d897b1b9e629b52e4993bf8.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "culture",
       "title": "Ny Harry Potter-serie slår seerrekord efter bare tre dage",
@@ -38,64 +107,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Flyvende landsholdsfløj efter 10 mål på 18 minutter: 'Det var lidt voldsomt'",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=13115433",
-      "publishedAt": "2026-12-28T18:58:16Z"
-    },
-    {
-      "topic": "sports",
-      "title": "Vanvittigt Odense-comeback er en realitet",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/haandbold/storklubber-brager-sammen-i-kamp-om-finaleplads",
-      "publishedAt": "2026-12-28T18:45:00Z",
-      "preview": {
-        "file": "067113378d00ac70e74ce591.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Første finaleplads i 11 år: Viborg er klar til pokalfinalen ved Final 4",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold",
-      "publishedAt": "2026-12-28T18:28:00Z"
-    },
-    {
-      "topic": "science",
-      "title": "Måske mangler du et putte-ritual i din aftenrutine",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/krop-sundhed/maaske-mangler-du-et-putte-ritual-i-din-aftenrutine/",
-      "publishedAt": "2026-12-28T16:17:00Z",
-      "preview": {
-        "file": "54cf12d4d57c9fb0a997957d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Ny Lego-rekord allerede slået: Så mange kombinationer kan man lave med 14 legoklodser",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/naturvidenskab/ny-lego-rekord-allerede-slaaet-saa-mange-kombinationer-kan-man-lave-med-14-legoklodser/",
-      "publishedAt": "2026-12-28T13:07:06Z",
-      "preview": {
-        "file": "616f972eba46831533116bc7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Hvad lærte vi af Messerschmidts sag mod Lidegaard?",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/kultur-samfund/hvad-laerte-vi-af-messerschmidts-sag-mod-lidegaard/",
-      "publishedAt": "2026-12-28T11:56:00Z",
-      "preview": {
-        "file": "4dcc2fc196f7f1cf3f609fe8.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Blogindlæg: PHloggens 2027 Quiz",
       "source": "Version2",
@@ -114,17 +125,6 @@
       "publishedAt": "2026-12-27T09:00:00Z",
       "preview": {
         "file": "4b612dd930795734031a25d1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Minister tog »første skridt« mod Microsoft-uafhængighed: Nu er projektet i al stilhed skrottet",
-      "source": "Version2",
-      "url": "https://www.version2.dk/artikel/minister-tog-foerste-skridt-mod-microsoft-uafhaengighed-nu-er-projektet-i-al-stilhed-skrottet-0",
-      "publishedAt": "2026-12-25T07:00:00Z",
-      "preview": {
-        "file": "476a93b4a154e4017c440d66.jpg",
         "source": "og"
       }
     },

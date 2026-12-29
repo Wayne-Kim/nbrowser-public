@@ -1,28 +1,17 @@
 {
   "version": 1,
   "language": "he",
-  "updatedAt": "2026-12-29T00:06:48Z",
-  "checkedAt": "2026-12-29T00:06:48Z",
+  "updatedAt": "2026-12-29T12:38:54Z",
+  "checkedAt": "2026-12-29T12:38:54Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "\"בטדי נשים פוליטיקה בצד\": קפטן סכנין מחכה לבית\"ר",
-      "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/r1xjgnefmx",
-      "publishedAt": "2026-12-28T23:30:00Z",
+      "topic": "culture",
+      "title": "האיחוד של כוכבי \"הסמויה\" הסתיים בעימות עם שכנה שהזמינה משטרה",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/sjzhsg11fql",
+      "publishedAt": "2026-12-29T12:05:42Z",
       "preview": {
-        "file": "693e2b90d8575eb495a37f64.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "דני אבדיה פותח את הלב: \"כיף לקבל הכרה על העבודה הקשה, במיוחד מהבית\"",
-      "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/rkd90nxfxl",
-      "publishedAt": "2026-12-28T23:30:00Z",
-      "preview": {
-        "file": "aab7457e5b29acdf4bab0cc1.jpg",
+        "file": "704ece9f65288954ca66b3dd.jpg",
         "source": "og"
       }
     },
@@ -31,31 +20,75 @@
       "title": "\"מכבי ת\"א נואשת, הפועל יכולה לזכות ביורוליג\" | ריאיון בלעדי",
       "source": "ynet ספורט",
       "url": "https://www.ynet.co.il/sport/article/rj6yl4lzxl",
-      "publishedAt": "2026-12-28T23:30:00Z",
+      "publishedAt": "2026-12-29T12:01:29Z",
       "preview": {
         "file": "a4093fbdb4d57f4cc42e7764.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "culture",
-      "title": "פרסי הקולנוע של מיקי זוהר חולקו בלי טקס: מי הזוכים הגדולים?",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/bj11rqzgzmx",
-      "publishedAt": "2026-12-28T17:07:59Z",
+      "topic": "sports",
+      "title": "בשל עניין רפואי אישי: לופטון ייעדר גם ממשחקה של הפועל ירושלים ביורוקאפ",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/israelibasketball/article/hkewbfwgqg",
+      "publishedAt": "2026-12-29T11:12:07Z",
       "preview": {
-        "file": "60b850f5a6a131aafce8a27f.jpg",
+        "file": "88eb2d19b34aaef817bff935.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "הגיע הזמן לקחת את אסטון וילה ברצינות | תוכן גולשים",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/article/by49h9rbqg",
+      "publishedAt": "2026-12-29T11:06:45Z",
+      "preview": {
+        "file": "b057b896b7ce869cf06e32c4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "בלי אפשרות לסרב: סוני תוכל להשתמש במידע של שחקני פלייסטיישן לאימון AI",
+      "source": "ynet דיגיטל",
+      "url": "https://www.ynet.co.il/digital/gaming/article/sycusb11mxe",
+      "publishedAt": "2026-12-29T10:47:36Z",
+      "preview": {
+        "file": "65d6f17057985d47e996c5e0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "\"תוכנת ריגול\": מנגנון איסוף המידע של קלוד מעורר סערה",
+      "source": "ynet דיגיטל",
+      "url": "https://www.ynet.co.il/digital/technews/article/ryw6og11mxx",
+      "publishedAt": "2026-12-29T09:34:52Z",
+      "preview": {
+        "file": "4cc74bd2689d22283fb6438f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "מגיש פוקס ניוז שיתף סרטון ובו \"מפגן אדיר של אזרחים נגד איזנקוט\" - אלא שזו הייתה הופעה של ליידי גאגא בברזיל",
+      "title": "\"ואהבת\" הוא הציווי האחרון של ניצן גלעדי, שמקבל משמעות עמוקה יותר לאחר מותו",
       "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/Subculture/article/hywkbyggxg",
-      "publishedAt": "2026-12-28T13:36:42Z",
+      "url": "https://www.ynet.co.il/entertainment/article/skhnv0efme",
+      "publishedAt": "2026-12-29T07:23:56Z",
       "preview": {
-        "file": "549ab07c786aafd8271d7a98.jpg",
+        "file": "e49ce811eb4938d5835be7da.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "\"70 זה צוציקית. את עדיין הילדה הכי יפה בגן\": המוזיקאים מברכים את יהודית רביץ",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/sywxpcjgme",
+      "publishedAt": "2026-12-29T06:01:52Z",
+      "preview": {
+        "file": "3c636827fc5259a061d9be12.jpg",
         "source": "og"
       }
     },
@@ -67,39 +100,6 @@
       "publishedAt": "2026-12-28T13:11:54Z",
       "preview": {
         "file": "0feea36094134668419d0ae1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "אפילו מנכ\"ל מיקרוסופט כבר לא בטוח שה-AI ישפר את חיינו",
-      "source": "ynet דיגיטל",
-      "url": "https://www.ynet.co.il/digital/technews/article/hj9dv2yzmg",
-      "publishedAt": "2026-12-28T10:25:17Z",
-      "preview": {
-        "file": "cc9bde2f375faa42101c3e61.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "חזרנו בשביל הארי פוטר, נשארנו בשביל פטוניה",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/skpgtoyz7e",
-      "publishedAt": "2026-12-28T10:00:46Z",
-      "preview": {
-        "file": "c428b64c2d3e7508d9eb79a7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "נערך ליום שבו ה-AI יתקוף: האחוזה המבוצרת של סם אלטמן נחשפת",
-      "source": "ynet דיגיטל",
-      "url": "https://www.ynet.co.il/digital/technews/article/hy600ri1zml",
-      "publishedAt": "2026-12-28T10:00:04Z",
-      "preview": {
-        "file": "252c7f650e655005abcd7ae6.jpg",
         "source": "og"
       }
     },

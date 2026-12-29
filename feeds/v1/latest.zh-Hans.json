@@ -1,68 +1,72 @@
 {
   "version": 1,
   "language": "zh-Hans",
-  "updatedAt": "2026-12-29T00:06:10Z",
-  "checkedAt": "2026-12-29T00:06:10Z",
+  "updatedAt": "2026-12-29T12:38:10Z",
+  "checkedAt": "2026-12-29T12:38:10Z",
   "items": [
     {
       "topic": "technology",
-      "title": "独显市场难做，英特尔 Xe4 Druid 恐缺席消费级游戏显卡",
+      "title": "VAXEE 推出 XE V3 Wireless (8K) 鼠标：左右非对称外形，1190 元",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/048/826.htm",
-      "publishedAt": "2026-12-28T23:44:11Z",
+      "url": "https://www.ithome.com/1/049/388.htm",
+      "publishedAt": "2026-12-29T12:09:12Z",
       "preview": {
-        "file": "06fecdcbe341f04aed78ccc6.jpg",
+        "file": "e81df9fac711e373e168bdc0.jpg",
         "source": "article"
       }
     },
     {
       "topic": "technology",
-      "title": "投资者认为，OpenAI 必须大幅提高营收才能支撑超万亿美元潜在估值",
+      "title": "徕卡展示胎死腹中的“全球首款无反相机”工程机“Project Maestro”：4/3 英寸传感器、光学取景方案",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/048/825.htm",
-      "publishedAt": "2026-12-28T23:39:56Z"
+      "url": "https://www.ithome.com/1/049/387.htm",
+      "publishedAt": "2026-12-29T12:07:09Z",
+      "preview": {
+        "file": "74470f208b61bab8b4be34c9.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "technology",
-      "title": "民间移植 PC 版《羊蹄山之魂》游戏登场，支持 DLSS、光追与帧生成",
+      "title": "摩尔线程创始人张建中：必须有 10 万卡集群才能训练 10 万亿参数模型，届时才可能跻身全球前三",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/048/824.htm",
-      "publishedAt": "2026-12-28T23:35:19Z",
+      "url": "https://www.ithome.com/1/049/386.htm",
+      "publishedAt": "2026-12-29T12:06:37Z",
       "preview": {
-        "file": "ed4dffc279b5d3703d9f9123.jpg",
+        "file": "024b4f8ff49450e21e498a3b.jpg",
         "source": "article"
       }
     },
     {
       "topic": "games",
-      "title": "《地铁2039》角色前瞻：黑化的老角色“猎人元首” | IGN First",
+      "title": "《雷顿教授与蒸汽新世界》评测",
       "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/metro-2039/64968/di-tie-2039-jiao-se-qian-zhan-hei-hua-de-lao-jiao-se-xi-ren-yuan-shou-ign-first",
-      "publishedAt": "2026-12-28T23:03:38Z",
+      "url": "https://www.ign.com.cn/professor-layton-and-the-new-world-of-steam/65023/lei-dun-jiao-shou-yu-zheng-qi-xin-shi-jie-ping-ce",
+      "publishedAt": "2026-12-29T10:40:58Z",
       "preview": {
-        "file": "34f2449d74a4f2445d6900f6.jpg",
+        "file": "6090bdb3bbcaab7599697b6a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "电影《塞尔达传说》预告透漏了哪些细节",
+      "title": "《勇者斗恶龙 怪物仙境4 枯木国的碧安卡与芙萝拉》评测",
       "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/sai-er-da-chuan-shuo/64993/dian-ying-sai-er-da-chuan-shuo-yu-gao-tou-lou-liao-na-xie-xi-jie",
-      "publishedAt": "2026-12-28T09:15:02Z",
+      "url": "https://www.ign.com.cn/topic/65022/yong-zhe-dou-e-long-guai-wu-xian-jing-4-ku-mu-guo-de-bi-an-qia-yu-fu-luo-la-ping-ce",
+      "publishedAt": "2026-12-29T09:33:17Z",
       "preview": {
-        "file": "2eb16ab6aec774f7f9320299.jpg",
+        "file": "e902e25a1c2e9faafbb407bb.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "电影《养蜂人2》定档预告",
+      "title": "2027年PlayStation有哪些内容值得期待",
       "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/the-beekeeper/64992/dian-ying-yang-feng-ren-2-ding-dang-yu-gao",
-      "publishedAt": "2026-12-28T06:26:08Z",
+      "url": "https://www.ign.com.cn/playstation-5/65021/2027nian-playstationyou-na-xie-nei-rong-zhi-de-qi-dai",
+      "publishedAt": "2026-12-29T03:33:10Z",
       "preview": {
-        "file": "b9c63381b05ecfa3b2662173.jpg",
+        "file": "18b37addcbc1e305a1fec8d5.jpg",
         "source": "og"
       }
     },

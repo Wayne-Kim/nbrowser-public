@@ -1,39 +1,50 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2026-12-29T00:06:51Z",
-  "checkedAt": "2026-12-29T00:06:51Z",
+  "updatedAt": "2026-12-29T12:38:56Z",
+  "checkedAt": "2026-12-29T12:38:56Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Смартфон с аппаратными выключателями камеры, микрофона и модема. Представлен необычный Furi Labs FLX1X, он работает на Linux",
+      "title": "Google начала ограничивать Gemini в задачах по взлому шифрования",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/28/smartfon-s-apparatnymi-vykliucateliami-kamery-mikrofona-i-modema-predstavlen-neobycnyi-furi-labs-flx1x-on-rabotaet-na-linux.html",
-      "publishedAt": "2026-12-28T20:40:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/29/google-nacala-ogranicivat-gemini-v-zadacax-po-vzlomu-sifrovaniia.html",
+      "publishedAt": "2026-12-29T11:35:00Z",
       "preview": {
-        "file": "dd5dc5128b258b3ecce58d69.jpg",
+        "file": "89c2b2f94318ed252b90cb9a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "20 минут мультиплеерного мода для Final Fantasy 7 Rebirth показали в сети",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171069/20-minut-multipleernogo-moda-dlya-final-fantasy-7-rebirth-pokazali-v-seti/",
+      "publishedAt": "2026-12-29T11:33:05Z",
+      "preview": {
+        "file": "500457c61c0d759860d8d178.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Азербайджан выпустил первые шесть космических стартапов",
+      "title": "Больше не нужно гадать, сколько электричества «съедает» обогреватель: умная розетка Xiaomi с цветным экраном и Wi-Fi 6 выдерживает до 2500 Вт",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/28/azerbaidzan-vypustil-pervye-sest-kosmiceskix-startapov.html",
-      "publishedAt": "2026-12-28T20:30:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/29/bolse-ne-nuzno-gadat-skolko-elektricestva-sieedaet-obogrevatel-xiaomi-vypustila-umnuiu-rozetku-smart-socket-4-pro-s-cvetnym-ekranom-i-wi-fi-6.html",
+      "publishedAt": "2026-12-29T11:29:00Z",
       "preview": {
-        "file": "4cdb2ebb7ef017b91b22cd67.jpg",
+        "file": "560d01af263ba4f2977ca720.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "IP64, спутниковая связь и больше двух дней на одной зарядке: бюджетный Galaxy A18 5G засветился на сайте Samsung",
+      "title": "Второй экран, как у флагманов, и батарея на 7000 мА·ч — дешевле $200: представлен Honor X6f",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/28/ip64-sputnikovaia-sviaz-i-bolse-dvux-dnei-na-odnoi-zariadke-biudzetnyi-galaxy-a18-5g-zasvetilsia-na-saite-samsung.html",
-      "publishedAt": "2026-12-28T20:28:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/29/vtoroi-ekran-kak-u-flagmanov-i-batareia-na-7000-mac-desevle-200-predstavlen-honor-x6f.html",
+      "publishedAt": "2026-12-29T11:26:00Z",
       "preview": {
-        "file": "1d93f3306e1ab521f6b4ea04.jpg",
+        "file": "18065738fc73ed27b1330260.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-28T15:43:54Z",
       "preview": {
         "file": "123c9f903f566a476d392708.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Головоломка Monument Valley 3 стала новой бесплатной игрой в Epic Games Store",
-      "source": "Игромания",
-      "url": "https://www.igromania.ru/news/171020/golovolomka-monument-valley-3-stala-novoj-besplatnoj-igroj-v-epic-games-store/",
-      "publishedAt": "2026-12-27T16:04:25Z",
-      "preview": {
-        "file": "64da1139cd505ab6b1232cd4.jpg",
         "source": "og"
       }
     },

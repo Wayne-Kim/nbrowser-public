@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "ca",
-  "updatedAt": "2026-12-29T00:07:29Z",
-  "checkedAt": "2026-12-29T00:07:29Z",
+  "updatedAt": "2026-12-29T12:39:33Z",
+  "checkedAt": "2026-12-29T12:39:33Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "Entitats de defensa del català, l’èuscar, el gallec i l’asturià demanen de no prohibir-ne l’ús al congrés espanyol",
+      "source": "VilaWeb",
+      "url": "https://www.vilaweb.cat/noticies/entitats-de-defensa-del-catala-leuscar-el-gallec-i-lasturia-demanen-de-no-prohibir-ne-lus-al-congres-espanyol/",
+      "publishedAt": "2026-12-29T10:27:28Z",
+      "preview": {
+        "file": "ffc3c3f55de11d905c472cf2.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "culture",
       "title": "Rosalía a Vacarisses i una Moreneta blava: les millors innocentades del dia",
@@ -17,23 +28,12 @@
     },
     {
       "topic": "culture",
-      "title": "À Punt emetrà les campanades de Cap d’Any en directe d’Elx",
+      "title": "Pau Casals i la Spanish Refugee Aid, la cara més desconeguda del músic català més universal",
       "source": "VilaWeb",
-      "url": "https://www.vilaweb.cat/noticies/campanades-cap-any-2027-a-punt-elx/",
-      "publishedAt": "2026-12-28T18:26:34Z",
+      "url": "https://www.vilaweb.cat/noticies/pau-casals-i-la-spanish-refugee-aid-la-cara-mes-desconeguda-del-music-catala-mes-universal/",
+      "publishedAt": "2026-12-28T20:40:07Z",
       "preview": {
-        "file": "e33a6800424afe5c11efb2f1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "La web de la revista Saó, víctima d’un pirateig",
-      "source": "VilaWeb",
-      "url": "https://www.vilaweb.cat/noticies/web-revista-sao-victima-pirateig/",
-      "publishedAt": "2026-12-28T16:56:22Z",
-      "preview": {
-        "file": "334959107a16edb3d965a479.jpg",
+        "file": "9103798129196a17de4ad6cc.jpg",
         "source": "og"
       }
     },

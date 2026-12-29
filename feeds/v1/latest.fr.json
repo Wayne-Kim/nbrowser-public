@@ -1,39 +1,50 @@
 {
   "version": 1,
   "language": "fr",
-  "updatedAt": "2026-12-29T00:06:22Z",
-  "checkedAt": "2026-12-29T00:06:22Z",
+  "updatedAt": "2026-12-29T12:38:32Z",
+  "checkedAt": "2026-12-29T12:38:32Z",
   "items": [
     {
-      "topic": "science",
-      "title": "Après 20 ans d’observations de Hubble, les astronomes découvrent ce que cache cette étrange planète naine en forme d’œuf aux confins du Système solaire",
-      "source": "Futura",
-      "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-apres-20-ans-observations-hubble-astronomes-decouvrent-ce-cache-cette-etrange-planete-naine-forme-oeuf-confins-systeme-solaire-140553/",
-      "publishedAt": "2026-12-28T20:08:45Z",
+      "topic": "nature",
+      "title": "RDC : À Ingende, Mwasi Móko Bolinga initie les femmes à la pisciculture",
+      "source": "Mongabay",
+      "url": "https://fr.mongabay.com/2026/12/rdc-a-ingende-mwasi-moko-bolinga-initie-les-femmes-a-la-pisciculture/",
+      "publishedAt": "2026-12-29T12:14:50Z",
       "preview": {
-        "file": "e6b6a93c4fe81ea11c6c0b81.jpg",
+        "file": "0a77215f7d06ffac87f665aa.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Une historienne se plonge dans des livres de cuisine du Moyen Âge : elle y retrouve des gestes et des préparations qui rappellent les recettes de nos grands-mères",
+      "title": "Foie gras, saumon fumé, huîtres… Avant le réveillon, découvrez comment être prévenu dès qu’un produit est rappelé",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/sciences/actualites/moyen-age-historienne-plonge-livres-cuisine-moyen-age-elle-y-retrouve-gestes-preparations-rappellent-recettes-nos-grands-meres-140560/",
-      "publishedAt": "2026-12-28T19:07:25Z",
+      "url": "https://www.futura-sciences.com/sante/actualites/alimentation-foie-gras-saumon-fume-huitres-avant-reveillon-decouvrez-etre-prevenu-quun-produit-rappele-140571/",
+      "publishedAt": "2026-12-29T12:03:50Z",
       "preview": {
-        "file": "7bf1bb479895e7388190524d.jpg",
+        "file": "75739df6ec274c1705305716.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Alzheimer : les variants génétiques courants pèsent plus qu'estimé, révèle une étude sur 2,8 millions de personnes",
+      "title": "Au large du Brésil, des chercheurs cartographient une forêt d'algues de 14 500 km² : c'est la plus grande forêt marine tropicale du monde, plus vaste que l'Île-de-France",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-alzheimer-variants-genetiques-courants-pesent-plus-questime-revele-etude-28-millions-personnes-k8p9-140468/",
-      "publishedAt": "2026-12-28T17:00:00Z",
+      "url": "https://www.futura-sciences.com/planete/actualites/bresil-chercheurs-cartographient-foret-algues-14-500-km2-cest-plus-grande-foret-marine-tropicale-monde-plus-vaste-ile-france-prf21-140225/",
+      "publishedAt": "2026-12-29T10:27:39Z",
       "preview": {
-        "file": "2025d84ce5d86c01ea1a3324.jpg",
+        "file": "d39774c7a69e4aca51fb4569.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "LEGO One Piece : revivez l’arc de Drum avec six personnages emblématiques",
+      "source": "Futura",
+      "url": "https://www.futura-sciences.com/conso/bons-plans/guides-gaming-lego-piece-revivez-arc-drum-six-personnages-emblematiques-12234/",
+      "publishedAt": "2026-12-29T09:00:00Z",
+      "preview": {
+        "file": "d5af0cec1de1b4b54f580372.jpg",
         "source": "og"
       }
     },
@@ -67,17 +78,6 @@
       "publishedAt": "2026-12-28T12:03:10Z",
       "preview": {
         "file": "40190fb14e388c538505f508.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Au Togo, découverte d’un loir potentiellement inconnu avec l’appui des populations locales",
-      "source": "Mongabay",
-      "url": "https://fr.mongabay.com/2026/12/au-togo-decouverte-dun-loir-potentiellement-inconnu-avec-lappui-des-populations-locales/",
-      "publishedAt": "2026-12-28T09:40:53Z",
-      "preview": {
-        "file": "99a6ac593bdfdd17fb1a819d.jpg",
         "source": "og"
       }
     },

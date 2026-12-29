@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "ur",
-  "updatedAt": "2026-12-29T00:09:15Z",
-  "checkedAt": "2026-12-29T00:09:15Z",
+  "updatedAt": "2026-12-29T12:41:19Z",
+  "checkedAt": "2026-12-29T12:41:19Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "بیٹ پھینکنے کا واقعہ، آئی سی سی نے ایڈن مارکرم پر جرمانہ عائد کر دیا",
+      "source": "ہم نیوز",
+      "url": "https://www.humnews.pk/news/1001195/",
+      "publishedAt": "2026-12-29T12:31:26Z",
+      "preview": {
+        "file": "bfb8937a96fc990848f4f3ee.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "ایک ہزار گول کا خواب پورا ہوگا یا نہیں؟ رونالڈو کی بے چینی بڑھنے لگی",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-28T17:39:55Z",
       "preview": {
         "file": "7cdc1de4d13511cc389ab765.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "بابراعظم کا بیٹ ایک بار پھر چل پڑا، 13 ماہ بعد شاندار سنچری بنا ڈالی",
-      "source": "ہم نیوز",
-      "url": "https://www.humnews.pk/news/1001160/",
-      "publishedAt": "2026-12-28T16:11:03Z",
-      "preview": {
-        "file": "bba3707f028b9ef618f3d93f.jpg",
         "source": "og"
       }
     },

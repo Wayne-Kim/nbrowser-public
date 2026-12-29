@@ -1,39 +1,72 @@
 {
   "version": 1,
   "language": "th",
-  "updatedAt": "2026-12-29T00:07:02Z",
-  "checkedAt": "2026-12-29T00:07:02Z",
+  "updatedAt": "2026-12-29T12:39:05Z",
+  "checkedAt": "2026-12-29T12:39:05Z",
   "items": [
     {
       "topic": "sports",
-      "title": "10 ข่าวไฮไลต์กีฬาโลก ก่อนปิดม่านปี 2026",
+      "title": "เครื่องบินตกที่ไนจีเรียดับ 4 ราย โอโคชา ตำนานแข้งทีมชาติ เกือบต้องขึ้นลำนี้",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/news_6030130",
-      "publishedAt": "2026-12-28T23:00:51Z",
+      "url": "https://www.matichon.co.th/sport/sport-inter/news_6031083",
+      "publishedAt": "2026-12-29T12:00:21Z",
       "preview": {
-        "file": "0e9084cd2f4de4ba4488623b.jpg",
+        "file": "d4ee8edaa324808e02300c1e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "ประเดิมช่อง 3 สุดเดือด! สุริยันต์เล็ก ท้าชน ซุปเปอร์บอล ศึก ONE ลุมพินี 184",
+      "title": "เอฟเวอร์ตันอาจปลดมอยส์ถ้าพ้นไม่ดีขึ้น เล็งฮาวคุมแทน",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/boxing/news_6030160",
-      "publishedAt": "2026-12-28T20:58:28Z",
+      "url": "https://www.matichon.co.th/sport/footballinter/news_6030912",
+      "publishedAt": "2026-12-29T11:24:04Z",
       "preview": {
-        "file": "a526a2f90f8fa78bdeef760b.jpg",
+        "file": "6a3d48d20faf3451c0afe771.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "ส.บอล ร่วมกับ PTT Group จัดพิธีปิดการอบรม FAT G Diploma Course ประจำปี 2569",
+      "title": "‘บัวขาว’ พ่าย ‘ไทโอ อาซาฮิสะ’ ปิดฉาก K-1 ไฟต์สุดท้ายบนสังเวียนญี่ปุ่น",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/footballlocal/news_6029719",
-      "publishedAt": "2026-12-28T19:00:20Z",
+      "url": "https://www.matichon.co.th/sport/boxing/news_6031047",
+      "publishedAt": "2026-12-29T10:55:51Z",
       "preview": {
-        "file": "e2be71a2ed679857f752d793.jpg",
+        "file": "40e4357173014d1c4a576865.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Phantom Blade Zero เกมระดับ “สุดขั้วยุทธภพ” สำหรับเกมเมอร์เลือดจอมยุทธ์",
+      "source": "GamingDose",
+      "url": "https://www.gamingdose.com/feature/phantom-blade-zero-%e0%b9%80%e0%b8%81%e0%b8%a1%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1%e0%b8%9a-%e0%b8%aa%e0%b8%b8%e0%b8%94%e0%b8%82%e0%b8%b1%e0%b9%89%e0%b8%a7%e0%b8%a2%e0%b8%b8%e0%b8%97%e0%b8%98/",
+      "publishedAt": "2026-12-29T04:59:17Z",
+      "preview": {
+        "file": "1e80a4365854e1df7eb472f9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "สรุปผู้ชนะทั้ง 10 สาขาของ THE BEST 2026",
+      "source": "GamingDose",
+      "url": "https://www.gamingdose.com/feature/winner-list-the-best-2026/",
+      "publishedAt": "2026-12-29T03:00:51Z",
+      "preview": {
+        "file": "c0f7131b4b698c61a7e4c160.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "เปิดโผ 10 ความเสี่ยงโลกปี 2027 “AI คลั่ง” แซงหน้าสงครามการเมือง ขึ้นแท่นภัยคุกคามเบอร์หนึ่ง",
+      "source": "THE STANDARD",
+      "url": "https://thestandard.co/global-risks-2027-uncontrolled-ai-threat/",
+      "publishedAt": "2026-12-29T02:36:00Z",
+      "preview": {
+        "file": "8c6bba4ea93393daaec653a3.jpg",
         "source": "og"
       }
     },
@@ -43,17 +76,6 @@
       "source": "GamingDose",
       "url": "https://www.gamingdose.com/news/%e0%b8%84%e0%b8%93%e0%b8%b0%e0%b8%9e%e0%b8%b1%e0%b8%99%e0%b8%98%e0%b8%a1%e0%b8%b4%e0%b8%95%e0%b8%a3%e0%b9%81%e0%b8%ab%e0%b9%88%e0%b8%87%e0%b9%81%e0%b8%ab%e0%b8%a7%e0%b8%99%e0%b8%81%e0%b8%a5%e0%b8%b1/",
       "publishedAt": "2026-12-27T04:13:56Z"
-    },
-    {
-      "topic": "games",
-      "title": "หนุ่ม TikToker โพสต์คลิปขี่ม้าเข้าร้าน GameStop ซื้อแผ่น Red Dead Redemption 2 กลับไปเล่นที่บ้าน",
-      "source": "GamingDose",
-      "url": "https://www.gamingdose.com/news/%e0%b8%ab%e0%b8%99%e0%b8%b8%e0%b9%88%e0%b8%a1-tiktoker-%e0%b9%82%e0%b8%9e%e0%b8%aa%e0%b8%95%e0%b9%8c%e0%b8%84%e0%b8%a5%e0%b8%b4%e0%b8%9b%e0%b8%82%e0%b8%b5%e0%b9%88%e0%b8%a1%e0%b9%89%e0%b8%b2%e0%b9%80/",
-      "publishedAt": "2026-12-26T10:54:37Z",
-      "preview": {
-        "file": "1e7559635e0cb3da1fb23feb.jpg",
-        "source": "og"
-      }
     },
     {
       "topic": "technology",
@@ -74,28 +96,6 @@
       "publishedAt": "2026-12-26T04:55:00Z",
       "preview": {
         "file": "456d05d652c533f4d623d460.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "รวมเกมใหม่น่าเล่นปี 2027 อัปเดตกำหนดวางจำหน่ายครบทุกเดือน",
-      "source": "GamingDose",
-      "url": "https://www.gamingdose.com/feature/2027-games-release-schedule/",
-      "publishedAt": "2026-12-26T04:54:16Z",
-      "preview": {
-        "file": "039640b61266ea9dff205212.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "เว็บไซต์ศุลกากรเกาหลีใต้ถูกแฮ็ก คาดข้อมูลผู้เดินทางนับแสนรั่วไหล อาจย้อนหลังถึง 5 ปี พบเบาะแสใช้ AI โจมตีระบบ",
-      "source": "THE STANDARD",
-      "url": "https://thestandard.co/south-korea-customs-website-hacked/",
-      "publishedAt": "2026-12-26T03:22:59Z",
-      "preview": {
-        "file": "219cd629a7203646e5ad6e86.jpg",
         "source": "og"
       }
     },

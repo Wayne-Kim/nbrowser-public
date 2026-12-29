@@ -1,39 +1,94 @@
 {
   "version": 1,
   "language": "nl",
-  "updatedAt": "2026-12-29T00:08:19Z",
-  "checkedAt": "2026-12-29T00:08:19Z",
+  "updatedAt": "2026-12-29T12:40:27Z",
+  "checkedAt": "2026-12-29T12:40:27Z",
   "items": [
     {
-      "topic": "science",
-      "title": "Starship ving zichzelf op, ISS wacht nog op laatste reparatiestap: ruimtevaartweek vol contrast",
-      "source": "Scientias",
-      "url": "https://scientias.nl/ruimtevaartupdate-28-12-2026/",
-      "publishedAt": "2026-12-28T19:30:46Z",
+      "topic": "technology",
+      "title": "Deze Chrome-functie rekent af met Google’s AI-overzicht",
+      "source": "WANT",
+      "url": "https://www.want.nl/google-ai-overzicht-extensie/",
+      "publishedAt": "2026-12-29T12:29:00Z",
       "preview": {
-        "file": "9464823ded80caa6c856bec8.jpg",
+        "file": "0aee176a04d8650225e8171c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "De AI-dokter praat je naar de mond – en dat kan gevaarlijk zijn",
+      "source": "Scientias",
+      "url": "https://scientias.nl/de-ai-dokter-praat-je-naar-de-mond-en-dat-kan-gevaarlijk-zijn/",
+      "publishedAt": "2026-12-29T12:00:32Z",
+      "preview": {
+        "file": "d5c1658d46e354363d8217c5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Restaurants op Bonaire: de beste hotspots, foodtrucks & tips",
+      "source": "Foodies",
+      "url": "https://www.foodiesmagazine.nl/travel/hotspots-op-bonaire/",
+      "publishedAt": "2026-12-29T11:00:00Z",
+      "preview": {
+        "file": "9b7dfc65f690905d88653054.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Hoe meet je de afstand tot de zon? In 1874 gooide een paar uur bewolking roet in het eten",
+      "source": "Scientias",
+      "url": "https://scientias.nl/hoe-meet-je-de-afstand-tot-de-zon-in-1874-gooide-een-paar-uur-bewolking-roet-in-het-eten/",
+      "publishedAt": "2026-12-29T10:48:20Z",
+      "preview": {
+        "file": "d052ea154034aff1ca83eb13.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Let op: de data van PlayStation-gebruikers kan worden gebruikt om AI te trainen",
+      "title": "Google Maps of Waze? Welke navigatie-app past het best bij je?",
       "source": "WANT",
-      "url": "https://www.want.nl/let-op-de-data-van-playstation-gebruikers-kan-worden-gebruikt-om-ai-te-trainen/",
-      "publishedAt": "2026-12-28T19:08:26Z",
+      "url": "https://www.want.nl/google-maps-of-waze/",
+      "publishedAt": "2026-12-29T10:48:00Z",
       "preview": {
-        "file": "3506de01a8475c9430cbcc42.jpg",
+        "file": "04e77d3d13e04ba5e6808989.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Hoe bevers de spreiding van taal indirect beïnvloedden",
+      "title": "Steden krijgen deze eeuw veel vaker extreme hitte en stortregens te verduren",
       "source": "Scientias",
-      "url": "https://scientias.nl/hoe-bevers-de-spreiding-van-taal-indirect-beinvloedden/",
-      "publishedAt": "2026-12-28T18:00:59Z",
+      "url": "https://scientias.nl/steden-krijgen-deze-eeuw-veel-vaker-extreme-hitte-en-stortregens-te-verduren/",
+      "publishedAt": "2026-12-29T10:05:40Z",
       "preview": {
-        "file": "c10dd8867d6abf405c8e5201.jpg",
+        "file": "d58698a179621ff4b2745227.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Je energierekening verandert in 2027: dit is er allemaal nieuw",
+      "source": "WANT",
+      "url": "https://www.want.nl/energierekening-verandert-in-2027/",
+      "publishedAt": "2026-12-29T06:21:00Z",
+      "preview": {
+        "file": "20dff1673e87e65c7d3d7f40.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Dit is waarom Spanjaarden twaalf druiven eten met oud en nieuw",
+      "source": "Foodies",
+      "url": "https://www.foodiesmagazine.nl/travel/twaalf-druiven-oud-en-nieuw-spanje/",
+      "publishedAt": "2026-12-29T06:00:00Z",
+      "preview": {
+        "file": "07f43c2f58f5f51864c34603.jpg",
         "source": "og"
       }
     },
@@ -45,61 +100,6 @@
       "publishedAt": "2026-12-28T16:19:51Z",
       "preview": {
         "file": "a1656728d69e253e77006694.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Stoofpot van wild zwijn en bier",
-      "source": "Foodies",
-      "url": "https://www.foodiesmagazine.nl/recepten/stoofpot-van-wild-zwijn-en-bier/",
-      "publishedAt": "2026-12-28T16:17:14Z",
-      "preview": {
-        "file": "639327d1c7bf4af5b8dbdeaa.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Honingbij bestrijdt dodelijke parasiet met zaadvocht",
-      "source": "Scientias",
-      "url": "https://scientias.nl/honingbij-bestrijdt-dodelijke-parasiet-met-zaadvocht/",
-      "publishedAt": "2026-12-28T16:00:39Z",
-      "preview": {
-        "file": "13882af7bf3c369cac37a05e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Stoofperen uit de slowcooker",
-      "source": "Foodies",
-      "url": "https://www.foodiesmagazine.nl/recepten/stoofperen/",
-      "publishedAt": "2026-12-28T15:44:21Z",
-      "preview": {
-        "file": "12803f2de15f5e37a3780c57.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Deze weegschaal vertelt je of je vet kwijtraakt – of toch spieren",
-      "source": "WANT",
-      "url": "https://www.want.nl/deze-weegschaal-vertelt-je-of-je-vet-kwijtraakt-of-toch-spieren/",
-      "publishedAt": "2026-12-28T15:36:25Z",
-      "preview": {
-        "file": "2df382c12f9ff37ed8b43e8b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Nothing Phone (4c) is officieel: een budgetsmartphone met budget-onderdelen",
-      "source": "WANT",
-      "url": "https://www.want.nl/nothing-phone-4c-is-officieel-een-budgetsmartphone-met-budget-onderdelen/",
-      "publishedAt": "2026-12-28T13:49:27Z",
-      "preview": {
-        "file": "7f00e1076fdcd80650102d22.jpg",
         "source": "og"
       }
     },

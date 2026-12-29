@@ -1,39 +1,50 @@
 {
   "version": 1,
   "language": "tr",
-  "updatedAt": "2026-12-29T00:06:58Z",
-  "checkedAt": "2026-12-29T00:06:58Z",
+  "updatedAt": "2026-12-29T12:39:02Z",
+  "checkedAt": "2026-12-29T12:39:02Z",
   "items": [
     {
       "topic": "technology",
-      "title": "OpenAI Codex Cloud Xcode kurmadan canlı iPhone önizlemesi açtı",
+      "title": "MOVA V50 Ultra Complete robot süpürge 40.499 TL’ye indi",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/codex-cloud-ile-xcode-olmadan-iphone-uygulamasi-gelistirme/",
-      "publishedAt": "2026-12-28T21:38:00Z",
+      "url": "https://www.teknoblog.com/mova-v50-ultra-complete-40-499-tl-robot-supurge-firsati/",
+      "publishedAt": "2026-12-29T12:37:07Z",
       "preview": {
-        "file": "9c371bd80761bc0fa4d2ec7e.jpg",
+        "file": "e6083f52c55d70fffa4ea6a5.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Apple Music Club yılbaşı gecesi 12 özel DJ setini abonelik istemeden yayınlayacak",
+      "title": "Nvidia skandalının merkezindeki Megaspeed’e Singapur’da dava açıldı",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/apple-music-club-yilbasi-ucretsiz-dj/",
-      "publishedAt": "2026-12-28T20:55:00Z",
+      "url": "https://www.teknoblog.com/megaspeed-e-singapur-da-nvidia-cipleriyle-ilgili-dava/",
+      "publishedAt": "2026-12-29T12:30:00Z",
       "preview": {
-        "file": "e4aa97259ad1ff898db54070.jpg",
+        "file": "6ec55863ea6679631998a8fb.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "TrueSky yaşadığınız şehirde 2026 boyunca havanın nasıl değiştiğini 50 saniyede gösteriyor",
+      "title": "Mobil İş İstasyonu Yerine Hangi Windows Laptop Seçilebilir?",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/truesky-2026-hava-durumu-ozeti/",
-      "publishedAt": "2026-12-28T20:38:00Z",
+      "url": "https://www.teknoblog.com/mobil-is-istasyonu-yerine-hangi-windows-laptop-secilebilir/",
+      "publishedAt": "2026-12-29T12:06:59Z",
       "preview": {
-        "file": "f5c41c7faaf311a452969f37.jpg",
+        "file": "b4ae1ef4aa03d735ff8c0e59.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Tabduk Emre'nin manevi mirası müzeyle yaşatılacak",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/tabduk-emrenin-manevi-mirasi-muzeyle-yasatilacak-968230.html",
+      "publishedAt": "2026-12-29T07:35:00Z",
+      "preview": {
+        "file": "d2cf507621f004a77ed5424f.jpg",
         "source": "og"
       }
     },
@@ -78,17 +89,6 @@
       "publishedAt": "2026-12-28T10:55:00Z",
       "preview": {
         "file": "bf96351cfbdf67e8f35932e0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Türkiye 2026'da dünya sahnelerinin önemli isimlerini ağırladı",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/kultur-sanat/turkiye-2026da-dunya-sahnelerinin-onemli-isimlerini-agirladi-968118.html",
-      "publishedAt": "2026-12-28T09:01:00Z",
-      "preview": {
-        "file": "cfd8114e160b054e337e2655.jpg",
         "source": "og"
       }
     },

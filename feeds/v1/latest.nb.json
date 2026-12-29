@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "nb",
-  "updatedAt": "2026-12-29T00:08:17Z",
-  "checkedAt": "2026-12-29T00:08:17Z",
+  "updatedAt": "2026-12-29T12:40:25Z",
+  "checkedAt": "2026-12-29T12:40:25Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Studie: Derfor bør du ikke bruke KI-tjenestene til medisinske råd",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/kunstig-intelligens/studie-derfor-bor-du-ikke-bruke-ki-tjenestene-til-medisinske-rad/7198364",
+      "publishedAt": "2026-12-29T11:09:06Z",
+      "preview": {
+        "file": "3db1215f289ee731a06603dc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Ledigheten steg – Abelia mener behovet for teknologer fortsatt er stort",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/it-bransjen/it-torken-varte-hele-aret/7195503",
+      "publishedAt": "2026-12-29T04:00:00Z",
+      "preview": {
+        "file": "e9baf765cf77c56afe20988b.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Hva har to primtall med nettbanken din å gjøre?",
@@ -12,28 +34,6 @@
       "publishedAt": "2026-12-28T12:52:32Z",
       "preview": {
         "file": "fd0b11e534bf69859f878dcb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Lovet å signere – nå kaller Trump brikkeloven farlig",
-      "source": "Digi.no",
-      "url": "https://www.digi.no/kunstig-intelligens/lovet-a-signere-na-kaller-trump-brikkeloven-farlig/7198211",
-      "publishedAt": "2026-12-28T12:50:20Z",
-      "preview": {
-        "file": "1b37f54a38b7f55f79e8918c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "KI har gjort kryptering mindre sikker – nå tar Google grep",
-      "source": "Digi.no",
-      "url": "https://www.digi.no/kunstig-intelligens/ki-har-gjort-kryptering-mindre-sikker-google-tar-grep/7198152",
-      "publishedAt": "2026-12-28T10:57:02Z",
-      "preview": {
-        "file": "999ca774ffe943cf76e3d530.jpg",
         "source": "og"
       }
     },

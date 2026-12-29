@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2026-12-29T00:08:30Z",
-  "checkedAt": "2026-12-29T00:08:30Z",
+  "updatedAt": "2026-12-29T12:40:37Z",
+  "checkedAt": "2026-12-29T12:40:37Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Co tam się działo?! Oto, co Bednarek zrobił w meczu Porto. Można złapać się za głowę",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/pilka/7,64946,33196430,co-tam-sie-dzialo-oto-co-bednarek-zrobil-w-meczu-porto-mozna.html",
-      "publishedAt": "2026-12-28T22:40:00Z",
-      "preview": {
-        "file": "663746c5302d98e14eba3c2a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Tyle zarobią kobiety i mężczyźni w TCS. Skoczkini mówi wprost, co o tym myśli",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/skoki/7,65074,33196433,tyle-zarobia-kobiety-i-mezczyzni-w-tcs-skoczkini-mowi-wprost.html",
-      "publishedAt": "2026-12-28T22:17:00Z",
-      "preview": {
-        "file": "5bebde00390b366679d22855.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Kosmiczne pieniądze nie dla Alcaraza i Zvereva. Djoković już zaciera ręce",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/tenis/7,64987,33196434,szalone-pieniadze-nie-dla-alcaraza-i-zvereva-tyle-nie-zarobil.html",
-      "publishedAt": "2026-12-28T21:56:00Z",
-      "preview": {
-        "file": "bf9c5f2604156de1e459fc2a.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
-      "title": "Złoża złota dostarczyły przełomowych informacji. Chińczycy wiedzą już, gdzie czekają rekordowe pokłady",
-      "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/chiny-zloza-zlota-ujawniaja-rekordowe-poklady",
-      "publishedAt": "2026-12-28T20:04:04Z",
-      "preview": {
-        "file": "af3219cc2d0460300257a72e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "\"Groźny dron bojowy\" z Kuby to hobbystyczny samolot z pianki. Można go kupić w sieci",
+      "title": "Nastaw budzik na 4 stycznia. Nad Polską rozbłysną spadające gwiazdy",
       "source": "Spider’s Web",
-      "url": "https://spidersweb.pl/2026/12/skywalker-x8-kuba-amerykanskie-wojsko.html",
-      "publishedAt": "2026-12-28T19:55:00Z",
+      "url": "https://spidersweb.pl/2026/12/kwadrantydy-styczen-2027.html",
+      "publishedAt": "2026-12-29T12:30:00Z",
       "preview": {
-        "file": "d5e2d27a16c37fceca400682.jpg",
+        "file": "362ee829c9a91e1d7102f8c4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Ćwierćfinał Pucharu Polski: ZAKSA - GKS Katowice. O której? [TRANSMISJA]",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/siatkowka/7,64948,33196955,cwiercfinal-pucharu-polski-zaksa-gks-katowice-o-ktorej.html",
+      "publishedAt": "2026-12-29T12:11:00Z",
+      "preview": {
+        "file": "834fa03ca13e9a37fbb15586.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Misja Francisco Roiga, powrót niespełnionej gwiazdy i najgorszy wywiad 2026 roku",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/tenis/7,64987,33197026,misja-francisco-roiga-powrot-niespelnionej-gwiazdy-i-najgorszy.html",
+      "publishedAt": "2026-12-29T12:11:00Z",
+      "preview": {
+        "file": "a7d1540a411a3c4d434a8d08.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Xiaomi szykuje nowy dodatek do telefonu. Tym razem nie będą to słuchawki ani zegarek",
+      "title": "Claude to szpieg? Anthropic odpiera zarzuty wobec swojego AI",
       "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/xiaomi-szykuje-nowy-dodatek-do-telefonu-tym-razem-nie-beda-to-sluchawki-ani-zegarek",
-      "publishedAt": "2026-12-28T19:00:00Z",
+      "url": "https://www.chip.pl/2026/12/claude-desktop-szpieguje-aplikacja-pobiera-dane",
+      "publishedAt": "2026-12-29T12:00:00Z",
       "preview": {
-        "file": "def32f928f292bedd07bb0ff.jpg",
+        "file": "99a8ad759110ba57a96eb903.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Zbudował procesor tylko do Dooma. I dał lekcję całej branży",
+      "source": "Spider’s Web",
+      "url": "https://spidersweb.pl/2026/12/zbudowal-procesor-tylko-do-dooma.html",
+      "publishedAt": "2026-12-29T11:50:00Z",
+      "preview": {
+        "file": "5936687ff19f169b53d02fbd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Polska siatkówka w żałobie. Nie żyje Edward Superlak",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/siatkowka/7,64948,33196938,polska-siatkowka-w-zalobie-nie-zyje-edward-superlak.html",
+      "publishedAt": "2026-12-29T11:50:00Z",
+      "preview": {
+        "file": "4938898b8c7a02e60d7c4cc3.jpg",
         "source": "og"
       }
     },

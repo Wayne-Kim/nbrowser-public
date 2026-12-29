@@ -1,28 +1,116 @@
 {
   "version": 1,
   "language": "ja",
-  "updatedAt": "2026-12-29T00:06:02Z",
-  "checkedAt": "2026-12-29T00:06:02Z",
+  "updatedAt": "2026-12-29T12:38:02Z",
+  "checkedAt": "2026-12-29T12:38:02Z",
   "items": [
     {
       "topic": "technology",
-      "title": "屋根の上で2年間雨ざらし。1990年発売のMacがまさかの耐久性を見せつける",
+      "title": "テンション爆上がり。2026年、“新しい風”を感じたランニングギア",
       "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2612-macintosh-classic-roof-2-years-durability/",
-      "publishedAt": "2026-12-29T00:00:00Z",
+      "url": "https://www.gizmodo.jp/article/2026-running-gear_trends/",
+      "publishedAt": "2026-12-29T12:00:00Z",
       "preview": {
-        "file": "11250798f15f6fdda8ea230b.jpg",
+        "file": "6e6014a8a0db7640bb110d23.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Google、来年は検索結果に会話形式で広告を入れてくるやも？",
+      "title": "5,000円で買えるUlanziの小さなストロボ。写真も動画もいけて、どんなカメラでも使える",
       "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2612-google-conversational-ads-ai-search/",
-      "publishedAt": "2026-12-28T23:00:00Z",
+      "url": "https://www.gizmodo.jp/article/ulanzi_f16r_mini-strobe_review/",
+      "publishedAt": "2026-12-29T11:00:00Z",
       "preview": {
-        "file": "9e738f83e66c6482973d8b35.jpg",
+        "file": "957bb31d7d927fba770f957e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "AmazonでiPhone Airが14万9800円。Apple初売りよりも安くてバチバチです…",
+      "source": "ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/2612-amazon-iphone-air-sale/",
+      "publishedAt": "2026-12-29T10:00:00Z",
+      "preview": {
+        "file": "e126bce8e7bf9be31867ce0b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "バスケットボール全国高校選手権 男子は開志国際が4年ぶり優勝",
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99288",
+      "publishedAt": "2026-12-29T09:50:00Z",
+      "preview": {
+        "file": "0e3e7c0b8e81755de368f541.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "かわいい孫のために仇討じゃ！｜忍風！ 肉とめし(10)・吉田戦車",
+      "source": "オレンジページ",
+      "url": "https://www.orangepage.net/comic/series-comic/nikutomesi/346911",
+      "publishedAt": "2026-12-29T09:00:00Z",
+      "preview": {
+        "file": "4d169ac183aafe57ea77d059.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "バドミントン全日本総合選手権 山口茜が高校生に敗れる波乱",
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99256",
+      "publishedAt": "2026-12-29T07:45:00Z",
+      "preview": {
+        "file": "4181de1770b7fedaf2c26611.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "【しっとり鶏ハムレシピ】おせちにもおすすめの新春版！ 鶏ハムの明太いり卵巻き",
+      "source": "オレンジページ",
+      "url": "https://www.orangepage.net/kodomop/ryouri/364194",
+      "publishedAt": "2026-12-29T06:00:00Z",
+      "preview": {
+        "file": "efb4cb9e0a797ac3c352f8a9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "2026年、活躍した若手は？Trooper Salute、iVy、ハク。、Rol3ertら【up coming artist年末特別回】",
+      "source": "CINRA",
+      "url": "https://www.cinra.net/article/202612-upcomingartist19_2026_imgwyk",
+      "publishedAt": "2026-12-29T03:00:01Z",
+      "preview": {
+        "file": "a262f3eff2ce923895fd97b0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "「僕は本が出た直後は一切感想を見ないようにしている」。作家にとって切実な“周囲から寄せられる期待”と、“自分の書きたい気持ち”のバランス。 森見登美彦×森山世衣対談【後編】",
+      "source": "本の話",
+      "url": "https://books.bunshun.jp/articles/-/11599",
+      "publishedAt": "2026-12-29T03:00:00Z",
+      "preview": {
+        "file": "b0511c4bd237e160608a843f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "「小説を書いていないと、人間が嫌いになりすぎてしまうんです」。“走る”作家と“走らない”選考委員が語る、ランニング、創作、京都での大学生活。 森見登美彦×森山世衣対談【前編】",
+      "source": "本の話",
+      "url": "https://books.bunshun.jp/articles/-/11598",
+      "publishedAt": "2026-12-29T03:00:00Z",
+      "preview": {
+        "file": "c36aa4fe914a0cfa5c70860b.jpg",
         "source": "og"
       }
     },
@@ -38,17 +126,6 @@
       }
     },
     {
-      "topic": "food",
-      "title": "いつものお米が餅米に変身！切り餅1個でもちもちのおこわを作る裏ワザ／炊飯器で炊くだけ",
-      "source": "オレンジページ",
-      "url": "https://www.orangepage.net/news-daily/356869",
-      "publishedAt": "2026-12-28T21:00:00Z",
-      "preview": {
-        "file": "8e786abd185363bc20dd6832.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
       "title": "初代PlayStation®時代の魅力を受け継ぐインディーゲーム特集！",
       "source": "PlayStation.Blog 日本",
@@ -60,17 +137,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "｢TSMCが来た町｣で壮絶な光景を見た",
-      "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2612-tsmc-kumamoto-kikuyo-fab-report/",
-      "publishedAt": "2026-12-28T14:00:00Z",
-      "preview": {
-        "file": "067c886561eec3af5e9d3f80.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "全国高校サッカー選手権が開幕 決勝は来月11日に",
       "source": "NHK",
@@ -78,28 +144,6 @@
       "publishedAt": "2026-12-28T09:08:00Z",
       "preview": {
         "file": "c60c7c866db8c21e7c60805b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "「年寄りの冷や水」という言葉を思い出させてやる｜忍風！ 肉とめし(9)・吉田戦車",
-      "source": "オレンジページ",
-      "url": "https://www.orangepage.net/comic/series-comic/nikutomesi/346904",
-      "publishedAt": "2026-12-28T09:00:00Z",
-      "preview": {
-        "file": "89b1b3851b84c384680a6750.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "バスケ全国高校選手権女子決勝 激戦制し東海大福岡が初優勝",
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261228de98938",
-      "publishedAt": "2026-12-28T08:35:00Z",
-      "preview": {
-        "file": "ab950a5a2339d867f76b5c58.jpg",
         "source": "og"
       }
     },
@@ -148,17 +192,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261227de98696",
-      "publishedAt": "2026-12-27T16:15:23Z",
-      "preview": {
-        "file": "4b435a0a9eb5b4768e104c47.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "つい「書かさる」毎日のこと。くどうれいんが『白の昼餉』で小説に夢中になるまで",
       "source": "CINRA",
@@ -166,17 +199,6 @@
       "publishedAt": "2026-12-27T05:00:01Z",
       "preview": {
         "file": "9fea3e438c42c1adef652bb4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "インディペンデントマガジン『STUDY』最新号が1月発売。表紙にはKiiiKiiiが登場",
-      "source": "CINRA",
-      "url": "https://www.cinra.net/article/202612-whn-study_edteam",
-      "publishedAt": "2026-12-26T03:00:01Z",
-      "preview": {
-        "file": "73c83f59663f86783a336a0a.jpg",
         "source": "og"
       }
     },
@@ -199,28 +221,6 @@
       "publishedAt": "2026-12-25T08:00:00Z",
       "preview": {
         "file": "03d35114b758cc17867cd807.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "books",
-      "title": "藤沢周平先生に教えられたこと 追悼・江夏豊①",
-      "source": "本の話",
-      "url": "https://books.bunshun.jp/articles/-/11616",
-      "publishedAt": "2026-12-25T03:00:00Z",
-      "preview": {
-        "file": "0426aa3f2cd2bb021627a89f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "books",
-      "title": "【イベント開催】精神科医・和田秀樹さん初小説『最後の果実』刊行記念！ スペシャルイベント開催！",
-      "source": "本の話",
-      "url": "https://books.bunshun.jp/articles/-/11615",
-      "publishedAt": "2026-12-25T03:00:00Z",
-      "preview": {
-        "file": "98f5765ed53eda942bef7de4.jpg",
         "source": "og"
       }
     },

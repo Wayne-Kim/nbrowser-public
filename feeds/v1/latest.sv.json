@@ -1,50 +1,105 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-29T00:08:49Z",
-  "checkedAt": "2026-12-29T00:08:49Z",
+  "updatedAt": "2026-12-29T12:40:55Z",
+  "checkedAt": "2026-12-29T12:40:55Z",
   "items": [
     {
+      "topic": "sports",
+      "title": "Stjärnorna stod i kö för att tacka av Alex Ovetjkin: ”Respekt”",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/ishockey/stjarnorna-stod-i-ko-for-att-tacka-av-alex-ovetjkin-respekt",
+      "publishedAt": "2026-12-29T11:58:35Z",
+      "preview": {
+        "file": "a13dd76786c8633934a8e39f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Eddie Genborg om kaptensrollen på JVM: ”Drömde om det här”",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/ishockey/eddie-genborg-om-kaptensrollen-pa-jvm-dromde-om-det-har",
+      "publishedAt": "2026-12-29T11:23:09Z",
+      "preview": {
+        "file": "9fd3842a33dc62d4975eeb81.jpg",
+        "source": "og"
+      }
+    },
+    {
       "topic": "games",
-      "title": "Recension på Fail Fail Succeed",
+      "title": "Det soloutvecklade skräckspelet Chordosis är till slut släppt",
       "source": "FZ",
-      "url": "https://www.fz.se/spelklubb/303912-recension-pa-fail-fail-succeed",
-      "publishedAt": "2026-12-28T22:41:13Z",
+      "url": "https://www.fz.se/nyhet/303915-det-soloutvecklade-skrackspelet-chordosis-ar-till-slut-slappt",
+      "publishedAt": "2026-12-29T11:02:00Z",
       "preview": {
-        "file": "1e96f8d06abe049bd0c17a40.jpg",
+        "file": "cbe60ea86a58bb25b7374849.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Experten förklarar hemligheten bakom det svenska målvaktsfenomenet",
+      "title": "Christer Gardells miljonbidrag till svensk basket: ”80 miljoner”",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/experten-forklarar-hemligheten-bakom-det-svenska-malvaktsfenomenet",
-      "publishedAt": "2026-12-28T21:41:22Z",
+      "url": "https://www.svt.se/sport/basket/christer-gardells-miljonbidrag-till-svensk-basket-80-miljoner",
+      "publishedAt": "2026-12-29T10:02:39Z",
       "preview": {
-        "file": "7471313e2fd7c8509f864b9c.jpg",
+        "file": "12acac5ea2f658861694b858.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "sports",
-      "title": "Här tvingas Hugo Blixt leta efter sina tänder",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/har-tvingas-hugo-blixt-leta-efter-sina-tander",
-      "publishedAt": "2026-12-28T20:49:27Z",
+      "topic": "games",
+      "title": "Lira Unreal Tournament gratis i webbläsaren",
+      "source": "FZ",
+      "url": "https://www.fz.se/nyhet/303918-lira-unreal-tournament-gratis-i-webblasaren",
+      "publishedAt": "2026-12-29T10:00:00Z",
       "preview": {
-        "file": "736af399e635d7962dcbe706.jpg",
+        "file": "63ada6a2eed6e15cd72cb910.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "sports",
-      "title": "Rögles Kellman blev knockad av egna lagkamraten: ”Groggy”",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/rogles-kellman-blev-knockad-av-egna-lagkamraten-groggy",
-      "publishedAt": "2026-12-28T20:32:52Z",
+      "topic": "games",
+      "title": "Knip Alien: Isolation gratis hos Epic",
+      "source": "FZ",
+      "url": "https://www.fz.se/nyhet/303917-knip-alien-isolation-gratis-hos-epic",
+      "publishedAt": "2026-12-29T09:03:00Z",
       "preview": {
-        "file": "392fea264aafe2c166d5ca54.jpg",
+        "file": "cb8c4208310b3d15447c1529.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Årets bästa kultur 2026 – SVT Kulturnyheterna väljer sina favoriter",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/arets-basta-kultur-2026-svt-kulturnyheterna-valjer-sina-favoriter",
+      "publishedAt": "2026-12-29T08:53:17Z",
+      "preview": {
+        "file": "6c044f606283434d34e93d9c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Suki Ewers död – var medlem i Mazzy Star",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/suki-ewers-dod-var-medlem-i-mazzy-star",
+      "publishedAt": "2026-12-29T08:44:02Z",
+      "preview": {
+        "file": "12aa7519baa8dcf1172916d2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Nya Harry Potter-serien sätter tittarrekord",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/nya-harry-potter-serien-satter-tittarrekord",
+      "publishedAt": "2026-12-29T07:27:12Z",
+      "preview": {
+        "file": "5ae8821b2bc0649621ccb0ba.jpg",
         "source": "og"
       }
     },
@@ -60,50 +115,6 @@
       }
     },
     {
-      "topic": "games",
-      "title": "Spana in trailern för animéserien Sekiro: No Defeat",
-      "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303911-spana-in-trailern-for-animeserien-sekiro-no-defeat",
-      "publishedAt": "2026-12-28T15:04:00Z",
-      "preview": {
-        "file": "245a4277b92dfac8c764103f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Tre miljoner såg Kalle Anka på julafton",
-      "source": "SVT",
-      "url": "https://www.svt.se/kultur/tre-miljoner-sag-kalle-anka-pa-julafton",
-      "publishedAt": "2026-12-28T15:03:49Z",
-      "preview": {
-        "file": "df8987f2f12089e8b01ebdfe.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Zombiesandlådan Zeverland early access-släpps den 17 februari",
-      "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303910-zombiesandladan-zeverland-early-access-slapps-den-17-februari",
-      "publishedAt": "2026-12-28T13:05:00Z",
-      "preview": {
-        "file": "dd708d2d2ca93efc26d7b497.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Minst 21 döda i konsertolycka i Kamerun",
-      "source": "SVT",
-      "url": "https://www.svt.se/kultur/minst-21-doda-i-konsertolycka-i-kamerun",
-      "publishedAt": "2026-12-28T11:57:05Z",
-      "preview": {
-        "file": "ab536ef47d684bb6f292f456.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Snabbkoll: Fick du någon datorpryl i julklapp?",
       "source": "SweClockers",
@@ -111,17 +122,6 @@
       "publishedAt": "2026-12-28T11:00:00Z",
       "preview": {
         "file": "26afbd0fa29891090aaad055.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Frank Ocean bryter tystnaden – med jullåt",
-      "source": "SVT",
-      "url": "https://www.svt.se/kultur/frank-ocean-bryter-tystnaden-med-jullat",
-      "publishedAt": "2026-12-28T07:48:41Z",
-      "preview": {
-        "file": "ee912d1b4a6a155dfb148ee2.jpg",
         "source": "og"
       }
     },

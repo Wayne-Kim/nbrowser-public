@@ -1,9 +1,97 @@
 {
   "version": 1,
   "language": "sl",
-  "updatedAt": "2026-12-29T00:08:42Z",
-  "checkedAt": "2026-12-29T00:08:42Z",
+  "updatedAt": "2026-12-29T12:40:50Z",
+  "checkedAt": "2026-12-29T12:40:50Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Slovenci brez točk, Haaser dobil tudi drugi superveleslalom",
+      "source": "Sportklub",
+      "url": "https://sportklub.si/zimski-sporti/alpsko-smucanje/slovenci-brez-tock-haaser-dobil-tudi-drugi-superveleslalom/",
+      "publishedAt": "2026-12-29T12:32:08Z",
+      "preview": {
+        "file": "a279aab5fb386256aa40eb4a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Zimska kraljica po koncu kariere v veselem pričakovanju",
+      "source": "Sportklub",
+      "url": "https://sportklub.si/zimski-sporti/zimska-kraljica-po-koncu-kariere-v-veselem-pricakovanju/",
+      "publishedAt": "2026-12-29T12:31:12Z",
+      "preview": {
+        "file": "17170de3d9f721117754808a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Silvestrski Kaj dogaja? bo poln vsega, zaradi česar je bilo preteklo leto nepozabno",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/silvestrski-kaj-dogaja-bo-poln-vsega-zaradi-cesar-je-bilo-preteklo-leto-nepozabno/804627",
+      "publishedAt": "2026-12-29T12:27:50Z",
+      "preview": {
+        "file": "ad3e4833ac2f30d4cb784fae.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Pogačar, pozor! Olimpijski prvak že preizkuša tlakovce",
+      "source": "Sportklub",
+      "url": "https://sportklub.si/kolesarstvo/pogacar-pozor-olimpijski-prvak-ze-preizkusa-tlakovce/",
+      "publishedAt": "2026-12-29T12:24:39Z",
+      "preview": {
+        "file": "5f5e74e24f420476f90b028b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Frank Ocean po več letih oboževalce presenetil z novo pesmijo",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/frank-ocean-po-vec-letih-obozevalce-presenetil-z-novo-pesmijo/804604",
+      "publishedAt": "2026-12-29T11:39:59Z",
+      "preview": {
+        "file": "14e9ccb7de2f9a001fe062b7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Emma Watson na Oxfordu magistrirala iz kreativnega pisanja",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/emma-watson-na-oxfordu-magistrirala-iz-kreativnega-pisanja/804594",
+      "publishedAt": "2026-12-29T09:01:07Z",
+      "preview": {
+        "file": "4ac8e51841e19cb5fea3dfcd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Pametna tehtnica pove, ali izgubljamo maščobo ali mišice",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/pametna-tehtnica-pove-ali-izgubljamo-mascobo-ali-misice/254954/",
+      "publishedAt": "2026-12-29T09:00:00Z",
+      "preview": {
+        "file": "784b3af35d7fbdfae2b668ef.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "OLED-zasloni še niso za vse!",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/clanek/oled-zasloni-se-niso-za-vse/254905/",
+      "publishedAt": "2026-12-29T08:59:59Z",
+      "preview": {
+        "file": "22c3b28b948246096f9fbc5f.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Izšel je januarski Monitor",
@@ -12,94 +100,6 @@
       "publishedAt": "2026-12-28T23:01:00Z",
       "preview": {
         "file": "1d184456db4d46cf593eaa93.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Magnus Carlsen je izgubil krono svetovnega prvaka",
-      "source": "Sportklub",
-      "url": "https://sportklub.si/drugi-sporti/magnus-carlsen-je-izgubil-krono-svetovnega-prvaka/",
-      "publishedAt": "2026-12-28T20:58:08Z",
-      "preview": {
-        "file": "d534d5238ea72e790a78b5a9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Ljubljančani tokrat praznih rok s Štajerske",
-      "source": "Sportklub",
-      "url": "https://sportklub.si/hokej/graz-hk-olimpija-icehl/",
-      "publishedAt": "2026-12-28T20:41:34Z",
-      "preview": {
-        "file": "6b8bdc1026551af00b67858c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Najdaljši zalet vseh časov! Enajstmetrovko izvajal iz “slačilnice”",
-      "source": "Sportklub",
-      "url": "https://sportklub.si/nogomet/najdaljsi-zalet-vseh-casov-enajstmetrovko-izvajal-iz-slacilnice/",
-      "publishedAt": "2026-12-28T19:58:23Z",
-      "preview": {
-        "file": "726752e29fc854c5c11fb190.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Leto 2027 v znamenju kraljice Camille, ki napoveduje prvi samostojni obisk tujine",
-      "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/leto-2027-v-znamenju-kraljice-camille-ki-napoveduje-prvi-samostojni-obisk-tujine/804553",
-      "publishedAt": "2026-12-28T13:44:54Z",
-      "preview": {
-        "file": "35fd1871ed399a229c488f8f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Microsoft izdal novo različico legendarnega ozadja",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/microsoft-izdal-novo-razlicico-legendarnega-ozadja/254949/",
-      "publishedAt": "2026-12-28T13:00:00Z",
-      "preview": {
-        "file": "874768422b3fc7548066ad2e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Kylian Mbappé svetu razkril svojo srčno izbranko Ester Expósito",
-      "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/kylian-mbappe-svetu-razkril-svojo-srcno-izbranko-ester-exposito/804543",
-      "publishedAt": "2026-12-28T12:17:39Z",
-      "preview": {
-        "file": "42de71bbdcc3bb84dfd97327.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Morgan Eastwood o Clintu Eastwoodu: \"Zame je imel v sebi toliko življenja kot drugi očetje\"",
-      "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/morgan-eastwood-o-clintu-eastwoodu-zame-je-imel-v-sebi-toliko-zivljenja-kot-drugi-ocetje/804534",
-      "publishedAt": "2026-12-28T11:05:09Z",
-      "preview": {
-        "file": "8524a4d6005d093be641359a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Nov Teslin avto je brez naročnine neuporaben!",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/nov-teslin-avto-je-brez-narocnine-neuporaben/254943/",
-      "publishedAt": "2026-12-28T09:00:00Z",
-      "preview": {
-        "file": "016c117245c89047540d215e.jpg",
         "source": "og"
       }
     },
