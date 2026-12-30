@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2026-12-29T22:16:53Z",
-  "checkedAt": "2026-12-29T22:16:53Z",
+  "updatedAt": "2026-12-30T02:48:18Z",
+  "checkedAt": "2026-12-30T02:48:18Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Premier: Everton-City a reti bianche, super parata sostituto di Donnarumma",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/premier-everton-city-a-reti-bianche-super-parata-sostituto-di-donnarumma_424eb5b9-8802-4d53-80ee-66f1e2d2a63d.html",
+      "publishedAt": "2026-12-29T22:27:54Z",
+      "preview": {
+        "file": "ecdadd3940c40a9ecc547b0b.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "culture",
       "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
@@ -34,17 +45,6 @@
       "publishedAt": "2026-12-29T19:33:07Z",
       "preview": {
         "file": "d45baff6eb024bca2345b20e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Premier: la scelta di Maresca, Donnarumma fuori dopo gli ultimi errori",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/premier-la-scelta-di-maresca-donnarumma-fuori-dopo-gli-ultimi-errori_39d605bb-7e52-4397-9f49-2d1ecf6ec7e9.html",
-      "publishedAt": "2026-12-29T19:20:18Z",
-      "preview": {
-        "file": "06d7f7112b3822b9ea162fec.jpg",
         "source": "og"
       }
     },

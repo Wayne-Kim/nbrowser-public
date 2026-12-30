@@ -1,61 +1,61 @@
 {
   "version": 1,
   "language": "hr",
-  "updatedAt": "2026-12-29T22:17:45Z",
-  "checkedAt": "2026-12-29T22:17:45Z",
+  "updatedAt": "2026-12-30T02:49:35Z",
+  "checkedAt": "2026-12-30T02:49:35Z",
   "items": [
     {
+      "topic": "technology",
+      "title": "Europa se naoružava jednorozima, a Hrvatska ima Daytonu i Orqu",
+      "source": "Bug",
+      "url": "https://www.bug.hr/startup/europa-se-naoruzava-jednorozima-a-hrvatska-ima-daytonu-i-orqu-65569",
+      "publishedAt": "2026-12-30T00:59:00Z",
+      "preview": {
+        "file": "6fffd1bb7ceeef0a1021aa7f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Napadači upali u Googleovo testno okruženje i ukrali kôd modela Gemini 4 Hydrogen i Carbon",
+      "source": "Bug",
+      "url": "https://www.bug.hr/sigurnost/napadaci-upali-u-googleovo-testno-okruzenje-i-ukrali-kod-modela-gemini-4-65562",
+      "publishedAt": "2026-12-29T22:56:00Z",
+      "preview": {
+        "file": "f3edebd81867769f3f440085.jpg",
+        "source": "og"
+      }
+    },
+    {
       "topic": "sports",
-      "title": "City bez Gvardiola kiksao u borbi za naslov",
+      "title": "Jakirović se nasmijao nakon katastrofe: Vidjet ćemo tko je preživio",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/jakirovic-se-nasmijao-nakon-katastrofe-vidjet-cemo-tko-je-prezivio/2874162.aspx",
+      "publishedAt": "2026-12-29T22:55:50Z",
+      "preview": {
+        "file": "578d993ce3007623a06832b5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Ove brojke najbolje opisuju Jakirovićev debakl",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/jakirovicev-hull-postavio-dva-negativna-rekorda-sezone/2874160.aspx",
+      "publishedAt": "2026-12-29T22:38:00Z",
+      "preview": {
+        "file": "6d3fa047e7d1bcc69de58883.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "VIDEO Debakl Jakirovićevog Hulla",
       "source": "Index.hr",
       "url": "https://www.index.hr/sport/clanak/od-2030-hrvatski-spektakl-u-premier-ligi-vuskovic-starta-jakirovic-pred-cudom/2874017.aspx",
-      "publishedAt": "2026-12-29T22:09:04Z",
+      "publishedAt": "2026-12-29T22:10:02Z",
       "preview": {
         "file": "e6bfdfeee30c61dd20a8571b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Vučić: Čuo sam se s Đokovićem noć prije nego što je podržao studente",
-      "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/vucic-cuo-sam-se-s-djokovicem-noc-prije-nego-sto-je-podrzao-studente/2874158.aspx",
-      "publishedAt": "2026-12-29T22:03:00Z",
-      "preview": {
-        "file": "67bc74b52e1e47508b3f8420.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Klasnić danas zaigrao u Zagrebu. Iza njega su tri transplantacije bubrega",
-      "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/klasnic-danas-zaigrao-u-zagrebu-iza-njega-su-tri-transplantacije-bubrega/2874152.aspx",
-      "publishedAt": "2026-12-29T21:23:00Z",
-      "preview": {
-        "file": "1d57af350f64d9b04cd45c46.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Napadnut i Konzum.hr, netko je došao do dijela podataka korisnika",
-      "source": "Bug",
-      "url": "https://www.bug.hr/sigurnost/napadnut-i-konzumhr-netko-je-dosao-do-dijela-podataka-korisnika-65563",
-      "publishedAt": "2026-12-29T19:07:00Z",
-      "preview": {
-        "file": "5ecc7cd180af58d0707f511b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Microsoft ulaže milijarde u AI, a njegov se šef pita hoće li ljudi od toga živjeti bolje",
-      "source": "Bug",
-      "url": "https://www.bug.hr/umjetna-inteligencija/microsoft-ulaze-milijarde-u-ai-a-njegov-se-sef-pita-hoce-li-ljudi-od-toga-65557",
-      "publishedAt": "2026-12-29T16:50:00Z",
-      "preview": {
-        "file": "73780a167a7aebf4026b5902.jpg",
         "source": "og"
       }
     },

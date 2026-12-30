@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "mr",
-  "updatedAt": "2026-12-29T22:17:59Z",
-  "checkedAt": "2026-12-29T22:17:59Z",
+  "updatedAt": "2026-12-30T02:50:07Z",
+  "checkedAt": "2026-12-30T02:50:07Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Mohammed Shami: संघातून डावलण्यामागे कोच, सिलेक्टरचा हात असतो…राजकारणात एन्ट्री घेताच शमीनं सगळं सांगून टाकलं",
+      "source": "TV9 मराठी",
+      "url": "https://www.tv9marathi.com/sports/mohammed-shami-statement-on-gautam-gambhir-about-out-of-team-after-entry-in-politics-1839692.html",
+      "publishedAt": "2026-12-30T02:16:36Z",
+      "preview": {
+        "file": "70d660d7a1b1fa6a996e727d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Mohammed Shami: मोहम्मद शमीची भाजपमधून इनिंग? या मतदार संघातून लढणार निवडणूक, म्हणाला समजून जा…",
+      "source": "TV9 मराठी",
+      "url": "https://www.tv9marathi.com/sports/cricket-news/team-india-former-faster-bowler-mohammed-shami-will-be-contest-election-from-this-constituency-in-uttar-pradesh-has-he-join-bjp-what-is-his-answer-1839683.html",
+      "publishedAt": "2026-12-30T01:50:07Z",
+      "preview": {
+        "file": "fa016780ec3ff7f5f2ffe66b.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "ऑस्ट्रेलियाची कामगिरी पाहून हुरळून जाऊ नका! दिग्गजानं टीम इंडियाला आधीच सावध केलं, गिल-गंभीरला थेट इशारा",
@@ -12,28 +34,6 @@
       "publishedAt": "2026-12-29T16:49:51Z",
       "preview": {
         "file": "fbc70961a04482ac8d94048d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "वैभव सूर्यवंशीला वर्षाच्या अखेरीस मोठा धक्का! कर्णधार बनताच बिहारचं नशीब पालटेल, अशी होती अपेक्षा; पण मैदानात भलतंच घडलं!",
-      "source": "TV9 मराठी",
-      "url": "https://www.tv9marathi.com/sports/cricket-news/vaibhav-sooryavanshi-faces-major-setback-as-bihar-suffer-seven-consecutive-defeats-in-vijay-hazare-trophy-1839572.html",
-      "publishedAt": "2026-12-29T15:54:40Z",
-      "preview": {
-        "file": "ba03a39dbad7425cdd4c8948.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Viral Story : विकेट मिळताच जल्लोष, पण अचानक सेलिब्रेशनमध्येच दोन खेळाडूंना बाजूला सारलं! मैदानात नेमकं घडलं तरी काय?",
-      "source": "TV9 मराठी",
-      "url": "https://www.tv9marathi.com/photo-gallery/australia-cricket-players-viral-infection-celebration-viral-video-explained-1839567.html",
-      "publishedAt": "2026-12-29T15:31:50Z",
-      "preview": {
-        "file": "e9fa13021bf150fe51357935.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,86 @@
 {
   "version": 1,
   "language": "vi",
-  "updatedAt": "2026-12-29T22:17:14Z",
-  "checkedAt": "2026-12-29T22:17:14Z",
+  "updatedAt": "2026-12-30T02:48:41Z",
+  "checkedAt": "2026-12-30T02:48:41Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Djokovic có cơ hội kiếm tiền thưởng lớn nhất sự nghiệp ở tuổi 39",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/djokovic-co-co-hoi-kiem-tien-thuong-lon-nhat-su-nghiep-o-tuoi-39-100261230082200572.htm",
+      "publishedAt": "2026-12-30T01:37:00Z",
+      "preview": {
+        "file": "4728a3be79a01aa8dbf12b63.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Top 5 kiệt tác định hình manga Nhật Bản hiện đại",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/top-5-kiet-tac-dinh-hinh-manga-nhat-ban-hien-dai-100261229095608855.htm",
+      "publishedAt": "2026-12-30T01:25:00Z",
+      "preview": {
+        "file": "c120a42bfac4d1789831c5af.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Khơi sóng bình minh - Countdown hướng biển đầu tiên của TP.HCM",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/khoi-song-binh-minh-countdown-huong-bien-dau-tien-cua-tphcm-100261230065933209.htm",
+      "publishedAt": "2026-12-30T00:55:00Z",
+      "preview": {
+        "file": "2b15140430a0bcd480c14f3c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "ISS hoàn tất sửa chữa hệ thống làm mát sau 3 chuyến đi bộ ngoài không gian",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/iss-hoan-tat-sua-chua-he-thong-lam-mat-sau-3-chuyen-di-bo-ngoai-khong-gian-100261230071630824.htm",
+      "publishedAt": "2026-12-30T00:50:00Z",
+      "preview": {
+        "file": "5c6863ed02bd4da166ef1a81.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Man United chưa công bố kế hoạch du đấu mùa hè 2027 vì lý do đặc biệt",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/man-united-chua-cong-bo-ke-hoach-du-dau-mua-he-2027-vi-ly-do-dac-biet-100261230063243249.htm",
+      "publishedAt": "2026-12-30T00:24:00Z",
+      "preview": {
+        "file": "ecbac4a2ccb6148bb80134dc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Năm 2027: Mặt trời bị che hơn 6 phút, sau đó 5 ngày tiểu hành tinh 800m bay gần Trái đất",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/nam-2027-mat-troi-bi-che-hon-6-phut-sau-do-5-ngay-tieu-hanh-tinh-800m-bay-gan-trai-dat-100261230051336482.htm",
+      "publishedAt": "2026-12-30T00:23:00Z",
+      "preview": {
+        "file": "0912da5367bd7297e143ea2e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Dự đoán tỉ số Ngoại hạng Anh: Tiếp đà thăng hoa, Man United đánh bại Sunderland",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/du-doan-ti-so-ngoai-hang-anh-tiep-da-thang-hoa-man-united-danh-bai-sunderland-10026122920054238.htm",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "preview": {
+        "file": "facf4478d2ccc7acbc5cf02d.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "travel",
       "title": "Biến lưới vụn thành sản phẩm thời trang thu hút nhiều du khách",
@@ -23,61 +100,6 @@
       "publishedAt": "2026-12-29T13:21:00Z",
       "preview": {
         "file": "c9c0dccf6e775941ea050c87.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "HLV Kim Sang Sik dự kiến ký hợp đồng 3 năm với VFF trong tháng 1-2027",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/hlv-kim-sang-sik-du-kien-ky-hop-dong-3-nam-voi-vff-trong-thang-1-2027-100261229195601721.htm",
-      "publishedAt": "2026-12-29T13:15:00Z",
-      "preview": {
-        "file": "95103ebee0f7fce70959930d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Chủ tịch UEFA gặp chủ tịch VFF, ấn tượng về 2 sân vận động đang xây tại Việt Nam",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/chu-tich-uefa-gap-chu-tich-vff-an-tuong-ve-2-san-van-dong-dang-xay-tai-viet-nam-100261229193621598.htm",
-      "publishedAt": "2026-12-29T12:50:00Z",
-      "preview": {
-        "file": "a7472f52ef2fb8a3a29ed0db.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Messi gửi quà cứu trợ cho các nạn nhân lũ lụt, sau khi nhận được thư từ một cô bé",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/messi-gui-qua-cuu-tro-cho-cac-nan-nhan-lu-lut-sau-khi-nhan-duoc-thu-tu-mot-co-be-100261229192838754.htm",
-      "publishedAt": "2026-12-29T12:43:00Z",
-      "preview": {
-        "file": "0265b7c0912196e1b64b26bd.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Tham quan miễn phí Văn Miếu - Quốc Tử Giám và 16 di tích ở Hà Nội ngày Tết dương lịch",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/tham-quan-mien-phi-van-mieu-quoc-tu-giam-va-16-di-tich-o-ha-noi-ngay-tet-duong-lich-100261229192753482.htm",
-      "publishedAt": "2026-12-29T12:42:00Z",
-      "preview": {
-        "file": "336a053b085f4a8d7e4ff191.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Nghị quyết 80, nhiều phim hơn trăm tỉ vào bình chọn 15 sự kiện tiêu biểu",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nghi-quyet-80-nhieu-phim-hon-tram-ti-vao-binh-chon-15-su-kien-tieu-bieu-10026122919134906.htm",
-      "publishedAt": "2026-12-29T12:39:00Z",
-      "preview": {
-        "file": "744fe6e37a90c201394938cb.jpg",
         "source": "og"
       }
     },
@@ -144,28 +166,6 @@
       "publishedAt": "2026-12-29T08:59:00Z",
       "preview": {
         "file": "56e3090ff34fd0bbd773a3fe.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Não người học cách dùng ngón tay thứ sáu chỉ sau 7 ngày",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nao-nguoi-hoc-cach-dung-ngon-tay-thu-sau-chi-sau-7-ngay-100261229141032613.htm",
-      "publishedAt": "2026-12-29T07:52:00Z",
-      "preview": {
-        "file": "a8734001252d6ec14bd084b8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Lớp phủ mới giúp vải, nhựa vừa chống cháy vừa chống thấm nước",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/lop-phu-moi-giup-vai-nhua-vua-chong-chay-vua-chong-tham-nuoc-100261228131345564.htm",
-      "publishedAt": "2026-12-28T12:02:00Z",
-      "preview": {
-        "file": "622cd203d366832d538af31e.jpg",
         "source": "og"
       }
     },

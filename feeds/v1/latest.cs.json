@@ -1,12 +1,34 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-29T22:17:31Z",
-  "checkedAt": "2026-12-29T22:17:31Z",
+  "updatedAt": "2026-12-30T02:49:18Z",
+  "checkedAt": "2026-12-30T02:49:18Z",
   "items": [
     {
+      "topic": "technology",
+      "title": "Softwarová sklizeň (30. 12. 2026): multiplatformní klient pro SSH",
+      "source": "Root.cz",
+      "url": "https://www.root.cz/clanky/softwarova-sklizen-30-12-2026-multiplatformni-klient-pro-ssh/",
+      "publishedAt": "2026-12-29T23:00:10Z",
+      "preview": {
+        "file": "e1b926c1fdafa04ab0ccc0f8.jpg",
+        "source": "og"
+      }
+    },
+    {
       "topic": "sports",
-      "title": "Tottenham s Kinským jen remizoval s Brightonem",
+      "title": "Švýcary jsme trochu podcenili, přiznal český útočník. Trenér s ním nesouhlasil",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/hokej-u20-ms-soupere-jsme-podcenili-priznal-cesky-utocnik-trener-s-nim-nesouhlasil-5603341",
+      "publishedAt": "2026-12-29T22:26:01Z",
+      "preview": {
+        "file": "e3fd722d58a52c6495ff48ab.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Tottenham s Kinským remizoval. Trenér Manchesteru City nechal brankáře Donnarummu na lavičce",
       "source": "Sport.cz",
       "url": "https://www.sport.cz/clanek/fotbal-premier-league-kinskeho-tottenham-ctvrtou-vyhru-v-rade-nepridal-5603339",
       "publishedAt": "2026-12-29T21:27:24Z",
@@ -17,23 +39,12 @@
     },
     {
       "topic": "sports",
-      "title": "Šlágr první ligy ovládla po nájezdech Jihlava. Rezerva Pardubic přejela Litoměřice",
+      "title": "Další překvapení na šipkařském MS, do osmifinále nepostoupila světová šestka. Končí i Greavesová",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-ceska-1-liga-slagr-prvni-ligy-ovladla-po-najezdech-jihlava-rezerva-pardubic-prejela-litomerice-5603304",
-      "publishedAt": "2026-12-29T20:01:58Z",
+      "url": "https://www.sport.cz/clanek/ostatni-dalsi-velke-prekvapeni-na-sipkarskem-ms-do-osmifinale-nepostoupila-svetova-sestka-5603338",
+      "publishedAt": "2026-12-29T21:08:00Z",
       "preview": {
-        "file": "c30e147a9c1c1f9b1d95af43.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Trest pro libereckého obránce. Za krosček do hlavy dostal stopku",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-extraliga-trest-pro-libereckeho-obrance-za-kroscek-do-hlavy-dostal-stopku-5603253",
-      "publishedAt": "2026-12-29T18:44:49Z",
-      "preview": {
-        "file": "4be3978e26d923d8ec829c32.jpg",
+        "file": "f76775878cfdaeee5364d209.jpg",
         "source": "og"
       }
     },
@@ -45,17 +56,6 @@
       "publishedAt": "2026-12-29T17:00:25Z",
       "preview": {
         "file": "3e75ce69641475aee608a0d6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Opletený USB-C kabel AlzaPower zvládne 100 W, 4K obraz i 20 Gb/s. Nyní zlevnil pod tři stovky!",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/alzapower-alucore-usb-c-100w-20gbps-sleva-alza/",
-      "publishedAt": "2026-12-29T17:00:00Z",
-      "preview": {
-        "file": "11a0776a19716ddbe8caacbb.jpg",
         "source": "og"
       }
     },

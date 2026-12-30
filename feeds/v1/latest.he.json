@@ -1,17 +1,39 @@
 {
   "version": 1,
   "language": "he",
-  "updatedAt": "2026-12-29T22:17:03Z",
-  "checkedAt": "2026-12-29T22:17:03Z",
+  "updatedAt": "2026-12-30T02:48:31Z",
+  "checkedAt": "2026-12-30T02:48:31Z",
   "items": [
     {
       "topic": "sports",
-      "title": "ת\"א אדומה, גם בכדורסל: הפועל ניצחה בדרבי היורוליג בתום דרמה גדולה",
+      "title": "פנרבחצ'ה ניצחה את פנאתינייקוס, ריאל התפרקה",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/israelibasketball/article/rjg9g11bfxg",
-      "publishedAt": "2026-12-29T21:10:07Z",
+      "url": "https://www.ynet.co.il/sport/article/one543133",
+      "publishedAt": "2026-12-29T23:46:50Z",
       "preview": {
-        "file": "314bc471251006e5ae52e36b.jpg",
+        "file": "1d15fc7e9c431bd2f1753c52.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "המגמה ממשיכה: סאות'המפטון נכנעה 3:0 לווסטהאם",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/article/one543064",
+      "publishedAt": "2026-12-29T23:46:40Z",
+      "preview": {
+        "file": "c96bd4e1b558e5f21a1a0386.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "לא עמדה בלחץ: רק 0:0 למנצ'סטר סיטי מול אברטון",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/article/one543142",
+      "publishedAt": "2026-12-29T23:46:27Z",
+      "preview": {
+        "file": "96616258915e8f92b8db952f.jpg",
         "source": "og"
       }
     },
@@ -23,28 +45,6 @@
       "publishedAt": "2026-12-29T20:44:14Z",
       "preview": {
         "file": "0c5c5856fb3beea998f5da9c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "חזרה למסלול: בית\"ר ירושלים ניצחה 0:2 את בני סכנין",
-      "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/israelisoccer/article/b1fb6lbfqe",
-      "publishedAt": "2026-12-29T19:56:19Z",
-      "preview": {
-        "file": "2b273a198feabe4484d82ce7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "קריאות גזעניות, דגל \"כך\" ובובת חזיר עם כאפייה ביציעי בית\"ר ירושלים",
-      "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/israelisoccer/article/hkufzybf7l",
-      "publishedAt": "2026-12-29T18:53:20Z",
-      "preview": {
-        "file": "57c04b933d51d690a13b3951.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2026-12-29T22:17:04Z",
-  "checkedAt": "2026-12-29T22:17:04Z",
+  "updatedAt": "2026-12-30T02:48:32Z",
+  "checkedAt": "2026-12-30T02:48:32Z",
   "items": [
+    {
+      "topic": "games",
+      "title": "Rockstar изменила систему отношений в GTA 6, но официально об этом не рассказала — датамайнер",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171079/rockstar-izmenila-sistemu-otnoshenij-v-gta-6-no-ofitsialno-ob-etom-ne-rasskazala-datamajner/",
+      "publishedAt": "2026-12-30T02:36:13Z",
+      "preview": {
+        "file": "653eee13533b04a3b473bbf3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Полутвердотельная батарея второго поколения емкостью 12 300 мА·ч и шесть лет плавной работы: Vivo раскрыла особенности смартфона Y700 Pro Max",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2026/12/30/polutverdotelnaia-batareia-vtorogo-pokoleniia-emkostiu-12-300-mac-i-sest-let-plavnoi-raboty-vivo-raskryla-osobennosti-smartfona-y700-pro-max.html",
+      "publishedAt": "2026-12-30T02:36:00Z",
+      "preview": {
+        "file": "24466d2724a1fef90d5f4a78.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Учёные создали съедобные батарейки в форме спагетти — они питают медицинские импланты изнутри организма",
@@ -45,28 +67,6 @@
       "publishedAt": "2026-12-29T20:02:00Z",
       "preview": {
         "file": "8c3d23a39180bc07f3bad63c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Чёрная дыра разогнала облака газа почти на 30 световых лет. Астрономы впервые проследили такой выброс у микроквазара",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/29/cernaia-dyra-razognala-oblaka-gaza-pocti-30-svetovyx-let-astronomy-vpervye-prosledili-takoi-vybros-u-mikrokvazara.html",
-      "publishedAt": "2026-12-29T19:53:00Z",
-      "preview": {
-        "file": "2cb6dfbaa430f20bb61d6df5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "EA Sports FC 27 опередила Elden Ring в распродажном чарте Steam",
-      "source": "StopGame",
-      "url": "https://stopgame.ru/newsdata/74030/ea_sports_fc_27_operedila_elden_ring_v_rasprodazhnom_charte_steam",
-      "publishedAt": "2026-12-29T16:55:50Z",
-      "preview": {
-        "file": "ab440db33dcef3df00b6fd09.jpg",
         "source": "og"
       }
     },

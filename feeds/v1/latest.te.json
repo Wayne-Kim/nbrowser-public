@@ -1,18 +1,84 @@
 {
   "version": 1,
   "language": "te",
-  "updatedAt": "2026-12-29T22:18:27Z",
-  "checkedAt": "2026-12-29T22:18:27Z",
+  "updatedAt": "2026-12-30T02:50:39Z",
+  "checkedAt": "2026-12-30T02:50:39Z",
   "items": [
     {
       "topic": "sports",
-      "title": "రోహిత్ శర్మ Vs విరాట్ కోహ్లీ.. 2026లో ఎవరిది పైచేయి? పూర్తి లెక్కలు ఇవే!",
+      "title": "Rewind 2026: ఒకట్రెండు కాదు.. రికార్డుల పుస్తకానికే మెంటలెక్కించిన బుడ్డోడు.. లిస్ట్ చూస్తారా..?",
       "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/videos/sports-videos/rohit-sharma-vs-virat-kohli-who-dominated-odi-cricket-in-2026-video-tv9d-1991034.html",
-      "publishedAt": "2026-12-29T16:19:14Z",
+      "url": "https://tv9telugu.com/sports/cricket-news/vaibhav-sooryavanshi-all-cricket-records-in-2026-ipl-t20i-list-a-u19-1991138.html",
+      "publishedAt": "2026-12-30T02:18:53Z",
       "preview": {
-        "file": "6c513684aa2943b8f37bc303.jpg",
+        "file": "c3f65a2827e64190c6ff1432.jpg",
         "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "రూ. 349 రీఛార్జ్ ప్లాన్ల అసలు నిజం: జియో, ఎయిర్‌టెల్, విలో బెస్ట్ ఏది?",
+      "source": "గిజ్‌బాట్",
+      "url": "https://telugu.gizbot.com/news/best-prepaid-5g-recharge-plans-2026-jio-vs-airtel-vs-vi-comparison-011-51779.html",
+      "publishedAt": "2026-12-30T02:04:20Z",
+      "preview": {
+        "file": "95a85d74a66395eb007e8c04.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "కొడితే 50 లేదా 100.. టీమిండియాలోకి దూసుకొస్తోన్న మరో డేంజరస్ ప్లేయర్.. 18 సిక్సర్లు, 7 ఫోర్లతో సరికొత్త రికార్డ్..!",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/sports/cricket-news/uday-saharan-smashes-18-sixes-breaks-sameer-rizvi-record-in-vijay-hazare-trophy-2026-1991125.html",
+      "publishedAt": "2026-12-30T01:51:25Z",
+      "preview": {
+        "file": "df2e88123cca2c6947d20af4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "ఆంధ్రా స్పెషల్ గోంగూర మటన్.. ఘాటైన పులుపుతో నోరూరించే రుచి!",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/photo-gallery/andhra-style-gongura-mutton-curry-recipe-spicy-and-tangy-traditional-mutton-curry-at-home-1991069.html",
+      "publishedAt": "2026-12-30T01:30:19Z",
+      "preview": {
+        "file": "ab3a450da36f596d68a1de48.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "WTC Final 2027: దక్షిణాఫ్రికా విజయంతో భారత్‌కు బిగ్ షాక్.. ఫైనల్ చేరాలంటే ఆసీస్‌పై ఎన్ని టెస్టులు గెలవాలంటే?",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/sports/cricket-news/india-wtc-final-2027-qualification-scenario-after-south-africa-beat-england-1991104.html",
+      "publishedAt": "2026-12-30T01:19:12Z",
+      "preview": {
+        "file": "a4d6baf719c91367a8d4d675.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "ఓర్నాయనో ఎవర్నీ వదలట్లేదుగా.. గూగుల్ జెమినిపై సైబర్ దాడి.. రెండు ఏఐ మోడళ్ల కోడ్ హ్యాకర్ల చేతికి..",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/technology/google-gemini-ai-cyberattack-hackers-steal-code-of-two-ai-models-1991110.html",
+      "publishedAt": "2026-12-30T01:16:37Z",
+      "preview": {
+        "file": "8035bb436b5a59b7f31decf7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "మినప పిండి కంటే ఈ దోశలు 100 రెట్లు బలం.. ఉదయాన్నే ఒక్కటి తిన్నా చాలు",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/photo-gallery/ragi-dosa-benefits-why-finger-millet-dosa-makes-a-healthy-breakfast-choice-1990990.html",
+      "publishedAt": "2026-12-30T00:30:12Z",
+      "preview": {
+        "file": "961f824156edf7899d487986.jpg",
+        "source": "article"
       }
     },
     {
@@ -27,80 +93,14 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "మీ కారులో ఏసీని మార్చమని చెప్పే సంకేతాలు ఇవే!",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/videos/technology-videos/car-ac-not-cooling-properly-check-the-cabin-air-filter-before-refilling-gas-video-tv9d-1991007.html",
-      "publishedAt": "2026-12-29T15:56:34Z",
-      "preview": {
-        "file": "1df1500c42855b6b836eacde.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "జనవరి 5న వాబుల్ స్పీడ్ 5G ఎంట్రీ: రూ. 15 వేల లోపు దొరుకుతుందా? ఫీచర్లు ఇవే!",
-      "source": "గిజ్‌బాట్",
-      "url": "https://telugu.gizbot.com/mobile/wobble-speed-5g-launch-expected-price-specs-features-2027-011-51771.html",
-      "publishedAt": "2026-12-29T15:37:21Z",
-      "preview": {
-        "file": "baad2286da729fd4c70c0203.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Mashrafe Mortaza: కాలేజీలో లవ్.. 22 ఏళ్లకే పెళ్లి..ఇంట్రెస్టింగ్‎గా బంగ్లాదేశ్ మాజీ కెప్టెన్ ముర్తజా లవ్ స్టోరీ",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/sports/cricket-news/mashrafe-mortaza-love-story-college-romance-that-led-to-marriage-at-22-1990945.html",
-      "publishedAt": "2026-12-29T15:27:36Z",
-      "preview": {
-        "file": "f204b876395e7cc9055ea6f8.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "food",
       "title": "భోజనం చేసిన వెంటనే పడుకుంటున్నారా? ఈ అలవాట్లతో ఆరోగ్యం దెబ్బతినే ప్రమాదం",
       "source": "TV9 తెలుగు",
       "url": "https://tv9telugu.com/photo-gallery/things-to-avoid-after-dinner-at-night-these-common-habits-that-may-affect-your-health-1990970.html",
       "publishedAt": "2026-12-29T15:25:39Z",
       "preview": {
-        "file": "cd586d199618289d824d1de1.jpg",
+        "file": "bdb8658812fef628b5ac769f.jpg",
         "source": "article"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "కొత్త ఏడాది వేడుకల్లో స్వీట్ మ్యాజిక్.. రోజ్ రసమలై ఫిర్నీతో అందరినీ ఫిదా చేసేయండి!",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/photo-gallery/new-year-special-rose-rasmalai-phirni-recipe-creamy-and-delicious-glass-jar-dessert-at-home-1990766.html",
-      "publishedAt": "2026-12-29T14:56:37Z",
-      "preview": {
-        "file": "0b6f66653c89e2cba3e12a3c.jpg",
-        "source": "article"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "షమీ పొలిటికల్ ఎంట్రీతో సంచలన ట్విస్ట్..! పోటీకి సిద్ధమవుతున్న షమీ మాజీ భార్య హసీన్ జహాన్?",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/national/hasin-jahan-may-challenge-mohammed-shami-in-uttar-pradesh-assembly-elections-2027-1990940.html",
-      "publishedAt": "2026-12-29T14:47:36Z",
-      "preview": {
-        "file": "ee20e21b9952b690b096a506.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Pizza Bites Recipe: ఒక్కటి తింటే ఇంకోటి అడుగుతారు.. న్యూ ఇయర్ కోసం ఈ పిజ్జా బైట్స్ ట్రై చేయండి!",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/lifestyle/food/easy-homemade-pizza-bites-recipe-for-new-year-party-details-in-telugu-1990808.html",
-      "publishedAt": "2026-12-29T12:01:51Z",
-      "preview": {
-        "file": "bac8ff2ee11e39a93ae18d22.jpg",
-        "source": "og"
       }
     },
     {

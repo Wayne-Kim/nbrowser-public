@@ -1,17 +1,28 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-29T22:18:35Z",
-  "checkedAt": "2026-12-29T22:18:35Z",
+  "updatedAt": "2026-12-30T02:50:47Z",
+  "checkedAt": "2026-12-30T02:50:47Z",
   "items": [
     {
       "topic": "technology",
-      "title": "گلکسی استودیو؛ هدفون دورگوشی سامسونگ پیش از رونمایی لو رفت",
+      "title": "سقوط ۷۹ درصدی فروش؛ آینده‌ی شاسی‌بلند برقی شورولت در هاله‌ای از ابهام است",
       "source": "زومیت",
-      "url": "https://www.zoomit.ir/headset/474025-samsung-galaxy-studio-buds-active-leak/",
-      "publishedAt": "2026-12-29T21:40:00Z",
+      "url": "https://www.zoomit.ir/car/473987-chevy-blazer-ev-future-uncertain/",
+      "publishedAt": "2026-12-30T02:30:00Z",
       "preview": {
-        "file": "d79e186994225703fb202a9b.jpg",
+        "file": "25116bfffc539386b553b0e0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "پلی‌استیشن ۴ هنوز شگفتی می‌آفریند؛ اجرای بازی‌ها با خروجی ۱۲۰ هرتز",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/gaming/473968-ps4-modders-hit-120-fps/",
+      "publishedAt": "2026-12-29T23:15:00Z",
+      "preview": {
+        "file": "61c300ff2fea3c3c7c8bfe59.jpg",
         "source": "og"
       }
     },
@@ -34,17 +45,6 @@
       "publishedAt": "2026-12-29T20:35:33Z",
       "preview": {
         "file": "d281278cac62cdee7153c13d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "جهان اولیه شاید میزبان «ماشین‌های زمان» ناپایدار بوده است",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/space/474082-early-universe-time-machines/",
-      "publishedAt": "2026-12-29T20:25:00Z",
-      "preview": {
-        "file": "f0fad9d6849d2def16c8656f.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-29T22:18:24Z",
-  "checkedAt": "2026-12-29T22:18:24Z",
+  "updatedAt": "2026-12-30T02:50:37Z",
+  "checkedAt": "2026-12-30T02:50:37Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Efter iskaoset – USA vann gruppfinalen mot Finland",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/ishockey/efter-iskaoset-usa-vann-gruppfinalen-mot-finland",
+      "publishedAt": "2026-12-29T23:39:27Z",
+      "preview": {
+        "file": "606a54998cfd541f5ebcba9c.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "AIK föll mot Vimmerby – efter hattrick från Lejon",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-29T20:41:52Z",
       "preview": {
         "file": "fc9e30e82425eebb5aff2cbc.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Skellefteås damer gjorde det igen – när Luleåspelarna tappade huvudet",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/skellefteas-damer-gjorde-det-igen-nar-luleaspelarna-tappade-huvudet",
-      "publishedAt": "2026-12-29T20:05:58Z",
-      "preview": {
-        "file": "166dcbb23b74b933a4cf13f0.jpg",
         "source": "og"
       }
     },

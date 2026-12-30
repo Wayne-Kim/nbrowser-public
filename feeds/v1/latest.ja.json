@@ -1,17 +1,61 @@
 {
   "version": 1,
   "language": "ja",
-  "updatedAt": "2026-12-29T22:16:23Z",
-  "checkedAt": "2026-12-29T22:16:23Z",
+  "updatedAt": "2026-12-30T02:47:35Z",
+  "checkedAt": "2026-12-30T02:47:35Z",
   "items": [
     {
       "topic": "technology",
-      "title": "これが「サコッシュの最適解」。ガバッと開く構造はそのままに、別注カラーを作りました",
+      "title": "厨二心くすぐる「装備品」。腕時計が見えるリストウォーマーが都会の冬に重宝した",
       "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2612-bitplay-gizmart-sacoche-custom-color/",
-      "publishedAt": "2026-12-29T22:00:00Z",
+      "url": "https://www.gizmodo.jp/article/2612-octa-fleece-wrist-gaiter-review/",
+      "publishedAt": "2026-12-30T02:15:00Z",
       "preview": {
-        "file": "1c6b8724a3134b2f086b4892.jpg",
+        "file": "7b4e6dcb02edc738d0eab88b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "【お正月】フライパンで簡単！失敗しない「伊達巻」",
+      "source": "オレンジページ",
+      "url": "https://www.orangepage.net/opeditor/theme/362885",
+      "publishedAt": "2026-12-30T02:00:00Z",
+      "preview": {
+        "file": "ec1039f8c5549258f820a103.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "えっ、来年のiPhoneはさらにデカくなるかもって…マジ？",
+      "source": "ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/2612-iphone-20-pro-larger-size/",
+      "publishedAt": "2026-12-30T01:30:00Z",
+      "preview": {
+        "file": "b677a78d3b49d90e638a989e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "惚れ込んだNIKEのランニングシューズをおかわり。体が重い日も弾む力で走れる相棒",
+      "source": "ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/nike_vomero-plus_review/",
+      "publishedAt": "2026-12-30T01:00:00Z",
+      "preview": {
+        "file": "f3a0d80ebf04cea6ebe24eb0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "フィジカルAI、企業はどう備える AI白書が1月12日に会員セミナー",
+      "source": "MITテクノロジーレビュー",
+      "url": "https://www.technologyreview.jp/s/397005/ai-white-paper-seminar-vol-1/",
+      "publishedAt": "2026-12-29T22:30:26Z",
+      "preview": {
+        "file": "8ff739e438eb018c7626bc29.jpg",
         "source": "og"
       }
     },
@@ -34,39 +78,6 @@
       "publishedAt": "2026-12-29T21:00:00Z",
       "preview": {
         "file": "68eaa01027f34b7be6d45f4e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "柚木麻子、今年はフライドチキンをやめた。大量のパレスチナ・オリーブオイルで揚げる小林カツ代の『鶏の丸揚げ』",
-      "source": "オレンジページ",
-      "url": "https://www.orangepage.net/life-style/series-life-style/yuzuki/360021",
-      "publishedAt": "2026-12-29T21:00:00Z",
-      "preview": {
-        "file": "e2b3b7db148828cebc2f9bf6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "「戻る」ボタンを押しても戻れないサイト、なくなりました",
-      "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2612-google-back-button-hijacking-penalty/",
-      "publishedAt": "2026-12-29T13:00:00Z",
-      "preview": {
-        "file": "26ffa01b204f765969cb0fcc.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "テンション爆上がり。2026年、“新しい風”を感じたランニングギア",
-      "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2026-running-gear_trends/",
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "preview": {
-        "file": "6e6014a8a0db7640bb110d23.jpg",
         "source": "og"
       }
     },
@@ -232,17 +243,6 @@
       "publishedAt": "2026-12-24T21:58:34Z",
       "preview": {
         "file": "072405517bbd588b3703fb9c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "AIの変化に社会は追いつけるか、新著から読むテクノロジー史の教訓",
-      "source": "MITテクノロジーレビュー",
-      "url": "https://www.technologyreview.jp/s/396715/ai-is-giving-people-an-extreme-case-of-future-shock/",
-      "publishedAt": "2026-12-24T21:51:13Z",
-      "preview": {
-        "file": "b8925d1f1c8cb10961b7278e.jpg",
         "source": "og"
       }
     },

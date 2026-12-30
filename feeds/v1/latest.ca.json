@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "ca",
-  "updatedAt": "2026-12-29T22:17:30Z",
-  "checkedAt": "2026-12-29T22:17:30Z",
+  "updatedAt": "2026-12-30T02:49:17Z",
+  "checkedAt": "2026-12-30T02:49:17Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "De Males Herbes i sotabosc al sector editorial en català",
+      "source": "VilaWeb",
+      "url": "https://www.vilaweb.cat/noticies/de-males-herbes-i-sotabosc-en-el-sector-editorial-en-catala/",
+      "publishedAt": "2026-12-29T20:40:05Z",
+      "preview": {
+        "file": "143f0ea05c2c8b2d012e4c39.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "culture",
       "title": "[VÍDEO] Fermín López encoratja els joves a parlar català sense por: “Atreveix-t’hi, perquè és com més se n’aprèn”",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-29T15:04:33Z",
       "preview": {
         "file": "d1fd27b1209fa729e50f0434.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Entitats de defensa del català, l’èuscar, el gallec i l’asturià demanen de no prohibir-ne l’ús al congrés espanyol",
-      "source": "VilaWeb",
-      "url": "https://www.vilaweb.cat/noticies/entitats-de-defensa-del-catala-leuscar-el-gallec-i-lasturia-demanen-de-no-prohibir-ne-lus-al-congres-espanyol/",
-      "publishedAt": "2026-12-29T10:27:28Z",
-      "preview": {
-        "file": "ffc3c3f55de11d905c472cf2.jpg",
         "source": "og"
       }
     },

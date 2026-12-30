@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "zh-Hans",
-  "updatedAt": "2026-12-29T22:16:26Z",
-  "checkedAt": "2026-12-29T22:16:26Z",
+  "updatedAt": "2026-12-30T02:47:41Z",
+  "checkedAt": "2026-12-30T02:47:41Z",
   "items": [
     {
-      "topic": "technology",
-      "title": "Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/049/438.htm",
-      "publishedAt": "2026-12-29T16:05:36Z",
+      "topic": "games",
+      "title": "面对AI反对声浪，一名独立游戏开发者依然态度强硬",
+      "source": "IGN 中国",
+      "url": "https://www.ign.com.cn/marbles-on-stream/65034/mian-dui-aifan-dui-sheng-lang-yi-ming-du-li-you-xi-kai-fa-zhe-yi-ran-tai-du-qiang-ying",
+      "publishedAt": "2026-12-30T02:32:47Z",
       "preview": {
-        "file": "4a8ec30e9cddc05f15efc6ad.jpg",
+        "file": "37be4cf859d68834772f11a4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "荣耀平板 X10 Note 开售：7.5 英寸屏、9000mAh 电池加持，国补到手 1614.15 元起",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/049/482.htm",
+      "publishedAt": "2026-12-30T02:19:21Z",
+      "preview": {
+        "file": "7c0b707cfeca06d815d88da2.jpg",
         "source": "article"
       }
     },
     {
       "topic": "technology",
-      "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
+      "title": "七彩虹 1kg 轻薄本源 Air 14 Pro 开卖：搭载 Ultra 7 256V，6299 元起",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/049/437.htm",
-      "publishedAt": "2026-12-29T15:59:42Z",
+      "url": "https://www.ithome.com/1/049/481.htm",
+      "publishedAt": "2026-12-30T02:18:40Z",
       "preview": {
-        "file": "031fd4f03b113338bc25dd3e.jpg",
+        "file": "96d3fd6744db4aa31d795983.jpg",
         "source": "article"
       }
     },
     {
       "topic": "technology",
-      "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片",
+      "title": "微软新研究让 AI 学会自己“招兵买马”，147 个智能体狂肝 3 小时写赢世界冠军方案",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/049/436.htm",
-      "publishedAt": "2026-12-29T15:43:55Z",
+      "url": "https://www.ithome.com/1/049/480.htm",
+      "publishedAt": "2026-12-30T02:16:55Z",
       "preview": {
-        "file": "f93ced11ab8996fc93498099.jpg",
+        "file": "269ca5ec9ffb2099fc10b455.jpg",
         "source": "article"
       }
     },
     {
       "topic": "games",
-      "title": "《雷顿教授与蒸汽新世界》评测",
+      "title": "《战锤40K：黑暗异端》确认延期一个月，2027年2月25日发售",
       "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/professor-layton-and-the-new-world-of-steam/65023/lei-dun-jiao-shou-yu-zheng-qi-xin-shi-jie-ping-ce",
-      "publishedAt": "2026-12-29T10:40:58Z",
+      "url": "https://www.ign.com.cn/warhammer-40000-dark-heresy/65033/zhan-chui-40khei-an-yi-duan-que-ren-yan-qi-yi-ge-yue-2027nian-2yue-25ri-fa-shou",
+      "publishedAt": "2026-12-30T02:14:02Z",
       "preview": {
-        "file": "6090bdb3bbcaab7599697b6a.jpg",
+        "file": "6acf14f6b9e8e64d619cdb78.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "《勇者斗恶龙 怪物仙境4 枯木国的碧安卡与芙萝拉》评测",
+      "title": "卡莉·史派妮称《艾尔登法环》电影具有“林奇式”风格",
       "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/topic/65022/yong-zhe-dou-e-long-guai-wu-xian-jing-4-ku-mu-guo-de-bi-an-qia-yu-fu-luo-la-ping-ce",
-      "publishedAt": "2026-12-29T09:33:17Z",
+      "url": "https://www.ign.com.cn/elden-ring/65031/qia-li-shi-pai-ni-cheng-ai-er-deng-fa-huan-dian-ying-ju-you-lin-qi-shi-feng-ge",
+      "publishedAt": "2026-12-30T01:55:36Z",
       "preview": {
-        "file": "e902e25a1c2e9faafbb407bb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "2027年PlayStation有哪些内容值得期待",
-      "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/playstation-5/65021/2027nian-playstationyou-na-xie-nei-rong-zhi-de-qi-dai",
-      "publishedAt": "2026-12-29T03:33:10Z",
-      "preview": {
-        "file": "18b37addcbc1e305a1fec8d5.jpg",
+        "file": "9bb9e776a8e8f02f8500a44c.jpg",
         "source": "og"
       }
     },

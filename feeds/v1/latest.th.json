@@ -1,17 +1,39 @@
 {
   "version": 1,
   "language": "th",
-  "updatedAt": "2026-12-29T22:17:12Z",
-  "checkedAt": "2026-12-29T22:17:12Z",
+  "updatedAt": "2026-12-30T02:48:38Z",
+  "checkedAt": "2026-12-30T02:48:38Z",
   "items": [
     {
       "topic": "sports",
-      "title": "เปิดปฏิทินใหม่! PMYC วางโปรแกรมดวลแข้ง 4 Stage จากรอบอำเภอสู่เวทีชิงแชมป์ประเทศ เริ่ม 9 ม.ค.",
+      "title": "มาเรสก้าพอใจ 1 แต้ม ชี้ให้เล่นดีทุก 3 วันเป็นเรื่องยาก ชมรุลลี่เฝ้าเสายอดเยี่ยม",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/footballlocal/news_6030982",
-      "publishedAt": "2026-12-29T17:05:45Z",
+      "url": "https://www.matichon.co.th/sport/footballinter/news_6031275",
+      "publishedAt": "2026-12-30T01:00:09Z",
       "preview": {
-        "file": "ce328998db2b8063f8a9952d.jpg",
+        "file": "51801e4ab0f388938246af69.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "‘แมน ซิตี้’ บุกเจ๊า ‘เอฟเวอร์ตัน’ สุดจืด 0-0 ขยับไล่ตามจ่าฝูงอาร์เซน่อล 3 แต้ม",
+      "source": "มติชน",
+      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6031205",
+      "publishedAt": "2026-12-29T23:32:08Z",
+      "preview": {
+        "file": "e9643747a953539112ac9aab.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "10 โมเมนต์ประทับใจ กีฬาไทยตลอดปี 2569",
+      "source": "มติชน",
+      "url": "https://www.matichon.co.th/sport/sportscoop/news_6030771",
+      "publishedAt": "2026-12-29T23:00:04Z",
+      "preview": {
+        "file": "9cca6e1f7286e6281f3d79ee.jpg",
         "source": "og"
       }
     },
@@ -45,28 +67,6 @@
       "publishedAt": "2026-12-29T15:04:08Z",
       "preview": {
         "file": "62d8d7e9d5061a055cec138e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ตำนานมวยโลกบุกไทย! ฟลอยด์ เมย์เวทเทอร์ จูเนียร์ ถึงไทยแจกลายเซ็นสุดเป็นกันเอง ก่อนระเบิดศึกใหญ่",
-      "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/boxing/news_6030957",
-      "publishedAt": "2026-12-29T15:00:50Z",
-      "preview": {
-        "file": "9ca92841cadb77e7973cac50.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "กลุ่มพลังใหม่จัดตั้งสนามมวย และยิมฝึกซ้อม ลาวโกลด์สปอร์ต ที่กรุงเวียงจันทน์",
-      "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/boxing/news_6030931",
-      "publishedAt": "2026-12-29T13:00:20Z",
-      "preview": {
-        "file": "611bd7fc4daf643ed9e3c187.jpg",
         "source": "og"
       }
     },

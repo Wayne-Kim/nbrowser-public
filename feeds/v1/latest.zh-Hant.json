@@ -1,9 +1,64 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2026-12-29T22:16:27Z",
-  "checkedAt": "2026-12-29T22:16:27Z",
+  "updatedAt": "2026-12-30T02:48:02Z",
+  "checkedAt": "2026-12-30T02:48:02Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "數學猜想證明從「一生一事」變「批量生產」，2027 數學領域如何轉變？",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/30/math-conjecture-theorem-ai/",
+      "publishedAt": "2026-12-30T02:47:49Z",
+      "preview": {
+        "file": "051e90f6d5b849a8b30eb664.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "狂言 AI 終將超越人類、狠批自家團隊「一團糟」，Meta 首席 AI 長私下錄音曝光急致歉",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/30/frank-wang-slaps-mark-zuckerberg/",
+      "publishedAt": "2026-12-30T02:40:32Z",
+      "preview": {
+        "file": "9d21262f814ef33fee7590e7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Valve公開Steam 2026年暢銷遊戲《惡靈古堡 安魂曲》、《赤血沙漠》、《極限競速地平線6》雙料白金",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84286/steam-best-of-2026-top-sellers-new-releases-most-played-steam-machine",
+      "publishedAt": "2026-12-30T02:34:19Z",
+      "preview": {
+        "file": "0c344b745705bf81ce187c5e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "越南加密貨幣揮別灰色地帶，發首張交易所牌照引外資",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/30/vietnam-crypto-gray-area-first-exchange-license-foreign-investment/",
+      "publishedAt": "2026-12-30T02:30:41Z",
+      "preview": {
+        "file": "4104d026e054fe8b12ea7bd4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "抗生素飼養的倒數計時：動物健康即是人類健康 無抗飼養不再是選擇題",
+      "source": "食力",
+      "url": "https://www.foodnext.net/science/technology/paper/6971037632",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "preview": {
+        "file": "79c1ce668fdf28970f5ac297.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "games",
       "title": "大阪寶可夢中心2027年2月停業搬遷，3月重新開幕",
@@ -12,50 +67,6 @@
       "publishedAt": "2026-12-29T19:55:59Z",
       "preview": {
         "file": "d97078c1283129c6b48298ef.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "傳Intel暫無計畫推出代號Druid的Xe4架構遊戲顯卡",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84284/intel-reportedly-has-no-plans-for-arc-xe4-druid-gaming-gpus",
-      "publishedAt": "2026-12-29T19:24:10Z",
-      "preview": {
-        "file": "ecc618533286839fb2d4e50f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "世界最小聖誕樹只有一個分子，39 個碳原子拼出「聖誕烯」",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/29/christmascene/",
-      "publishedAt": "2026-12-29T14:10:41Z",
-      "preview": {
-        "file": "31a65a335cd868e5415b9a8f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
-      "publishedAt": "2026-12-29T10:50:28Z",
-      "preview": {
-        "file": "ceff2f91a1779bf4a6906d6b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "白宮指北京利用古巴為據點，監控美國敏感軍事通信和活動",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/29/white-house-beijing-cuba-base-monitor-us-military-communications/",
-      "publishedAt": "2026-12-29T10:40:13Z",
-      "preview": {
-        "file": "33c2294c8d31cfef449e09b7.jpg",
         "source": "og"
       }
     },
@@ -78,17 +89,6 @@
       "publishedAt": "2026-12-29T00:00:00Z",
       "preview": {
         "file": "812b39a87fab7677b04c0267.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "印度調味醬半年2批違規、不合格率4.8％皆因蘇丹色素！秘魯鮮藍莓也驗出違規農藥 涉事進口商改為100％逐批查驗",
-      "source": "食力",
-      "url": "https://www.foodnext.net/news/newssafe/paper/6971221837",
-      "publishedAt": "2026-12-29T00:00:00Z",
-      "preview": {
-        "file": "d0afba715e3654e19b0fe98a.jpg",
         "source": "og"
       }
     },

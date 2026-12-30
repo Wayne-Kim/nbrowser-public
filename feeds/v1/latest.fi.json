@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "fi",
-  "updatedAt": "2026-12-29T22:17:40Z",
-  "checkedAt": "2026-12-29T22:17:40Z",
+  "updatedAt": "2026-12-30T02:49:30Z",
+  "checkedAt": "2026-12-30T02:49:30Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "”Liigassa se olisi ainakin hylätty” – Jere Somervuori hämmästeli tuomareiden ratkaisua ja tunnelmoi historiallista ketjua",
+      "source": "Yle Urheilu",
+      "url": "https://yle.fi/a/74-20264417?origin=rss",
+      "publishedAt": "2026-12-30T01:45:37Z",
+      "preview": {
+        "file": "b7ea82c68133f9d7f80c8190.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Anthony Davis siirtyy Golden Stateen, Draymond Green Washingtoniin NBA-jättikaupassa",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-29T19:44:55Z",
       "preview": {
         "file": "b99e80eceac5b43ddfa266ae.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Nuoret Leijonat Somervuoren maalilla tasatilanteessa – Yle seuraa lohkon kärkipeliä USA:ta vastaan",
-      "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20264410?origin=rss",
-      "publishedAt": "2026-12-29T19:27:14Z",
-      "preview": {
-        "file": "43a9ae0910b7f9048bc43e09.jpg",
         "source": "og"
       }
     },

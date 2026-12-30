@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "de",
-  "updatedAt": "2026-12-29T22:16:35Z",
-  "checkedAt": "2026-12-29T22:16:35Z",
+  "updatedAt": "2026-12-30T02:48:10Z",
+  "checkedAt": "2026-12-30T02:48:10Z",
   "items": [
     {
       "topic": "sports",
@@ -171,23 +171,23 @@
     },
     {
       "topic": "travel",
-      "title": "Winterwandern: Fünf Routen für ein verlängertes Wochenende im Schnee",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2",
-      "publishedAt": "2026-12-19T04:30:00Z",
-      "preview": {
-        "file": "282e7353572f7faa1677bb62.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
       "title": "Weihnachtsgeschenke: Acht Reise-Bücher für Fernweh unter 50 Euro",
       "source": "DER SPIEGEL",
       "url": "https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro-a-21775c2e-81bb-4592-8505-9412e6f5e07a",
       "publishedAt": "2026-12-19T04:30:00Z",
       "preview": {
         "file": "fdb3eb06634d1dd90f314c86.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Winterwandern: Fünf Routen für ein verlängertes Wochenende im Schnee",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2",
+      "publishedAt": "2026-12-19T04:30:00Z",
+      "preview": {
+        "file": "282e7353572f7faa1677bb62.jpg",
         "source": "og"
       }
     },

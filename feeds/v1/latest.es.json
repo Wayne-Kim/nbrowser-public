@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "es",
-  "updatedAt": "2026-12-29T22:16:40Z",
-  "checkedAt": "2026-12-29T22:16:40Z",
+  "updatedAt": "2026-12-30T02:48:13Z",
+  "checkedAt": "2026-12-30T02:48:13Z",
   "items": [
+    {
+      "topic": "nature",
+      "title": "Una red de escucha con inteligencia artificial busca revelar cómo la fauna del Pantanal se afecta con el cambio climático",
+      "source": "Mongabay",
+      "url": "https://es.mongabay.com/short-article/2026/12/red-escucha-inteligencia-artificial-revelar-fauna-pantanal-afecta-cambio-climatico/",
+      "publishedAt": "2026-12-29T23:20:13Z",
+      "preview": {
+        "file": "1ab5a89d7767fe556ac1cbac.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "games",
       "title": "Una escena de Minority Report con Tom Cruise dio origen a uno de los juegos cozy más originales de los últimos años",
@@ -111,17 +122,6 @@
       "publishedAt": "2026-12-29T16:40:48Z",
       "preview": {
         "file": "d085bba4dad7041c9b1c495c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Ecuador: tormentas vinculadas a El Niño causaron 108 muertes y siguen desbordando ríos",
-      "source": "Mongabay",
-      "url": "https://es.mongabay.com/short-article/2026/12/ecuador-tormentas-el-nino-causaron-muertes-siguen-desbordando-rios/",
-      "publishedAt": "2026-12-29T14:00:42Z",
-      "preview": {
-        "file": "e9fba7fc79fcd0b3e4643d57.jpg",
         "source": "og"
       }
     },

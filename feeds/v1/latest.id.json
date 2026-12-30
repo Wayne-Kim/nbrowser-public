@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "id",
-  "updatedAt": "2026-12-29T22:17:27Z",
-  "checkedAt": "2026-12-29T22:17:27Z",
+  "updatedAt": "2026-12-30T02:48:51Z",
+  "checkedAt": "2026-12-30T02:48:51Z",
   "items": [
+    {
+      "topic": "nature",
+      "title": "Catatan Akhir Tahun: Harapan Keadilan di Tengah Krisis Lingkungan",
+      "source": "Mongabay Indonesia",
+      "url": "https://mongabay.co.id/2026/12/30/catatan-akhir-tahun-harapan-keadilan-di-tengah-krisis-lingkungan/",
+      "publishedAt": "2026-12-30T01:31:55Z",
+      "preview": {
+        "file": "3bc8bcd9366c40d871d4970e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Quoll, “Harimau” Papua Bertubuh Mungil yang Sering Dianggap Hama Ayam",
+      "source": "Mongabay Indonesia",
+      "url": "https://mongabay.co.id/2026/12/30/quoll-harimau-papua-bertubuh-mungil-yang-sering-dianggap-hama-ayam/",
+      "publishedAt": "2026-12-30T01:23:50Z",
+      "preview": {
+        "file": "651523540205e14b752654a7.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "nature",
       "title": "Cerita Komunitas Dayak Desa Berdaulat Hidup dari Jaga Hutan",
@@ -12,28 +34,6 @@
       "publishedAt": "2026-12-29T14:06:31Z",
       "preview": {
         "file": "4affb9442e1c558cb0530781.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Dari Leluhur untuk Konservasi: Kisah Hutan Kelekak yang Bertahan di Pulau Timah",
-      "source": "Mongabay Indonesia",
-      "url": "https://mongabay.co.id/2026/12/29/dari-leluhur-untuk-konservasi-kisah-hutan-kelekak-yang-bertahan-di-pulau-timah/",
-      "publishedAt": "2026-12-29T08:38:14Z",
-      "preview": {
-        "file": "ebd7e4e5c2bdce1d2b32fdd7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Misteri Hiu Hantu yang Jarang Terlihat Manusia",
-      "source": "Mongabay Indonesia",
-      "url": "https://mongabay.co.id/2026/12/29/misteri-hiu-hantu-yang-jarang-terlihat-manusia/",
-      "publishedAt": "2026-12-29T06:03:58Z",
-      "preview": {
-        "file": "a28c0ab8b5ab973a826b8023.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "kn",
-  "updatedAt": "2026-12-29T22:17:53Z",
-  "checkedAt": "2026-12-29T22:17:53Z",
+  "updatedAt": "2026-12-30T02:50:03Z",
+  "checkedAt": "2026-12-30T02:50:03Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "RCB ಹುಡುಗನ ಮಿಂಚಿನ ದಾಳಿಯಿಂದ ಕರ್ನಾಟಕಕ್ಕೆ ರೋಚಕ ಜಯ",
+      "source": "TV9 ಕನ್ನಡ",
+      "url": "https://tv9kannada.com/sports/cricket-news/rcb-all-rounder-manvanth-kumar-powers-karnataka-to-thrilling-win-over-odisha-1278764.html",
+      "publishedAt": "2026-12-30T02:41:02Z",
+      "preview": {
+        "file": "ecc21bdc47a7305b4b249486.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "ಜನವರಿ 1 ರಿಂದ ಸಿಮ್-ಬೈಂಡಿಂಗ್: ನಿಮ್ಮ ವಾಟ್ಸಾಪ್, ಮೆಸೇಜಿಂಗ್ ಆಪ್‌ಗಳು ಬ್ಲಾಕ್ ಆಗದಿರಲು ಇಂದೇ ಈ ಕೆಲಸ ಮಾಡಿ!",
+      "source": "ಗಿಜ್‌ಬಾಟ್",
+      "url": "https://kannada.gizbot.com/mobile/sim-binding-rule-india-2027-prevent-whatsapp-messaging-app-account-blocks-011-53247.html",
+      "publishedAt": "2026-12-30T02:22:13Z",
+      "preview": {
+        "file": "03671301e2bf1f9ae531e591.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "ಸಚಿನ್ ವಿಶ್ವ ದಾಖಲೆಯತ್ತ ಜೋ ರೂಟ್ ದಾಪುಗಾಲು!",
+      "source": "TV9 ಕನ್ನಡ",
+      "url": "https://tv9kannada.com/photo-gallery/cricket-photos/joe-root-closes-in-on-sachin-tendulkars-all-time-test-runs-record-1278770.html",
+      "publishedAt": "2026-12-30T02:16:10Z",
+      "preview": {
+        "file": "57f2b5a537d5b419bc5919a0.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "ರಾತ್ರಿ ಕದ್ದು ಮುಚ್ಚಿ ಹೊರಹೋಗುತ್ತಿದ್ದ ಅಭಿಷೇಕ್; ಯುವರಾಜ್ ಕೊಟ್ಟ ಶಿಕ್ಷೆ ಕೇಳಿದ್ರೆ ಶಾಕ್ ಆಗ್ತೀರಾ",
@@ -12,17 +45,6 @@
       "publishedAt": "2026-12-29T17:05:33Z",
       "preview": {
         "file": "fd62486d4ae217b9901d9619.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ರಾಜಕೀಯ ಅಖಾಡಕ್ಕೆ ಮೊಹಮ್ಮದ್ ಶಮಿ ಎಂಟ್ರಿ; ಪತಿ ವಿರುದ್ಧವೇ ಸ್ಪರ್ಧಿಸಲು ಹಸೀನ್ ಜಹಾನ್ ಸಿದ್ಧತೆ",
-      "source": "TV9 ಕನ್ನಡ",
-      "url": "https://tv9kannada.com/sports/cricket-news/mohammed-shami-political-debut-wife-rivalry-up-polls-1278698.html",
-      "publishedAt": "2026-12-29T16:10:20Z",
-      "preview": {
-        "file": "1ac297dfb6b0cae8dc7c3c92.jpg",
         "source": "og"
       }
     },
@@ -45,28 +67,6 @@
       "publishedAt": "2026-12-29T15:46:11Z",
       "preview": {
         "file": "2b8752cd6b81d158b56648c5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Nothing Phone (4c) vs Vivo Y32 5G: 8,000mAh ಬ್ಯಾಟರಿ ಬೇಕಾ ಅಥವಾ ಕ್ಲೀನ್ ಸಾಫ್ಟ್‌ವೇರ್? ಯಾವುದು ಬೆಸ್ಟ್?",
-      "source": "ಗಿಜ್‌ಬಾಟ್",
-      "url": "https://kannada.gizbot.com/mobile/nothing-phone-4c-vs-vivo-y32-5g-comparison-2027-011-53243.html",
-      "publishedAt": "2026-12-29T15:46:11Z",
-      "preview": {
-        "file": "216aa15199be37abe239269e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ವಿಜಯ್ ಹಜಾರೆ ಟ್ರೋಫಿ ನಾಕೌಟ್ ಫೈಟ್‌ಗೆ ವೇದಿಕೆ ಸಜ್ಜು; ಯಾವ ತಂಡಕ್ಕೆ ಯಾರು ಎದುರಾಳಿ?",
-      "source": "TV9 ಕನ್ನಡ",
-      "url": "https://tv9kannada.com/sports/cricket-news/vijay-hazare-trophy-quarterfinals-teams-schedule-top-performers-1278685.html",
-      "publishedAt": "2026-12-29T15:11:33Z",
-      "preview": {
-        "file": "432189796d52aac20912046a.jpg",
         "source": "og"
       }
     },

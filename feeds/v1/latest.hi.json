@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "hi",
-  "updatedAt": "2026-12-29T22:17:26Z",
-  "checkedAt": "2026-12-29T22:17:26Z",
+  "updatedAt": "2026-12-30T02:48:49Z",
+  "checkedAt": "2026-12-30T02:48:49Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "कौन है इंग्लैंड क्रिकेट का वो ‘नामचीन शख्स’, जिस पर लगा यौन-उत्पीड़न का आरोप? हो सकता है केस दर्ज",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/england-cricket-hits-by-another-controversy-well-known-figure-could-face-charges-reports-4007304.html",
+      "publishedAt": "2026-12-30T02:36:00Z",
+      "preview": {
+        "file": "f9343406a316827e321fe28e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "OTT का अलग-अलग रिचार्ज करने की टेंशन खत्म! BSNL ने शुरू की नई सर्विस, अब खुद बनाएं अपना OTT पैक",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/technology/bsnl-launches-build-your-own-ott-pack-service-users-choose-streaming-platforms-4006995.html",
+      "publishedAt": "2026-12-30T02:30:18Z",
+      "preview": {
+        "file": "0333e4da03636e03e9f2c44e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "SA vs IND: 16 रन पर 5 विकेट गिराकर भारत को हरा दिया, इस लाजवाब खिलाड़ी ने साउथ अफ्रीका को जिताया दूसरा WT20I",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/sa-vs-ind-south-africa-beat-india-in-second-womens-t20i-chloe-tryon-marizanne-kapp-star-4007268.html",
+      "publishedAt": "2026-12-30T01:35:29Z",
+      "preview": {
+        "file": "41693fbf4e9d440e1ed8b2b3.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "5 मैच में 50 विकेट…वीरेंद्र सहवाग के बेटे वेदांत ने ढाया कहर, बन गए विकेट-मशीन",
@@ -12,28 +45,6 @@
       "publishedAt": "2026-12-29T17:30:36Z",
       "preview": {
         "file": "2a41c58be07d147e84dccf4b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "मशरफे मुर्तजा ही नहीं ये खिलाड़ी भी गए हैं आतंकी मामलों में जेल, जानिए नाम",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/not-only-mashrafe-mortaza-these-players-also-jailed-in-terror-cases-know-their-names-4007172.html",
-      "publishedAt": "2026-12-29T16:19:16Z",
-      "preview": {
-        "file": "5eacfe2e3034523d992d1490.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "राजकोट में खोया पर्स, पुणे में मिला…भारतीय फैन की ईमानदारी ने जीता किस खिलाड़ी का दिल",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/sri-lankan-cricketer-janith-liyanage-thanks-indian-fan-after-founding-his-purse-in-rajkot-4007162.html",
-      "publishedAt": "2026-12-29T16:02:08Z",
-      "preview": {
-        "file": "e3772d37269039c6674bc056.jpg",
         "source": "og"
       }
     },
@@ -67,17 +78,6 @@
       "publishedAt": "2026-12-29T06:30:51Z",
       "preview": {
         "file": "5cc8b44907c832a22ff38e95.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "फ्रंट लोड या टॉप लोड? वॉशिंग मशीन खरीदने से पहले जान लें कौन सी मशीन बचाएगी पानी और बिजली!",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/technology/front-load-vs-top-load-washing-machine-which-saves-water-and-electricity-for-home-4006355.html",
-      "publishedAt": "2026-12-29T05:30:33Z",
-      "preview": {
-        "file": "e38f206d8e23f61e15062087.jpg",
         "source": "og"
       }
     },
