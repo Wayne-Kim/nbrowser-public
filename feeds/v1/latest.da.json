@@ -1,9 +1,78 @@
 {
   "version": 1,
   "language": "da",
-  "updatedAt": "2026-12-30T11:57:46Z",
-  "checkedAt": "2026-12-30T11:57:46Z",
+  "updatedAt": "2026-12-30T22:10:32Z",
+  "checkedAt": "2026-12-30T22:10:32Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Crystal Palace skuffer på hjemmebane",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790",
+      "publishedAt": "2026-12-30T21:35:48Z"
+    },
+    {
+      "topic": "sports",
+      "title": "United lægger afstand til nedrykningsstregen med anden sejr på fire dage",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold",
+      "publishedAt": "2026-12-30T21:23:00Z"
+    },
+    {
+      "topic": "culture",
+      "title": "Annette Heick har lagt stemme til Disney-figur i 30 år. Nu takker hun af",
+      "source": "DR",
+      "url": "https://www.dr.dk/nyheder/kultur/annette-heick-har-lagt-stemme-til-disney-figur-i-30-aar-nu-takker-hun-af",
+      "publishedAt": "2026-12-30T21:13:43Z",
+      "preview": {
+        "file": "bce5862f6332197102ba4e7b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Aalborg siger farvel til svensk bagspiller",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold",
+      "publishedAt": "2026-12-30T20:10:00Z",
+      "preview": {
+        "file": "bf0f4afb83bc7bc54ea50f66.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "'De malkes som køer': Gucci-boss undskylder kommentar om pengestærke kunder",
+      "source": "DR",
+      "url": "https://www.dr.dk/nyheder/kultur/de-malkes-som-koeer-gucci-boss-undskylder-kommentar-om-pengestaerke-kunder",
+      "publishedAt": "2026-12-30T19:00:00Z",
+      "preview": {
+        "file": "f40579de5a1a2fe76c4ec7f6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Hvor lang levetid har en iPhone? Ny lov afslører svaret",
+      "source": "Version2",
+      "url": "https://www.version2.dk/artikel/hvor-lang-levetid-har-en-iphone-ny-lov-afsloerer-svaret-0",
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "preview": {
+        "file": "0e90197070b1564ea29412b0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Banedanmarks russiske it-affære arbejdede for Putins missilchef",
+      "source": "Version2",
+      "url": "https://www.version2.dk/artikel/banedanmarks-russiske-it-affaere-arbejdede-putins-missilchef-0",
+      "publishedAt": "2026-12-30T13:00:00Z",
+      "preview": {
+        "file": "3d1639a2a430de854ca9e7da.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "science",
       "title": "Nytårsquiz 2026: Fulgte du med i året, der gik?",
@@ -12,17 +81,6 @@
       "publishedAt": "2026-12-30T12:00:00Z",
       "preview": {
         "file": "d3bb5ac00fa8af12e7565d61.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Hovedpersonerne i skakkens største skandale er igen kommet i centrum",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/skak/skakkens-store-rivaler-er-uvenner-igen-denne-gang-handler-det-om-bandeord",
-      "publishedAt": "2026-12-30T11:08:33Z",
-      "preview": {
-        "file": "965a218475cfc23cbf951b25.jpg",
         "source": "og"
       }
     },
@@ -60,28 +118,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Dartkometen Littler slår norske Dekker og er klar til VM-kvartfinalen",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/seneste-sport/dartkometen-littler-slaar-dekker-og-er-klar-til-vm-kvartfinalen",
-      "publishedAt": "2026-12-30T01:14:17Z",
-      "preview": {
-        "file": "75beadd759edc8727908923f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Dart-sensation er færdig ved VM",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/seneste-sport/dart-sensation-er-faerdig-ved-vm",
-      "publishedAt": "2026-12-29T22:30:11Z",
-      "preview": {
-        "file": "19e40eaa29dab841a0b92ef5.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "Vil du opleve de store filmstjerner? Så skal du i teatret i 2027",
       "source": "DR",
@@ -89,50 +125,6 @@
       "publishedAt": "2026-12-29T18:32:00Z",
       "preview": {
         "file": "ec20f3c278ab2c4787301099.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Anthropic erkender: Høstede data om Claude-bruger med skjult modul",
-      "source": "Version2",
-      "url": "https://www.version2.dk/artikel/anthropic-erkender-hoestede-data-om-claude-bruger-med-skjult-modul",
-      "publishedAt": "2026-12-29T12:58:40Z",
-      "preview": {
-        "file": "8f270f323b3f112fe894efc4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Dansk kvinde delte »sortliste« med 42 mænd og fik et femårigt polititilhold: I dag er hun ambassadør for center mod vold",
-      "source": "Version2",
-      "url": "https://www.version2.dk/artikel/dansk-kvinde-delte-sortliste-med-42-maend-og-fik-et-femaarigt-polititilhold-i-dag-er-hun-ambassadoer",
-      "publishedAt": "2026-12-29T04:00:00Z",
-      "preview": {
-        "file": "c38e8b624bf9a2dc4a3340c7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Ny Harry Potter-serie slår seerrekord efter bare tre dage",
-      "source": "DR",
-      "url": "https://www.dr.dk/nyheder/kultur/film/ny-harry-potter-serie-slaar-seerrekord-efter-bare-tre-dage",
-      "publishedAt": "2026-12-28T22:14:56Z",
-      "preview": {
-        "file": "b808268df01b860edd35e61e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Tommy Kenter har tømt sin skuffe for idéer – men han har en enkelt tilbage i hovedet",
-      "source": "DR",
-      "url": "https://www.dr.dk/nyheder/kultur/tommy-kenter-har-toemt-sin-skuffe-ideer-men-han-har-en-enkelt-tilbage-i-hovedet",
-      "publishedAt": "2026-12-28T20:09:00Z",
-      "preview": {
-        "file": "98216aa6f61ed7063e4c85fe.jpg",
         "source": "og"
       }
     },

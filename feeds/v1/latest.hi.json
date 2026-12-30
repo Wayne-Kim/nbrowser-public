@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "hi",
-  "updatedAt": "2026-12-30T11:57:33Z",
-  "checkedAt": "2026-12-30T11:57:33Z",
+  "updatedAt": "2026-12-30T22:09:54Z",
+  "checkedAt": "2026-12-30T22:09:54Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "श्रेयस अय्यर की बहन ने ऐसा क्या किया कि लोग गौतम गंभीर को ट्रोल कर रहे हैं? देखें Video",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/shreyas-iyer-sister-shresta-iyer-cat-gg-gautam-gambhir-4008090.html",
+      "publishedAt": "2026-12-30T13:54:00Z",
+      "preview": {
+        "file": "cb856f1146dbba8f66389c4a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "रोहू मछली ने दिए मणिपुर की लोकटक झील पर बढ़ते संकट के संकेत",
+      "source": "मोंगाबे",
+      "url": "https://hindi.mongabay.com/2026/12/30/manipur-loktak-lake-climate-change-rohu-fish/",
+      "publishedAt": "2026-12-30T12:19:46Z",
+      "preview": {
+        "file": "1d632204b2e8b009e2d883c3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "कौन हैं टॉमी सिमसैक, जिन्हें बनाया गया टीम इंडिया का हेड फिजियो, 11 सेकेंड में दौड़ते हैं 100 मीटर",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/photo-gallery/cricket-photos/who-is-tommy-simsek-team-india-new-physio-bcci-4007972.html",
+      "publishedAt": "2026-12-30T12:10:00Z",
+      "preview": {
+        "file": "e2a49639a835b109e55d049f.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Video: फील्डर के माथे पर लगी गेंद, दूसरे खिलाड़ी ने लपका हैरतअंगेज कैच, BBL में दिखा अनोखा नजारा",
@@ -27,17 +60,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Matthew Gilkes: सिर्फ 1 रन से शतक चूका ये ऑस्ट्रेलियाई बल्लेबाज, इस गलती की वजह से जाना पड़ा मैदान से बाहर",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/matthew-gilkes-missed-out-his-hundred-by-1-run-in-bbl-sydney-thunder-vs-perth-scorchers-4007894.html",
-      "publishedAt": "2026-12-30T11:01:44Z",
-      "preview": {
-        "file": "d0220078926bf718bfc0bb54.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "2026 ने जाते-जाते डराया, नए साल में साइबर अटैक और डिजिटल फ्रॉड भारतीयों के लिए बनेगा मुसीबत?",
       "source": "TV9 भारतवर्ष",
@@ -45,17 +67,6 @@
       "publishedAt": "2026-12-30T10:11:02Z",
       "preview": {
         "file": "77f7037f5959bd0f95216a77.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "VHT 2026: देवदत्त पडिक्कल, प्रसिद्ध कृष्णा टीम से बाहर, द्रविड़ के बेटे का भी पत्ता साफ, ये है वजह",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/photo-gallery/cricket-photos/vijay-hazare-trophy-quarter-final-devdutt-padikkal-prasidh-krishna-4007796.html",
-      "publishedAt": "2026-12-30T10:01:33Z",
-      "preview": {
-        "file": "0293b2084f9cc7d98f82a7b1.jpg",
         "source": "og"
       }
     },
@@ -89,17 +100,6 @@
       "publishedAt": "2026-12-28T13:44:41Z",
       "preview": {
         "file": "f8b9b942e3698285c473fb02.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "अल-नीनो: भारत में जलवायु तैयारियों की अग्निपरीक्षा [संपादक की समीक्षा]",
-      "source": "मोंगाबे",
-      "url": "https://hindi.mongabay.com/2026/12/28/el-nino-puts-indias-climate-readiness-to-the-test-editors-review/",
-      "publishedAt": "2026-12-28T08:20:22Z",
-      "preview": {
-        "file": "09c81cd9f1a19100941f6372.jpg",
         "source": "og"
       }
     },

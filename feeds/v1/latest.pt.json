@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "pt",
-  "updatedAt": "2026-12-30T11:57:01Z",
-  "checkedAt": "2026-12-30T11:57:01Z",
+  "updatedAt": "2026-12-30T22:09:24Z",
+  "checkedAt": "2026-12-30T22:09:24Z",
   "items": [
+    {
+      "topic": "games",
+      "title": "Jogos mensais PlayStation Plus para janeiro: Ghost of Yōtei: Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
+      "source": "PlayStation.Blog Brasil",
+      "url": "https://blog.br.playstation.com/2026/12/30/jogos-mensais-playstation-plus-para-janeiro-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
+      "publishedAt": "2026-12-30T16:31:22Z",
+      "preview": {
+        "file": "9cf80301469631db7b291b4d.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "nature",
       "title": "Em busca de palmito, macacos-prego matam juçaras na Mata Atlântica",
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-18T13:41:50Z",
       "preview": {
         "file": "98567ce7421dfbba23d48dae.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Os bastidores de como testamos o PS5 para garantir qualidade e confiabilidade",
-      "source": "PlayStation.Blog Brasil",
-      "url": "https://blog.br.playstation.com/2026/12/17/os-bastidores-de-como-testamos-o-ps5-para-garantir-qualidade-e-confiabilidade/",
-      "publishedAt": "2026-12-17T14:26:07Z",
-      "preview": {
-        "file": "bcf199157a219b98e3f18408.jpg",
         "source": "og"
       }
     },

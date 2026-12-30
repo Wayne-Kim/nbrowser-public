@@ -1,17 +1,94 @@
 {
   "version": 1,
   "language": "te",
-  "updatedAt": "2026-12-30T11:58:42Z",
-  "checkedAt": "2026-12-30T11:58:42Z",
+  "updatedAt": "2026-12-30T22:11:55Z",
+  "checkedAt": "2026-12-30T22:11:55Z",
   "items": [
     {
       "topic": "technology",
-      "title": "సిగ్నల్​ లేకపోయినా కాల్స్​, మెసేజ్​లు చేసుకోవచ్చా? TRAI కీలక ప్రతిపాదనల గురించి తెలుసా",
+      "title": "Trending: గూగుల్ మ్యాప్స్‌తో “మై 2026 జర్నీ” వీడియో కావాలా.. ఎలా చేయాలంటే?",
       "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/technology/trai-satellite-connectivity-direct-to-device-satellite-technology-in-smartphones-how-it-works-4g-and-5g-compatibility-and-india-launch-timeline-1991391.html",
-      "publishedAt": "2026-12-30T11:45:21Z",
+      "url": "https://tv9telugu.com/technology/my-2026-journey-how-to-turn-your-google-maps-timeline-into-a-viral-instagram-reel-using-ai-1991838.html",
+      "publishedAt": "2026-12-30T16:53:26Z",
       "preview": {
-        "file": "5d8ad9305cd7622fc63624eb.jpg",
+        "file": "3390d9fa754db38284cf6533.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Wobble Speed 5G ఫోన్ కొంటున్నారా? లాంచ్ రోజున ఈ 10 నిమిషాల టెస్ట్ తప్పనిసరి!",
+      "source": "గిజ్‌బాట్",
+      "url": "https://telugu.gizbot.com/mobile/wobble-speed-5g-india-launch-checklist-2027-011-51805.html",
+      "publishedAt": "2026-12-30T16:22:13Z",
+      "preview": {
+        "file": "4ffb4049ed07a5d2eaf116c7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "2027 గోల్స్ ఫెయిల్ అవ్వకూడదా? ChatGPT సహాయం చేస్తుంది",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/videos/technology-videos/how-chatgpt-can-help-you-achieve-your-new-year-resolutions-in-2027-video-tv9d-1991813.html",
+      "publishedAt": "2026-12-30T15:57:59Z",
+      "preview": {
+        "file": "91ad9195ae9308aea3765a43.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "మూడో టీ20.. టాస్ గెలిచి బౌలింగ్ ఎంచుకున్న సఫారీలు.. భారత్ ముందున్న అసలు సవాలు ఇదే..",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/sports/cricket-news/ind-w-vs-sa-w-3rd-t20i-south-africa-women-win-toss-opt-to-bowl-first-in-series-decider-1991769.html",
+      "publishedAt": "2026-12-30T15:32:13Z",
+      "preview": {
+        "file": "07235583f2c88cd8f9f68281.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Badam Burfi: కేవలం 4 పదార్థాలతో కమ్మని బాదం పాలకోవా..",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/photo-gallery/festival-special-badam-sweet-recipe-in-telugu-melt-in-the-mouth-badam-burfi-1991717.html",
+      "publishedAt": "2026-12-30T14:20:27Z",
+      "preview": {
+        "file": "3267ba4c369c7045598a7da2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "మినప జంతికలు.. గుల్లగా క్రిస్పీగా రావడానికి ఇది ఒక్కటి వేయండి చాలు",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/photo-gallery/crispy-minapa-janthikalu-recipe-in-telugu-traditional-hollow-murukulu-without-besan-1991691.html",
+      "publishedAt": "2026-12-30T13:57:59Z",
+      "preview": {
+        "file": "a26500be922ca0ff5d3d30f9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "కప్పు ఉప్మా రవ్వతో 10 నిమిషాల్లో కరకరలాడే రవ్వ ఉల్లిపాయ పకోడీ",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/photo-gallery/crispy-rava-onion-pakoda-recipe-in-telugu-easy-10-minute-tea-time-snack-1991679.html",
+      "publishedAt": "2026-12-30T13:36:25Z",
+      "preview": {
+        "file": "3b0dd601aafb04c8e1b84512.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Vaibhav Sooryavanshi: 2026 ఫినిషింగ్ అదిరిందయ్యా వైభవ్.. పాపం అభిషేక్ శర్మ..",
+      "source": "TV9 తెలుగు",
+      "url": "https://tv9telugu.com/sports/cricket-news/icc-t20i-rankings-15-year-old-vaibhav-sooryavanshi-jumps-27-spots-to-no-14-abhishek-sharma-loses-top-spot-1991625.html",
+      "publishedAt": "2026-12-30T12:41:47Z",
+      "preview": {
+        "file": "745c1366bb620b9f90e09b0e.jpg",
         "source": "og"
       }
     },
@@ -23,83 +100,6 @@
       "publishedAt": "2026-12-30T11:40:48Z",
       "preview": {
         "file": "d853b84faa109dfb510f59d7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "అమెజాన్, ఫ్లిప్‌కార్ట్ సేల్స్‌లో ఫోన్ కొంటున్నారా? ఈ చిన్న రూల్స్ తెలియకపోతే మీ డబ్బులు వృథానే!",
-      "source": "గిజ్‌బాట్",
-      "url": "https://telugu.gizbot.com/news/amazon-flipkart-year-end-sale-best-deals-hidden-charges-011-51799.html",
-      "publishedAt": "2026-12-30T11:32:20Z",
-      "preview": {
-        "file": "a805d15f1377ec501945e22b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Vivo నుంచి కొత్త బ్యాటరీ కింగ్ స్మార్ట్‌ఫోన్.. నీటిలోనూ ఫొటోలు తీసే బెస్ట్ కెమెరా..!",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/technology/vivo-y32-5g-launched-in-india-with-8000mah-battery-and-price-offers-and-full-specifications-details-1991541.html",
-      "publishedAt": "2026-12-30T11:31:10Z",
-      "preview": {
-        "file": "c13b1db2fd8a99a380514d92.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "ఎలాంటి ఇన్ఫెక్షన్‌నైనా తరిమి కొట్టే ఉలవల పచ్చడి.. నూనె వాడకుండా ఎలా చేయాలంటే?",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/photo-gallery/ulava-pachadi-for-weight-loss-and-kidney-health-easy-no-oil-recipe-1991482.html",
-      "publishedAt": "2026-12-30T10:59:55Z",
-      "preview": {
-        "file": "828a0d21a390c843c8bc83c4.jpg",
-        "source": "article"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "కొబ్బరి నీళ్లు ఎప్పుడు తాగితే మీ గుండెకు మంచిది..! ఈ వాస్తవాలు తప్పక తెలుసుకోండి..",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/lifestyle/health-benefits-of-drinking-coconut-water-daily-best-time-heart-health-and-kidney-stone-relief-1991463.html",
-      "publishedAt": "2026-12-30T10:31:55Z",
-      "preview": {
-        "file": "11e3b61043bd0fd1e6a6e095.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "కొత్త ఏడాదికి కూల్ కేక్.. తక్కువ ఖర్చుతోనే నోరూరించే టేస్టుతో",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/photo-gallery/new-year-2027-special-low-budget-cool-cake-recipe-without-cream-dessert-at-home-1991431.html",
-      "publishedAt": "2026-12-30T10:28:41Z",
-      "preview": {
-        "file": "e243a724868dc615ecb1066a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Mohammed Shami: షమీపై ఎన్నికల్లో పోటీ చేస్తా.. హసీన్‌ జహాన్‌ కీలక వ్యాఖ్యలు..!",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/sports/cricket-news/hasin-jahan-expresses-interest-in-contesting-against-mohammed-shami-in-up-elections-2027-1991299.html",
-      "publishedAt": "2026-12-30T07:50:37Z",
-      "preview": {
-        "file": "4e283c02af5483e2827b9146.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Team India: గంభీర్‌కు నచ్చినోళ్లే టీంలో ఉంటారు.. మహమ్మద్‌ షమీ కీలక వ్యాఖ్యలు..!",
-      "source": "TV9 తెలుగు",
-      "url": "https://tv9telugu.com/sports/cricket-news/mohammed-shami-opens-up-on-gautam-gambhir-and-team-india-selection-farewell-matches-1991272.html",
-      "publishedAt": "2026-12-30T07:21:48Z",
-      "preview": {
-        "file": "f89529c2483397e3c0d0f024.jpg",
         "source": "og"
       }
     },

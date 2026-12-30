@@ -1,17 +1,94 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2026-12-30T11:56:52Z",
-  "checkedAt": "2026-12-30T11:56:52Z",
+  "updatedAt": "2026-12-30T22:09:10Z",
+  "checkedAt": "2026-12-30T22:09:10Z",
   "items": [
     {
-      "topic": "science",
-      "title": "Nella notte artica le microalghe sopravvivono filtrando l’acqua",
+      "topic": "sports",
+      "title": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
       "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/30/nella-notte-artica-le-microalghe-sopravvivono-filtrando-lacqua_b220b8bc-943d-45bf-91da-176e223370cb.html",
-      "publishedAt": "2026-12-30T11:52:14Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html",
+      "publishedAt": "2026-12-30T22:06:49Z",
       "preview": {
-        "file": "51a4758fb8e3196198975c6f.jpg",
+        "file": "eb9f9ac27886dbf93e27ddb5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Musetti batte Djokovic e vince il Six Kings Slam",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/musetti-batte-djokovic-e-vince-il-six-kings-slam_1946f4bc-52d1-423c-9888-d07e302bf458.html",
+      "publishedAt": "2026-12-30T21:19:12Z",
+      "preview": {
+        "file": "8ddba682dfe4774fa8fb34f6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Diogenes morto in mare, per il calcio del Brasile un'altra fine d'anno tragica",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/30/brasile-morto-il-portiere-del-santos-diogenes-il-corpo-ritrovato-dopo-la-tragedia_e63ffdfd-80dd-44ff-88db-fd37c25663ea.html",
+      "publishedAt": "2026-12-30T20:24:00Z",
+      "preview": {
+        "file": "ca1a914008cc29d113fd899c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Sorrento accende il 2027 nel mito di Lucio Dalla tra cinema e alta cucina",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/sorrento-accende-il-2027-nel-mito-di-lucio-dalla-tra-cinema-e-alta_1c6f733b-8675-4930-8376-17bd39b7b60f.html",
+      "publishedAt": "2026-12-30T19:39:22Z",
+      "preview": {
+        "file": "06a0a6126fecc78f5e20a76c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Umbria Jazz Winter al via, Orvieto si accende di musica",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/30/umbria-jazz-winter-al-via-orvieto-si-accende-di-musica_d55b8c75-4644-4a49-b160-a8a12a16b692.html",
+      "publishedAt": "2026-12-30T19:09:35Z",
+      "preview": {
+        "file": "59dfb59279638c3505e27bce.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Riprende l'attività del teatro Quirino di Roma",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/30/riprende-lattivita-del-teatro-quirino-di-roma_5be25e49-cc7e-4f11-ad3b-10d7eb326102.html",
+      "publishedAt": "2026-12-30T19:00:51Z",
+      "preview": {
+        "file": "1cdb1505ef2a220535b6773c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": ">ANSA-FOCUS/ Meta alza bandiera bianca, definitiva la multa da 25 milioni del Garante",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/30/ansa-focus-meta-alza-bandiera-bianca-definitiva-la-multa-da-25-milioni-del_073554d9-dafd-42a2-9b8e-59000362112a.html",
+      "publishedAt": "2026-12-30T16:57:03Z",
+      "preview": {
+        "file": "64a1f63984da1701536af205.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Snapchat pagherà 500 milioni di dollari per chiudere una disputa con 39 Stati Usa",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/30/snapchat-paghera-500-milioni-di-dollari-per-chiudere-una-disputa-con_8e555dd8-6081-48d8-b181-16ee2d938da6.html",
+      "publishedAt": "2026-12-30T16:46:23Z",
+      "preview": {
+        "file": "e4245b38655efcf4f73eff25.jpg",
         "source": "og"
       }
     },
@@ -20,119 +97,53 @@
       "title": "Nel 2027 arriva Nora, il robot umanoide pensato per il mondo dello spettacolo",
       "source": "ANSA",
       "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/nel-2027-arriva-nora-il-robot-umanoide-pensato-per-il-mondo-dello_8639edd8-625c-4b7c-94e8-9bb18ba29a10.html",
-      "publishedAt": "2026-12-30T11:51:21Z",
+      "publishedAt": "2026-12-30T16:39:11Z",
       "preview": {
         "file": "de2d48fcd3098d3b9704cf3d.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "technology",
-      "title": "'Gli umani sono stupidi', bufera sull'audio del capo dell'IA di Meta. Poi le scuse",
+      "topic": "science",
+      "title": "I pianeti più grandi crescono divorando quelli nascenti",
       "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/gli-umani-sono-stupidi-bufera-sullaudio-del-capo-dellia-di-meta._5b86e3e5-9dac-46c2-8ae2-38a0fb06fd15.html",
-      "publishedAt": "2026-12-30T11:49:52Z",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/i-pianeti-piu-grandi-crescono-divorando-quelli-nascenti-_6620de0d-f743-4cac-934e-e8902cb5fb72.html",
+      "publishedAt": "2026-12-30T16:33:57Z",
       "preview": {
-        "file": "8887aea9abd7c644fbffe5a7.jpg",
+        "file": "a1f53c50a8c1c343590a9ac0.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "culture",
-      "title": "L'Aquila chiude l'anno della cultura, 'la città è diventata un brand'",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/30/laquila-chiude-lanno-della-cultura-la-citta-e-diventata-un-brand_870987de-0e9b-4615-ae44-cf7c52cab12c.html",
-      "publishedAt": "2026-12-30T11:46:31Z",
+      "topic": "games",
+      "title": "Giochi mensili PlayStation Plus di gennaio: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
+      "source": "PlayStation.Blog Italia",
+      "url": "https://blog.it.playstation.com/2026/12/30/giochi-mensili-playstation-plus-di-gennaio-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
+      "publishedAt": "2026-12-30T16:31:41Z",
       "preview": {
-        "file": "602334518eed8577ce516e0c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Tutto pronto per L'anno che verrà, concerto di fine anno a Palermo in diretta su Rai 1",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/tutto-pronto-per-lanno-che-verra-concerto-di-fine-anno-a-palermo_6984603d-83f1-4ae3-ad20-f5e56dc47176.html",
-      "publishedAt": "2026-12-30T11:39:29Z",
-      "preview": {
-        "file": "da4ae3e948fc027759774f91.jpg",
+        "file": "36579c0ef251032bb48c460b.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Cyber attacco al portale di Nature, siti offline dal 24 dicembre",
+      "title": "Una fontana di neuroni fa crescere il cervello di polpi e calamari",
       "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/30/cyber-attacco-al-portale-di-nature-siti-offline-dal-24-dicembre_e22a8d03-0ce5-4259-81df-69ca5244a732.html",
-      "publishedAt": "2026-12-30T11:39:10Z",
+      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/una-fontana-di-neuroni-fa-crescere-il-cervello-di-polpi-e-calamari_f4d235bc-944a-4e7d-be62-ad904b789cdd.html",
+      "publishedAt": "2026-12-30T16:28:42Z",
       "preview": {
-        "file": "fbfb728e665d7b16ec00e733.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Werwulf, il licantropo medievale di Eggers e un'umanità piena di mostri",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/werwulf-il-licantropo-medievale-di-eggers-e-unumanita-piena-di-mostri_3e1c2bd8-0a2a-4fc3-88e3-9f8b13c0388d.html",
-      "publishedAt": "2026-12-30T11:14:53Z",
-      "preview": {
-        "file": "c923cca4ba4ae458d88f9191.jpg",
+        "file": "1a663d96469c0979c03999e0.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Astrofilo scopre tre esopianeti in un mese",
+      "title": "Onde gravitazionali, Gemme è il nuovo direttore dell'osservatorio europeo",
       "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/astrofilo-scopre-tre-esopianeti-in-un-mese-_be001eae-bc88-489a-b129-457e9c207aa4.html",
-      "publishedAt": "2026-12-30T10:37:45Z",
+      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/30/onde-gravitazionali-gemme-e-il-nuovo-direttore-dellosservatorio-europeo_561240f5-e391-4c74-8a5c-6fb584cf9578.html",
+      "publishedAt": "2026-12-30T16:23:46Z",
       "preview": {
-        "file": "9f874acafecbac3855a11fbe.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Atletica: nasce il Winter Gala, ad Ancona il 30 gennaio Iapichino prova i 60 metri",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/30/atletica-nasce-il-winter-gala-ad-ancona-il-30-gennaio-iapichino-prova-i-60-metri_f088724d-f03a-43f5-ac5f-574e3550ad8c.html",
-      "publishedAt": "2026-12-30T10:26:01Z",
-      "preview": {
-        "file": "0c6ba7c4f00f262d09e1e908.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Tennis: United Cup, Cobolli e Cocciaretto a Perth e subito allenamento",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-united-cup-cobolli-e-cocciaretto-a-perth-e-subito-allenamento_17ce7dac-f5f7-4340-a0d5-eb3a509be066.html",
-      "publishedAt": "2026-12-30T08:57:05Z",
-      "preview": {
-        "file": "c99df690ff6c031248495a2a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Premier: Everton-City a reti bianche, super parata sostituto di Donnarumma",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/29/premier-everton-city-a-reti-bianche-super-parata-sostituto-di-donnarumma_424eb5b9-8802-4d53-80ee-66f1e2d2a63d.html",
-      "publishedAt": "2026-12-29T22:27:54Z",
-      "preview": {
-        "file": "ecdadd3940c40a9ecc547b0b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Nadella (Microsoft), 'l'IA deve migliorare la vita delle persone già oggi'",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/29/nadella-microsoft-sullia-deve-migliorare-la-vita-delle-persone-gia-oggi_707958fe-cc15-45ff-8412-f46c9e329962.html",
-      "publishedAt": "2026-12-29T17:42:31Z",
-      "preview": {
-        "file": "0b76b729aa528e499dea02f6.jpg",
+        "file": "caa51e9652aa185d8d46d7bb.jpg",
         "source": "og"
       }
     },
@@ -155,17 +166,6 @@
       "publishedAt": "2026-12-22T16:01:52Z",
       "preview": {
         "file": "20313a62e0294e95ec85a73c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Mega Man: Dual Override arriva il 23 aprile 2027 per PS5 e PS4",
-      "source": "PlayStation.Blog Italia",
-      "url": "https://blog.it.playstation.com/2026/12/22/mega-man-dual-override-arriva-il-23-aprile-2027-per-ps5-e-ps4/",
-      "publishedAt": "2026-12-22T14:18:57Z",
-      "preview": {
-        "file": "1a45dc4a0053ade54a11d2eb.jpg",
         "source": "og"
       }
     },

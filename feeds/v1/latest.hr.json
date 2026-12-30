@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "hr",
-  "updatedAt": "2026-12-30T11:57:57Z",
-  "checkedAt": "2026-12-30T11:57:57Z",
+  "updatedAt": "2026-12-30T22:10:42Z",
+  "checkedAt": "2026-12-30T22:10:42Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Hrvatski vaterpolisti izgubili od Italije nakon preokreta u završnici",
+      "title": "UŽIVO Liverpool gubio 2:0 pa preokrenuo golom zaboravljenog asa",
       "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/hrvatski-vaterpolisti-izgubili-od-italije-nakon-preokreta-u-zavrsnici/2874323.aspx",
-      "publishedAt": "2026-12-30T11:41:21Z",
+      "url": "https://www.index.hr/sport/clanak/od-2030-spektakl-premier-lige-igraju-arsenal-united-liverpool-i-chelsea/2874441.aspx",
+      "publishedAt": "2026-12-30T22:01:00Z",
       "preview": {
-        "file": "70dd73bad8a1993ecc2f96b3.jpg",
+        "file": "a6acabcd88438f1724daac9a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "S Legijom je uzeo dvostruku krunu, a sad je preuzeo Segestu",
+      "title": "Arsenalu ovo nije uspjelo u 140 godina postojanja",
       "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/s-legijom-je-uzeo-dvostruku-krunu-a-sad-je-preuzeo-segestu/2874309.aspx",
-      "publishedAt": "2026-12-30T11:16:54Z",
+      "url": "https://www.index.hr/sport/clanak/arsenalu-ovo-nije-uspjelo-u-140-godina-postojanja/2874518.aspx",
+      "publishedAt": "2026-12-30T21:59:58Z",
       "preview": {
-        "file": "e657b2901b4011dad3059011.jpg",
+        "file": "82ebeba0a03fdbffb9ae6d40.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Islandski novinar o Sigurdssonu: Ne želim psovati, ali prokleti Dagur",
+      "title": "KHL Sisak u golijadi srušio lidera Alpske lige",
       "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/islandjani-birali-trenera-godine-pobijedio-onaj-kojem-je-sigurdsson-uzeo-broncu/2874300.aspx",
-      "publishedAt": "2026-12-30T11:06:15Z",
+      "url": "https://www.index.hr/sport/clanak/khl-sisak-u-golijadi-srusio-lidera-alpske-lige/2874517.aspx",
+      "publishedAt": "2026-12-30T21:50:21Z",
       "preview": {
-        "file": "af954d85ec249aadd49428a7.jpg",
+        "file": "2faf7663e29f7c82ccc09e27.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "PBZ, Konzum, Fina i IKEA na meti hakera, AI ubrzava kibernetičke napade",
-      "source": "Netokracija",
-      "url": "https://www.netokracija.com/hakerski-napadi-ai-agenti-250549",
-      "publishedAt": "2026-12-30T10:19:13Z",
-      "preview": {
-        "file": "a84938b83f4cfde8d9832622.jpg",
-        "source": "article"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Bitcoinova godina za zaborav: pad od 44%, hakiranja i panika oko kriptografije",
+      "title": "Blagdanski popravak u orbiti: astronauti nakon gotovo 19 sati rada vratili hlađenje ISS-a",
       "source": "Bug",
-      "url": "https://www.bug.hr/kriptovalute/bitcoinova-godina-za-zaborav-pad-od-44-hakiranja-i-panika-oko-kriptografije-65547",
-      "publishedAt": "2026-12-30T10:02:00Z",
+      "url": "https://www.bug.hr/dogadjaji/blagdanski-popravak-u-orbiti-astronauti-nakon-gotovo-19-sati-rada-vratili-65596",
+      "publishedAt": "2026-12-30T19:33:00Z",
       "preview": {
-        "file": "82c641096d5753a7aab5756a.jpg",
+        "file": "dd9be47158c56af12b0480cb.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Zašto čeznemo za estetikom interneta 2000-ih",
-      "source": "Netokracija",
-      "url": "https://www.netokracija.com/zasto-ceznemo-za-estetikom-interneta-2000-ih-250126",
-      "publishedAt": "2026-12-30T08:06:12Z",
+      "title": "Beč ulaže stotine milijuna eura u 16 novih vjetroelektrana, kao dio šireg plana",
+      "source": "Bug",
+      "url": "https://www.bug.hr/energetika/bec-ulaze-stotine-milijuna-eura-u-16-novih-vjetroelektrana-kao-dio-sireg-plana-65599",
+      "publishedAt": "2026-12-30T18:19:00Z",
       "preview": {
-        "file": "1cce103790f39f8e3a2ccd8d.jpg",
+        "file": "4f71d5d0a2fcf70045d07c42.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Netokracija je bila izložena kibernetičkom napadu, problem je riješen",
+      "source": "Netokracija",
+      "url": "https://www.netokracija.com/netokracija-kiberneticki-napad-250599",
+      "publishedAt": "2026-12-30T17:52:21Z",
+      "preview": {
+        "file": "abcacd52f6a4516747bf1922.jpg",
         "source": "article"
       }
     },

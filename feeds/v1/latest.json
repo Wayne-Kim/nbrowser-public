@@ -1,39 +1,295 @@
 {
   "version": 1,
   "language": "ko",
-  "updatedAt": "2026-12-30T11:55:23Z",
-  "checkedAt": "2026-12-30T11:55:23Z",
+  "updatedAt": "2026-12-30T22:08:05Z",
+  "checkedAt": "2026-12-30T22:08:05Z",
   "items": [
     {
-      "topic": "food",
-      "title": "[중식] 시골 뚝딱 고기볶음",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089018",
-      "publishedAt": "2026-12-30T11:16:59Z",
+      "topic": "technology",
+      "title": "앤트로픽도 해킹 표적...구글과 비슷한 시기 침입 차단",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219037",
+      "publishedAt": "2026-12-30T22:06:18Z",
       "preview": {
-        "file": "d06e3ffef0405c1661c0bc74.jpg",
+        "file": "a74265cce4e0b7f87c033c2e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "[12월30일] 2026년 국내 AI 결산: 판은 깔렸다, 이제는 성과를 낼 때",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218990",
+      "publishedAt": "2026-12-30T22:00:00Z",
+      "preview": {
+        "file": "ef6df16d97778769deb8a583.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "스페이스X, '클로드'로 그록 몰래 학습...앤트로픽 항의에 중단",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219036",
+      "publishedAt": "2026-12-30T21:25:09Z",
+      "preview": {
+        "file": "a78823406d752375befef326.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "2026년 PS 블로그 올해의 게임상: 수상작",
+      "source": "플레이스테이션 블로그",
+      "url": "https://blog.ko.playstation.com/2026/12/31/20261231-goty/",
+      "publishedAt": "2026-12-30T21:17:38Z",
+      "preview": {
+        "file": "8746dc20e78b9f6cb039ccf4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "그란 투리스모 7 Spec IV 업데이트 비하인드 스토리: 야마우치 카즈노리 프로듀서 인터뷰",
+      "source": "플레이스테이션 블로그",
+      "url": "https://blog.ko.playstation.com/2026/12/31/20261231-gt7/",
+      "publishedAt": "2026-12-30T21:17:26Z",
+      "preview": {
+        "file": "5e3406a6abb4a6ccdaf30fc9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "PlayStation Blog와 친구들이 2026년 연말 인사를 전합니다!",
+      "source": "플레이스테이션 블로그",
+      "url": "https://blog.ko.playstation.com/2026/12/31/20261231-cards/",
+      "publishedAt": "2026-12-30T21:17:15Z",
+      "preview": {
+        "file": "804ec9e76da5709234a74b19.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "PlayStation 인디 팀의 마음을 사로잡은 2026년 인디 게임 7선",
+      "source": "플레이스테이션 블로그",
+      "url": "https://blog.ko.playstation.com/2026/12/31/20261231-indies/",
+      "publishedAt": "2026-12-30T21:16:46Z",
+      "preview": {
+        "file": "c5ec4fe0a67f78ed81d87f7e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "◇내일의 경기(1일)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230133500007",
+      "publishedAt": "2026-12-30T21:15:02Z"
+    },
+    {
+      "topic": "sports",
+      "title": "◇오늘의 경기(31일)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230132600007",
+      "publishedAt": "2026-12-30T21:15:01Z"
+    },
+    {
+      "topic": "food",
+      "title": "전어요리 파채양념만들기 전어구이만들기 전어양념파채무침만들기 생선구이파채무침양념",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089043",
+      "publishedAt": "2026-12-30T19:40:10Z",
+      "preview": {
+        "file": "8eaf7f1b593dcb4077263300.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "닭 다리 살 양념 볶음 만들기",
+      "title": "숟가락으로 퍼먹는 눈사람 초코쿠키",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089017",
-      "publishedAt": "2026-12-30T11:07:07Z",
+      "url": "https://www.10000recipe.com/recipe/7089042",
+      "publishedAt": "2026-12-30T17:22:27Z",
       "preview": {
-        "file": "c1379080dd0d85d92bdfe14d.jpg",
+        "file": "fec190ea8ad59213e5dcacf1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "늙은 호박으로 호박범벅 만들기",
+      "title": "질기지 않게 야들야들! 오징어 숙회 데치는방법",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089015",
-      "publishedAt": "2026-12-30T10:41:30Z",
+      "url": "https://www.10000recipe.com/recipe/7089041",
+      "publishedAt": "2026-12-30T15:34:33Z",
       "preview": {
-        "file": "09149f6e8cf035a83a494b7b.jpg",
+        "file": "25e298fc7129d04d1c741fb8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "황태 미역국 레시피 고기없이 미역국 맛있게 끓이는방법",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089040",
+      "publishedAt": "2026-12-30T15:24:03Z",
+      "preview": {
+        "file": "e260d32b3508abccfcdd17c1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "감자참치짜글이 레시피 참치 감자찌개 고추장 양념 감자요리",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089039",
+      "publishedAt": "2026-12-30T15:03:49Z",
+      "preview": {
+        "file": "8a5774058ddf19f72783567c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "김국 끓이는법 초간단국 나혼산 전현무 김국 레시피",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089038",
+      "publishedAt": "2026-12-30T14:38:55Z",
+      "preview": {
+        "file": "87b0259e8b93da304bb67651.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "감바스 짜파게티 레시피 새우 올리브유 주말 점심 메뉴",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089037",
+      "publishedAt": "2026-12-30T14:30:57Z",
+      "preview": {
+        "file": "ddbd139da2aa57cf997368ef.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230182300109",
+      "publishedAt": "2026-12-30T14:25:22Z",
+      "preview": {
+        "file": "cef4039525bfedd805f9e81a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "소고기애호박미음 만들기｜6개월 초기이유식 레시피",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089030",
+      "publishedAt": "2026-12-30T13:22:12Z",
+      "preview": {
+        "file": "2b716a45d91eb42ca7060466.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "초간단 떡 만둣국",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089029",
+      "publishedAt": "2026-12-30T13:08:51Z",
+      "preview": {
+        "file": "74fb6c744d5868edd7239b93.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "[중식] 새콤매콤 감자채볶음",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089028",
+      "publishedAt": "2026-12-30T12:59:34Z",
+      "preview": {
+        "file": "01104e5ea490b8cf4eaf0e42.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "돼지갈비찜",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089027",
+      "publishedAt": "2026-12-30T12:55:34Z",
+      "preview": {
+        "file": "d8527f559037f85f8b9c07f7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "기성용, 계약 끝난 K리그1 포항과 결별…거취 관심",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230178600007",
+      "publishedAt": "2026-12-30T12:31:07Z",
+      "preview": {
+        "file": "90a02f994b130b967d512717.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "간식메뉴 초간단 떠먹는 티라미슈",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089026",
+      "publishedAt": "2026-12-30T12:28:52Z",
+      "preview": {
+        "file": "d023d2e46bd167ef0bca5965.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "한국전력 4연승 질주…'구단 해체 논란' OK저축은행은 3연패",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230177351007",
+      "publishedAt": "2026-12-30T12:23:51Z",
+      "preview": {
+        "file": "f99be0ce0ee698aac6bb0134.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230178100005",
+      "publishedAt": "2026-12-30T12:20:40Z",
+      "preview": {
+        "file": "96ef64210c4d623db540cd95.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "BNK, 신한은행 꺾고 3연패 탈출…안혜지 25점·김소니아 16점",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230178300007",
+      "publishedAt": "2026-12-30T12:17:40Z",
+      "preview": {
+        "file": "9f8bd40d3f631be796c54307.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "한국가스공사, 현대모비스 잡고 3연승…이주영＋라건아 44점",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261230177800007",
+      "publishedAt": "2026-12-30T12:05:16Z",
+      "preview": {
+        "file": "400ec500ce70fd086314e43c.jpg",
         "source": "og"
       }
     },
@@ -49,17 +305,6 @@
       }
     },
     {
-      "topic": "food",
-      "title": "소고기 밀푀유나베 만들기",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089014",
-      "publishedAt": "2026-12-30T10:23:52Z",
-      "preview": {
-        "file": "a8e361e0fc16e3e9727cff60.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "장한나 \"예술의전당 키우는 것이 내 임무…내년 사업 확대\"",
       "source": "연합뉴스",
@@ -67,28 +312,6 @@
       "publishedAt": "2026-12-30T10:08:51Z",
       "preview": {
         "file": "61cf65dff027cb272fb81bd8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "빵집 갈 필요 없는 홈메이드 콘치즈빵",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089013",
-      "publishedAt": "2026-12-30T09:48:25Z",
-      "preview": {
-        "file": "bf7f75baaf5cb8a42f48549a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "깨먹는 꾸덕한 초코 오나오",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089012",
-      "publishedAt": "2026-12-30T09:44:17Z",
-      "preview": {
-        "file": "b14855834646a0d04142fe6e.jpg",
         "source": "og"
       }
     },
@@ -115,17 +338,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "제미나이로 41년 전 '슈퍼 마리오'에 AI 구현...2KB서 언어 모델도 구동",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219003",
-      "publishedAt": "2026-12-30T09:26:40Z",
-      "preview": {
-        "file": "f1971466d954ebfda39fa455.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
       "title": "3D 아이돌 게임 '스타투유' 내년 1월 12일 국내 첫 테스트",
       "source": "게임메카",
@@ -133,17 +345,6 @@
       "publishedAt": "2026-12-30T09:26:22Z",
       "preview": {
         "file": "890dc12feafe9a2efe72d26a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "AI로 닷새 만에 만든 103분짜리 '귀멸의 칼날'...소니, 저작권 신고로 삭제",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218999",
-      "publishedAt": "2026-12-30T09:20:37Z",
-      "preview": {
-        "file": "81059fedc8607fa41ec9d0d5.jpg",
         "source": "og"
       }
     },
@@ -177,17 +378,6 @@
       "publishedAt": "2026-12-30T09:15:09Z",
       "preview": {
         "file": "ae2891f463adedf168e071ff.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "중국, AI 숏드라마 이어 'AI 예능' 열풍...주요 방송사도 제작 나서",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219014",
-      "publishedAt": "2026-12-30T09:08:41Z",
-      "preview": {
-        "file": "cd75a4d57f064e99100683e5.jpg",
         "source": "og"
       }
     },
@@ -269,17 +459,6 @@
       }
     },
     {
-      "topic": "food",
-      "title": "불닭소스로 만드는 초간단 불닭계란밥",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089009",
-      "publishedAt": "2026-12-30T08:25:26Z",
-      "preview": {
-        "file": "beec4a4d93c099c3200d4fb9.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "'임금 체불' 파주, 라이선스 취소…내년 K리그2 참가 불가",
       "source": "연합뉴스",
@@ -287,17 +466,6 @@
       "publishedAt": "2026-12-30T08:20:27Z",
       "preview": {
         "file": "b67de2c840292f930e8a655f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "새해 다이어트는 이걸로! 시오콘부 계란 새우덮밥",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089008",
-      "publishedAt": "2026-12-30T08:16:17Z",
-      "preview": {
-        "file": "3c5a7f200d8126156aa7fd05.jpg",
         "source": "og"
       }
     },
@@ -320,50 +488,6 @@
       "publishedAt": "2026-12-30T07:47:21Z",
       "preview": {
         "file": "b3dbd46e6c5e07fc6bed3f78.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "돌아기 애호박치즈전 초간단 레시피｜아기 애호박 무염 반찬 만들기",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089007",
-      "publishedAt": "2026-12-30T07:45:38Z",
-      "preview": {
-        "file": "447a305c48092467d7e6ce63.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "야들야들한 항정살을 넣어서 만든 김치찜",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089006",
-      "publishedAt": "2026-12-30T07:37:40Z",
-      "preview": {
-        "file": "666ec97dca5db02728db0971.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "'임금 체불' 파주FC, 라이선스 취소…내년 K리그2 참가 불가",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230146900007",
-      "publishedAt": "2026-12-30T07:36:17Z",
-      "preview": {
-        "file": "0266f2e2c0750e02b36819a3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "돌아기 가자미조림 초간단 레시피｜아기 생선요리 비린내 잡는 꿀팁",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089005",
-      "publishedAt": "2026-12-30T07:35:41Z",
-      "preview": {
-        "file": "83ac69b180c50f29cbb8fc28.jpg",
         "source": "og"
       }
     },
@@ -401,28 +525,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "'빅4' 세계무대 평정·이창호 2천승…한국 바둑 10대 뉴스",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230139500007",
-      "publishedAt": "2026-12-30T07:13:54Z",
-      "preview": {
-        "file": "6058934008e9e939db609da8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "돌아기 양송이볶음 초간단 레시피｜아기 무염 버섯반찬 만들기",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089003",
-      "publishedAt": "2026-12-30T06:54:13Z",
-      "preview": {
-        "file": "4a236e7b4f4af23d1c859c62.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "익산시 홍보대사에 배우 차광수·방송인 원이다 위촉",
       "source": "연합뉴스",
@@ -430,28 +532,6 @@
       "publishedAt": "2026-12-30T06:39:34Z",
       "preview": {
         "file": "b86ef4a803c55e8321ba820c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "김동현 세계 진출 발판 제공한 日 격투기 프로모터 사에키 별세",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230130000505",
-      "publishedAt": "2026-12-30T06:36:26Z",
-      "preview": {
-        "file": "dece536d07c0114201bbc13d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "41세 마지막 날 트리플더블…NBA '킹' 제임스, 43점차 대승 견인",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230131000007",
-      "publishedAt": "2026-12-30T06:29:48Z",
-      "preview": {
-        "file": "71853b53d9f93dd3b9138db1.jpg",
         "source": "og"
       }
     },
@@ -478,17 +558,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "한국 여자핸드볼, 내년 안방 아시아 예선서 LA행 확정한다",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230127500007",
-      "publishedAt": "2026-12-30T06:16:52Z",
-      "preview": {
-        "file": "732faf3d0d3df6f1de35d5e6.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "전북대, 인공지능 시대 아프리카 문화 정체성·지속가능성 모색",
       "source": "연합뉴스",
@@ -500,17 +569,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "K리그1 인천, 브라질 멀티 공격수 에베르찌 영입",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230122300007",
-      "publishedAt": "2026-12-30T05:59:05Z",
-      "preview": {
-        "file": "b640f4db4cc55b89614ce44a.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "강유정 \"젊은 영화인이 마음껏 도전할 든든한 토대 만들 것\"",
       "source": "연합뉴스",
@@ -518,28 +576,6 @@
       "publishedAt": "2026-12-30T05:50:17Z",
       "preview": {
         "file": "e379a9c373c779fcaeb5008c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "슈주 예성, 국가유산진흥원장 표창…\"국가유산 더 알리겠다\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230116400005",
-      "publishedAt": "2026-12-30T05:45:31Z",
-      "preview": {
-        "file": "641a31bafe20005f9dd45733.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "고양시 '한양의 수도성곽' 세계유산 등재 주민 의견 수렴",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261230109800060",
-      "publishedAt": "2026-12-30T05:17:36Z",
-      "preview": {
-        "file": "b7ce4a4e24ae5109eb90af9f.jpg",
         "source": "og"
       }
     },
@@ -1052,50 +1088,6 @@
       "publishedAt": "2026-12-14T09:07:49Z",
       "preview": {
         "file": "db1c60b37a8fe9b2749ee8f2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "12월 PlayStation Plus 게임 카탈로그: 아스트로봇, Mass Effect Legendary Edition, 진・삼국무쌍: ORIGINS 등",
-      "source": "플레이스테이션 블로그",
-      "url": "https://blog.ko.playstation.com/2026/12/14/20261214-psplus/",
-      "publishedAt": "2026-12-14T09:07:42Z",
-      "preview": {
-        "file": "ed0733e93b4f885c7761a463.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "오토마톤의 침공 개시, Helldivers 2 대규모 업데이트 멸망의 날개 지금 이용 가능",
-      "source": "플레이스테이션 블로그",
-      "url": "https://blog.ko.playstation.com/2026/12/14/20261214-helldivers2/",
-      "publishedAt": "2026-12-14T09:07:31Z",
-      "preview": {
-        "file": "eecff34304c3af3e5309d394.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "사로스, 라훌 콜리와 Housemarque가 함께 완성한 아르준 데브라지",
-      "source": "플레이스테이션 블로그",
-      "url": "https://blog.ko.playstation.com/2026/12/14/20261214-saros/",
-      "publishedAt": "2026-12-14T09:07:26Z",
-      "preview": {
-        "file": "74dd72445917e37ac70fc71a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "갓 오브 워 라우페이, 페이의 강력한 마법을 보여주는 신규 스토리 트레일러 공개",
-      "source": "플레이스테이션 블로그",
-      "url": "https://blog.ko.playstation.com/2026/12/11/20261211-laufey/",
-      "publishedAt": "2026-12-11T04:43:42Z",
-      "preview": {
-        "file": "9635f98200b9c94d55e40783.jpg",
         "source": "og"
       }
     },

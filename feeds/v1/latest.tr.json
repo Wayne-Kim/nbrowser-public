@@ -1,28 +1,39 @@
 {
   "version": 1,
   "language": "tr",
-  "updatedAt": "2026-12-30T11:57:12Z",
-  "checkedAt": "2026-12-30T11:57:12Z",
+  "updatedAt": "2026-12-30T22:09:38Z",
+  "checkedAt": "2026-12-30T22:09:38Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Turkcell, Trabzonspor’un stadyum ve forma sponsoru oldu",
+      "title": "iOS 27 ile iPhone’da videodan fotoğraf almak için ekran görüntüsü gerekmiyor",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/turkcell-trabzonspor-un-stadyum-ve-forma-sponsoru-oldu/",
-      "publishedAt": "2026-12-30T11:46:16Z",
+      "url": "https://www.teknoblog.com/ios-27-fotograflar-ozellikleri/",
+      "publishedAt": "2026-12-30T20:55:00Z",
       "preview": {
-        "file": "6ad3429753283edc61eeb344.jpg",
+        "file": "895968a7cb785cff094a925e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Volkswagen’in en küçük elektrikli otomobili tanıdık bir isimle geliyor",
+      "title": "vivo T6 Lite 5G’nin pil kapasitesi ve tasarımı belli oldu",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/volkswagen-id-up-2027-de-yollara-cikacak/",
-      "publishedAt": "2026-12-30T11:30:00Z",
+      "url": "https://www.teknoblog.com/vivo-t6-lite-5g-pili/",
+      "publishedAt": "2026-12-30T20:46:00Z",
       "preview": {
-        "file": "e38d03b324b1d62e5dfdce97.jpg",
+        "file": "2302909455b90d70889cb478.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "MacBook’un kapağını açıp kapatarak akordeon çalabilirsiniz",
+      "source": "Teknoblog",
+      "url": "https://www.teknoblog.com/macbook-lidcordion-akordeon/",
+      "publishedAt": "2026-12-30T20:34:00Z",
+      "preview": {
+        "file": "a776f58358463ad93d94e085.jpg",
         "source": "og"
       }
     },
@@ -45,17 +56,6 @@
       "publishedAt": "2026-12-30T10:35:00Z",
       "preview": {
         "file": "de8dae1588080e39c46e1e8e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Honor’un yeni telefonu üç adet 200 megapiksel kamerayla gelebilir",
-      "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/honor-800-uc-adet-200-mp-kamerayla-gelebilir/",
-      "publishedAt": "2026-12-30T10:30:00Z",
-      "preview": {
-        "file": "d70086cb6037ac121f3ebe82.jpg",
         "source": "og"
       }
     },

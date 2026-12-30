@@ -1,9 +1,86 @@
 {
   "version": 1,
   "language": "vi",
-  "updatedAt": "2026-12-30T11:57:18Z",
-  "checkedAt": "2026-12-30T11:57:18Z",
+  "updatedAt": "2026-12-30T22:09:44Z",
+  "checkedAt": "2026-12-30T22:09:44Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "Độc giả Tuổi Trẻ mong chờ điều gì ở Giai phẩm Xuân 2027?",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/doc-gia-tuoi-tre-mong-cho-dieu-gi-o-giai-pham-xuan-2027-100261230144415548.htm",
+      "publishedAt": "2026-12-30T22:00:00Z",
+      "preview": {
+        "file": "91102eeb230cf7f8330c3b4f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Đồng đội của Neymar thiệt mạng sau khi nhảy xuống biển cứu con 11 tháng tuổi",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/dong-doi-cua-neymar-thiet-mang-sau-khi-nhay-xuong-bien-cuu-con-11-thang-tuoi-100261230235508221.htm",
+      "publishedAt": "2026-12-30T17:55:00Z",
+      "preview": {
+        "file": "c0cbb6b06751f0490e2cef0f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Dấu ấn của 3 kỳ thủ Việt Nam tại Giải cờ chớp thế giới 2026",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/dau-an-cua-3-ky-thu-viet-nam-tai-giai-co-chop-the-gioi-2026-100261230225427185.htm",
+      "publishedAt": "2026-12-30T16:04:00Z",
+      "preview": {
+        "file": "dbf28f3262951d70a164dc17.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Mãn nhãn đêm khai mạc Lễ hội Văn hóa sông nước Cần Thơ",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/man-nhan-dem-khai-mac-le-hoi-van-hoa-song-nuoc-can-tho-100261230224812789.htm",
+      "publishedAt": "2026-12-30T16:02:00Z",
+      "preview": {
+        "file": "56db191b80b7063172269454.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Việt Nam cần giải bài toán 'du lịch MICE'",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/viet-nam-can-giai-bai-toan-du-lich-mice-100261230213444355.htm",
+      "publishedAt": "2026-12-30T15:22:00Z",
+      "preview": {
+        "file": "af7c1472310d949e801307b6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Có những điều mùa xuân muốn giữ lại",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/co-nhung-dieu-mua-xuan-muon-giu-lai-10026123014530646.htm",
+      "publishedAt": "2026-12-30T12:39:00Z",
+      "preview": {
+        "file": "de95e288be084481add917ac.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Hãng bay bên Singapore cấm pin sạc dự phòng trên 100Wh từ đầu năm 2027",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/hang-bay-ben-singapore-cam-pin-sac-du-phong-tren-100wh-tu-dau-nam-2027-10026123016572381.htm",
+      "publishedAt": "2026-12-30T11:25:00Z",
+      "preview": {
+        "file": "3e819d3fae485fd095da3e7e.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Neymar bỏ tiền túi, huy động trực thăng tìm đồng đội mất tích trên biển",
@@ -12,6 +89,28 @@
       "publishedAt": "2026-12-30T10:51:00Z",
       "preview": {
         "file": "d636ef9c8dc3afd1d4c9d338.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Lần đầu tiên 5 'ông trùm' AI ra điều trần trước Quốc hội Mỹ",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/lan-dau-tien-5-ong-trum-ai-ra-dieu-tran-truoc-quoc-hoi-my-100261230154345949.htm",
+      "publishedAt": "2026-12-30T10:07:00Z",
+      "preview": {
+        "file": "f642690119942f1edf0d54c5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Giám đốc AI của Meta phải xin lỗi vì gọi con người là ‘những kẻ đần độn’",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/giam-doc-ai-cua-meta-phai-xin-loi-vi-goi-con-nguoi-la-nhung-ke-dan-don-100261230162016911.htm",
+      "publishedAt": "2026-12-30T10:00:00Z",
+      "preview": {
+        "file": "3696fe8c08e6671def5d1472.jpg",
         "source": "og"
       }
     },
@@ -27,39 +126,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "Gen Z hô hào 'manifest' cho năm 2027, Gen X-Y nhắc nhở bằng 'định luật Murphy'",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/gen-z-ho-hao-manifest-cho-nam-2027-gen-x-y-nhac-nho-bang-dinh-luat-murphy-100261228223121617.htm",
-      "publishedAt": "2026-12-30T09:50:00Z",
-      "preview": {
-        "file": "d18ca8609050786959e3a0b3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Đầu năm 2027, hơn 5.000 vận động viên từ 53 quốc gia sẽ đến Đà Lạt trong một giải chạy",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/dau-nam-2027-hon-5000-van-dong-vien-tu-53-quoc-gia-se-den-da-lat-trong-mot-giai-chay-100261230154138099.htm",
-      "publishedAt": "2026-12-30T09:18:00Z",
-      "preview": {
-        "file": "a2c79eccae09cc05bf3ba0a7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Trung vệ nhập tịch Đỗ Phi Long trở lại để giúp Đà Nẵng đua trụ hạng",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/trung-ve-nhap-tich-do-phi-long-tro-lai-de-giup-da-nang-dua-tru-hang-100261230155107905.htm",
-      "publishedAt": "2026-12-30T09:07:00Z",
-      "preview": {
-        "file": "640d97d1750bac9ef7e9428d.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "AI tự xây mô hình học máy, giúp nhóm khoa học dẫn đầu cuộc thi vũ trụ học quốc tế",
       "source": "Tuổi Trẻ",
@@ -67,50 +133,6 @@
       "publishedAt": "2026-12-30T08:39:00Z",
       "preview": {
         "file": "ef3efe47ebd2300040d49031.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Xin ý kiến về chế độ cho 3 người đã giao nộp trống đồng cổ 32 năm trước",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/xin-y-kien-ve-che-do-cho-3-nguoi-da-giao-nop-trong-dong-co-32-nam-truoc-100261230142812889.htm",
-      "publishedAt": "2026-12-30T07:54:00Z",
-      "preview": {
-        "file": "8930a014c83b4c3a61083963.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Bộ Khoa học và Công nghệ công bố giải pháp tài chính cho doanh nghiệp đổi mới công nghệ",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/bo-khoa-hoc-va-cong-nghe-cong-bo-giai-phap-tai-chinh-cho-doanh-nghiep-doi-moi-cong-nghe-100261230114530866.htm",
-      "publishedAt": "2026-12-30T06:44:00Z",
-      "preview": {
-        "file": "67e2e6250679a26166c5abca.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Tin đánh giá 5 sao trên Google Maps, du khách kéo đến Anh xem... một vũng nước",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/tin-danh-gia-5-sao-tren-google-maps-du-khach-keo-den-anh-xem-mot-vung-nuoc-100261230113030784.htm",
-      "publishedAt": "2026-12-30T06:32:00Z",
-      "preview": {
-        "file": "1eaec9a748220564dc60cdcb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Đà Nẵng có gì mà vào top 5 tìm kiếm chuyến đi cho dịp Tết dương lịch 2027, đặc biệt là các cặp đôi?",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/da-nang-co-gi-ma-vao-top-5-tim-kiem-chuyen-di-cho-dip-tet-duong-lich-2027-dac-biet-la-cac-cap-doi-100261230111653649.htm",
-      "publishedAt": "2026-12-30T05:50:00Z",
-      "preview": {
-        "file": "a60e0112e5952498fe4f1053.jpg",
         "source": "og"
       }
     },
@@ -126,17 +148,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "Nhiều nước khuyên 'dự trữ tiền mặt vừa phải' để phòng thân: Hiểu thế nào cho đúng?",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nhieu-nuoc-khuyen-du-tru-tien-mat-vua-phai-hieu-the-nao-cho-dung-100261229175644474.htm",
-      "publishedAt": "2026-12-30T05:03:00Z",
-      "preview": {
-        "file": "114d1fff73242a24d5e43d7d.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "Khí thải máy bay khiến lưu huỳnh trong tầng bình lưu tăng gấp 5 lần",
       "source": "Tuổi Trẻ",
@@ -144,17 +155,6 @@
       "publishedAt": "2026-12-30T03:36:00Z",
       "preview": {
         "file": "94e9cdfee28486488d6d36d2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Giải mã những lời chúc ẩn giấu trong mâm cỗ Osechi Ryori đầu năm mới của người Nhật",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/giai-ma-nhung-loi-chuc-an-giau-trong-mam-co-osechi-ryori-dau-nam-moi-cua-nguoi-nhat-100261229111005741.htm",
-      "publishedAt": "2026-12-30T02:40:00Z",
-      "preview": {
-        "file": "d2063c4fe806bf7a66108001.jpg",
         "source": "og"
       }
     },

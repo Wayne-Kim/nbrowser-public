@@ -1,9 +1,97 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-30T11:58:38Z",
-  "checkedAt": "2026-12-30T11:58:38Z",
+  "updatedAt": "2026-12-30T22:11:51Z",
+  "checkedAt": "2026-12-30T22:11:51Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Strauss Mann rök ihop med Björklöven-fansen: ”Gay-gester”",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/ishockey/strauss-mann-rok-ihop-med-bjorkloven-fansen-gay-gester",
+      "publishedAt": "2026-12-30T22:04:17Z",
+      "preview": {
+        "file": "4ff43ba48c60775ec2769c38.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Tack för klurandet, Fail Fail Succeed - Inom kort börjar Indiespelklubben nr 10",
+      "source": "FZ",
+      "url": "https://www.fz.se/spelklubb/303930-tack-for-klurandet-fail-fail-succeed-inom-kort-borjar-indiespelklubben-nr-10",
+      "publishedAt": "2026-12-30T21:35:53Z",
+      "preview": {
+        "file": "cf3f7e49c1a80744fe31d1c9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Skellefteå vann rivalmötet med Björklöven – efter Nilséns drömdebut",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/ishockey/skelleftea-vann-rivalmotet-med-bjorkloven-efter-nilsens-dromdebut",
+      "publishedAt": "2026-12-30T20:32:21Z",
+      "preview": {
+        "file": "822837d6a5eba41f3a049599.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Djurgården vann – efter omdiskuterad utvisning",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/ishockey/djurgarden-vann-trots-omdiskuterad-utvisning",
+      "publishedAt": "2026-12-30T20:26:02Z",
+      "preview": {
+        "file": "f53d056025206916756ce7f4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Flera länder stoppar nyårskonsert med rysk dirigent",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/flera-lander-stoppar-nyarskonsert-med-rysk-dirigent",
+      "publishedAt": "2026-12-30T19:53:07Z",
+      "preview": {
+        "file": "6d4f09dc423101023303f5d6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Naganannan är årets Grand Champion i FZ High Score",
+      "source": "FZ",
+      "url": "https://www.fz.se/artikel/303927-naganannan-ar-arets-grand-champion-i-fz-high-score",
+      "publishedAt": "2026-12-30T17:00:00Z",
+      "preview": {
+        "file": "b03dd1b45c3aa9a95ca8c90f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Så tycker Harry Potter-fans om nya serien: ”Magin är borta”",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/sa-tycker-harry-potter-fans-om-nya-serien-magin-ar-borta",
+      "publishedAt": "2026-12-30T15:53:31Z",
+      "preview": {
+        "file": "84697a345dcd0f6cf569fdd3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Saber: \"Jurassic Park: Survival måste slå folk med häpnad\"",
+      "source": "FZ",
+      "url": "https://www.fz.se/nyhet/303926-saber-jurassic-park-survival-maste-sla-folk-med-hapnad",
+      "publishedAt": "2026-12-30T15:04:00Z",
+      "preview": {
+        "file": "471ce12d5c739fa59dba3a60.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Veckans fråga: Hur mycket har datorn kostat i år?",
@@ -16,61 +104,6 @@
       }
     },
     {
-      "topic": "games",
-      "title": "Snabbkollen: Hur många spel köpte du 2026?",
-      "source": "FZ",
-      "url": "https://www.fz.se/artikel/303925-snabbkollen-hur-manga-spel-kopte-du-2026",
-      "publishedAt": "2026-12-30T11:00:00Z",
-      "preview": {
-        "file": "5ae351a78a58059bd0a464ee.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Spelen vi aldrig recenserade men som du borde spela",
-      "source": "FZ",
-      "url": "https://www.fz.se/artikel/303919-spelen-vi-aldrig-recenserade-men-som-du-borde-spela",
-      "publishedAt": "2026-12-30T10:00:00Z",
-      "preview": {
-        "file": "a1ec8979bd93020318ba7f46.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Lista: Expertens tre punkter efter Sveriges JVM-seger mot Tyskland",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/lista-expertens-tre-punkter-efter-sveriges-jvm-seger-mot-tyskland",
-      "publishedAt": "2026-12-30T09:18:34Z",
-      "preview": {
-        "file": "0e8d4d74359ae726fdab8a25.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Neymars lagkamrat saknas efter båtolycka: ”Kom igen, brorsan”",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/fotboll/neymars-lagkamrat-saknas-efter-batolycka",
-      "publishedAt": "2026-12-30T09:02:40Z",
-      "preview": {
-        "file": "9f00ef93983986b97e5af569.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Steam listar de mest inkomstbringande spelen 2026",
-      "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303922-steam-listar-de-mest-inkomstbringande-spelen-2026",
-      "publishedAt": "2026-12-30T09:02:00Z",
-      "preview": {
-        "file": "145765e6725bd2b57aac67df.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "Prisbelönt författare anklagad för AI-fusk",
       "source": "SVT",
@@ -78,39 +111,6 @@
       "publishedAt": "2026-12-30T08:41:59Z",
       "preview": {
         "file": "45a689b713c2408ce1f6039d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Svenskt sjukdomskaos – två hoppar av Tour de Ski",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/langdskidor/svenskt-sjukdomskaos-tva-hoppar-av-tour-de-ski",
-      "publishedAt": "2026-12-30T07:13:03Z",
-      "preview": {
-        "file": "45bab5698562155ea092c4b1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Det bråkade kulturvärlden om 2026",
-      "source": "SVT",
-      "url": "https://www.svt.se/kultur/kulturdebatterna-vi-minns-fran-2026",
-      "publishedAt": "2026-12-30T04:30:06Z",
-      "preview": {
-        "file": "66c20b50f41841beaa1a2fc0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Nationalmuseet anade spöken – anlitade healer",
-      "source": "SVT",
-      "url": "https://www.svt.se/kultur/nationalmuseet-anade-spoken-anlitade-healer",
-      "publishedAt": "2026-12-29T19:20:29Z",
-      "preview": {
-        "file": "e1c85a9f2f9ad9d05d7d63a3.jpg",
         "source": "og"
       }
     },

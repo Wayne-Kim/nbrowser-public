@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2026-12-30T11:57:05Z",
-  "checkedAt": "2026-12-30T11:57:05Z",
+  "updatedAt": "2026-12-30T22:09:31Z",
+  "checkedAt": "2026-12-30T22:09:31Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Google рассчитывает сравняться с Nvidia по выпуску ИИ-чипов уже в 2027 году",
+      "title": "NASA начало заправку Boeing Starliner перед первым беспилотным полётом к МКС в 2027 году",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/30/google-rasscityvaet-sravniatsia-s-nvidia-po-vypusku-ii-cipov-uze-v-2027-godu.html",
-      "publishedAt": "2026-12-30T11:33:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/30/nasa-nacalo-zapravku-boeing-starliner-pered-pervym-bespilotnym-poletom-k-mks-v-2027-godu.html",
+      "publishedAt": "2026-12-30T19:56:00Z",
       "preview": {
-        "file": "1e3c3b3d1cb974213c75438c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Gears of War: Judgment выпустили на PC благодаря моддерам",
-      "source": "Игромания",
-      "url": "https://www.igromania.ru/news/171104/gears-of-war-judgment-vyipustili-na-pc-blagodarya-modderam/",
-      "publishedAt": "2026-12-30T11:15:16Z",
-      "preview": {
-        "file": "d48ec3ce4677da87ed1f8042.jpg",
+        "file": "83c8f95babb411d42a0f6e78.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Шведская компания получила рекордный заказ на $450 млн на охлаждение американских дата-центров",
+      "title": "Акции SpaceX упали более чем на 3% после сообщений об использовании Claude для обучения Grok",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/30/svedskaia-kompaniia-polucila-rekordnyi-zakaz-na-450-mln-na-oxlazdenie-amerikanskix-data-centrov.html",
-      "publishedAt": "2026-12-30T09:25:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/30/akcii-spacex-upali-bolee-cem-na-3-posle-soobshhenii-ob-ispolzovanii-claude-dlia-obuceniia-grok.html",
+      "publishedAt": "2026-12-30T19:43:00Z",
       "preview": {
-        "file": "edd10bf06792ba4fa338a6d9.jpg",
+        "file": "2eb8b2b5dd1e77d227ff33dc.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "В феврале перед Конгрессом США впервые должны одновременно выступить руководители пяти крупнейших ИИ-компаний",
+      "title": "Астронавты восстановили второй контур охлаждения МКС после трёх выходов в открытый космос",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/30/v-fevrale-pered-kongressom-ssa-vpervye-dolzny-odnovremenno-vystupit-rukovoditeli-piati-krupneisix-ii-kompanii.html",
-      "publishedAt": "2026-12-30T09:16:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/30/astronavty-vosstanovili-vtoroi-kontur-oxlazdeniia-mks-posle-trex-vyxodov-v-otkrytyi-kosmos.html",
+      "publishedAt": "2026-12-30T19:37:00Z",
       "preview": {
-        "file": "8b65d7399c816c4198a2a9c5.jpg",
+        "file": "a40f3d319e7139ad8b4f4b58.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Rockstar изменила систему отношений в GTA 6, но официально об этом не рассказала — датамайнер",
-      "source": "Игромания",
-      "url": "https://www.igromania.ru/news/171079/rockstar-izmenila-sistemu-otnoshenij-v-gta-6-no-ofitsialno-ob-etom-ne-rasskazala-datamajner/",
-      "publishedAt": "2026-12-30T02:36:13Z",
-      "preview": {
-        "file": "653eee13533b04a3b473bbf3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Warhammer 40,000: Dark Heresy переехала на февраль",
+      "title": "Самые популярные новости, статьи и обзоры за 2026 год",
       "source": "StopGame",
-      "url": "https://stopgame.ru/newsdata/74032/warhammer_40_000_dark_heresy_pereehala_na_fevral",
-      "publishedAt": "2026-12-30T01:05:15Z",
+      "url": "https://stopgame.ru/newsdata/74025/samye_populyarnye_novosti_stati_i_reviewy_za_2026_god",
+      "publishedAt": "2026-12-30T17:05:08Z",
       "preview": {
-        "file": "b366b616ed3409912d97d07b.jpg",
+        "file": "024c62c3274d8c5699c9e29c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Kena: Bridge of Spirits, Ghost of Yotei Legends и Party Animals вошли в PS Plus в январе",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171111/kena-bridge-of-spirits-ghost-of-yotei-legends-i-party-animals-voshli-v-ps-plus-v-yanvare/",
+      "publishedAt": "2026-12-30T16:40:00Z",
+      "preview": {
+        "file": "95d2f8b88a0e99a993f601da.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Resident Evil Requiem и Subnautuca 2 среди самых успешных игр в Steam за 2026-й",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/74035/resident_evil_requiem_i_subnautuca_2_sredi_samyh_uspeshnyh_igr_v_steam_za_2026_y",
+      "publishedAt": "2026-12-30T16:01:16Z",
+      "preview": {
+        "file": "4f4119ff35d81b270c33c6ab.jpg",
         "source": "og"
       }
     },

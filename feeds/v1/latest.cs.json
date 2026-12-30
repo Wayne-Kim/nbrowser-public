@@ -1,61 +1,61 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-30T11:57:41Z",
-  "checkedAt": "2026-12-30T11:57:41Z",
+  "updatedAt": "2026-12-30T22:10:25Z",
+  "checkedAt": "2026-12-30T22:10:25Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Litvínov reaguje na absence útočníků, vrací se známá tvář",
+      "title": "Arsenal otočil zápas na hřišti Fulhamu a vede Premier League o šest bodů",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-extraliga-litvinov-reaguje-na-absence-utocniku-vraci-se-znama-tvar-5603363",
-      "publishedAt": "2026-12-30T11:03:23Z",
+      "url": "https://www.sport.cz/clanek/fotbal-premier-league-arsenal-otocil-zapas-na-hristi-fulhamu-5604351",
+      "publishedAt": "2026-12-30T21:33:17Z",
       "preview": {
-        "file": "73e495f94be62622dbd4d125.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Reklamou to nekončí. Novému tarifu Oneplay za 159 Kč bude chybět hned několik věcí",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/oneplay-komfort-s-reklamou-chybejici-funkce/",
-      "publishedAt": "2026-12-30T11:00:00Z",
-      "preview": {
-        "file": "6d43fc3fbe5085c23303d60a.jpg",
+        "file": "6e2c79e42676de0aaefc5f18.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Davidová se vrací mezi elitu",
+      "title": "Jasná výhra. Voborníková neměla při testu velkou konkurenci",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/zimni-sporty-biatlon-konec-dlouheho-cekani-davidova-se-vraci-mezi-biatlonovou-elitu-5603361",
-      "publishedAt": "2026-12-30T10:53:17Z",
+      "url": "https://www.sport.cz/clanek/zimni-sporty-biatlon-jasna-vyhra-vobornikova-nemela-pri-testu-velkou-konkurenci-5604338",
+      "publishedAt": "2026-12-30T21:30:38Z",
       "preview": {
-        "file": "61c2b445f8d89884a0eed582.jpg",
+        "file": "2c64cc7ab95c26555800ae0f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Svoboda za 345 milionů. Golfová hvězda se vzdala pohádkové sumy",
+      "title": "Bitva posledních pro Vítkovice. Tyčka měla výborný zákrok, holka šikovná, smál se gólman Hrachovina",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/golf-svoboda-za-345-milionu-golfova-hvezda-se-vzdala-pohadkove-sumy-5603358",
-      "publishedAt": "2026-12-30T10:07:19Z",
+      "url": "https://www.sport.cz/clanek/hokej-extraliga-bitva-poslednich-pro-vitkovice-tycka-mela-vyborny-zakrok-holka-sikovna-smal-se-golman-hrachovina-5604343",
+      "publishedAt": "2026-12-30T21:15:54Z",
       "preview": {
-        "file": "3c981b8d57098530bfbfb7c7.jpg",
+        "file": "d44eab66d92c2ceaeaeafe49.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "První Zaklínač z roku 2007 běží na Androidu bez emulátoru. Neoficiální port zvládá až 40 fps",
+      "title": "Samsung představil obří 200Mpx senzor pro mobily. Galaxy S27 Ultra ho ale nejspíš nedostane",
       "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/zaklinac-the-witcher-port-android/",
-      "publishedAt": "2026-12-30T07:00:00Z",
+      "url": "https://www.svetandroida.cz/samsung-isocell-hpu-200mpx-senzor-galaxy-s27-ultra/",
+      "publishedAt": "2026-12-30T17:00:00Z",
       "preview": {
-        "file": "dfeac45f6fd9de98670b08bc.jpg",
+        "file": "2916f63cc6e4b34e1a45e661.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "2TB externí SSD pod 5 tisíc? Srovnali jsme ceny na Alze a ORICO Portable SSD vychází s kódem nejlépe",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/orico-portable-ssd-2tb-sleva-srovnani-cen/",
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "preview": {
+        "file": "c122d886a3b5339b41aa5bd4.jpg",
         "source": "og"
       }
     },

@@ -1,101 +1,105 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-30T11:58:50Z",
-  "checkedAt": "2026-12-30T11:58:50Z",
+  "updatedAt": "2026-12-30T22:12:05Z",
+  "checkedAt": "2026-12-30T22:12:05Z",
   "items": [
     {
       "topic": "technology",
-      "title": "سامسونگ با همکاری ریزر دو مانیتور ۴۵ اینچی OLED و نسخه جدید ادیسه ۵۷ اینچی را معرفی کرد",
-      "source": "دیجیاتو",
-      "url": "https://digiato.com/mobile/samsung-razer-45-inch-oled-57-inch-odyssey-monitors",
-      "publishedAt": "2026-12-30T11:47:00Z",
-      "preview": {
-        "file": "e19b1484f9b7dc2db954fa59.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "از ۲۰۲۷ فقط دو پاوربانک! قانون تازه پرواز",
-      "source": "کجارو",
-      "url": "https://www.kojaro.com/news/312262-iata-powerbank-flight-regulations-2027/",
-      "publishedAt": "2026-12-30T11:45:00Z",
-      "preview": {
-        "file": "7cbfb6ff1a25155ae72472cd.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "مرکز ملی فضای مجازی: فقط ۵۰ درصد از مصوبه «شاد» اجرا شده است",
+      "title": "کیبورد جدید لنوو با کلیدهای شفاف و تأخیر فوق‌العاده کم رونمایی شد",
       "source": "زومیت",
-      "url": "https://www.zoomit.ir/iran-news/474124-shad-platform-regulations-implementation-rate/",
-      "publishedAt": "2026-12-30T11:30:00Z"
+      "url": "https://www.zoomit.ir/accessories/474036-lenovo-legion-k7-98-mkb-launched/",
+      "publishedAt": "2026-12-30T21:40:00Z",
+      "preview": {
+        "file": "d4080d66e0690520241b6dcf.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "پدرو پاسکال منتقدانش را به چالش کشید؛ «هیچ‌چیزی درباره شما نشنیده‌ام!»",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1651856/pedro-pascal-haters-movie-flop-behemoth/",
+      "publishedAt": "2026-12-30T20:51:21Z",
+      "preview": {
+        "file": "ce1307bc28b1023a3d53a7ce.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "technology",
-      "title": "۱۵ پیش‌بینی مهم مدیر هوش مصنوعی مایکروسافت برای صنعت AI در سال ۲۰۲۷",
+      "title": "اسپیس‌ایکس لونارلینک را معرفی کرد؛ طرح جاه‌طلبانه برای ایجاد منظومه ماهواره‌ای در ماه",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/space/474148-spacex-lunarlink-605-satellite-system-fcc-application/",
+      "publishedAt": "2026-12-30T20:40:00Z",
+      "preview": {
+        "file": "89ace89d21b12e99d3526429.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "بخش حاکم‌نشین ارگ بم و عمارت چهارفصل؛ از خانه‌ی حاکم بر فراز صخره تا برج دیده‌بانی",
+      "source": "کجارو",
+      "url": "https://www.kojaro.com/history-art-culture/311935-bam-governor-chahar-fasl/",
+      "publishedAt": "2026-12-30T20:30:00Z",
+      "preview": {
+        "file": "4414287775dbbfda6e9f6ecf.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "فیلم Avengers: Doomsday پس از ۲۹ سال جای Titanic را در جدول پرفروش‌ترین فیلم‌های تاریخ گرفت",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1651825/avengers-doomsday-overtakes-titanic/",
+      "publishedAt": "2026-12-30T20:24:00Z",
+      "preview": {
+        "file": "3e47481942173ee3a5166ee3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "سریال «شکوفه‌های گیلاس» از امشب پخش می‌شود؛ داستان عاشقانه نازنین بیاتی و محسن کیایی",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1651835/nazanin-bayati-mohsen-kiayee-love-story/",
+      "publishedAt": "2026-12-30T20:22:33Z",
+      "preview": {
+        "file": "645d08418e430966512b7dd0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "چرا آسمان شب تاریک است؟",
       "source": "دیجیاتو",
-      "url": "https://digiato.com/artificial-intelligence/mustafa-suleyman-ai-predictions-2027",
-      "publishedAt": "2026-12-30T11:15:00Z",
+      "url": "https://digiato.com/astronomy/why-night-sky-is-dark",
+      "publishedAt": "2026-12-30T19:30:00Z",
       "preview": {
-        "file": "ad38e6c30cc1e67dbc2bfb13.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "8 داستان هدررفته سینما در قرن بیست‌ویکم",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1644678/8-%d8%af%d8%a7%d8%b3%d8%aa%d8%a7%d9%86-%d9%87%d8%af%d8%b1%d8%b1%d9%81%d8%aa%d9%87-%d8%b3%db%8c%d9%86%d9%85%d8%a7/",
-      "publishedAt": "2026-12-30T10:30:00Z",
-      "preview": {
-        "file": "433474ad97b671bee29809b1.jpg",
+        "file": "d4d491af32945e8dbc78eac9.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "فلای‌تو‌دی: راهنمای سفر به شیراز با اتوبوس در فصل بهار",
+      "title": "قدم زدن روی ابرها در ویتنام؛ ماجرای پلی معلق بر فراز جنگل‌های انبوه",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/pr/312256-tehran-shiraz-spring-bus-travel-guide/",
-      "publishedAt": "2026-12-30T10:30:00Z",
+      "url": "https://www.kojaro.com/tourism/312216-rong-may-glass-bridge/",
+      "publishedAt": "2026-12-30T17:00:00Z",
       "preview": {
-        "file": "8fb0afeb0b3256c77ae5f2a1.jpg",
+        "file": "96ba5657d3ec027da0786437.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "شبیخون سوداگران عتیقه به گنجینه چندهزارساله فارس",
+      "title": "آبشار خون در قطب جنوب را ببینید",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/news/312259-tol-e-jeydoon-kazeroon-vandalism/",
-      "publishedAt": "2026-12-30T09:46:17Z",
+      "url": "https://www.kojaro.com/tourism/312255-blood-falls-antarctica/",
+      "publishedAt": "2026-12-30T14:30:00Z",
       "preview": {
-        "file": "c673b44ae6e9613fc76abf6d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "ویدیو: دانشمندان موفق شدند تنها در ۵ دقیقه، دوچرخه‌سواری را از حافظه افراد پاک کنند!",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1651613/scientists-reverse-bicycle-motor-memory/",
-      "publishedAt": "2026-12-30T09:15:19Z",
-      "preview": {
-        "file": "afc468d83cacf974a0c76130.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "ویدیوی پشت صحنه Avengers: Doomsday سلاح حذف‌شده دکتر دووم را فاش می‌کند",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1651536/doctor-doom-cut-shield-avengers-doomsday/",
-      "publishedAt": "2026-12-30T08:38:31Z",
-      "preview": {
-        "file": "2c4e04629be4dcf13a5b090d.jpg",
+        "file": "913f8786a069dac6497cc450.jpg",
         "source": "og"
       }
     },

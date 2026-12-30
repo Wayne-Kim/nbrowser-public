@@ -1,72 +1,94 @@
 {
   "version": 1,
   "language": "sl",
-  "updatedAt": "2026-12-30T11:58:34Z",
-  "checkedAt": "2026-12-30T11:58:34Z",
+  "updatedAt": "2026-12-30T22:11:45Z",
+  "checkedAt": "2026-12-30T22:11:45Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Romelu Lukaku prihaja na programe televizije Sportklub!",
+      "title": "Nova lekcija za Aleksandra Sekulića (VIDEO)",
       "source": "Sportklub",
-      "url": "https://sportklub.si/nogomet/romelu-lukaku-prihaja-na-programe-televizije-sportklub/",
-      "publishedAt": "2026-12-30T11:56:14Z",
+      "url": "https://sportklub.si/kosarka/evroliga/evroliga-20-krog-2026-27/",
+      "publishedAt": "2026-12-30T21:56:16Z",
       "preview": {
-        "file": "f0303dae24e892d8909b3b15.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Po romunskih ulicah tradicionalno brundali \"medvedi\"",
-      "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/po-romunskih-ulicah-tradicionalno-brundali-medvedi/804705",
-      "publishedAt": "2026-12-30T10:33:33Z",
-      "preview": {
-        "file": "4cd446ee5193f67416a0393e.jpg",
+        "file": "00e08b853ea632c5cad54a1a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Tragedija: med nasiljem na nogometni tekmi umrl mladi nogometaš",
+      "title": "United zmagal drugič zapored, Arsenal pobegnil (VIDEO)",
       "source": "Sportklub",
-      "url": "https://sportklub.si/nogomet/tragedija-med-nasiljem-na-nogometni-tekmi-umrl-mladi-nogometas/",
-      "publishedAt": "2026-12-30T10:32:31Z",
+      "url": "https://sportklub.si/nogomet/premier-liga/anglesko-prvenstvo-18-krog-2/",
+      "publishedAt": "2026-12-30T21:28:26Z",
       "preview": {
-        "file": "a4cfdab2d3af05bb035dc122.jpg",
+        "file": "1c2bd15540561139eb4bd79f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Pri 54 letih še ne razmišlja o koncu: Kasai napovedal neverjeten cilj",
+      "title": "Zmaji leto zaključili z domačim porazom",
       "source": "Sportklub",
-      "url": "https://sportklub.si/zimski-sporti/legendarni-kasai-razkril-kdaj-namerava-smuci-postaviti-v-klet/",
-      "publishedAt": "2026-12-30T09:32:13Z",
+      "url": "https://sportklub.si/hokej/liga-ice/poraz-olimpije-ki-je-v-zadnji-tretjini-nekoliko-popravila-vtis/",
+      "publishedAt": "2026-12-30T20:49:40Z",
       "preview": {
-        "file": "e28c1341ad96ab6cf0f23618.jpg",
+        "file": "fd4fdb951d2b16742b2111c7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Hekerji ukradli kodo dveh Googlovih Geminijev",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/hekerji-ukradli-kodo-dveh-googlovih-geminijev/255053/",
+      "publishedAt": "2026-12-30T17:00:00Z",
+      "preview": {
+        "file": "4150dd3f1be1b567d7028ae3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "NLB in Gorenjska banka omejili dostop iz tujine",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/nlb-in-gorenjska-banka-omejili-dostop-iz-tujine/255056/",
+      "publishedAt": "2026-12-30T16:54:00Z",
+      "preview": {
+        "file": "86bbf31c29d153fc0413b86d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Na silvestrovo bo po Sloveniji veselo že čez dan",
+      "title": "V gorah za zimo netipične razmere, vseeno sta nujna dobro načrtovanje in ustrezna oprema",
       "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/na-silvestrovo-bo-po-sloveniji-veselo-ze-cez-dan/804693",
-      "publishedAt": "2026-12-30T09:28:05Z",
+      "url": "https://www.rtvslo.si/zabava-in-slog/v-gorah-za-zimo-netipicne-razmere-vseeno-sta-nujna-dobro-nacrtovanje-in-ustrezna-oprema/804756",
+      "publishedAt": "2026-12-30T15:14:34Z",
       "preview": {
-        "file": "93f85ba5cc4fbb8ca2bccaf1.jpg",
+        "file": "5ad0e56f9ab6150658a099bb.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Bing Crosby se je po skoraj 69 letih vrnil na vrh ameriške lestvice albumov",
+      "title": "Laibach se vračajo v Maribor",
       "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/bing-crosby-se-je-po-skoraj-69-letih-vrnil-na-vrh-ameriske-lestvice-albumov/804683",
-      "publishedAt": "2026-12-30T08:15:30Z",
+      "url": "https://www.rtvslo.si/zabava-in-slog/laibach-se-vracajo-v-maribor/804731",
+      "publishedAt": "2026-12-30T13:19:43Z",
       "preview": {
-        "file": "d46cb8d31b723118d3611ef3.jpg",
+        "file": "7e8aace25f1cea75c96f3c94.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Grki nebo razsvetlili z lampijončki, polnimi želja",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/grki-nebo-razsvetlili-z-lampijoncki-polnimi-zelja/804719",
+      "publishedAt": "2026-12-30T11:58:38Z",
+      "preview": {
+        "file": "a85c95c60b99895a7718a0e7.jpg",
         "source": "og"
       }
     },
@@ -78,28 +100,6 @@
       "publishedAt": "2026-12-30T04:00:00Z",
       "preview": {
         "file": "9ad28c9182eedbfe08f46bf5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "UI administrator",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/clanek/ui-administrator/254903/",
-      "publishedAt": "2026-12-30T03:59:59Z",
-      "preview": {
-        "file": "38e61d6d338157cc40d3ccf2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Hiter kot haiku",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/clanek/hiter-kot-haiku/253871/",
-      "publishedAt": "2026-12-30T03:59:58Z",
-      "preview": {
-        "file": "2cbe5e35b88b7b1b0c0b0aa7.jpg",
         "source": "og"
       }
     },

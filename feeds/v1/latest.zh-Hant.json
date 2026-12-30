@@ -1,17 +1,28 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2026-12-30T11:56:42Z",
-  "checkedAt": "2026-12-30T11:56:42Z",
+  "updatedAt": "2026-12-30T22:08:56Z",
+  "checkedAt": "2026-12-30T22:08:56Z",
   "items": [
     {
       "topic": "games",
-      "title": "免費網頁遊戲《好尷尬。》和陌生人獨處比誰先受不了😶",
+      "title": "2027年第一季DRAM合約價格漲幅趨緩，NAND快閃記憶體有降價趨勢",
       "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84303/kimazui-free-browser-game",
-      "publishedAt": "2026-12-30T10:40:59Z",
+      "url": "https://www.4gamers.com.tw/news/detail/84312/dram-contract-price-increases-to-moderate-in-1q27-and-nand-flash-prices-turn-downward",
+      "publishedAt": "2026-12-30T19:00:00Z",
       "preview": {
-        "file": "7390bc4e47488e503b75a4af.jpg",
+        "file": "ffd6be0987c37987751ef679.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "三星首款1100Hz電競螢幕售NT$24900，2027年1月4日在台上市",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84311/samsung-launches-odyssey-g6-s27hg602ec-1100-hz-gaming-monitor-in-taiwan",
+      "publishedAt": "2026-12-30T18:00:00Z",
+      "preview": {
+        "file": "574b3bb9bb0ea29e28507ddc.jpg",
         "source": "og"
       }
     },
@@ -21,17 +32,6 @@
       "source": "科技新報",
       "url": "https://technews.tw/2026/12/30/google-is-killing-camera-coach-on-pixel-phones/",
       "publishedAt": "2026-12-30T10:24:03Z"
-    },
-    {
-      "topic": "games",
-      "title": "《隱藏淫夢廚診斷》8題識破木毛民要素 釋放田所震聲「壓力馬斯內」",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84302/hidden-inmu-fan-test-game-yarimasune-voice",
-      "publishedAt": "2026-12-30T10:15:34Z",
-      "preview": {
-        "file": "332d51b4935780928b2a4ab2.jpg",
-        "source": "og"
-      }
     },
     {
       "topic": "technology",

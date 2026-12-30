@@ -1,28 +1,94 @@
 {
   "version": 1,
   "language": "hu",
-  "updatedAt": "2026-12-30T11:58:01Z",
-  "checkedAt": "2026-12-30T11:58:01Z",
+  "updatedAt": "2026-12-30T22:10:46Z",
+  "checkedAt": "2026-12-30T22:10:46Z",
   "items": [
     {
       "topic": "science",
-      "title": "34 000 forintba kerül az új telefon, amire ön csinálhatja meg az appokat",
+      "title": "Gyilkolja az SSD-ket az Nvidia alkalmazása?",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261230_violet-phone-immortal-protocols-ai-appok-vibe-coding",
-      "publishedAt": "2026-12-30T11:03:00Z",
+      "url": "https://hvg.hu/tudomany/20261230_nvidia-alkalmazas-indexelesi-hibaja",
+      "publishedAt": "2026-12-30T19:03:00Z",
       "preview": {
-        "file": "30514a7b146be02e2c725220.jpg",
+        "file": "23390f4b0449adf9d90df26d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Görbicz Anita lemondott a Győri ETO KC elnöki tisztségéről",
+      "source": "HVG",
+      "url": "https://hvg.hu/sport/20261230_gorbicz-anita-lemondott-a-gyori-eto-elnoki-tisztsegerol",
+      "publishedAt": "2026-12-30T18:05:05Z",
+      "preview": {
+        "file": "e44c043becdb9fd91f62b226.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Van egy sokkal fontosabb kérdés annál, hogy mennyi ultrafeldolgozott élelmiszert eszik",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20261230_ultrafeldolgozott-elelmiszer-etkezes-taplalkozas",
+      "publishedAt": "2026-12-30T18:03:00Z",
+      "preview": {
+        "file": "8e81fe7f30f3e8f31bc58f95.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Francia kormányfő: óriási kibertámadási hullámot indítottak el Franciaország ellen",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20261230_franciaorszag-lecornu-hackertamadas",
+      "publishedAt": "2026-12-30T17:27:33Z",
+      "preview": {
+        "file": "8a24f7014b5d509f6ce9f1f6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Lévai Balázs lesz a közmédia kulturális vezetője",
+      "title": "Pelsőczy Réka távozik a Katona József Színház társulatából",
       "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261230_levai-balazs-kozmedia-kulturalis-vezeto-kert-attila-bejelentes",
-      "publishedAt": "2026-12-30T10:32:55Z",
+      "url": "https://hvg.hu/kultura/20261230_pelsoczy-reka-katona-jozsef-szinhaz-tarsulat-bucsu-budaorsi-latinovits-szinhaz",
+      "publishedAt": "2026-12-30T15:10:04Z",
       "preview": {
-        "file": "142ed3c893ead22917179683.jpg",
+        "file": "a3ba002d73b84a05c5a55122.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "A Fiumei úti sírkertben búcsúztatják Pásztor Erzsit",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20261230_pasztor-erzsi-bucsuztatas-fiumei-uti-sirkert-sarga-rozsa",
+      "publishedAt": "2026-12-30T14:39:05Z",
+      "preview": {
+        "file": "1d4bc49bc2f80c230b022b5b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "A Bécsi Filharmonikusok védelmükbe vették az orosz karmestert, aki az újévi koncertjüket vezényli majd",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20261230_becsi-filharmonikusok-ujevi-koncert-orosz-karmester-tiltakozas-ukrajna",
+      "publishedAt": "2026-12-30T14:05:20Z",
+      "preview": {
+        "file": "f590130c2e721432d62ed181.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Megtalálták a Santos eltűnt kapusának holttestét, családi tragédia történt a brazil partoknál",
+      "source": "HVG",
+      "url": "https://hvg.hu/sport/20261230_santos-kapus-diogenes-vinicius-da-silva-eltunt-meghalt-holttest-tragedia-brazilia",
+      "publishedAt": "2026-12-30T13:30:54Z",
+      "preview": {
+        "file": "e3c6a7eb9bfbe63a7db14cb9.jpg",
         "source": "og"
       }
     },
@@ -34,72 +100,6 @@
       "publishedAt": "2026-12-30T10:15:31Z",
       "preview": {
         "file": "c707e7f52ea837876f102630.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Újfajta szelfikamerát kaphatnak a jövő iPhone-jai",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261230_apple-iphone-duo-kijelo-ala-rejtett-szelfikamera",
-      "publishedAt": "2026-12-30T10:03:00Z",
-      "preview": {
-        "file": "16c8719aa867b13b6dd7cdcb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Milliós pénzdíjakat kapott írásaiért, most AI-használattal vádolják, és már el is tüntették a szövegeit",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261230_ausztral-iro-mesterseges-intelligencia-irodalmi-dijak-szovegek-visszavontak-kailum-graves",
-      "publishedAt": "2026-12-30T09:23:08Z",
-      "preview": {
-        "file": "3090a66f526aa26ed75e92c7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Tervezett az AI egy vírust, és megkapta egy ember",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261230_omnii1-mesterseges-inrelligencia-bakteriofagot-tervezett",
-      "publishedAt": "2026-12-30T09:03:00Z",
-      "preview": {
-        "file": "f5c26564aadbc9cd1f4bbc94.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Mégis bemutatják Kínában a Dűnét",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261230_dune-film-kina-premier-dalai-lama",
-      "publishedAt": "2026-12-30T07:52:05Z",
-      "preview": {
-        "file": "167eff1648550d139c8ad064.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Meglepetés a darts-vb-n: elképesztő fordítással ejtették ki a tavalyi döntőst",
-      "source": "HVG",
-      "url": "https://hvg.hu/sport/20261229_darts-vb-daryl-gurney-gian-van-veen-meglepetes",
-      "publishedAt": "2026-12-29T09:46:09Z",
-      "preview": {
-        "file": "0731298bd70c1f2cf2b52ea9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Beau Greaves az első nő, aki nyolcaddöntőbe jutott a darts-vb-n",
-      "source": "HVG",
-      "url": "https://hvg.hu/elet/20261228_beau-greaves-elso-no-nyolcaddonto-darts-vilagbajnoksag",
-      "publishedAt": "2026-12-28T12:54:08Z",
-      "preview": {
-        "file": "b57e8af772b55e4f0ffe02d0.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "ml",
-  "updatedAt": "2026-12-30T11:58:08Z",
-  "checkedAt": "2026-12-30T11:58:08Z",
+  "updatedAt": "2026-12-30T22:10:55Z",
+  "checkedAt": "2026-12-30T22:10:55Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "അര്‍ഹിച്ച യാത്രയയപ്പ്‌ ലഭിച്ചത്‌ സച്ചിന്‌ മാത്രം, ഇതിഹാസ താരങ്ങള്‍ക്ക്‌ വിരമിക്കല്‍ ഒരുക്കുന്നത്‌ ഇന്ത്യന്‍ ക്രിക്കറ്റ്‌ സംസ്‌കാരത്തിലില്ലെന്ന്‌ ഷമി",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/cricket-sports/mohammed-shami-makes-blunt-remark-on-indian-legends-not-getting-farewell-articleshow-s5x48nx",
+      "publishedAt": "2026-12-30T13:52:52Z",
+      "preview": {
+        "file": "17a521306deb64e6f11222e1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "നിരാശകളുടെ 2026, പ്രതീക്ഷകളുടെ 2027; ഇന്ത്യൻ ബഹിരാകാശ രം​ഗത്ത് സംഭവിക്കുന്നതും സംഭവിക്കാനിരിക്കുന്നതും...",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/technology/what-is-happening-and-what-is-set-to-happen-indian-space-sector-and-isro-articleshow-gytbzyf",
+      "publishedAt": "2026-12-30T12:21:19Z",
+      "preview": {
+        "file": "16e829c77871269b2d1aa1fc.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "ഇന്ത്യയില്‍ നിന്ന് കെ എല്‍ രാഹുല്‍ മാത്രം, പന്തിന് ഇടമില്ല; ഹര്‍ഷ ഭോഗ്ലെയുടെ 2026 ടെസ്റ്റ് ഇലവന്‍ അറിയാം",
@@ -27,17 +49,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "റിഷഭ് പന്ത് ടെസ്റ്റിലെ ഇതിഹാസമായി മാറും; ആദം ഗില്‍ക്രിസ്റ്റുമായി താരതമ്യം ചെയ്ത് യുവരാജ് സിംഗ്",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/cricket-sports/yuvraj-singh-hails-rishabh-pant-as-future-test-great-compares-him-to-adam-gilchrist-articleshow-6uubibp",
-      "publishedAt": "2026-12-30T06:58:26Z",
-      "preview": {
-        "file": "3d0d486b3cc3a55fb6330969.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "ഗൂഗിളിന് നേരെ സൈബർ ആക്രമണം: 'ഹൈഡ്രജൻ, കാർബൺ' എ.ഐ മോഡലുകളുടെ കോഡ് മോഷ്ടിക്കാൻ ശ്രമം; ഉപയോക്താക്കളുടെ വിവരങ്ങൾ സുരക്ഷിതം",
       "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-27T18:27:02Z",
       "preview": {
         "file": "9c117f65b5ca312dbcc70af8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "ജിയോ പേയ്‌മെന്‍റ്സ് ബാങ്കിൽ വൻ സൈബർ തട്ടിപ്പ്",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/web-technology/jio-payments-bank-fraud-articleshow-rr2gopn",
-      "publishedAt": "2026-12-27T10:03:11Z",
-      "preview": {
-        "file": "894fd1b733a899314dd96e61.jpg",
         "source": "og"
       }
     },

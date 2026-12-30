@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2026-12-30T11:58:23Z",
-  "checkedAt": "2026-12-30T11:58:23Z",
+  "updatedAt": "2026-12-30T22:11:22Z",
+  "checkedAt": "2026-12-30T22:11:22Z",
   "items": [
     {
       "topic": "sports",
-      "title": "20-latek na radarze Niemców! Z Podlasia prosto do Bundesligi",
+      "title": "Zatrudnili Michniewicza i się zaczęło. Wielka burza we Wrocławiu",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/pilka/7,65081,33198523,20-latek-na-radarze-niemcow-z-podlasia-prosto-do-bundesligi.html",
-      "publishedAt": "2026-12-30T11:40:00Z",
+      "url": "https://www.sport.pl/pilka/7,65039,33199347,zatrudnili-michniewicza-i-sie-zaczelo-wielka-burza-we-wroclawiu.html",
+      "publishedAt": "2026-12-30T21:34:00Z",
       "preview": {
-        "file": "75e5b363ab65848586b516c5.jpg",
+        "file": "7a6e574e81eb8429e8ac54f2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Wszystko jasne! Oni zagrają w półfinale siatkarskiego Pucharu Polski",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/siatkowka/7,64948,33199353,wszystko-jasne-oni-zagraja-w-polfinale-siatkarskiego-pucharu.html",
+      "publishedAt": "2026-12-30T20:58:00Z",
+      "preview": {
+        "file": "055a8cba57586cbfdd4d7bdd.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Niby zwykła kula, ale w środku pracuje kamera. Ta specjalnie nagrywa wszystko niewyraźnie. Po co?",
-      "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/ta-zwykla-kula-to-tak-naprawde-kamera-fluxcam",
-      "publishedAt": "2026-12-30T11:30:00Z",
-      "preview": {
-        "file": "b75f065722a4c85c2af7994a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Uwaga. Od stycznia duże podwyżki usług kurierskich",
+      "title": "AI już zabiera pracę. W Polsce zaczyna się robić gorąco",
       "source": "Spider’s Web",
-      "url": "https://spidersweb.pl/2026/12/ceny-uslug-kurierskich-2027.html",
-      "publishedAt": "2026-12-30T11:16:00Z",
+      "url": "https://spidersweb.pl/2026/12/ai-juz-zabiera-prace-w-polsce.html",
+      "publishedAt": "2026-12-30T20:34:00Z",
       "preview": {
-        "file": "08eed37e24da30f5d2d63c79.jpg",
+        "file": "f8273dbcdef3b949aff9cd0d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Tak zaczął się dramat rywala Małysza. Musiał się ratować. \"Tego jeszcze nikt nie wiedział\"",
+      "title": "Prawie trzygodzinny bój w finale Pucharu Polski! Sensacja w karnych",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/skoki/7,65074,33194246,tak-zaczal-sie-dramat-rywala-malysza-musial-sie-ratowac-tego.html",
-      "publishedAt": "2026-12-30T11:10:00Z",
+      "url": "https://www.sport.pl/hokej/7,64952,33199261,prawie-trzygodzinny-boj-w-finale-pucharu-polski-sensacja-w.html",
+      "publishedAt": "2026-12-30T20:12:00Z",
       "preview": {
-        "file": "e152bd9291dcedfba8f755bd.jpg",
+        "file": "8e3c8a0dd93a57d3e4ef00da.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Rumunia rowerową potęgą Europy. Polska też znalazła się w czołówce, ale statystyki skrywają pewien haczyk",
+      "title": "1,5 roku wystarczyło, by zapoczątkować fuzję. Firma z Chin pokazuje, jak dostarczać energii na miarę XXI wieku",
       "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/rumunia-polska-produkcja-rowerow",
-      "publishedAt": "2026-12-30T10:52:00Z",
+      "url": "https://www.chip.pl/2026/12/pierwsza-plazma-novafusion-fuzja-energia",
+      "publishedAt": "2026-12-30T20:03:05Z",
       "preview": {
-        "file": "c163b17d4115b3056e4811ca.jpg",
+        "file": "9d3d0e16537871851cfefd75.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "sports",
-      "title": "Usyk ogłosił światu, z kim chce walczyć. To byłby absolutny hit",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/boks/7,64992,33198384,usyk-oglosil-swiatu-z-kim-chce-walczyc-to-bylby-absolutny.html",
-      "publishedAt": "2026-12-30T10:50:00Z",
+      "topic": "technology",
+      "title": "Galaxy S27 Ultra z dużą zmianą. Jeden aparat musi zniknąć",
+      "source": "Spider’s Web",
+      "url": "https://spidersweb.pl/2026/12/galaxy-s27-ultra-aparat-obiektyw-3x.html",
+      "publishedAt": "2026-12-30T19:45:00Z",
       "preview": {
-        "file": "18788a9eecac96ee0a039d42.jpg",
+        "file": "905d49f13f81d0991434d85d.jpg",
         "source": "og"
       }
     },

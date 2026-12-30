@@ -1,9 +1,53 @@
 {
   "version": 1,
   "language": "ro",
-  "updatedAt": "2026-12-30T11:58:27Z",
-  "checkedAt": "2026-12-30T11:58:27Z",
+  "updatedAt": "2026-12-30T22:11:26Z",
+  "checkedAt": "2026-12-30T22:11:26Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "O specie de țestoase uimește oamenii de știință! Era „pe cale de dispariție” în urmă cu doar câteva decenii",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/dnews/21177510-o-specie-de-testoase-uimeste-oamenii-de-stiinta-era-pe-cale-de-disparitie-in-urma-cu-doar-cateva-decenii",
+      "publishedAt": "2026-12-30T22:00:07Z",
+      "preview": {
+        "file": "2c4c99d28741227a564dfe6d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Cât de vechi sunt aceste manuscrise antice găsite într-o peșteră din China? Cercetătorii s-au apropiat de răspuns",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/istorie/21177069-cat-de-vechi-sunt-aceste-manuscrise-antice-gasite-intr-o-pestera-din-china-cercetatorii-s-au-apropiat-de-raspuns",
+      "publishedAt": "2026-12-30T17:00:50Z",
+      "preview": {
+        "file": "6073b47813ee3f8eea681c0d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Ce fac masculii acestor păsări atunci când îi înșală partenerele?",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/natura/21177176-ce-fac-masculii-acestor-pasari-atunci-cand-ii-insala-partenerele",
+      "publishedAt": "2026-12-30T14:00:14Z",
+      "preview": {
+        "file": "19c0f28d05fb66b786afce22.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "FC Santos anunță decesul portarului său – Mama acestuia, fiul de 11 luni și bona copilului au murit în același accident nautic",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/santos-anunta-decesul-portarului-sau-mama-acestuia-fiul-de-11-luni-si-bona-copilului-au-murit-in-acelasi-accident-nautic.html",
+      "publishedAt": "2026-12-30T13:01:34Z",
+      "preview": {
+        "file": "aae04f5d2cb73dd60a965bbf.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Ferrari, evaluare istorică în Formula 1: Fără titlu mondial din 2008, dar regina banilor",
@@ -16,17 +60,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "Este posibil ca Inteligența Artificială să fi halucinat peste 100.000 de citări în lucrările științifice din 2025",
-      "source": "Descoperă",
-      "url": "https://www.descopera.ro/stiinta/21177207-este-posibil-ca-inteligenta-artificiala-sa-fi-halucinat-peste-100-000-de-citari-in-lucrarile-stiintifice-din-2025",
-      "publishedAt": "2026-12-30T11:00:38Z",
-      "preview": {
-        "file": "5d10eb092760deed3e88a914.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "VIDEO: Hamilton i-a surprins pe angajații Ferrari cu un cadou de Crăciun",
       "source": "G4Media",
@@ -34,39 +67,6 @@
       "publishedAt": "2026-12-30T10:15:42Z",
       "preview": {
         "file": "4684deeb625125347f738ae0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Cercetătorii au făcut plastic reciclabil din dioxidul de carbon din aer",
-      "source": "Descoperă",
-      "url": "https://www.descopera.ro/stiinta/21177019-cercetatorii-au-facut-plastic-reciclabil-din-dioxidul-de-carbon-din-aer",
-      "publishedAt": "2026-12-30T10:00:16Z",
-      "preview": {
-        "file": "5b71adf06b62b4f4cfad175b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Portarul lui Santos, dat dispărut: mama și fiul acestuia au murit într-un accident nautic",
-      "source": "G4Media",
-      "url": "https://www.g4media.ro/portarul-lui-santos-dat-disparut-mama-si-fiul-acestuia-au-murit-intr-un-accident-nautic.html",
-      "publishedAt": "2026-12-30T09:18:58Z",
-      "preview": {
-        "file": "aae04f5d2cb73dd60a965bbf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Test de cultură generală. De ce n-am putea trăi fără Oceanul Arctic?",
-      "source": "Descoperă",
-      "url": "https://www.descopera.ro/natura/21177508-test-de-cultura-generala-de-ce-n-am-putea-trai-fara-oceanul-arctic",
-      "publishedAt": "2026-12-30T09:00:18Z",
-      "preview": {
-        "file": "0c53024c5ed6dc5feb3f1c92.jpg",
         "source": "og"
       }
     },
