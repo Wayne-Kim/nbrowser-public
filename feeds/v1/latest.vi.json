@@ -1,39 +1,160 @@
 {
   "version": 1,
   "language": "vi",
-  "updatedAt": "2026-12-30T02:48:41Z",
-  "checkedAt": "2026-12-30T02:48:41Z",
+  "updatedAt": "2026-12-30T11:57:18Z",
+  "checkedAt": "2026-12-30T11:57:18Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Djokovic có cơ hội kiếm tiền thưởng lớn nhất sự nghiệp ở tuổi 39",
+      "title": "Neymar bỏ tiền túi, huy động trực thăng tìm đồng đội mất tích trên biển",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/djokovic-co-co-hoi-kiem-tien-thuong-lon-nhat-su-nghiep-o-tuoi-39-100261230082200572.htm",
-      "publishedAt": "2026-12-30T01:37:00Z",
+      "url": "https://tuoitre.vn/neymar-bo-tien-tui-huy-dong-truc-thang-tim-dong-doi-mat-tich-tren-bien-100261230160122854.htm",
+      "publishedAt": "2026-12-30T10:51:00Z",
       "preview": {
-        "file": "4728a3be79a01aa8dbf12b63.jpg",
+        "file": "d636ef9c8dc3afd1d4c9d338.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Top 5 kiệt tác định hình manga Nhật Bản hiện đại",
+      "title": "'Gặp' chú chó Chow Chow trắng vừa được tặng Giáo hoàng",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/top-5-kiet-tac-dinh-hinh-manga-nhat-ban-hien-dai-100261229095608855.htm",
-      "publishedAt": "2026-12-30T01:25:00Z",
+      "url": "https://tuoitre.vn/gap-chu-cho-chow-chow-trang-vua-duoc-tang-giao-hoang-100261230151135468.htm",
+      "publishedAt": "2026-12-30T09:59:00Z",
       "preview": {
-        "file": "c120a42bfac4d1789831c5af.jpg",
+        "file": "6497f56c5b77226dd8e58af9.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Khơi sóng bình minh - Countdown hướng biển đầu tiên của TP.HCM",
+      "title": "Gen Z hô hào 'manifest' cho năm 2027, Gen X-Y nhắc nhở bằng 'định luật Murphy'",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/khoi-song-binh-minh-countdown-huong-bien-dau-tien-cua-tphcm-100261230065933209.htm",
-      "publishedAt": "2026-12-30T00:55:00Z",
+      "url": "https://tuoitre.vn/gen-z-ho-hao-manifest-cho-nam-2027-gen-x-y-nhac-nho-bang-dinh-luat-murphy-100261228223121617.htm",
+      "publishedAt": "2026-12-30T09:50:00Z",
       "preview": {
-        "file": "2b15140430a0bcd480c14f3c.jpg",
+        "file": "d18ca8609050786959e3a0b3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Đầu năm 2027, hơn 5.000 vận động viên từ 53 quốc gia sẽ đến Đà Lạt trong một giải chạy",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/dau-nam-2027-hon-5000-van-dong-vien-tu-53-quoc-gia-se-den-da-lat-trong-mot-giai-chay-100261230154138099.htm",
+      "publishedAt": "2026-12-30T09:18:00Z",
+      "preview": {
+        "file": "a2c79eccae09cc05bf3ba0a7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Trung vệ nhập tịch Đỗ Phi Long trở lại để giúp Đà Nẵng đua trụ hạng",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/trung-ve-nhap-tich-do-phi-long-tro-lai-de-giup-da-nang-dua-tru-hang-100261230155107905.htm",
+      "publishedAt": "2026-12-30T09:07:00Z",
+      "preview": {
+        "file": "640d97d1750bac9ef7e9428d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "AI tự xây mô hình học máy, giúp nhóm khoa học dẫn đầu cuộc thi vũ trụ học quốc tế",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/ai-tu-xay-mo-hinh-hoc-may-giup-nhom-khoa-hoc-dan-dau-cuoc-thi-vu-tru-hoc-quoc-te-100261230120501112.htm",
+      "publishedAt": "2026-12-30T08:39:00Z",
+      "preview": {
+        "file": "ef3efe47ebd2300040d49031.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Xin ý kiến về chế độ cho 3 người đã giao nộp trống đồng cổ 32 năm trước",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/xin-y-kien-ve-che-do-cho-3-nguoi-da-giao-nop-trong-dong-co-32-nam-truoc-100261230142812889.htm",
+      "publishedAt": "2026-12-30T07:54:00Z",
+      "preview": {
+        "file": "8930a014c83b4c3a61083963.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Bộ Khoa học và Công nghệ công bố giải pháp tài chính cho doanh nghiệp đổi mới công nghệ",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/bo-khoa-hoc-va-cong-nghe-cong-bo-giai-phap-tai-chinh-cho-doanh-nghiep-doi-moi-cong-nghe-100261230114530866.htm",
+      "publishedAt": "2026-12-30T06:44:00Z",
+      "preview": {
+        "file": "67e2e6250679a26166c5abca.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Tin đánh giá 5 sao trên Google Maps, du khách kéo đến Anh xem... một vũng nước",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/tin-danh-gia-5-sao-tren-google-maps-du-khach-keo-den-anh-xem-mot-vung-nuoc-100261230113030784.htm",
+      "publishedAt": "2026-12-30T06:32:00Z",
+      "preview": {
+        "file": "1eaec9a748220564dc60cdcb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Đà Nẵng có gì mà vào top 5 tìm kiếm chuyến đi cho dịp Tết dương lịch 2027, đặc biệt là các cặp đôi?",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/da-nang-co-gi-ma-vao-top-5-tim-kiem-chuyen-di-cho-dip-tet-duong-lich-2027-dac-biet-la-cac-cap-doi-100261230111653649.htm",
+      "publishedAt": "2026-12-30T05:50:00Z",
+      "preview": {
+        "file": "a60e0112e5952498fe4f1053.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "'Cúm đàn ông' có thực sự tồn tại?",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/cum-dan-ong-co-thuc-su-ton-tai-100261230105327512.htm",
+      "publishedAt": "2026-12-30T05:41:00Z",
+      "preview": {
+        "file": "22a28a8bcab7c41e2f19ac45.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Nhiều nước khuyên 'dự trữ tiền mặt vừa phải' để phòng thân: Hiểu thế nào cho đúng?",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/nhieu-nuoc-khuyen-du-tru-tien-mat-vua-phai-hieu-the-nao-cho-dung-100261229175644474.htm",
+      "publishedAt": "2026-12-30T05:03:00Z",
+      "preview": {
+        "file": "114d1fff73242a24d5e43d7d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Khí thải máy bay khiến lưu huỳnh trong tầng bình lưu tăng gấp 5 lần",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/khi-thai-may-bay-khien-luu-huynh-trong-tang-binh-luu-tang-gap-5-lan-100261230100306836.htm",
+      "publishedAt": "2026-12-30T03:36:00Z",
+      "preview": {
+        "file": "94e9cdfee28486488d6d36d2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Giải mã những lời chúc ẩn giấu trong mâm cỗ Osechi Ryori đầu năm mới của người Nhật",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/giai-ma-nhung-loi-chuc-an-giau-trong-mam-co-osechi-ryori-dau-nam-moi-cua-nguoi-nhat-100261229111005741.htm",
+      "publishedAt": "2026-12-30T02:40:00Z",
+      "preview": {
+        "file": "d2063c4fe806bf7a66108001.jpg",
         "source": "og"
       }
     },
@@ -45,127 +166,6 @@
       "publishedAt": "2026-12-30T00:50:00Z",
       "preview": {
         "file": "5c6863ed02bd4da166ef1a81.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Man United chưa công bố kế hoạch du đấu mùa hè 2027 vì lý do đặc biệt",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/man-united-chua-cong-bo-ke-hoach-du-dau-mua-he-2027-vi-ly-do-dac-biet-100261230063243249.htm",
-      "publishedAt": "2026-12-30T00:24:00Z",
-      "preview": {
-        "file": "ecbac4a2ccb6148bb80134dc.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Năm 2027: Mặt trời bị che hơn 6 phút, sau đó 5 ngày tiểu hành tinh 800m bay gần Trái đất",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nam-2027-mat-troi-bi-che-hon-6-phut-sau-do-5-ngay-tieu-hanh-tinh-800m-bay-gan-trai-dat-100261230051336482.htm",
-      "publishedAt": "2026-12-30T00:23:00Z",
-      "preview": {
-        "file": "0912da5367bd7297e143ea2e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Dự đoán tỉ số Ngoại hạng Anh: Tiếp đà thăng hoa, Man United đánh bại Sunderland",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/du-doan-ti-so-ngoai-hang-anh-tiep-da-thang-hoa-man-united-danh-bai-sunderland-10026122920054238.htm",
-      "publishedAt": "2026-12-30T00:00:00Z",
-      "preview": {
-        "file": "facf4478d2ccc7acbc5cf02d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Biến lưới vụn thành sản phẩm thời trang thu hút nhiều du khách",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/bien-luoi-vun-thanh-san-pham-du-lich-100261229193810457.htm",
-      "publishedAt": "2026-12-29T13:26:00Z",
-      "preview": {
-        "file": "a7b3c76df1bf0a16dc45a267.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Trao 45 giải cuộc thi Podcast 'Đưa nghị quyết của Đảng vào cuộc sống'",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/trao-45-giai-cuoc-thi-podcast-dua-nghi-quyet-cua-dang-vao-cuoc-song-100261229195120851.htm",
-      "publishedAt": "2026-12-29T13:21:00Z",
-      "preview": {
-        "file": "c9c0dccf6e775941ea050c87.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Lần đầu trình diễn jetski, flyboard trên hồ Xuân Hương đón năm mới 2027",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/lan-dau-trinh-dien-jetski-flyboard-tren-ho-xuan-huong-don-nam-moi-2027-10026122917055195.htm",
-      "publishedAt": "2026-12-29T11:53:00Z",
-      "preview": {
-        "file": "c272b07125b8a36c4e59d0d1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Bộ Công an Trung Quốc có động thái sau khi AI tấn công hệ thống tài chính",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/bo-cong-an-trung-quoc-co-dong-thai-sau-khi-ai-tan-cong-he-thong-tai-chinh-100261229180711669.htm",
-      "publishedAt": "2026-12-29T11:31:00Z",
-      "preview": {
-        "file": "ed80907680edecb62206da3c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Phường Diên Hồng ra mắt hệ thống quản lý số hỗ trợ cán bộ cơ sở",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/phuong-dien-hong-ra-mat-he-thong-quan-ly-so-ho-tro-can-bo-co-so-100261229173137421.htm",
-      "publishedAt": "2026-12-29T11:24:00Z",
-      "preview": {
-        "file": "ca60d990bd3b75f7d5d0500b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Bờ sông Hương thoáng đãng hơn khi những hàng rào được tháo bỏ",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/bo-song-huong-thoang-dang-hon-khi-nhung-hang-rao-duoc-thao-bo-10026122916454956.htm",
-      "publishedAt": "2026-12-29T10:59:00Z",
-      "preview": {
-        "file": "3c2b4cef12a80e40f9d8474f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "NASA chi 750.000 USD nghiên cứu ngủ đông, hướng tới đưa phi hành gia lên sao Hỏa",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nasa-chi-750000-usd-nghien-cuu-ngu-dong-huong-toi-dua-phi-hanh-gia-len-sao-hoa-100261229134516155.htm",
-      "publishedAt": "2026-12-29T10:34:00Z",
-      "preview": {
-        "file": "106f131a12000d46a128da04.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Nhiều nước châu Á - Thái Bình Dương dự kiến siết quy định an toàn AI năm 2027",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nhieu-nuoc-chau-a-thai-binh-duong-du-kien-siet-quy-dinh-an-toan-ai-nam-2027-100261229153551331.htm",
-      "publishedAt": "2026-12-29T08:59:00Z",
-      "preview": {
-        "file": "56e3090ff34fd0bbd773a3fe.jpg",
         "source": "og"
       }
     },

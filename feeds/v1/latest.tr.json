@@ -1,50 +1,105 @@
 {
   "version": 1,
   "language": "tr",
-  "updatedAt": "2026-12-29T22:17:10Z",
-  "checkedAt": "2026-12-29T22:17:10Z",
+  "updatedAt": "2026-12-30T11:57:12Z",
+  "checkedAt": "2026-12-30T11:57:12Z",
   "items": [
     {
       "topic": "technology",
-      "title": "WiFi File Transfer iPhone’dan yarım kalan video aktarımını kaldığı yerden sürdürüyor",
+      "title": "Turkcell, Trabzonspor’un stadyum ve forma sponsoru oldu",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/wifi-file-transfer-kaldigi-yerden/",
-      "publishedAt": "2026-12-29T20:55:00Z",
+      "url": "https://www.teknoblog.com/turkcell-trabzonspor-un-stadyum-ve-forma-sponsoru-oldu/",
+      "publishedAt": "2026-12-30T11:46:16Z",
       "preview": {
-        "file": "ab0785759052653ada1813ee.jpg",
+        "file": "6ad3429753283edc61eeb344.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Aktar iPhone’da yazdığınız notu aynı bağlantıdan güncellenen bir web sayfasına dönüştürüyor",
+      "title": "Volkswagen’in en küçük elektrikli otomobili tanıdık bir isimle geliyor",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/aktar-markdown-not-paylasimi/",
-      "publishedAt": "2026-12-29T20:44:00Z",
+      "url": "https://www.teknoblog.com/volkswagen-id-up-2027-de-yollara-cikacak/",
+      "publishedAt": "2026-12-30T11:30:00Z",
       "preview": {
-        "file": "639518b41b35be58f8c76a10.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "1998 Cam iPhone’da fotoğraf çekimini yarıda kesen sorunu giderdi",
-      "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/1998-cam-kamera-guncellemesi/",
-      "publishedAt": "2026-12-29T20:36:00Z",
-      "preview": {
-        "file": "c6bb9382da15ea8373b060e7.jpg",
+        "file": "e38d03b324b1d62e5dfdce97.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Tabduk Emre'nin manevi mirası müzeyle yaşatılacak",
+      "title": "2026 yılının kelimesi gerçeklik oldu",
       "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/kultur-sanat/tabduk-emrenin-manevi-mirasi-muzeyle-yasatilacak-968230.html",
-      "publishedAt": "2026-12-29T07:35:00Z",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/2026-yilinin-kelimesi-gerceklik-oldu-968454.html",
+      "publishedAt": "2026-12-30T11:00:00Z",
       "preview": {
-        "file": "d2cf507621f004a77ed5424f.jpg",
+        "file": "718794dd1b4c4532d001f1fd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Sinemalarda 2026'nın en çok izlenen filmi belli oldu",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/sinemalarda-2026nin-en-cok-izlenen-filmi-belli-oldu-968450.html",
+      "publishedAt": "2026-12-30T10:35:00Z",
+      "preview": {
+        "file": "de8dae1588080e39c46e1e8e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Honor’un yeni telefonu üç adet 200 megapiksel kamerayla gelebilir",
+      "source": "Teknoblog",
+      "url": "https://www.teknoblog.com/honor-800-uc-adet-200-mp-kamerayla-gelebilir/",
+      "publishedAt": "2026-12-30T10:30:00Z",
+      "preview": {
+        "file": "d70086cb6037ac121f3ebe82.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Öğrencilerinin geliştirdiği roket ilk denemede 300 metreye ulaştı",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/bilim-teknoloji/ogrencilerinin-gelistirdigi-roket-ilk-denemede-300-metreye-ulasti-968438.html",
+      "publishedAt": "2026-12-30T09:40:00Z",
+      "preview": {
+        "file": "6e8d3d19bbe24923f70c2a5e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Kültür ve sanat dünyası 2026'da yıldız isimlerini kaybetti",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/kultur-ve-sanat-dunyasi-2026da-yildiz-isimlerini-kaybetti-968430.html",
+      "publishedAt": "2026-12-30T08:47:00Z",
+      "preview": {
+        "file": "53173660e3df473840812d1b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "TÜBİTAKtan Görünmezlik Pelerini için çağrı: GÖLGE Projesi başlıyor",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/bilim-teknoloji/tubitaktan-gorunmezlik-pelerini-icin-cagri-golge-projesi-basliyor-968425.html",
+      "publishedAt": "2026-12-30T08:32:00Z",
+      "preview": {
+        "file": "1a82f4471ab310cf1d15c90d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Geleneksel Türk okçuluğunda lisanslı sporcu sayısı yaklaşık 40 bine ulaştı",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/spor/geleneksel-turk-okculugunda-lisansli-sporcu-sayisi-yaklasik-40-bine-ulasti-968423.html",
+      "publishedAt": "2026-12-30T08:28:00Z",
+      "preview": {
+        "file": "26e08a5502bde6e88126df8f.jpg",
         "source": "og"
       }
     },
@@ -60,17 +115,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "Müşterek sergisi 31 Aralık'a kadar ziyaretçileri ağırlayacak",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/kultur-sanat/musterek-sergisi-31-aralika-kadar-ziyaretcileri-agirlayacak-968170.html",
-      "publishedAt": "2026-12-28T18:13:00Z",
-      "preview": {
-        "file": "b8e38612fe668a18619190ff.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "Türkiye Kupası'nda son 16 turu heyecanı 12 Ocak'ta başlayacak",
       "source": "TRT Haber",
@@ -82,39 +126,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "Meşariku'lEnvari'nNebeviyye eserinin tıpkıbasımı tanıtıldı",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/kultur-sanat/mesarikul-envarin-nebeviyye-eserinin-tipkibasimi-tanitildi-968138.html",
-      "publishedAt": "2026-12-28T10:55:00Z",
-      "preview": {
-        "file": "bf96351cfbdf67e8f35932e0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "TÜRKSAT'ın yerli dijital altyapısı, kamunun verilerini güvence altına aldı",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/bilim-teknoloji/turksatin-yerli-dijital-altyapisi-kamunun-verilerini-guvence-altina-aldi-967971.html",
-      "publishedAt": "2026-12-26T09:31:00Z",
-      "preview": {
-        "file": "1d6dc28a1de5a8c3c0950897.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Teknolojiye ilgi duyan çocuklar için DENEYAP Kış Okulu başvuruları başladı",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/bilim-teknoloji/teknolojiye-ilgi-duyan-cocuklar-icin-deneyap-kis-okulu-basvurulari-basladi-967926.html",
-      "publishedAt": "2026-12-25T19:18:00Z",
-      "preview": {
-        "file": "605b7f4dbb1faf3fd24a24ab.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "Milli sporculardan 2026'da 6 bin 801 madalya",
       "source": "TRT Haber",
@@ -122,17 +133,6 @@
       "publishedAt": "2026-12-25T08:49:00Z",
       "preview": {
         "file": "e4ef2cbba008c495b95fc3ca.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "TFF'de 19 Haziran'da Genel Kurul yapılacak",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/spor/tffde-19-haziranda-genel-kurul-yapilacak-967487.html",
-      "publishedAt": "2026-12-22T12:14:00Z",
-      "preview": {
-        "file": "a0ee0d87bbcf171f3cb9d87e.jpg",
         "source": "og"
       }
     },

@@ -1,72 +1,83 @@
 {
   "version": 1,
   "language": "ro",
-  "updatedAt": "2026-12-30T02:50:20Z",
-  "checkedAt": "2026-12-30T02:50:20Z",
+  "updatedAt": "2026-12-30T11:58:27Z",
+  "checkedAt": "2026-12-30T11:58:27Z",
   "items": [
     {
-      "topic": "science",
-      "title": "Nu toate alimentele ultraprocesate sunt la fel de periculoase. Ce contează cu adevărat?",
-      "source": "Descoperă",
-      "url": "https://www.descopera.ro/dnews/21177389-nu-toate-alimentele-ultraprocesate-sunt-la-fel-de-periculoase-ce-conteaza-cu-adevarat",
-      "publishedAt": "2026-12-30T01:00:53Z",
+      "topic": "sports",
+      "title": "Ferrari, evaluare istorică în Formula 1: Fără titlu mondial din 2008, dar regina banilor",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/ferrari-a-atins-o-evaluare-istorica-in-formula-1-fara-titlu-mondial-din-2008-dar-regina-incasarilor.html",
+      "publishedAt": "2026-12-30T11:28:10Z",
       "preview": {
-        "file": "7e5298e5702dcde02cf6a770.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Ceremonie cu scandal la 1 an de la moartea actriței franceze Brigitte Bardot",
-      "source": "Descoperă",
-      "url": "https://www.descopera.ro/dnews/21177347-ceremonie-cu-scandal-la-1-an-de-la-moartea-actritei-franceze-brigitte-bardot",
-      "publishedAt": "2026-12-30T00:00:59Z",
-      "preview": {
-        "file": "d80c219c32f5850d2ef6adc8.jpg",
+        "file": "b180f4122f8a7e9041dfc69b.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Europa trece prin cea mai amplă perioadă de dezvoltare a industriei de apărare de la sfârșitul Războiului Rece",
+      "title": "Este posibil ca Inteligența Artificială să fi halucinat peste 100.000 de citări în lucrările științifice din 2025",
       "source": "Descoperă",
-      "url": "https://www.descopera.ro/dnews/21177321-europa-trece-prin-cea-mai-ampla-perioada-de-dezvoltare-a-industriei-de-aparare-de-la-sfarsitul-razboiului-rece",
-      "publishedAt": "2026-12-29T23:00:17Z",
+      "url": "https://www.descopera.ro/stiinta/21177207-este-posibil-ca-inteligenta-artificiala-sa-fi-halucinat-peste-100-000-de-citari-in-lucrarile-stiintifice-din-2025",
+      "publishedAt": "2026-12-30T11:00:38Z",
       "preview": {
-        "file": "b08f061f282591a4c68049eb.jpg",
+        "file": "5d10eb092760deed3e88a914.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "VIDEO: Raphael Haaser, învingător în slalomul super-uriaș de la Bormio",
+      "title": "VIDEO: Hamilton i-a surprins pe angajații Ferrari cu un cadou de Crăciun",
       "source": "G4Media",
-      "url": "https://www.g4media.ro/video-raphael-haaser-invingator-in-slalomul-super-urias-de-la-bormio.html",
-      "publishedAt": "2026-12-29T14:07:58Z",
+      "url": "https://www.g4media.ro/video-hamilton-i-a-surprins-pe-angajatii-ferrari-cu-un-cadou-de-craciun.html",
+      "publishedAt": "2026-12-30T10:15:42Z",
       "preview": {
-        "file": "e72b4056047c95bfe2ff746c.jpg",
+        "file": "4684deeb625125347f738ae0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Cercetătorii au făcut plastic reciclabil din dioxidul de carbon din aer",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/stiinta/21177019-cercetatorii-au-facut-plastic-reciclabil-din-dioxidul-de-carbon-din-aer",
+      "publishedAt": "2026-12-30T10:00:16Z",
+      "preview": {
+        "file": "5b71adf06b62b4f4cfad175b.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Carlos Alcaraz, motive de îngrijorare înainte de startul noului sezon din ATP",
+      "title": "Portarul lui Santos, dat dispărut: mama și fiul acestuia au murit într-un accident nautic",
       "source": "G4Media",
-      "url": "https://www.g4media.ro/carlos-alcaraz-motive-de-ingrijorare-inainte-de-startul-noului-sezon-din-atp.html",
-      "publishedAt": "2026-12-29T13:02:17Z",
+      "url": "https://www.g4media.ro/portarul-lui-santos-dat-disparut-mama-si-fiul-acestuia-au-murit-intr-un-accident-nautic.html",
+      "publishedAt": "2026-12-30T09:18:58Z",
       "preview": {
-        "file": "2aed7f773503891d21afb7de.jpg",
+        "file": "aae04f5d2cb73dd60a965bbf.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "sports",
-      "title": "VIDEO: „Joacă zi de zi, apoi dispar” – Avertismentul vicepreședintelui FR de Padel pentru începători",
-      "source": "G4Media",
-      "url": "https://www.g4media.ro/video-joaca-zi-de-zi-apoi-dispar-avertismentul-vicepresedintelui-fr-de-padel-pentru-incepatori.html",
-      "publishedAt": "2026-12-29T13:00:41Z",
+      "topic": "science",
+      "title": "Test de cultură generală. De ce n-am putea trăi fără Oceanul Arctic?",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/natura/21177508-test-de-cultura-generala-de-ce-n-am-putea-trai-fara-oceanul-arctic",
+      "publishedAt": "2026-12-30T09:00:18Z",
       "preview": {
-        "file": "8e65b7257693926825641ed6.jpg",
+        "file": "0c53024c5ed6dc5feb3f1c92.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Crema de vanilie pentru torturi si prajituri | Reteta Video",
+      "source": "JamilaCuisine",
+      "url": "https://jamilacuisine.ro/crema-de-vanilie-pentru-torturi-si-prajituri-reteta-video/",
+      "publishedAt": "2026-12-29T20:45:00Z",
+      "preview": {
+        "file": "34ae78e0ddcd9787309bbd16.jpg",
         "source": "og"
       }
     },
@@ -89,17 +100,6 @@
       "publishedAt": "2026-12-21T19:45:00Z",
       "preview": {
         "file": "6fbba51bb6648dbedbb3a063.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Crema de caramel groasa pentru torturi si prajituri | Reteta Video",
-      "source": "JamilaCuisine",
-      "url": "https://jamilacuisine.ro/crema-de-caramel-groasa-pentru-torturi-si-prajituri-reteta-video/",
-      "publishedAt": "2026-12-17T22:44:24Z",
-      "preview": {
-        "file": "980e5e4dfc1a1a6047003f30.jpg",
         "source": "og"
       }
     },

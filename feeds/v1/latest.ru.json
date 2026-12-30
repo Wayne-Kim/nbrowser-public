@@ -1,9 +1,53 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2026-12-30T02:48:32Z",
-  "checkedAt": "2026-12-30T02:48:32Z",
+  "updatedAt": "2026-12-30T11:57:05Z",
+  "checkedAt": "2026-12-30T11:57:05Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Google рассчитывает сравняться с Nvidia по выпуску ИИ-чипов уже в 2027 году",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2026/12/30/google-rasscityvaet-sravniatsia-s-nvidia-po-vypusku-ii-cipov-uze-v-2027-godu.html",
+      "publishedAt": "2026-12-30T11:33:00Z",
+      "preview": {
+        "file": "1e3c3b3d1cb974213c75438c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Gears of War: Judgment выпустили на PC благодаря моддерам",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171104/gears-of-war-judgment-vyipustili-na-pc-blagodarya-modderam/",
+      "publishedAt": "2026-12-30T11:15:16Z",
+      "preview": {
+        "file": "d48ec3ce4677da87ed1f8042.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Шведская компания получила рекордный заказ на $450 млн на охлаждение американских дата-центров",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2026/12/30/svedskaia-kompaniia-polucila-rekordnyi-zakaz-na-450-mln-na-oxlazdenie-amerikanskix-data-centrov.html",
+      "publishedAt": "2026-12-30T09:25:00Z",
+      "preview": {
+        "file": "edd10bf06792ba4fa338a6d9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "В феврале перед Конгрессом США впервые должны одновременно выступить руководители пяти крупнейших ИИ-компаний",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2026/12/30/v-fevrale-pered-kongressom-ssa-vpervye-dolzny-odnovremenno-vystupit-rukovoditeli-piati-krupneisix-ii-kompanii.html",
+      "publishedAt": "2026-12-30T09:16:00Z",
+      "preview": {
+        "file": "8b65d7399c816c4198a2a9c5.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "games",
       "title": "Rockstar изменила систему отношений в GTA 6, но официально об этом не рассказала — датамайнер",
@@ -16,57 +60,13 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "Полутвердотельная батарея второго поколения емкостью 12 300 мА·ч и шесть лет плавной работы: Vivo раскрыла особенности смартфона Y700 Pro Max",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/30/polutverdotelnaia-batareia-vtorogo-pokoleniia-emkostiu-12-300-mac-i-sest-let-plavnoi-raboty-vivo-raskryla-osobennosti-smartfona-y700-pro-max.html",
-      "publishedAt": "2026-12-30T02:36:00Z",
-      "preview": {
-        "file": "24466d2724a1fef90d5f4a78.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Учёные создали съедобные батарейки в форме спагетти — они питают медицинские импланты изнутри организма",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/29/ucenye-sozdali-sieedobnye-batareiki-v-forme-spagetti-oni-pitaiut-medicinskie-implanty-iznutri-organizma.html",
-      "publishedAt": "2026-12-29T20:23:00Z",
-      "preview": {
-        "file": "3d86e431a8eb4f8ac6126f85.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
-      "title": "Авторы Marbles on Stream не откажутся от ИИ, несмотря на бойкот стримеров и негативные отзывы в Steam",
+      "title": "Warhammer 40,000: Dark Heresy переехала на февраль",
       "source": "StopGame",
-      "url": "https://stopgame.ru/newsdata/74031/avtory_marbles_on_stream_ne_otkazhutsya_ot_ii_nesmotrya_na_boykot_strimerov_i_negativnye_otzyvy_v_steam",
-      "publishedAt": "2026-12-29T20:18:26Z",
+      "url": "https://stopgame.ru/newsdata/74032/warhammer_40_000_dark_heresy_pereehala_na_fevral",
+      "publishedAt": "2026-12-30T01:05:15Z",
       "preview": {
-        "file": "13c3f80cd009d56482bef624.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "NASA профинансировало разработку системы для погружения астронавтов в спячку по пути на Марс: проект STASH перешёл ко второй фазе",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/29/nasa-profinansirovalo-razrabotku-sistemy-dlia-pogruzeniia-astronavtov-v-spiacku-po-puti-na-mars-proekt-stash-peresel-ko-vtoroi-faze.html",
-      "publishedAt": "2026-12-29T20:02:00Z",
-      "preview": {
-        "file": "2025e628c8cf3fbae8834494.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Resident Evil Requiem, Subnautica 2 и Slay the Spire 2 вошли в топ самых успешных игр 2026 года в Steam",
-      "source": "Игромания",
-      "url": "https://www.igromania.ru/news/171078/resident-evil-requiem-subnautica-2-i-slay-the-spire-2-voshli-v-top-samyih-uspeshnyih-igr-2026-goda-v-steam/",
-      "publishedAt": "2026-12-29T20:02:00Z",
-      "preview": {
-        "file": "8c3d23a39180bc07f3bad63c.jpg",
+        "file": "b366b616ed3409912d97d07b.jpg",
         "source": "og"
       }
     },

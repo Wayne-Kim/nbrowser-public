@@ -1,94 +1,90 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2026-12-30T02:48:02Z",
-  "checkedAt": "2026-12-30T02:48:02Z",
+  "updatedAt": "2026-12-30T11:56:42Z",
+  "checkedAt": "2026-12-30T11:56:42Z",
   "items": [
     {
-      "topic": "technology",
-      "title": "數學猜想證明從「一生一事」變「批量生產」，2027 數學領域如何轉變？",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/30/math-conjecture-theorem-ai/",
-      "publishedAt": "2026-12-30T02:47:49Z",
+      "topic": "games",
+      "title": "免費網頁遊戲《好尷尬。》和陌生人獨處比誰先受不了😶",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84303/kimazui-free-browser-game",
+      "publishedAt": "2026-12-30T10:40:59Z",
       "preview": {
-        "file": "051e90f6d5b849a8b30eb664.jpg",
+        "file": "7390bc4e47488e503b75a4af.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "狂言 AI 終將超越人類、狠批自家團隊「一團糟」，Meta 首席 AI 長私下錄音曝光急致歉",
+      "title": "使用率過低，Google 將移除 Pixel 手機「相機教練」功能",
       "source": "科技新報",
-      "url": "https://technews.tw/2026/12/30/frank-wang-slaps-mark-zuckerberg/",
-      "publishedAt": "2026-12-30T02:40:32Z",
-      "preview": {
-        "file": "9d21262f814ef33fee7590e7.jpg",
-        "source": "og"
-      }
+      "url": "https://technews.tw/2026/12/30/google-is-killing-camera-coach-on-pixel-phones/",
+      "publishedAt": "2026-12-30T10:24:03Z"
     },
     {
       "topic": "games",
-      "title": "Valve公開Steam 2026年暢銷遊戲《惡靈古堡 安魂曲》、《赤血沙漠》、《極限競速地平線6》雙料白金",
+      "title": "《隱藏淫夢廚診斷》8題識破木毛民要素 釋放田所震聲「壓力馬斯內」",
       "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84286/steam-best-of-2026-top-sellers-new-releases-most-played-steam-machine",
-      "publishedAt": "2026-12-30T02:34:19Z",
+      "url": "https://www.4gamers.com.tw/news/detail/84302/hidden-inmu-fan-test-game-yarimasune-voice",
+      "publishedAt": "2026-12-30T10:15:34Z",
       "preview": {
-        "file": "0c344b745705bf81ce187c5e.jpg",
+        "file": "332d51b4935780928b2a4ab2.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "越南加密貨幣揮別灰色地帶，發首張交易所牌照引外資",
+      "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
       "source": "科技新報",
-      "url": "https://technews.tw/2026/12/30/vietnam-crypto-gray-area-first-exchange-license-foreign-investment/",
-      "publishedAt": "2026-12-30T02:30:41Z",
+      "url": "https://technews.tw/2026/12/30/ft-exposes-illegal-nvidia-chip-trade-china-tech-industry/",
+      "publishedAt": "2026-12-30T10:00:04Z",
       "preview": {
-        "file": "4104d026e054fe8b12ea7bd4.jpg",
+        "file": "8d6e29fed1e7f4baf53b0207.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "成大團隊開發再生工程新技術，營建廢料轉化為超高性能混凝土",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/30/ultra-high-performance-concrete-uhpc/",
+      "publishedAt": "2026-12-30T09:59:00Z",
+      "preview": {
+        "file": "3acfe66ddea53eef4394f68e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "抗生素飼養的倒數計時：動物健康即是人類健康 無抗飼養不再是選擇題",
+      "title": "從小眾精品到日常小奢侈！便利商店精品咖啡以風味創新與跨界聯名帶動咖啡新浪潮",
       "source": "食力",
-      "url": "https://www.foodnext.net/science/technology/paper/6971037632",
+      "url": "https://www.foodnext.net/news/industry/paper/6111221613",
       "publishedAt": "2026-12-30T00:00:00Z",
       "preview": {
-        "file": "79c1ce668fdf28970f5ac297.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "大阪寶可夢中心2027年2月停業搬遷，3月重新開幕",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84285/pokemon-center-osaka-to-reopen-at-march-2027",
-      "publishedAt": "2026-12-29T19:55:59Z",
-      "preview": {
-        "file": "d97078c1283129c6b48298ef.jpg",
+        "file": "d52e9d31258ea0a623e6fdea.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "柑橘、香草供應不穩牽動食品配方！從天然香料調配到發酵技術 原料大廠如何維持風味一致性？",
+      "title": "豆漿包裝掀起數字戰！蛋白質含量為何成為品牌競爭的新籌碼？",
       "source": "食力",
-      "url": "https://www.foodnext.net/science/machining/paper/6971219335",
-      "publishedAt": "2026-12-29T00:00:00Z",
+      "url": "https://www.foodnext.net/news/newstrack/paper/6231222201",
+      "publishedAt": "2026-12-30T00:00:00Z",
       "preview": {
-        "file": "2d96afe7aa386970ca9d7cf7.jpg",
+        "file": "63c5fae585f581b5f8af3466.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "把營運數據變成行動、把第一線經驗變成經營能力！WiXtar星益欣打造餐飲智慧營運新模式",
+      "title": "高蛋白豆漿如何做到濃郁又滑順？提高蛋白質含量必須克服哪些食品加工難題？",
       "source": "食力",
-      "url": "https://www.foodnext.net/news/industry/paper/6971220332",
-      "publishedAt": "2026-12-29T00:00:00Z",
+      "url": "https://www.foodnext.net/science/machining/paper/6851222249",
+      "publishedAt": "2026-12-30T00:00:00Z",
       "preview": {
-        "file": "812b39a87fab7677b04c0267.jpg",
+        "file": "b3adb2aeff5c693ee5a396d3.jpg",
         "source": "og"
       }
     },

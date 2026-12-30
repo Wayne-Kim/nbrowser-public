@@ -1,39 +1,50 @@
 {
   "version": 1,
   "language": "fr",
-  "updatedAt": "2026-12-29T22:16:31Z",
-  "checkedAt": "2026-12-29T22:16:31Z",
+  "updatedAt": "2026-12-30T11:56:46Z",
+  "checkedAt": "2026-12-30T11:56:46Z",
   "items": [
     {
       "topic": "science",
-      "title": "L’histoire secrète de ces îles perdues au milieu de l’océan que Donald Trump refuse d’abandonner et qui cachent un lourd héritage de la guerre froide",
+      "title": "En 1978, un pilote d'hélicoptère repère un potager dans la taïga sibérienne : une famille y vivait seule depuis 1936",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/sciences/actualites/histoire-histoire-secrete-ces-iles-perdues-milieu-ocean-donald-trump-refuse-abandonner-cachent-lourd-heritage-guerre-froide-140583/",
-      "publishedAt": "2026-12-29T19:03:59Z",
+      "url": "https://www.futura-sciences.com/sciences/actualites/sciences-1978-pilote-helicoptere-repere-potager-taiga-siberienne-famille-y-vivait-seule-depuis-1936-prf21-140244/",
+      "publishedAt": "2026-12-30T10:27:29Z",
       "preview": {
-        "file": "39b0253c8fcc45629d34b31e.jpg",
+        "file": "bbfb714e492782720b4be3d9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Au Cameroun, les producteurs d’oignons se mobilisent face au changement climatique",
+      "source": "Mongabay",
+      "url": "https://fr.mongabay.com/2026/12/au-cameroun-les-producteurs-doignons-se-mobilisent-face-au-changement-climatique/",
+      "publishedAt": "2026-12-30T10:22:31Z",
+      "preview": {
+        "file": "8dbff6a915cbfeb2d8e38107.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "On pensait que la retraite isolait les seniors : une étude sur 7 434 personnes suivies près de 20 ans le dément",
+      "title": "Collectionneur depuis 40 ans, ce Belge a trouvé un fossile exceptionnel : une nouvelle espèce porte son nom",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/sante/actualites/psychologie-on-pensait-retraite-isolait-seniors-etude-7-434-personnes-suivies-pres-20-ans-dement-k8p9-140496/",
-      "publishedAt": "2026-12-29T17:00:00Z",
+      "url": "https://www.futura-sciences.com/planete/actualites/paleontologie-collectionneur-depuis-40-ans-ce-belge-trouve-fossile-exceptionnel-nouvelle-espece-porte-son-nom-k8p9-140498/",
+      "publishedAt": "2026-12-30T09:00:00Z",
       "preview": {
-        "file": "e9d585ead378858600b2b818.jpg",
+        "file": "eaf2fba4e9a9bd80a9665069.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Des chercheurs du MIT ont fabriqué des barres protéinées avec des ingrédients issus de déchets plastiques !",
+      "title": "Fini les excuses liées à la météo avec ce tapis de course pliable aux 15 programmes",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/sciences/actualites/chimie-chercheurs-mit-ont-fabrique-barres-proteinees-ingredients-issus-dechets-plastiques-140563/",
-      "publishedAt": "2026-12-29T16:07:18Z",
+      "url": "https://www.futura-sciences.com/conso/bons-plans/guides-fitness-bien-etre-fini-excuses-liees-meteo-ce-tapis-course-pliable-15-programmes-12242/",
+      "publishedAt": "2026-12-30T09:00:00Z",
       "preview": {
-        "file": "3f722e43b873de97f963ae46.jpg",
+        "file": "c46438326243f640fa2d455b.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-29T12:14:50Z",
       "preview": {
         "file": "0a77215f7d06ffac87f665aa.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Explosion dans une mine souterraine de potasse à Mboukoumassi, au Congo",
-      "source": "Mongabay",
-      "url": "https://fr.mongabay.com/2026/12/explosion-dans-une-mine-souterraine-de-potasse-a-mboukoumassi-au-congo/",
-      "publishedAt": "2026-12-28T16:34:29Z",
-      "preview": {
-        "file": "6e83e20a26432c42b6b45cd8.jpg",
         "source": "og"
       }
     },

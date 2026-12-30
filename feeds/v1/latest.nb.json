@@ -1,39 +1,39 @@
 {
   "version": 1,
   "language": "nb",
-  "updatedAt": "2026-12-29T22:18:03Z",
-  "checkedAt": "2026-12-29T22:18:03Z",
+  "updatedAt": "2026-12-30T11:58:15Z",
+  "checkedAt": "2026-12-30T11:58:15Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Derfor haster det med kvantesikker kryptering",
+      "title": "Data om Claude-bruker ble samlet inn via en skjult modul",
       "source": "Digi.no",
-      "url": "https://www.digi.no/sikkerhet/derfor-haster-det-med-kvantesikker-kryptering/7193046",
-      "publishedAt": "2026-12-29T15:19:13Z",
+      "url": "https://www.digi.no/kunstig-intelligens/data-om-claude-bruker-ble-samlet-inn-via-en-skjult-modul/7198595",
+      "publishedAt": "2026-12-30T11:12:48Z",
       "preview": {
-        "file": "7097857745cdd16011534932.jpg",
+        "file": "59c98e946210b6e1d9ddf312.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Studie: Du bør ikke bruke KI-tjenestene til medisinske råd",
+      "title": "FBI etterforsker hacking av Googles mest avanserte KI-modell",
       "source": "Digi.no",
-      "url": "https://www.digi.no/kunstig-intelligens/studie-derfor-bor-du-ikke-bruke-ki-tjenestene-til-medisinske-rad/7198364",
-      "publishedAt": "2026-12-29T11:09:06Z",
+      "url": "https://www.digi.no/kunstig-intelligens/fbi-etterforsker-hacking-av-googles-mest-avanserte-ki-modell/7198533",
+      "publishedAt": "2026-12-30T06:15:50Z",
       "preview": {
-        "file": "3db1215f289ee731a06603dc.jpg",
+        "file": "e73a18696d08f90645ead66a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Ledigheten steg – Abelia mener behovet for teknologer fortsatt er stort",
+      "title": "Frykter selvutviklende KI i 2027: – Kan miste kontrollen",
       "source": "Digi.no",
-      "url": "https://www.digi.no/it-bransjen/it-torken-varte-hele-aret/7195503",
-      "publishedAt": "2026-12-29T04:00:00Z",
+      "url": "https://www.digi.no/kunstig-intelligens/frykter-selvutviklende-ki-i-2027-kan-miste-kontrollen/7194755",
+      "publishedAt": "2026-12-30T04:00:00Z",
       "preview": {
-        "file": "e9baf765cf77c56afe20988b.jpg",
+        "file": "e5cc1437169da4dec1eaba69.jpg",
         "source": "og"
       }
     },

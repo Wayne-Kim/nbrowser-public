@@ -1,9 +1,64 @@
 {
   "version": 1,
   "language": "da",
-  "updatedAt": "2026-12-30T02:49:27Z",
-  "checkedAt": "2026-12-30T02:49:27Z",
+  "updatedAt": "2026-12-30T11:57:46Z",
+  "checkedAt": "2026-12-30T11:57:46Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "Nytårsquiz 2026: Fulgte du med i året, der gik?",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/kultur-samfund/nytaarsquiz-2026-fulgte-du-med-i-aaret-der-gik/",
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "preview": {
+        "file": "d3bb5ac00fa8af12e7565d61.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Hovedpersonerne i skakkens største skandale er igen kommet i centrum",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/skak/skakkens-store-rivaler-er-uvenner-igen-denne-gang-handler-det-om-bandeord",
+      "publishedAt": "2026-12-30T11:08:33Z",
+      "preview": {
+        "file": "965a218475cfc23cbf951b25.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Historien om berømt dræber-dino skal måske skrives om",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/naturvidenskab/historien-om-beroemt-draeber-dino-skal-maaske-skrives-om/",
+      "publishedAt": "2026-12-30T07:18:00Z",
+      "preview": {
+        "file": "65614eee610d8ce4905fff15.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Synspunkt: Hvad cyberpakken mangler: Danmarks cybersikkerhed stopper ikke ved statens ressortgrænser",
+      "source": "Version2",
+      "url": "https://www.version2.dk/holdning/hvad-cyberpakken-mangler-danmarks-cybersikkerhed-stopper-ikke-ved-statens-ressortgraenser",
+      "publishedAt": "2026-12-30T05:00:00Z",
+      "preview": {
+        "file": "0406ac39ca4b55818c5261b0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Sådan dropper du dit nytårsforsæt med god samvittighed",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/kultur-samfund/saadan-dropper-du-dit-nytaarsforsaet-med-god-samvittighed/",
+      "publishedAt": "2026-12-30T03:30:00Z",
+      "preview": {
+        "file": "aeae5a934b52f6edca2375a5.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Dartkometen Littler slår norske Dekker og er klar til VM-kvartfinalen",
@@ -27,17 +82,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Midlertidig cheftræner afleverer nøglerne sammen med pokal",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/haandbold/reels/midlertidig-cheftraener-afleverer-noeglerne-sammen-med-pokal",
-      "publishedAt": "2026-12-29T22:05:34Z",
-      "preview": {
-        "file": "1b620e516de23fa0e4c3ea27.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "Vil du opleve de store filmstjerner? Så skal du i teatret i 2027",
       "source": "DR",
@@ -49,28 +93,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "Gammel gåde om en forunderlig reaktion i kroppen kan være løst",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/krop-sundhed/gammel-gaade-om-en-forunderlig-reaktion-i-kroppen-kan-vaere-loest/",
-      "publishedAt": "2026-12-29T17:49:00Z",
-      "preview": {
-        "file": "c982a441f7f67e9c1860c577.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Fermenterede, proteinrige fødevarer kan gavne tarmen, men gør de også musklerne stærkere?",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/krop-sundhed/fermenterede-proteinrige-foedevarer-kan-gavne-tarmen-men-goer-de-ogsaa-musklerne-staerkere/",
-      "publishedAt": "2026-12-29T13:54:00Z",
-      "preview": {
-        "file": "6a7a8aad45276f6a3ead1dee.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Anthropic erkender: Høstede data om Claude-bruger med skjult modul",
       "source": "Version2",
@@ -78,17 +100,6 @@
       "publishedAt": "2026-12-29T12:58:40Z",
       "preview": {
         "file": "8f270f323b3f112fe894efc4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Årsagerne til traumatiske hjerneskader varierer meget på verdensplan",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/krop-sundhed/aarsagerne-til-traumatiske-hjerneskader-varierer-meget-paa-verdensplan/",
-      "publishedAt": "2026-12-29T09:04:00Z",
-      "preview": {
-        "file": "654f87adb8b2bf5e3abe6386.jpg",
         "source": "og"
       }
     },
@@ -122,17 +133,6 @@
       "publishedAt": "2026-12-28T20:09:00Z",
       "preview": {
         "file": "98216aa6f61ed7063e4c85fe.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Blogindlæg: PHloggens 2027 Quiz",
-      "source": "Version2",
-      "url": "https://www.version2.dk/holdning/phloggens-2027-quiz",
-      "publishedAt": "2026-12-27T09:10:00Z",
-      "preview": {
-        "file": "e729c90e7dfec7f28d451b1c.jpg",
         "source": "og"
       }
     },

@@ -1,72 +1,83 @@
 {
   "version": 1,
   "language": "hu",
-  "updatedAt": "2026-12-29T22:17:51Z",
-  "checkedAt": "2026-12-29T22:17:51Z",
+  "updatedAt": "2026-12-30T11:58:01Z",
+  "checkedAt": "2026-12-30T11:58:01Z",
   "items": [
     {
       "topic": "science",
-      "title": "Nem mindegy, hogy hányszor megy ki éjjel a mosdóba",
+      "title": "34 000 forintba kerül az új telefon, amire ön csinálhatja meg az appokat",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261229_ejszakai-mosdolatogatasok-okai-veszelyei",
-      "publishedAt": "2026-12-29T19:03:00Z",
+      "url": "https://hvg.hu/tudomany/20261230_violet-phone-immortal-protocols-ai-appok-vibe-coding",
+      "publishedAt": "2026-12-30T11:03:00Z",
       "preview": {
-        "file": "b3487f6e129626ac0db32a7f.jpg",
+        "file": "30514a7b146be02e2c725220.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Lévai Balázs lesz a közmédia kulturális vezetője",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20261230_levai-balazs-kozmedia-kulturalis-vezeto-kert-attila-bejelentes",
+      "publishedAt": "2026-12-30T10:32:55Z",
+      "preview": {
+        "file": "142ed3c893ead22917179683.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Milák edzője: Ez volt a kísérletező évünk, ami „túl jól” is sikerült",
+      "source": "HVG",
+      "url": "https://hvg.hu/sport/20261230_szabo-almos-milak-kristof-nemzeti-kincs-akit-meg-kell-becsulni",
+      "publishedAt": "2026-12-30T10:15:31Z",
+      "preview": {
+        "file": "c707e7f52ea837876f102630.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Ígéretes a gyomorráknak megálljt parancsoló kísérleti vakcina",
+      "title": "Újfajta szelfikamerát kaphatnak a jövő iPhone-jai",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261229_gyomorrak-megelozese-kiserleti-vakcina-sved-kutatok-bakterium-antitestek",
-      "publishedAt": "2026-12-29T18:03:00Z",
+      "url": "https://hvg.hu/tudomany/20261230_apple-iphone-duo-kijelo-ala-rejtett-szelfikamera",
+      "publishedAt": "2026-12-30T10:03:00Z",
       "preview": {
-        "file": "d7d2ef81ab3f04ee23465c2e.jpg",
+        "file": "16c8719aa867b13b6dd7cdcb.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Gauguin nyomában – már százezren látták a Szépművészeti kiállítását",
+      "title": "Milliós pénzdíjakat kapott írásaiért, most AI-használattal vádolják, és már el is tüntették a szövegeit",
       "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261229_gauguin-nyomaban-cezanne-arnyekaban-szazezren-lattak-a-szepmuveszeti-kiallitasat",
-      "publishedAt": "2026-12-29T17:50:00Z",
+      "url": "https://hvg.hu/kultura/20261230_ausztral-iro-mesterseges-intelligencia-irodalmi-dijak-szovegek-visszavontak-kailum-graves",
+      "publishedAt": "2026-12-30T09:23:08Z",
       "preview": {
-        "file": "8795de3edb2e77e7867d1d8b.jpg",
+        "file": "3090a66f526aa26ed75e92c7.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Rendkívül hatékonyan pusztítja a betegséget egy baktérium, amire a földben bukkantak",
+      "title": "Tervezett az AI egy vírust, és megkapta egy ember",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261229_talajbakteriumbol-keszult-tbc-elleni-antibiotikum",
-      "publishedAt": "2026-12-29T17:03:00Z",
+      "url": "https://hvg.hu/tudomany/20261230_omnii1-mesterseges-inrelligencia-bakteriofagot-tervezett",
+      "publishedAt": "2026-12-30T09:03:00Z",
       "preview": {
-        "file": "1381c3a64c4137bf99b10b82.jpg",
+        "file": "f5c26564aadbc9cd1f4bbc94.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Csődvédelmi eljárást indít saját maga ellen az Akvárium Klub, hogy elkerüljék a bezáratást",
+      "title": "Mégis bemutatják Kínában a Dűnét",
       "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261229_akvarium-klub-csodvedelmi-eljaras-budapest-szorakozohely-koncert",
-      "publishedAt": "2026-12-29T16:36:16Z",
+      "url": "https://hvg.hu/kultura/20261230_dune-film-kina-premier-dalai-lama",
+      "publishedAt": "2026-12-30T07:52:05Z",
       "preview": {
-        "file": "0ea08803331529d8d1ccd414.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Befejeződött az Operettszínház átvilágítása, végleg menesztették Kiss-B. Atilla főigazgatót",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261229_operettszinhaz-atvilagitas-kiss-b-attila-foigazgato-vegleg-menesztettek",
-      "publishedAt": "2026-12-29T13:44:58Z",
-      "preview": {
-        "file": "02c8f3cb80577cb8c8b2195b.jpg",
+        "file": "167eff1648550d139c8ad064.jpg",
         "source": "og"
       }
     },
@@ -89,17 +100,6 @@
       "publishedAt": "2026-12-28T12:54:08Z",
       "preview": {
         "file": "b57e8af772b55e4f0ffe02d0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Szoboszlai szöglete gólt hozott a Liverpoolnak",
-      "source": "HVG",
-      "url": "https://hvg.hu/sport/20261226_szoboszlai-szoglete-golt-hozott-a-liverpoolnak",
-      "publishedAt": "2026-12-26T19:45:07Z",
-      "preview": {
-        "file": "a1d981baaae9fb7724ac21ab.jpg",
         "source": "og"
       }
     },

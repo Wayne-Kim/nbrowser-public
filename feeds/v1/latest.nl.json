@@ -1,105 +1,105 @@
 {
   "version": 1,
   "language": "nl",
-  "updatedAt": "2026-12-29T22:18:05Z",
-  "checkedAt": "2026-12-29T22:18:05Z",
+  "updatedAt": "2026-12-30T11:58:18Z",
+  "checkedAt": "2026-12-30T11:58:18Z",
   "items": [
     {
-      "topic": "science",
-      "title": "Dit doet een halfuur stevig wandelen met moedermelk",
-      "source": "Scientias",
-      "url": "https://scientias.nl/dit-doet-een-halfuur-stevig-wandelen-met-moedermelk/",
-      "publishedAt": "2026-12-29T18:00:25Z",
-      "preview": {
-        "file": "f11d225c358dc19f1d5265f9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Wat er voor de geboorte gebeurt in bloedstamcellen kan kinderleukemie helpen verklaren",
-      "source": "Scientias",
-      "url": "https://scientias.nl/bloed-leukemie-oorzaak-bloedstamcellen/",
-      "publishedAt": "2026-12-29T16:04:33Z",
-      "preview": {
-        "file": "82f1a674b0476017cb7eae8e.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
-      "title": "MacBook M6 Pro en iMac review: krachtpatsers die nog steeds alles aankunnen",
+      "title": "Apple TV schrapt 9 tv-series, waaronder Pachinko en Dark Matter",
       "source": "WANT",
-      "url": "https://www.want.nl/macbook-m6-pro-en-imac-review-krachtpatsers-die-nog-steeds-alles-aankunnen/",
-      "publishedAt": "2026-12-29T15:21:00Z",
+      "url": "https://www.want.nl/apple-tv-schrapt-9-tv-series-waaronder-pachinko-en-dark-matter/",
+      "publishedAt": "2026-12-30T10:54:43Z",
       "preview": {
-        "file": "840f0e04e07a3a58f06d02a6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Kernsplijting is 88 jaar oud. Wat begon als een raadsel in Berlijn, werd zowel een schaduw als een lichtpunt",
-      "source": "Scientias",
-      "url": "https://scientias.nl/kernsplijting-88-jaar/",
-      "publishedAt": "2026-12-29T14:00:01Z",
-      "preview": {
-        "file": "1c71ddb3d816c41eba889a59.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Deze Chrome-functie rekent af met Google’s AI-overzicht",
-      "source": "WANT",
-      "url": "https://www.want.nl/google-ai-overzicht-extensie/",
-      "publishedAt": "2026-12-29T12:29:00Z",
-      "preview": {
-        "file": "0aee176a04d8650225e8171c.jpg",
+        "file": "dd87ebb98686de72e1f0ef11.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "Restaurants op Bonaire: de beste hotspots, foodtrucks & tips",
+      "title": "Van oliebollen tot geluksnoedels: dit eet de wereld met oud en nieuw",
       "source": "Foodies",
-      "url": "https://www.foodiesmagazine.nl/travel/hotspots-op-bonaire/",
-      "publishedAt": "2026-12-29T11:00:00Z",
+      "url": "https://www.foodiesmagazine.nl/travel/oud-en-nieuw-wereldwijd/",
+      "publishedAt": "2026-12-30T10:20:00Z",
       "preview": {
-        "file": "9b7dfc65f690905d88653054.jpg",
+        "file": "61948aa9a284348f867ee29d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Ook rond de evenaar warmt de aarde op, ondanks wat je bij Joe Rogan hoort",
+      "source": "Scientias",
+      "url": "https://scientias.nl/ook-rond-de-evenaar-warmt-de-aarde-op-ondanks-wat-je-bij-joe-rogan-hoort/",
+      "publishedAt": "2026-12-30T10:15:56Z",
+      "preview": {
+        "file": "d5b0fac16702ee0990ae47ee.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Ruimtevaart in beeld: dit waren alle 312 lanceringen van 2026",
+      "source": "Scientias",
+      "url": "https://scientias.nl/ruimtevaart-in-beeld-dit-waren-alle-312-lanceringen-van-2026/",
+      "publishedAt": "2026-12-30T10:06:00Z",
+      "preview": {
+        "file": "1f113eb781f19a4c6d6725e4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Dit zijn de seizoensgroenten en -fruit in januari",
+      "source": "Foodies",
+      "url": "https://www.foodiesmagazine.nl/kookschool/seizoensgroenten-januari-fruit/",
+      "publishedAt": "2026-12-30T10:00:25Z",
+      "preview": {
+        "file": "974c782a79c09e6b29b816d4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Kater ontbijt: het beste eten na een goed feestje",
+      "source": "Foodies",
+      "url": "https://www.foodiesmagazine.nl/inspiratie/eten-tegen-een-kater/",
+      "publishedAt": "2026-12-30T10:00:03Z",
+      "preview": {
+        "file": "7e14202e82a0d6dea1b753c4.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Google Maps of Waze? Welke navigatie-app past het best bij je?",
+      "title": "Google stopt met deze functie op Pixels omdat te weinig mensen het gebruiken",
       "source": "WANT",
-      "url": "https://www.want.nl/google-maps-of-waze/",
-      "publishedAt": "2026-12-29T10:48:00Z",
+      "url": "https://www.want.nl/google-stopt-met-deze-functie-op-pixels-omdat-te-weinig-mensen-het-gebruiken/",
+      "publishedAt": "2026-12-30T09:40:24Z",
       "preview": {
-        "file": "04e77d3d13e04ba5e6808989.jpg",
+        "file": "f9738e39097cdc5df2b91c5e.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "food",
-      "title": "Dit is waarom Spanjaarden twaalf druiven eten met oud en nieuw",
-      "source": "Foodies",
-      "url": "https://www.foodiesmagazine.nl/travel/twaalf-druiven-oud-en-nieuw-spanje/",
-      "publishedAt": "2026-12-29T06:00:00Z",
+      "topic": "technology",
+      "title": "WhatsApp geeft je een discobal om Oud & Nieuw te vieren",
+      "source": "WANT",
+      "url": "https://www.want.nl/whatsapp-geeft-je-een-discobal-om-oud-nieuw-te-vieren/",
+      "publishedAt": "2026-12-30T09:07:25Z",
       "preview": {
-        "file": "07f43c2f58f5f51864c34603.jpg",
+        "file": "708a3fa0453d37a7ae46f893.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "food",
-      "title": "Gebakken rijstpudding met sinaasappel",
-      "source": "Foodies",
-      "url": "https://www.foodiesmagazine.nl/recepten/gebakken-rijstpudding-met-sinaasappel/",
-      "publishedAt": "2026-12-28T16:19:51Z",
+      "topic": "science",
+      "title": "Heeft Dry January zin als je in februari weer gaat drinken?",
+      "source": "Scientias",
+      "url": "https://scientias.nl/heeft-dry-january-zin-als-je-in-februari-weer-gaat-drinken/",
+      "publishedAt": "2026-12-30T08:00:13Z",
       "preview": {
-        "file": "a1656728d69e253e77006694.jpg",
+        "file": "719a54905ff7d09057222797.jpg",
         "source": "og"
       }
     },

@@ -1,105 +1,105 @@
 {
   "version": 1,
   "language": "sl",
-  "updatedAt": "2026-12-29T22:18:20Z",
-  "checkedAt": "2026-12-29T22:18:20Z",
+  "updatedAt": "2026-12-30T11:58:34Z",
+  "checkedAt": "2026-12-30T11:58:34Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Leeds napolnil mrežo Hulla, priložnost tudi za Bijola (VIDEO)",
+      "title": "Romelu Lukaku prihaja na programe televizije Sportklub!",
       "source": "Sportklub",
-      "url": "https://sportklub.si/nogomet/premier-liga/anglesko-prvenstvo-18-krog-2/",
-      "publishedAt": "2026-12-29T21:46:31Z",
+      "url": "https://sportklub.si/nogomet/romelu-lukaku-prihaja-na-programe-televizije-sportklub/",
+      "publishedAt": "2026-12-30T11:56:14Z",
       "preview": {
-        "file": "aaa90efa07d76b9e1ee02acc.jpg",
+        "file": "f0303dae24e892d8909b3b15.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Po romunskih ulicah tradicionalno brundali \"medvedi\"",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/po-romunskih-ulicah-tradicionalno-brundali-medvedi/804705",
+      "publishedAt": "2026-12-30T10:33:33Z",
+      "preview": {
+        "file": "4cd446ee5193f67416a0393e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Joksimovićeva Baskonia leto sklenila s porazom (VIDEO)",
+      "title": "Tragedija: med nasiljem na nogometni tekmi umrl mladi nogometaš",
       "source": "Sportklub",
-      "url": "https://sportklub.si/kosarka/evroliga/evroliga-20-krog-2026-27/",
-      "publishedAt": "2026-12-29T21:30:25Z",
+      "url": "https://sportklub.si/nogomet/tragedija-med-nasiljem-na-nogometni-tekmi-umrl-mladi-nogometas/",
+      "publishedAt": "2026-12-30T10:32:31Z",
       "preview": {
-        "file": "5ac0b99734826d1cdbeb7fcd.jpg",
+        "file": "a4cfdab2d3af05bb035dc122.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Josip Iličić namignil konec kariere",
+      "title": "Pri 54 letih še ne razmišlja o koncu: Kasai napovedal neverjeten cilj",
       "source": "Sportklub",
-      "url": "https://sportklub.si/nogomet/prva-liga/josip-ilicic-napovedal-konec-kariere-koper/",
-      "publishedAt": "2026-12-29T21:15:56Z",
+      "url": "https://sportklub.si/zimski-sporti/legendarni-kasai-razkril-kdaj-namerava-smuci-postaviti-v-klet/",
+      "publishedAt": "2026-12-30T09:32:13Z",
       "preview": {
-        "file": "d671ca7c3db92f273a8de128.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Božični rop v kriptosvetu",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/bozicni-rop-v-kriptosvetu/255030/",
-      "publishedAt": "2026-12-29T19:00:00Z",
-      "preview": {
-        "file": "8aeb15ea0c0fed445c5f1447.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Sony PlayStation v Nemčiji ne ve, da matično podjetje ukinja fizične igre?",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/sony-playstation-v-nemciji-ne-ve-da-maticno-podjetje-ukinja-fizicne-igre/255029/",
-      "publishedAt": "2026-12-29T18:00:00Z",
-      "preview": {
-        "file": "d775da5ed42043f68e266117.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Posledice hekerskega napada na DBS in Hranilnico Lon še trajajo",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/posledice-hekerskega-napada-na-dbs-in-hranilnico-lon-se-trajajo/255027/",
-      "publishedAt": "2026-12-29T17:00:00Z",
-      "preview": {
-        "file": "0b7e7eccc734620ba801ef1f.jpg",
+        "file": "e28c1341ad96ab6cf0f23618.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Na Reki mogoče raziskovati Titovo plavajočo rezidenco",
+      "title": "Na silvestrovo bo po Sloveniji veselo že čez dan",
       "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/na-reki-mogoce-raziskovati-titovo-plavajoco-rezidenco/804634",
-      "publishedAt": "2026-12-29T14:08:41Z",
+      "url": "https://www.rtvslo.si/zabava-in-slog/na-silvestrovo-bo-po-sloveniji-veselo-ze-cez-dan/804693",
+      "publishedAt": "2026-12-30T09:28:05Z",
       "preview": {
-        "file": "bafc1e88237d8fe852d4ebc6.jpg",
+        "file": "93f85ba5cc4fbb8ca2bccaf1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Prizma bo nov album praznovala s koncertom",
+      "title": "Bing Crosby se je po skoraj 69 letih vrnil na vrh ameriške lestvice albumov",
       "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/prizma-bo-nov-album-praznovala-s-koncertom/804639",
-      "publishedAt": "2026-12-29T13:48:21Z",
+      "url": "https://www.rtvslo.si/zabava-in-slog/bing-crosby-se-je-po-skoraj-69-letih-vrnil-na-vrh-ameriske-lestvice-albumov/804683",
+      "publishedAt": "2026-12-30T08:15:30Z",
       "preview": {
-        "file": "665142526d6c77de5744aea3.jpg",
+        "file": "d46cb8d31b723118d3611ef3.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "culture",
-      "title": "Silvestrski Kaj dogaja? bo poln vsega, zaradi česar je bilo preteklo leto nepozabno",
-      "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/silvestrski-kaj-dogaja-bo-poln-vsega-zaradi-cesar-je-bilo-preteklo-leto-nepozabno/804627",
-      "publishedAt": "2026-12-29T12:27:50Z",
+      "topic": "technology",
+      "title": "Šestindvajset let pozneje je Freenet 1.0 tu",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/sestindvajset-let-pozneje-je-freenet-1-0-tu/255028/",
+      "publishedAt": "2026-12-30T04:00:00Z",
       "preview": {
-        "file": "ad3e4833ac2f30d4cb784fae.jpg",
+        "file": "9ad28c9182eedbfe08f46bf5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "UI administrator",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/clanek/ui-administrator/254903/",
+      "publishedAt": "2026-12-30T03:59:59Z",
+      "preview": {
+        "file": "38e61d6d338157cc40d3ccf2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Hiter kot haiku",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/clanek/hiter-kot-haiku/253871/",
+      "publishedAt": "2026-12-30T03:59:58Z",
+      "preview": {
+        "file": "2cbe5e35b88b7b1b0c0b0aa7.jpg",
         "source": "og"
       }
     },

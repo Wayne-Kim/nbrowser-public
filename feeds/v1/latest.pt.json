@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "pt",
-  "updatedAt": "2026-12-29T00:06:41Z",
-  "checkedAt": "2026-12-29T22:16:58Z",
+  "updatedAt": "2026-12-30T11:57:01Z",
+  "checkedAt": "2026-12-30T11:57:01Z",
   "items": [
+    {
+      "topic": "nature",
+      "title": "Em busca de palmito, macacos-prego matam juçaras na Mata Atlântica",
+      "source": "Mongabay",
+      "url": "https://brasil.mongabay.com/2026/12/em-busca-de-palmito-macacos-prego-matam-jucaras-na-mata-atlantica/",
+      "publishedAt": "2026-12-30T09:00:49Z",
+      "preview": {
+        "file": "2c3a2869379f398846889bec.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "games",
       "title": "Como os jogos indies modernos resgatam a era original do PlayStation",
@@ -34,17 +45,6 @@
       "publishedAt": "2026-12-23T08:00:36Z",
       "preview": {
         "file": "7aa89c6a420ac7dfad7a6b4b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Cientistas acham pistas sobre anfíbios que sumiram de uma floresta em SP há 50 anos",
-      "source": "Mongabay",
-      "url": "https://brasil.mongabay.com/2026/12/investigacao-fungo-pode-ter-matado-anfibios-da-mata-atlantica-nos-anos-1970-e-1980/",
-      "publishedAt": "2026-12-22T08:00:36Z",
-      "preview": {
-        "file": "fcae5beecc98813ff994a6af.jpg",
         "source": "og"
       }
     },

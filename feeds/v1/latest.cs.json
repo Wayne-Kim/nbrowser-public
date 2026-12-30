@@ -1,9 +1,64 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-30T02:49:18Z",
-  "checkedAt": "2026-12-30T02:49:18Z",
+  "updatedAt": "2026-12-30T11:57:41Z",
+  "checkedAt": "2026-12-30T11:57:41Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Litvínov reaguje na absence útočníků, vrací se známá tvář",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/hokej-extraliga-litvinov-reaguje-na-absence-utocniku-vraci-se-znama-tvar-5603363",
+      "publishedAt": "2026-12-30T11:03:23Z",
+      "preview": {
+        "file": "73e495f94be62622dbd4d125.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Reklamou to nekončí. Novému tarifu Oneplay za 159 Kč bude chybět hned několik věcí",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/oneplay-komfort-s-reklamou-chybejici-funkce/",
+      "publishedAt": "2026-12-30T11:00:00Z",
+      "preview": {
+        "file": "6d43fc3fbe5085c23303d60a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Davidová se vrací mezi elitu",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/zimni-sporty-biatlon-konec-dlouheho-cekani-davidova-se-vraci-mezi-biatlonovou-elitu-5603361",
+      "publishedAt": "2026-12-30T10:53:17Z",
+      "preview": {
+        "file": "61c2b445f8d89884a0eed582.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Svoboda za 345 milionů. Golfová hvězda se vzdala pohádkové sumy",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/golf-svoboda-za-345-milionu-golfova-hvezda-se-vzdala-pohadkove-sumy-5603358",
+      "publishedAt": "2026-12-30T10:07:19Z",
+      "preview": {
+        "file": "3c981b8d57098530bfbfb7c7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "První Zaklínač z roku 2007 běží na Androidu bez emulátoru. Neoficiální port zvládá až 40 fps",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/zaklinac-the-witcher-port-android/",
+      "publishedAt": "2026-12-30T07:00:00Z",
+      "preview": {
+        "file": "dfeac45f6fd9de98670b08bc.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Softwarová sklizeň (30. 12. 2026): multiplatformní klient pro SSH",
@@ -12,61 +67,6 @@
       "publishedAt": "2026-12-29T23:00:10Z",
       "preview": {
         "file": "e1b926c1fdafa04ab0ccc0f8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Švýcary jsme trochu podcenili, přiznal český útočník. Trenér s ním nesouhlasil",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-u20-ms-soupere-jsme-podcenili-priznal-cesky-utocnik-trener-s-nim-nesouhlasil-5603341",
-      "publishedAt": "2026-12-29T22:26:01Z",
-      "preview": {
-        "file": "e3fd722d58a52c6495ff48ab.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Tottenham s Kinským remizoval. Trenér Manchesteru City nechal brankáře Donnarummu na lavičce",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/fotbal-premier-league-kinskeho-tottenham-ctvrtou-vyhru-v-rade-nepridal-5603339",
-      "publishedAt": "2026-12-29T21:27:24Z",
-      "preview": {
-        "file": "c53b5b5ac171a0c8c6b3eea6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Další překvapení na šipkařském MS, do osmifinále nepostoupila světová šestka. Končí i Greavesová",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/ostatni-dalsi-velke-prekvapeni-na-sipkarskem-ms-do-osmifinale-nepostoupila-svetova-sestka-5603338",
-      "publishedAt": "2026-12-29T21:08:00Z",
-      "preview": {
-        "file": "f76775878cfdaeee5364d209.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Hacker se o Vánocích naboural do Googlu. Ukradl kódy dvou AI modelů",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/google-kyberutok-odcizeny-kod-gemini-vanoce/",
-      "publishedAt": "2026-12-29T17:00:25Z",
-      "preview": {
-        "file": "3e75ce69641475aee608a0d6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Dezinfekce v překladači GCC C a Clang: detekce chybné práce s pamětí i použití nedefinovaných operací",
-      "source": "Root.cz",
-      "url": "https://www.root.cz/clanky/dezinfekce-v-prekladaci-gcc-c-a-clang-detekce-chybne-prace-s-pameti-i-pouziti-nedefinovanych-operaci/",
-      "publishedAt": "2026-12-28T23:00:10Z",
-      "preview": {
-        "file": "fe209374515d9edbf7d58abe.jpg",
         "source": "og"
       }
     },

@@ -1,41 +1,37 @@
 {
   "version": 1,
   "language": "el",
-  "updatedAt": "2026-12-29T22:17:39Z",
-  "checkedAt": "2026-12-29T22:17:39Z",
+  "updatedAt": "2026-12-30T11:57:49Z",
+  "checkedAt": "2026-12-30T11:57:49Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Mistral AI: Παραβίαση στα Vibe sandboxes, καλεί τους χρήστες να αλλάξουν κωδικούς και API keys",
+      "title": "LEGO: Μαθηματικός έλυσε γρίφο 20 ετών υπολογίζοντας 8,36 πεντάκις εκατομμύρια συνδυασμούς για 11 τουβλάκια",
       "source": "Techgear",
-      "url": "https://www.techgear.gr/mistral-ai-paraviasi-sta-vibe-sandboxes-kalei-toys-christes-na-allaxoyn-kodikoys-kai-api-keys-51940",
-      "publishedAt": "2026-12-29T19:59:53Z",
+      "url": "https://www.techgear.gr/lego-mathimatikos-elyse-grifo-20-eton-ypologizontas-8-36-pentakis-ekatommyria-syndyasmoys-gia-11-toyvlakia-51945",
+      "publishedAt": "2026-12-30T09:23:00Z",
       "preview": {
-        "file": "8425904f9b34f88c4565e1c7.jpg",
+        "file": "dee1e20f270c73570a446c60.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Samsung Display: Συνεργασία με την Everysight για AR γυαλιά με οθόνες RGB OLEDoS και πρωτότυπο το 2027",
+      "title": "SpaceX Lunarlink: Αίτηση στην FCC για δίκτυο 605 δορυφόρων επικοινωνίας και πλοήγησης γύρω από τη Σελήνη",
       "source": "Techgear",
-      "url": "https://www.techgear.gr/samsung-display-synergasia-me-tin-everysight-gia-ar-gyalia-me-othones-rgb-oledos-kai-prototypo-to-2027-51939",
-      "publishedAt": "2026-12-29T19:48:00Z",
+      "url": "https://www.techgear.gr/spacex-lunarlink-aitisi-stin-fcc-gia-diktyo-605-doryforon-epikoinonias-kai-ploigisis-gyro-apo-ti-selini-51944",
+      "publishedAt": "2026-12-30T09:14:00Z",
       "preview": {
-        "file": "3fbebdfba20df00235828755.jpg",
+        "file": "37615c4a8d1cdb9ce95687a6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Χτύπησαν την τράπεζά σου; Πότε οφείλει να σου το πει",
+      "title": "Κι αν είσαι 40, ίσως σου ζητήσουν απόδειξη ότι καλύπτεις το όριο των 15",
       "source": "Techblog",
-      "url": "https://techblog.gr/internet/chtypisan-tin-trapeza-sou-pote-ofeilei-na-sou-to-pei/",
-      "publishedAt": "2026-12-29T08:38:40Z",
-      "preview": {
-        "file": "40613d0824ec03a5c81d49c5.jpg",
-        "source": "og"
-      }
+      "url": "https://techblog.gr/internet/ki-an-eisai-40-isos-sou-zitisoun-apodeixi-oti-kalypteis-to-orio-ton-15/",
+      "publishedAt": "2026-12-30T05:02:02Z"
     },
     {
       "topic": "food",

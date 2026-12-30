@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2026-12-29T22:18:11Z",
-  "checkedAt": "2026-12-29T22:18:11Z",
+  "updatedAt": "2026-12-30T11:58:23Z",
+  "checkedAt": "2026-12-30T11:58:23Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Kadra niemieckiego województwa lepsza od polskich juniorów. Dramat",
+      "title": "20-latek na radarze Niemców! Z Podlasia prosto do Bundesligi",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/reczna/7,64983,33197675,kadra-niemieckiego-wojewodztwa-lepsza-od-polskich-juniorow.html",
-      "publishedAt": "2026-12-29T21:54:00Z",
+      "url": "https://www.sport.pl/pilka/7,65081,33198523,20-latek-na-radarze-niemcow-z-podlasia-prosto-do-bundesligi.html",
+      "publishedAt": "2026-12-30T11:40:00Z",
       "preview": {
-        "file": "5a6e0face9eb370db60f556e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Michniewicz przemówił po powrocie do Ekstraklasy. Już wie, czego potrzebuje",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/pilka/7,65039,33197663,michniewicz-przemowil-po-powrocie-do-ekstraklasy-juz-wie-czego.html",
-      "publishedAt": "2026-12-29T21:42:00Z",
-      "preview": {
-        "file": "2975e56ef0094c5c0d557b1a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Spełni się czarny scenariusz ws. Rosji? Tak powinna zareagować Polska",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/zimowe/7,79264,33197661,spelni-sie-czarny-scenariusz-ws-rosji-tak-powinna-zareagowac.html",
-      "publishedAt": "2026-12-29T21:30:00Z",
-      "preview": {
-        "file": "a20f0511f23dc4baf15c19ec.jpg",
+        "file": "75e5b363ab65848586b516c5.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Elektrony odtworzyły obiekt, którego nigdy nie dotknęły. Szalony eksperyment stał się faktem",
+      "title": "Niby zwykła kula, ale w środku pracuje kamera. Ta specjalnie nagrywa wszystko niewyraźnie. Po co?",
       "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/elektrony-odtworzyly-obiekt-ktorego-nie-dotknely",
-      "publishedAt": "2026-12-29T20:01:42Z",
+      "url": "https://www.chip.pl/2026/12/ta-zwykla-kula-to-tak-naprawde-kamera-fluxcam",
+      "publishedAt": "2026-12-30T11:30:00Z",
       "preview": {
-        "file": "6edb77f33b78c8c44fc684d0.jpg",
+        "file": "b75f065722a4c85c2af7994a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Sony karmi AI danymi graczy PlayStation. Zapomniało tylko zapytać o zgodę",
+      "title": "Uwaga. Od stycznia duże podwyżki usług kurierskich",
       "source": "Spider’s Web",
-      "url": "https://spidersweb.pl/2026/12/playstation-trenowanie-ai-dane-graczy.html",
-      "publishedAt": "2026-12-29T19:32:00Z",
+      "url": "https://spidersweb.pl/2026/12/ceny-uslug-kurierskich-2027.html",
+      "publishedAt": "2026-12-30T11:16:00Z",
       "preview": {
-        "file": "b9493248084716d06dfd30b8.jpg",
+        "file": "08eed37e24da30f5d2d63c79.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Tak zaczął się dramat rywala Małysza. Musiał się ratować. \"Tego jeszcze nikt nie wiedział\"",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/skoki/7,65074,33194246,tak-zaczal-sie-dramat-rywala-malysza-musial-sie-ratowac-tego.html",
+      "publishedAt": "2026-12-30T11:10:00Z",
+      "preview": {
+        "file": "e152bd9291dcedfba8f755bd.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Google wywala z Gmaila dwie przydatne funkcje. Wielu to się nie spodoba",
+      "title": "Rumunia rowerową potęgą Europy. Polska też znalazła się w czołówce, ale statystyki skrywają pewien haczyk",
       "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/google-wywala-z-gmaila-dwie-przydatne-funkcje-wielu-to-sie-nie-spodoba",
-      "publishedAt": "2026-12-29T19:00:00Z",
+      "url": "https://www.chip.pl/2026/12/rumunia-polska-produkcja-rowerow",
+      "publishedAt": "2026-12-30T10:52:00Z",
       "preview": {
-        "file": "980e5dec049e6beba7977bfb.jpg",
+        "file": "c163b17d4115b3056e4811ca.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Usyk ogłosił światu, z kim chce walczyć. To byłby absolutny hit",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/boks/7,64992,33198384,usyk-oglosil-swiatu-z-kim-chce-walczyc-to-bylby-absolutny.html",
+      "publishedAt": "2026-12-30T10:50:00Z",
+      "preview": {
+        "file": "18788a9eecac96ee0a039d42.jpg",
         "source": "og"
       }
     },

@@ -1,17 +1,50 @@
 {
   "version": 1,
   "language": "uk",
-  "updatedAt": "2026-12-29T22:18:32Z",
-  "checkedAt": "2026-12-29T22:18:32Z",
+  "updatedAt": "2026-12-30T11:58:47Z",
+  "checkedAt": "2026-12-30T11:58:47Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Усик і Джошуа розділили сцену Всесвітнього спортивного саміту",
+      "title": "Дорощук завершив рік лідером світового рейтингу стрибків у висоту",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4200109-usik-i-dzosua-rozdilili-scenu-vsesvitnogo-sportivnogo-samitu.html",
-      "publishedAt": "2026-12-29T20:02:35Z",
+      "url": "https://www.ukrinform.ua/rubric-sports/4200306-dorosuk-zaversiv-rik-liderom-svitovogo-rejtingu-stribkiv-u-visotu.html",
+      "publishedAt": "2026-12-30T11:57:01Z",
       "preview": {
-        "file": "6d7da102cd437453fbeea68a.jpg",
+        "file": "d60a7cfd8dc505ec18679b12.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Суд оголосив рішення у справі художника Марчука",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4200276-sud-ogolosiv-risenna-u-spravi-hudoznika-marcuka.html",
+      "publishedAt": "2026-12-30T10:49:00Z",
+      "preview": {
+        "file": "20b5d857a6bc188b318a797f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Українські тенісистки пройшли підготовку за програмою Фонду Світоліної та WhiteBIT",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4200267-ukrainski-tenisistki-projsli-pidgotovku-za-programou-fondu-svitolinoi-ta-whitebit.html",
+      "publishedAt": "2026-12-30T10:38:01Z",
+      "preview": {
+        "file": "62629a8751fca3e4ea31e40c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Український баскетболіст Ковляр набрав 10 очок у Єврокубку ФІБА",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4200259-ukrainskij-basketbolist-kovlar-nabrav-10-ocok-u-evrokubku-fiba.html",
+      "publishedAt": "2026-12-30T10:10:36Z",
+      "preview": {
+        "file": "6b3637396580c0cfb24f0630.jpg",
         "source": "og"
       }
     },
@@ -34,39 +67,6 @@
       "publishedAt": "2026-12-29T17:02:00Z",
       "preview": {
         "file": "be571dc054d0cce7cfb2f9f8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Мінкульт виявив численні порушення в організації діяльності Центру Леся Курбаса",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4200053-minkult-viaviv-cislenni-porusenna-v-organizacii-dialnosti-centru-lesa-kurbasa.html",
-      "publishedAt": "2026-12-29T17:01:00Z",
-      "preview": {
-        "file": "75b410a0118feea99b266a48.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Бразилець Аліссон - найкращий футболіст чемпіонату у 2026 році",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4199962-brazilec-alisson-najkrasij-futbolist-cempionatu-u-2026-roci.html",
-      "publishedAt": "2026-12-29T13:39:00Z",
-      "preview": {
-        "file": "a1f39a69995285f65fda2174.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Збірна України з біатлону назвала склад на перший етап КС у 2027 році",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4199942-zbirna-ukraini-z-biatlonu-nazvala-sklad-na-persij-etap-ks-u-2027-roci.html",
-      "publishedAt": "2026-12-29T12:41:37Z",
-      "preview": {
-        "file": "97f1156334fd24de81f703ff.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,119 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2026-12-30T02:48:18Z",
-  "checkedAt": "2026-12-30T02:48:18Z",
+  "updatedAt": "2026-12-30T11:56:52Z",
+  "checkedAt": "2026-12-30T11:56:52Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "Nella notte artica le microalghe sopravvivono filtrando l’acqua",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2026/12/30/nella-notte-artica-le-microalghe-sopravvivono-filtrando-lacqua_b220b8bc-943d-45bf-91da-176e223370cb.html",
+      "publishedAt": "2026-12-30T11:52:14Z",
+      "preview": {
+        "file": "51a4758fb8e3196198975c6f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Nel 2027 arriva Nora, il robot umanoide pensato per il mondo dello spettacolo",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/nel-2027-arriva-nora-il-robot-umanoide-pensato-per-il-mondo-dello_8639edd8-625c-4b7c-94e8-9bb18ba29a10.html",
+      "publishedAt": "2026-12-30T11:51:21Z",
+      "preview": {
+        "file": "de2d48fcd3098d3b9704cf3d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "'Gli umani sono stupidi', bufera sull'audio del capo dell'IA di Meta. Poi le scuse",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/gli-umani-sono-stupidi-bufera-sullaudio-del-capo-dellia-di-meta._5b86e3e5-9dac-46c2-8ae2-38a0fb06fd15.html",
+      "publishedAt": "2026-12-30T11:49:52Z",
+      "preview": {
+        "file": "8887aea9abd7c644fbffe5a7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "L'Aquila chiude l'anno della cultura, 'la città è diventata un brand'",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/30/laquila-chiude-lanno-della-cultura-la-citta-e-diventata-un-brand_870987de-0e9b-4615-ae44-cf7c52cab12c.html",
+      "publishedAt": "2026-12-30T11:46:31Z",
+      "preview": {
+        "file": "602334518eed8577ce516e0c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Tutto pronto per L'anno che verrà, concerto di fine anno a Palermo in diretta su Rai 1",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/tutto-pronto-per-lanno-che-verra-concerto-di-fine-anno-a-palermo_6984603d-83f1-4ae3-ad20-f5e56dc47176.html",
+      "publishedAt": "2026-12-30T11:39:29Z",
+      "preview": {
+        "file": "da4ae3e948fc027759774f91.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Cyber attacco al portale di Nature, siti offline dal 24 dicembre",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/30/cyber-attacco-al-portale-di-nature-siti-offline-dal-24-dicembre_e22a8d03-0ce5-4259-81df-69ca5244a732.html",
+      "publishedAt": "2026-12-30T11:39:10Z",
+      "preview": {
+        "file": "fbfb728e665d7b16ec00e733.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Werwulf, il licantropo medievale di Eggers e un'umanità piena di mostri",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/werwulf-il-licantropo-medievale-di-eggers-e-unumanita-piena-di-mostri_3e1c2bd8-0a2a-4fc3-88e3-9f8b13c0388d.html",
+      "publishedAt": "2026-12-30T11:14:53Z",
+      "preview": {
+        "file": "c923cca4ba4ae458d88f9191.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Astrofilo scopre tre esopianeti in un mese",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/astrofilo-scopre-tre-esopianeti-in-un-mese-_be001eae-bc88-489a-b129-457e9c207aa4.html",
+      "publishedAt": "2026-12-30T10:37:45Z",
+      "preview": {
+        "file": "9f874acafecbac3855a11fbe.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Atletica: nasce il Winter Gala, ad Ancona il 30 gennaio Iapichino prova i 60 metri",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/30/atletica-nasce-il-winter-gala-ad-ancona-il-30-gennaio-iapichino-prova-i-60-metri_f088724d-f03a-43f5-ac5f-574e3550ad8c.html",
+      "publishedAt": "2026-12-30T10:26:01Z",
+      "preview": {
+        "file": "0c6ba7c4f00f262d09e1e908.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Tennis: United Cup, Cobolli e Cocciaretto a Perth e subito allenamento",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-united-cup-cobolli-e-cocciaretto-a-perth-e-subito-allenamento_17ce7dac-f5f7-4340-a0d5-eb3a509be066.html",
+      "publishedAt": "2026-12-30T08:57:05Z",
+      "preview": {
+        "file": "c99df690ff6c031248495a2a.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Premier: Everton-City a reti bianche, super parata sostituto di Donnarumma",
@@ -16,61 +126,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "La figlia di Clint Eastwood posta una delle ultime foto del padre",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/29/la-figlia-di-clint-eastwood-posta-una-delle-ultime-foto-del-padre_7ed59692-3a10-42f6-88a7-b5e905e0de94.html",
-      "publishedAt": "2026-12-29T20:14:06Z",
-      "preview": {
-        "file": "ef6f01cbf7b9d5399f7f888e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Sci: da Coppa Europa a 10 anni Oberholz,al via programma tra sport e cultura Obereggen",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/29/sci-da-coppa-europa-a-10-anni-oberholzal-via-programma-tra-sport-e-cultura_aa25394c-e766-4786-8620-9a25d470c911.html",
-      "publishedAt": "2026-12-29T20:07:42Z",
-      "preview": {
-        "file": "064707f148572557569ed28d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Basket: Schio vince la Supercoppa femminile, battuta Venezia 74-62",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/29/basket-schio-vince-la-supercoppa-femminile-battuta-venezia-74-62_3631dfa2-ab1c-47ce-90e7-10aa3a43d004.html",
-      "publishedAt": "2026-12-29T19:33:07Z",
-      "preview": {
-        "file": "d45baff6eb024bca2345b20e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Capri Hollywood, forfait di Mara Venier ma arriva Martone",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/29/capri-hollywood-forfait-di-mara-venier-ma-arriva-martone_e6c4e1e2-9fed-4b17-acac-6203de26372a.html",
-      "publishedAt": "2026-12-29T18:27:21Z",
-      "preview": {
-        "file": "964a0737ef3f7c4430b8ad1b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Loredana Bertè, 'torno come coach a The Voice Kids'",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/29/loredana-berte-torno-come-coach-a-the-voice-kids_a241ca77-61ec-4974-88fc-6bac09f32534.html",
-      "publishedAt": "2026-12-29T18:24:02Z",
-      "preview": {
-        "file": "bd2fd09be6b4ae3828c2c165.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Nadella (Microsoft), 'l'IA deve migliorare la vita delle persone già oggi'",
       "source": "ANSA",
@@ -78,61 +133,6 @@
       "publishedAt": "2026-12-29T17:42:31Z",
       "preview": {
         "file": "0b76b729aa528e499dea02f6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Google mette dei freni a Gemini per proteggere la sicurezza di internet",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/28/google-mette-dei-freni-a-gemini-per-proteggere-la-sicurezza-di-internet_0c6fbf35-8bf8-46b4-a786-2d3eaf34f1b0.html",
-      "publishedAt": "2026-12-29T17:42:05Z",
-      "preview": {
-        "file": "fca359ecec9f30e8fd5d319c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Nasce Freenet 1.0, l'alternativa a internet gestita dagli utenti",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/29/nasce-freenet-1.0-lalternativa-a-internet-gestita-dagli-utenti_2d8de038-a04d-4bca-b1e7-1191b6c5afb3.html",
-      "publishedAt": "2026-12-29T17:41:52Z",
-      "preview": {
-        "file": "8a76243dfa9022312aca7bbf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Nuovo record per Curiosity, è la missione più longeva sulla superficie di Marte",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/nuovo-record-per-curiosity-e-la-missione-piu-longeva-sulla-superficie-di-marte_46fe5c5f-cbe0-4ddc-a754-9e78018ba210.html",
-      "publishedAt": "2026-12-29T17:26:15Z",
-      "preview": {
-        "file": "3da7757b9e802e33354e1086.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Il genio e la follia",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/libri/2026/12/29/il-genio-e-la-follia_789f29e3-4501-4b8b-b427-a03000ad683a.html",
-      "publishedAt": "2026-12-29T16:50:04Z",
-      "preview": {
-        "file": "e55f2369ef66102256e6bb64.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Luna, razzo di Artemis III sulla rampa di lancio per il test a terra di gennaio",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/luna-razzo-di-artemis-iii-sulla-rampa-di-lancio-per-il-test-a-terra_af007f95-7293-45bc-8dd8-f643bf817304.html",
-      "publishedAt": "2026-12-29T12:11:44Z",
-      "preview": {
-        "file": "66b6dba89ac608053e7922db.jpg",
         "source": "og"
       }
     },

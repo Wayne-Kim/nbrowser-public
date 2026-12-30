@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "ca",
-  "updatedAt": "2026-12-30T02:49:17Z",
-  "checkedAt": "2026-12-30T02:49:17Z",
+  "updatedAt": "2026-12-30T11:57:39Z",
+  "checkedAt": "2026-12-30T11:57:39Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "[VÍDEO] La reaparició d’un dels personatges més estimats del ‘Com si fos ahir’ a l’últim capítol de l’any",
+      "source": "VilaWeb",
+      "url": "https://www.vilaweb.cat/noticies/video-reaparicio-personatges-com-si-fos-ahir-ultim-capitol-any/",
+      "publishedAt": "2026-12-30T10:56:58Z",
+      "preview": {
+        "file": "7067817cf5662dfabcb54e0f.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "culture",
       "title": "De Males Herbes i sotabosc al sector editorial en català",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-29T20:05:54Z",
       "preview": {
         "file": "5de14749de2fbdd19b78ccc5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "À Punt denunciarà Rafa Xambó a la fiscalia per un piulet crític sobre una notícia de Mazón",
-      "source": "VilaWeb",
-      "url": "https://www.vilaweb.cat/noticies/a-punt-denunciara-rafa-xambo-fiscalia-piulet/",
-      "publishedAt": "2026-12-29T15:04:33Z",
-      "preview": {
-        "file": "d1fd27b1209fa729e50f0434.jpg",
         "source": "og"
       }
     },

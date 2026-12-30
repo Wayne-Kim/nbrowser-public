@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "ml",
-  "updatedAt": "2026-12-29T22:17:56Z",
-  "checkedAt": "2026-12-29T22:17:56Z",
+  "updatedAt": "2026-12-30T11:58:08Z",
+  "checkedAt": "2026-12-30T11:58:08Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "ഇന്ത്യയില്‍ നിന്ന് കെ എല്‍ രാഹുല്‍ മാത്രം, പന്തിന് ഇടമില്ല; ഹര്‍ഷ ഭോഗ്ലെയുടെ 2026 ടെസ്റ്റ് ഇലവന്‍ അറിയാം",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/cricket-sports/rahul-leads-batting-and-tom-blundell-edges-out-pant-here-is-harsha-bhogle-test-xi-of-2026-articleshow-2tnyyys",
+      "publishedAt": "2026-12-30T07:59:39Z",
+      "preview": {
+        "file": "c85e12e68df205431b8aa3dc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "വിരമിക്കല്‍ അഭ്യൂഹങ്ങള്‍ തള്ളി സ്റ്റീവ് സ്മിത്ത്; മെല്‍ബണില്‍ കഴിഞ്ഞത് അവസാന മത്സരമായേക്കാമെന്ന് സൂചന",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/cricket-sports/steve-smith-dismisses-sydney-retirement-rumours-and-admits-mcg-match-could-be-his-last-there-articleshow-gh9fuzr",
+      "publishedAt": "2026-12-30T07:40:25Z",
+      "preview": {
+        "file": "693baf8931ff2c4e760e22b0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "റിഷഭ് പന്ത് ടെസ്റ്റിലെ ഇതിഹാസമായി മാറും; ആദം ഗില്‍ക്രിസ്റ്റുമായി താരതമ്യം ചെയ്ത് യുവരാജ് സിംഗ്",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/cricket-sports/yuvraj-singh-hails-rishabh-pant-as-future-test-great-compares-him-to-adam-gilchrist-articleshow-6uubibp",
+      "publishedAt": "2026-12-30T06:58:26Z",
+      "preview": {
+        "file": "3d0d486b3cc3a55fb6330969.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "ഗൂഗിളിന് നേരെ സൈബർ ആക്രമണം: 'ഹൈഡ്രജൻ, കാർബൺ' എ.ഐ മോഡലുകളുടെ കോഡ് മോഷ്ടിക്കാൻ ശ്രമം; ഉപയോക്താക്കളുടെ വിവരങ്ങൾ സുരക്ഷിതം",
@@ -12,39 +45,6 @@
       "publishedAt": "2026-12-29T20:16:49Z",
       "preview": {
         "file": "93bbc5765a6260f3b56a6e8d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "യശസ്വി ജയ്‌സ്വാളിന് നാലാം സെഞ്ചുറി; ഹരിയാനയെ വീഴ്ത്തി മുംബൈ വിജയ് ഹസാരെ ക്വാർട്ടറിൽ",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/cricket-sports/jaiswal-hits-fourth-century-as-mumbai-beat-haryana-to-reach-vijay-hazare-quarterfinals-articleshow-cngmlqi",
-      "publishedAt": "2026-12-29T15:53:40Z",
-      "preview": {
-        "file": "954a7ad837a685ba6a169c57.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "കേരള സംസ്ഥാന അന്തർജില്ലാ ബീച്ച്‌ സോക്കര്‍ ലീഗ്‌: മലപ്പുറവും തിരുവനന്തപുരവും സെമിയിൽ",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/other-sports/kerala-state-inter-district-beach-soccer-league-malappuram-and-thiruvananthapuram-in-the-semis-articleshow-28qyt0w",
-      "publishedAt": "2026-12-29T15:15:31Z",
-      "preview": {
-        "file": "50f168dda84a72f0ecd2424e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "അടുത്ത ജെയിംസ്‌ ബോണ്ട്‌ ആകുമോ ക്രിസ്‌റ്റിയാനോ റൊണാള്‍ഡോ? ഭാവിയില്‍ സിനിമയില്‍ കാണാമെന്ന്‌ സൂപ്പര്‍താരം",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/football-sports/will-cristiano-ronaldo-become-the-next-james-bond-the-superstar-hints-that-he-might-appear-in-movies-in-the-future-articleshow-b84obg0",
-      "publishedAt": "2026-12-29T14:50:32Z",
-      "preview": {
-        "file": "1f7ce2e1101864ec5505b687.jpg",
         "source": "og"
       }
     },

@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "zh-Hans",
-  "updatedAt": "2026-12-30T02:47:41Z",
-  "checkedAt": "2026-12-30T02:47:41Z",
+  "updatedAt": "2026-12-30T11:56:39Z",
+  "checkedAt": "2026-12-30T11:56:39Z",
   "items": [
     {
-      "topic": "games",
-      "title": "面对AI反对声浪，一名独立游戏开发者依然态度强硬",
-      "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/marbles-on-stream/65034/mian-dui-aifan-dui-sheng-lang-yi-ming-du-li-you-xi-kai-fa-zhe-yi-ran-tai-du-qiang-ying",
-      "publishedAt": "2026-12-30T02:32:47Z",
-      "preview": {
-        "file": "37be4cf859d68834772f11a4.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
-      "title": "荣耀平板 X10 Note 开售：7.5 英寸屏、9000mAh 电池加持，国补到手 1614.15 元起",
+      "title": "字节跳动否认 Seedance 年化收入接近 45 亿美元：完全错误，与实际差距较大",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/049/482.htm",
-      "publishedAt": "2026-12-30T02:19:21Z",
+      "url": "https://www.ithome.com/1/050/001.htm",
+      "publishedAt": "2026-12-30T11:28:01Z",
       "preview": {
-        "file": "7c0b707cfeca06d815d88da2.jpg",
+        "file": "783244e775dcbb20a5e5820e.jpg",
         "source": "article"
       }
     },
     {
       "topic": "technology",
-      "title": "七彩虹 1kg 轻薄本源 Air 14 Pro 开卖：搭载 Ultra 7 256V，6299 元起",
+      "title": "CINNO Research：2026 年中国折叠屏手机销量预计达 1,044 万台，2027 年有望同比增长 15%",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/049/481.htm",
-      "publishedAt": "2026-12-30T02:18:40Z",
+      "url": "https://www.ithome.com/1/050/000.htm",
+      "publishedAt": "2026-12-30T11:24:38Z",
       "preview": {
-        "file": "96d3fd6744db4aa31d795983.jpg",
+        "file": "7364dca74c8a55ec53d34ea5.jpg",
         "source": "article"
       }
     },
     {
       "topic": "technology",
-      "title": "微软新研究让 AI 学会自己“招兵买马”，147 个智能体狂肝 3 小时写赢世界冠军方案",
+      "title": "OpenAI 董事长布雷特：AI 将取代一线电销岗位，单通电话成本可降两个数量级",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/049/480.htm",
-      "publishedAt": "2026-12-30T02:16:55Z",
+      "url": "https://www.ithome.com/1/049/999.htm",
+      "publishedAt": "2026-12-30T11:16:50Z",
       "preview": {
-        "file": "269ca5ec9ffb2099fc10b455.jpg",
+        "file": "8ccb3e0d1ca8748abc7008fc.jpg",
         "source": "article"
       }
     },
     {
       "topic": "games",
-      "title": "《战锤40K：黑暗异端》确认延期一个月，2027年2月25日发售",
+      "title": "1月重磅游戏发售信息一览",
       "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/warhammer-40000-dark-heresy/65033/zhan-chui-40khei-an-yi-duan-que-ren-yan-qi-yi-ge-yue-2027nian-2yue-25ri-fa-shou",
-      "publishedAt": "2026-12-30T02:14:02Z",
+      "url": "https://www.ign.com.cn/stranger-than-heaven/65050/1yue-zhong-bang-you-xi-fa-shou-xin-xi-yi-lan",
+      "publishedAt": "2026-12-30T09:05:27Z",
       "preview": {
-        "file": "6acf14f6b9e8e64d619cdb78.jpg",
+        "file": "c5f66db89e6f252f45bb3b50.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "卡莉·史派妮称《艾尔登法环》电影具有“林奇式”风格",
+      "title": "迈克尔·C·豪尔没看完《嗜血法医》前传",
       "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/elden-ring/65031/qia-li-shi-pai-ni-cheng-ai-er-deng-fa-huan-dian-ying-ju-you-lin-qi-shi-feng-ge",
-      "publishedAt": "2026-12-30T01:55:36Z",
+      "url": "https://www.ign.com.cn/dextertv/65049/mai-ke-er-chao-er-mei-kan-wan-shi-xie-fa-yi-qian-chuan",
+      "publishedAt": "2026-12-30T03:45:07Z",
       "preview": {
-        "file": "9bb9e776a8e8f02f8500a44c.jpg",
+        "file": "4c9d512f1c5843ed10526ef8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "电影《养蜂人2》幕后花絮",
+      "source": "IGN 中国",
+      "url": "https://www.ign.com.cn/the-beekeeper/65047/dian-ying-yang-feng-ren-2-mu-hou-hua-xu",
+      "publishedAt": "2026-12-30T03:31:10Z",
+      "preview": {
+        "file": "538881c68c500a3f7a6a6816.jpg",
         "source": "og"
       }
     },

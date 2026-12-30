@@ -1,105 +1,101 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-30T02:50:47Z",
-  "checkedAt": "2026-12-30T02:50:47Z",
+  "updatedAt": "2026-12-30T11:58:50Z",
+  "checkedAt": "2026-12-30T11:58:50Z",
   "items": [
     {
       "topic": "technology",
-      "title": "سقوط ۷۹ درصدی فروش؛ آینده‌ی شاسی‌بلند برقی شورولت در هاله‌ای از ابهام است",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/car/473987-chevy-blazer-ev-future-uncertain/",
-      "publishedAt": "2026-12-30T02:30:00Z",
-      "preview": {
-        "file": "25116bfffc539386b553b0e0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "پلی‌استیشن ۴ هنوز شگفتی می‌آفریند؛ اجرای بازی‌ها با خروجی ۱۲۰ هرتز",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/gaming/473968-ps4-modders-hit-120-fps/",
-      "publishedAt": "2026-12-29T23:15:00Z",
-      "preview": {
-        "file": "61c300ff2fea3c3c7c8bfe59.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "تصاویر دن هاوزر، بنیان‌گذاران راکستار، هنگام کمک به افراد بی‌خانمان منتشر شد",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1651376/dan-houser-volunteering-helo-homeless-shelters/",
-      "publishedAt": "2026-12-29T20:59:08Z",
-      "preview": {
-        "file": "43b4ef5549da47aaf90e05c1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "رئیس سابق پلی‌ استیشن: بازی Clair Obscur: Expedition 33 نشان داد با بودجه کمتر و خلاقیت بیشتر چه دستاوردهایی می‌توان رقم زد",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1651370/clair-obscur-expedition-33-do-lower-budget/",
-      "publishedAt": "2026-12-29T20:35:33Z",
-      "preview": {
-        "file": "d281278cac62cdee7153c13d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "تصاویر جدید اسباب‌بازی‌های Godzilla x Kong: Supernova تحول گودزیلا را نشان می‌دهند",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1651357/picture-godzilla-kong-supernova-funko-pops/",
-      "publishedAt": "2026-12-29T20:11:50Z",
-      "preview": {
-        "file": "44f4ef97ea07552dd1eeeb94.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "آزمایش دنیای واقعی؛ ربات انسان‌نمای NEO پنج دقیقه بی‌وقفه در نمکزار ایالت یوتا دوید [تماشا کنید]",
+      "title": "سامسونگ با همکاری ریزر دو مانیتور ۴۵ اینچی OLED و نسخه جدید ادیسه ۵۷ اینچی را معرفی کرد",
       "source": "دیجیاتو",
-      "url": "https://digiato.com/robotics/1x-neo-humanoid-robot-five-minute-run-utah",
-      "publishedAt": "2026-12-29T19:30:00Z",
+      "url": "https://digiato.com/mobile/samsung-razer-45-inch-oled-57-inch-odyssey-monitors",
+      "publishedAt": "2026-12-30T11:47:00Z",
       "preview": {
-        "file": "76d1c2eb23016f4cfa3fd469.jpg",
+        "file": "e19b1484f9b7dc2db954fa59.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "فوران ۲۰۰ متری گدازه از آتشفشان کیلاویا",
+      "title": "از ۲۰۲۷ فقط دو پاوربانک! قانون تازه پرواز",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/news/312242-kilauea-volcano-episode-59-eruption/",
-      "publishedAt": "2026-12-29T12:40:10Z",
+      "url": "https://www.kojaro.com/news/312262-iata-powerbank-flight-regulations-2027/",
+      "publishedAt": "2026-12-30T11:45:00Z",
       "preview": {
-        "file": "da9714ce8796fa076471f94d.jpg",
+        "file": "7cbfb6ff1a25155ae72472cd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "مرکز ملی فضای مجازی: فقط ۵۰ درصد از مصوبه «شاد» اجرا شده است",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/iran-news/474124-shad-platform-regulations-implementation-rate/",
+      "publishedAt": "2026-12-30T11:30:00Z"
+    },
+    {
+      "topic": "technology",
+      "title": "۱۵ پیش‌بینی مهم مدیر هوش مصنوعی مایکروسافت برای صنعت AI در سال ۲۰۲۷",
+      "source": "دیجیاتو",
+      "url": "https://digiato.com/artificial-intelligence/mustafa-suleyman-ai-predictions-2027",
+      "publishedAt": "2026-12-30T11:15:00Z",
+      "preview": {
+        "file": "ad38e6c30cc1e67dbc2bfb13.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "8 داستان هدررفته سینما در قرن بیست‌ویکم",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1644678/8-%d8%af%d8%a7%d8%b3%d8%aa%d8%a7%d9%86-%d9%87%d8%af%d8%b1%d8%b1%d9%81%d8%aa%d9%87-%d8%b3%db%8c%d9%86%d9%85%d8%a7/",
+      "publishedAt": "2026-12-30T10:30:00Z",
+      "preview": {
+        "file": "433474ad97b671bee29809b1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "پرونده جشنواره اسبدوانی رازوجرگلان در مسیر ثبت ملی قرار گرفت",
+      "title": "فلای‌تو‌دی: راهنمای سفر به شیراز با اتوبوس در فصل بهار",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/news/312241-north-khorasan-horse-tourism-plan/",
-      "publishedAt": "2026-12-29T12:30:00Z",
+      "url": "https://www.kojaro.com/pr/312256-tehran-shiraz-spring-bus-travel-guide/",
+      "publishedAt": "2026-12-30T10:30:00Z",
       "preview": {
-        "file": "fee8cdc89fce758233d8a378.jpg",
+        "file": "8fb0afeb0b3256c77ae5f2a1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "هتل قدیم رامسر تغییر مالک داد؛ تکلیف مرمت و اشایای تاریخی چه می‌شود؟",
+      "title": "شبیخون سوداگران عتیقه به گنجینه چندهزارساله فارس",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/news/312240-ramsar-parsian-hotels-bank-shahr/",
-      "publishedAt": "2026-12-29T12:00:00Z",
+      "url": "https://www.kojaro.com/news/312259-tol-e-jeydoon-kazeroon-vandalism/",
+      "publishedAt": "2026-12-30T09:46:17Z",
       "preview": {
-        "file": "bd9611a9fd1af3301b29f778.jpg",
+        "file": "c673b44ae6e9613fc76abf6d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "ویدیو: دانشمندان موفق شدند تنها در ۵ دقیقه، دوچرخه‌سواری را از حافظه افراد پاک کنند!",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1651613/scientists-reverse-bicycle-motor-memory/",
+      "publishedAt": "2026-12-30T09:15:19Z",
+      "preview": {
+        "file": "afc468d83cacf974a0c76130.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "ویدیوی پشت صحنه Avengers: Doomsday سلاح حذف‌شده دکتر دووم را فاش می‌کند",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1651536/doctor-doom-cut-shield-avengers-doomsday/",
+      "publishedAt": "2026-12-30T08:38:31Z",
+      "preview": {
+        "file": "2c4e04629be4dcf13a5b090d.jpg",
         "source": "og"
       }
     },
