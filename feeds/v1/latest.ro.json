@@ -1,9 +1,53 @@
 {
   "version": 1,
   "language": "ro",
-  "updatedAt": "2026-12-31T12:26:34Z",
-  "checkedAt": "2026-12-31T12:26:34Z",
+  "updatedAt": "2026-12-31T21:56:16Z",
+  "checkedAt": "2026-12-31T21:56:16Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "Pasărea care memorează durata sunetelor unui cântec. Experimentul prin care cercetătorii au intervenit în procesul de memorare",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/stiinta/21178052-pasarea-care-memoreaza-durata-sunetelor-unui-cantec-experimentul-prin-care-cercetatorii-au-intervenit-in-procesul-de-memorare",
+      "publishedAt": "2026-12-31T15:00:37Z",
+      "preview": {
+        "file": "2fd8e36f406eb6457abd81a9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Thibaut Courtois, indisponibil timp de trei săptămâni pentru Real Madrid",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/thibaut-courtois-indisponibil-timp-de-trei-saptamani-pentru-real-madrid.html",
+      "publishedAt": "2026-12-31T14:07:35Z",
+      "preview": {
+        "file": "da3c26ac5cd1a0bede29eea7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "De ce cadavrele furnicilor parazitate de „ciuperca The last of us” rezistă mult mai mult decât credeau cercetătorii?",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/natura/21177146-de-ce-cadavrele-furnicilor-parazitate-de-ciuperca-the-last-of-us-rezista-mult-mai-mult-decat-credeau-cercetatorii",
+      "publishedAt": "2026-12-31T14:00:49Z",
+      "preview": {
+        "file": "f3b4abcc8ed0e869e6018694.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Povestea mai puțin cunoscută a ascensiunii lui Richard Nixon. Pasărea cu penaj auriu care a devenit un indiciu într-un celebru dosar de spionaj",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/istorie/21178082-povestea-mai-putin-cunoscuta-a-ascensiunii-lui-richard-nixon-pasarea-cu-penaj-auriu-care-a-devenit-un-indiciu-intr-un-celebru-dosar-de-spionaj",
+      "publishedAt": "2026-12-31T13:00:34Z",
+      "preview": {
+        "file": "5ab0e54816f064792314d0b7.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Un fotbalist important al lui Chivu, în vizorul lui Tottenham Hotspurs",
@@ -16,17 +60,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "Pictorul care redă până și umbra unui fir de lână pe pielea modelului. Leng Jun, maestrul detaliilor aproape invizibile",
-      "source": "Descoperă",
-      "url": "https://www.descopera.ro/cultura/21177928-pictorul-care-reda-pana-si-umbra-unui-fir-de-lana-pe-pielea-modelului-leng-jun-maestrul-detaliilor-aproape-invizibile",
-      "publishedAt": "2026-12-31T12:00:38Z",
-      "preview": {
-        "file": "f0a71822627da7d4deec5a7f.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "Scandal în teqballul românesc. Campionii mondiali și europeni cer plecarea președintelui federației: „Vrem să câștigăm viitorul acestui sport. Nu este proprietatea unei singure per",
       "source": "G4Media",
@@ -34,39 +67,6 @@
       "publishedAt": "2026-12-31T11:27:58Z",
       "preview": {
         "file": "7fc99cb5afe19f396a063979.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Furnicile care protejează puii de vrabie. Alianța surprinzătoare care se destramă pe măsură ce sezonul de reproducere avansează",
-      "source": "Descoperă",
-      "url": "https://www.descopera.ro/stiinta/21177888-furnicile-care-protejeaza-puii-de-vrabie-alianta-surprinzatoare-care-se-destrama-pe-masura-ce-sezonul-de-reproducere-avanseaza",
-      "publishedAt": "2026-12-31T11:00:15Z",
-      "preview": {
-        "file": "b2d8c07abc800341abc97940.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Soția lui Diogenes, portarul care și-a pierdut viața în accidentul nautic, explică cum a avut loc tragedia: „Nu am sărit în apă, am fost luați de valuri”",
-      "source": "G4Media",
-      "url": "https://www.g4media.ro/sotia-lui-diogenes-portarul-care-si-a-pierdut-viata-in-accidentul-nautic-explica-cum-a-avut-loc-tragedia-nu-am-sarit-in-apa-am-fost-luati-de-valuri.html",
-      "publishedAt": "2026-12-31T10:20:03Z",
-      "preview": {
-        "file": "aae04f5d2cb73dd60a965bbf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Maimuțele care au renunțat la recompense ușor de obținut pentru a rezolva sarcini mai dificile",
-      "source": "Descoperă",
-      "url": "https://www.descopera.ro/stiinta/21177863-maimutele-care-au-renuntat-la-recompense-usor-de-obtinut-pentru-a-rezolva-sarcini-mai-dificile",
-      "publishedAt": "2026-12-31T10:00:44Z",
-      "preview": {
-        "file": "40ac70e918e1cdebd14ca957.jpg",
         "source": "og"
       }
     },

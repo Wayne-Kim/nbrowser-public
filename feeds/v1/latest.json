@@ -1,138 +1,262 @@
 {
   "version": 1,
   "language": "ko",
-  "updatedAt": "2026-12-31T12:23:12Z",
-  "checkedAt": "2026-12-31T12:23:12Z",
+  "updatedAt": "2026-12-31T21:53:38Z",
+  "checkedAt": "2026-12-31T21:53:38Z",
   "items": [
     {
-      "topic": "food",
-      "title": "굴부추전",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089106",
-      "publishedAt": "2026-12-31T12:19:24Z",
+      "topic": "sports",
+      "title": "◇내일의 경기(2·3일)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231148900007",
+      "publishedAt": "2026-12-31T21:15:59Z"
+    },
+    {
+      "topic": "sports",
+      "title": "◇오늘의 경기(1일)",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231148800007",
+      "publishedAt": "2026-12-31T21:15:57Z"
+    },
+    {
+      "topic": "technology",
+      "title": "[신년사] 배경훈 부총리 \"프론티어 AI 본격 착수...피지컬 AI 세계 1강 도전\"",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219079",
+      "publishedAt": "2026-12-31T21:00:00Z",
       "preview": {
-        "file": "fc8810e91766adcbc0f59f66.jpg",
+        "file": "1ba7edbb0dc5bccf8bef20bf.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "[신년사] 배충식 KAIST 총장 \"AI 교육 혁신, 창의성·판단력 인재 양성\"",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219040",
+      "publishedAt": "2026-12-31T21:00:00Z",
+      "preview": {
+        "file": "f31c02a7d69c90a5eca7b7e7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "2027년 ‘AI 곱하기 10’…기술도 세상을 바꾸는 속도도 빨라진다",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219080",
+      "publishedAt": "2026-12-31T20:45:00Z",
+      "preview": {
+        "file": "4a8b8f0a8cc603539c9987fe.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "2027년에도 태극전사는 달린다…진천의 새벽 깨우는 국가대표들",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231112500007",
+      "publishedAt": "2026-12-31T20:33:14Z",
+      "preview": {
+        "file": "d3f611eff8252d0dc3054b43.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "복숭아 에이드 만들기 제철 과일 황도 복숭아 주스 홈 카페 메뉴",
+      "title": "동그랑땡",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089105",
-      "publishedAt": "2026-12-31T12:18:08Z",
+      "url": "https://www.10000recipe.com/recipe/7089149",
+      "publishedAt": "2026-12-31T19:21:27Z",
       "preview": {
-        "file": "56b474a6a60ef232091ca258.jpg",
+        "file": "c5c829ba7ea56675f75fb5f2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101003400005",
+      "publishedAt": "2026-12-31T17:05:11Z",
+      "preview": {
+        "file": "5907f95a39946141723d324e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "안양서도 이어진 농구영신 '흥행 불패'…5천500명 매진 열기",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231167351007",
+      "publishedAt": "2026-12-31T15:20:50Z",
+      "preview": {
+        "file": "0d4b0f8eb2a3650a11915d77.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "'농구영신 대승' 유도훈 감독 \"부상 없이 새해도 흐름 이어지길\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101000400007",
+      "publishedAt": "2026-12-31T15:14:17Z",
+      "preview": {
+        "file": "3ed0b69865658fa745cf2998.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "[신년사] 이용수 축구협회장 대행 \"비판 무겁게 새기겠다\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231080000007",
+      "publishedAt": "2026-12-31T15:00:32Z",
+      "preview": {
+        "file": "ba9606d4cf5a4b0cc99ef377.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "꼬막부추무침",
+      "title": "순살 닭곰탕",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089104",
-      "publishedAt": "2026-12-31T12:15:25Z",
+      "url": "https://www.10000recipe.com/recipe/7089147",
+      "publishedAt": "2026-12-31T14:44:39Z",
       "preview": {
-        "file": "7338ddd10f116951249f6e87.jpg",
+        "file": "679257ba32e6d14f37c30222.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "복숭아 예쁘게 자르는 법 여름 과일 황도 복숭아 효능 세척법 황도 과일",
+      "title": "단팥소를 듬뿍넣은 녹차만주",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089103",
-      "publishedAt": "2026-12-31T12:15:13Z",
+      "url": "https://www.10000recipe.com/recipe/7089146",
+      "publishedAt": "2026-12-31T14:39:29Z",
       "preview": {
-        "file": "fccf0884d6b1284379382d69.jpg",
+        "file": "aede3d0e44f7c9dac3f3c541.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "프로농구 정관장, 농구영신 최초 1·2위 맞대결 대승…선두 질주",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231165051007",
+      "publishedAt": "2026-12-31T14:25:44Z",
+      "preview": {
+        "file": "45b8fe98eedd45fdb52618cc.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "새송이버섯 장조림 레시피 편스토랑 새송이닭고기 메추리알 장조림 밥도둑 반찬 메뉴",
+      "title": "호박잎전 만드는 법 호박잎 부침개 여름철 별미 호박잎 요리",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089102",
-      "publishedAt": "2026-12-31T12:11:52Z",
+      "url": "https://www.10000recipe.com/recipe/7089145",
+      "publishedAt": "2026-12-31T14:23:26Z",
       "preview": {
-        "file": "48262fc74ba84f06250394d8.jpg",
+        "file": "410d24b65c047cb78a434da6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "정호영 참치 무조림 레시피 밥도둑 집밥 반찬 조림 양념 캔참치 무요리",
+      "title": "얼큰하고 칼칼한 경상도식 소고기 무국.",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089101",
-      "publishedAt": "2026-12-31T12:11:50Z",
+      "url": "https://www.10000recipe.com/recipe/7089144",
+      "publishedAt": "2026-12-31T14:20:34Z",
       "preview": {
-        "file": "8b6a6ee5d667c810ca78a0db.jpg",
+        "file": "86e33c2ca3cdbb07d36d0a47.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "꼬막숙회",
+      "title": "양파장아찌 담그는 법 아삭한 양파 오이장아찌 간장 비율 레시피",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089100",
-      "publishedAt": "2026-12-31T12:10:05Z",
+      "url": "https://www.10000recipe.com/recipe/7089143",
+      "publishedAt": "2026-12-31T14:19:36Z",
       "preview": {
-        "file": "d00b1a52a27cccbca207d4d3.jpg",
+        "file": "2e6b40e01d67b47d357af513.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "SNS에서 난리 난 요리, 나혼산 전현무 김국 만들기! 5분 잔치국수 계란 김국수 레시피",
+      "title": "가지양파볶음",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089099",
-      "publishedAt": "2026-12-31T12:05:43Z",
+      "url": "https://www.10000recipe.com/recipe/7089142",
+      "publishedAt": "2026-12-31T14:19:03Z",
       "preview": {
-        "file": "dd6feb340b527bcf618dc761.jpg",
+        "file": "cd539a01bc74c06e285913f8.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "새우 쪽파전 맛있게 부치는 법 새우 쪽파 부침개 겉바속촉 레시피 전 요리",
+      "title": "들기름 막국수 만드는 법 메밀국수 들기름 양념장 레시피 간단 한 끼 메뉴",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089098",
-      "publishedAt": "2026-12-31T12:05:14Z",
+      "url": "https://www.10000recipe.com/recipe/7089141",
+      "publishedAt": "2026-12-31T14:15:33Z",
       "preview": {
-        "file": "100353dd35ba18e49e61755c.jpg",
+        "file": "4ca16a47d537e33fd1e0f9e5.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "바지락 술찜 레시피 자연산 바지락 요리 소주로 만든 바지락 술찜 술안주 메뉴",
+      "title": "호박잎 된장찌개 끓이는 법 구수한 호박잎 된장국 레시피 여름 집밥 요리",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089097",
-      "publishedAt": "2026-12-31T12:01:26Z",
+      "url": "https://www.10000recipe.com/recipe/7089140",
+      "publishedAt": "2026-12-31T14:11:45Z",
       "preview": {
-        "file": "4d4c46301a6bacd318637420.jpg",
+        "file": "360195013f4ca9fa69b2e3e4.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "바지락 계란 볶음밥 레시피 바지락 넣은 감칠맛 나는 볶음밥 바지락살 요리",
+      "title": "가지 완자 조림 만들기 간장 조림장 레시피 여름 반찬 가지 요리",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089096",
-      "publishedAt": "2026-12-31T11:57:54Z",
+      "url": "https://www.10000recipe.com/recipe/7089139",
+      "publishedAt": "2026-12-31T14:08:05Z",
       "preview": {
-        "file": "004ef2181a92a68192d15d8e.jpg",
+        "file": "4bba1e89aef645465d9e7a03.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "요즘 핫한 시오콘부 계란 볶음밥 레시피 초간단 볶음밥 2인분 만들기",
+      "title": "복숭아 병조림 만들기 백도 복숭아 통조림 달콤한 여름 과일 요리",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089095",
-      "publishedAt": "2026-12-31T11:57:24Z",
+      "url": "https://www.10000recipe.com/recipe/7089138",
+      "publishedAt": "2026-12-31T14:04:59Z",
       "preview": {
-        "file": "0124b9aa0e2fe7648d7c7156.jpg",
+        "file": "bd7b7d6c8c9536f7cab871c2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "감자베이컨말이",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089137",
+      "publishedAt": "2026-12-31T14:04:21Z",
+      "preview": {
+        "file": "fb1e2745a5e6b0b5a8617737.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "해외 진출 고민한 김진규, 전북에 남는다…재계약 합의",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231166900007",
+      "publishedAt": "2026-12-31T13:35:24Z",
+      "preview": {
+        "file": "978600dd5a1861c943923f17.jpg",
         "source": "og"
       }
     },
@@ -140,10 +264,21 @@
       "topic": "sports",
       "title": "남자 배구 현대캐피탈, 우리카드 완파…2위로 점프하며 새해맞이",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231163300007",
-      "publishedAt": "2026-12-31T11:46:57Z",
+      "url": "https://www.yna.co.kr/view/AKR20261231163352007",
+      "publishedAt": "2026-12-31T12:51:47Z",
       "preview": {
-        "file": "74de325d4f1f4ce35f4175b2.jpg",
+        "file": "c172530ffdbab1c56d9f107f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "'1순위 신인' 이동근 결승 3점포…프로농구 kt, 소노에 역전승",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231165000007",
+      "publishedAt": "2026-12-31T12:26:35Z",
+      "preview": {
+        "file": "795da480ab31255e72196aa7.jpg",
         "source": "og"
       }
     },
@@ -181,83 +316,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "\"중국, 가중치 없이 AI 학습 기술만 훔쳐도 4개월 만에 미국 따라잡아\"",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219077",
-      "publishedAt": "2026-12-31T08:16:24Z",
-      "preview": {
-        "file": "1d77484a4cd7acfd3b2ea52b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "세계 곳곳서 연말 연쇄 해킹...프랑스 총리 \"AI로 사이버 공격 산업화\"",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219076",
-      "publishedAt": "2026-12-31T07:28:32Z",
-      "preview": {
-        "file": "a2056ec59d6956e5d4bc58f9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "부산 체육계·시민단체 \"북항 돔구장 건립 환영…문화 중심지로\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231131400051",
-      "publishedAt": "2026-12-31T07:27:15Z",
-      "preview": {
-        "file": "8f7f024d963dd75873b917dd.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "모리야스 전 일본축구대표팀 감독, 벨기에 1부팀 지휘봉 잡을 듯",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231132500007",
-      "publishedAt": "2026-12-31T07:25:00Z",
-      "preview": {
-        "file": "d2038d62971cfa7bc4152e96.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "중국 생성 AI 이용자 7억1100만명...전체 인구 절반 넘어",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219075",
-      "publishedAt": "2026-12-31T07:07:16Z",
-      "preview": {
-        "file": "3d612ad4d8948ccd93980503.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "봅슬레이 김동현, 국제연맹 선수위 공동위원장 당선",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231121200007",
-      "publishedAt": "2026-12-31T06:46:55Z",
-      "preview": {
-        "file": "61f94e3dd3fb2a5859771bab.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "프로야구 FA 총액 1천억원 돌파…kt 김민혁 20억원에 잔류",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231102851007",
-      "publishedAt": "2026-12-31T06:46:47Z",
-      "preview": {
-        "file": "b045f33e7586f503875688b4.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "[전남광주소식] 한선 호남대 교수, 방송미디어통신위원장 표창",
       "source": "연합뉴스",
@@ -291,28 +349,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "하남시, 국제 트레일런 등 각계 유공자 132명에 감사장",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231109300061",
-      "publishedAt": "2026-12-31T06:40:00Z",
-      "preview": {
-        "file": "46300ebdbc0e37e80d87e846.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "K리그1 부천, 포항으로 떠났던 공격수 안재준 재영입…3년 계약",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231119500007",
-      "publishedAt": "2026-12-31T06:38:27Z",
-      "preview": {
-        "file": "2e3c923bad8d931d9a118db1.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "부산시, 시의회 '부적격' 의견 낸 주유신 영화의전당 대표 임명",
       "source": "연합뉴스",
@@ -320,39 +356,6 @@
       "publishedAt": "2026-12-31T06:24:16Z",
       "preview": {
         "file": "942cb2c88116daa1b6341699.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "합천 동계전지훈련 열기 후끈…2월까지 축구·유도 84개팀 방문",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231112400052",
-      "publishedAt": "2026-12-31T06:10:12Z",
-      "preview": {
-        "file": "e8a2bac5d6a001b851c82398.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "팬이 뽑은 최고 치어리더에 LG 트윈스 응원단 양효주",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231098000007",
-      "publishedAt": "2026-12-31T06:05:00Z",
-      "preview": {
-        "file": "de3ef8a5e8aaa8f060c20b66.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "돔구장 유치 불발…수원 \"자체 추진\"·광명 \"도약 밑거름\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231108300061",
-      "publishedAt": "2026-12-31T06:00:08Z",
-      "preview": {
-        "file": "9973b33edaff9fea3bd47ccd.jpg",
         "source": "og"
       }
     },
@@ -462,8 +465,8 @@
       "url": "https://www.yna.co.kr/view/AKR20261231086100051",
       "publishedAt": "2026-12-31T04:52:57Z",
       "preview": {
-        "file": "c24d514a919555dad87f28b1.jpg",
-        "source": "article"
+        "file": "86ab96a84a6b0714f637e7f9.jpg",
+        "source": "og"
       }
     },
     {
@@ -518,17 +521,6 @@
       "publishedAt": "2026-12-31T02:15:01Z",
       "preview": {
         "file": "7beee1b3b0e03aeb2d26b5e6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "서울시, 홋카이도박물관 한일 이중언어 안내 홍보물 개발",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231045100004",
-      "publishedAt": "2026-12-31T02:15:01Z",
-      "preview": {
-        "file": "b08b329eb84d52a154e34514.jpg",
         "source": "og"
       }
     },

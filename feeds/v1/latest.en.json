@@ -1,72 +1,226 @@
 {
   "version": 1,
   "language": "en",
-  "updatedAt": "2026-12-31T12:24:05Z",
-  "checkedAt": "2026-12-31T12:24:05Z",
+  "updatedAt": "2026-12-31T21:54:09Z",
+  "checkedAt": "2026-12-31T21:54:09Z",
   "items": [
     {
       "topic": "sports",
-      "title": "WRU optimistic but expects more financial losses",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cjvggp1k74zyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T12:03:05Z",
-      "preview": {
-        "file": "4c602dd17e9892a124da3d45.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Arsenal's Dowman signs first professional contract",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T12:01:21Z",
-      "preview": {
-        "file": "586a9c6289fdd2ee4f11b5aa.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Man Utd have clicked under Pochettino - Mainoo",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T12:00:37Z",
-      "preview": {
-        "file": "5c7262391715870212446700.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Who makes our pundits' Lions women XV?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T11:55:47Z",
-      "preview": {
-        "file": "86461fe0e216dd8f91b544e1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
+      "title": "Tony Popovic named head coach of South Korean club after Socceroos exit",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
-      "publishedAt": "2026-12-31T11:38:47Z",
+      "url": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
+      "publishedAt": "2026-12-31T21:28:55Z",
       "preview": {
-        "file": "fa3cadbe1498a367e66466ba.jpg",
+        "file": "ecd49c83d473743ad35f0f61.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "English cricket warned to expect major finance hit after slump in Indian media rights",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
-      "publishedAt": "2026-12-31T11:31:55Z",
+      "title": "'Ronnie O'Sullivan of racing' Loughnane caps record year with five-timer",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T21:02:04Z",
       "preview": {
-        "file": "e45674b1709b8abd08d23b0e.jpg",
+        "file": "7a4630d1365d0b5e95a0afec.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+      "publishedAt": "2026-12-31T21:00:19Z",
+      "preview": {
+        "file": "068f4bad75d5b46e028f2b93.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T20:39:11Z",
+      "preview": {
+        "file": "5e10cdabfe233347641cfd5c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Everton to open talks with Espanyol striker Fernandez",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T20:03:49Z",
+      "preview": {
+        "file": "c9fd415c2c1c382178193e97.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Black football pioneer Stacey dies aged 82",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T19:48:17Z",
+      "preview": {
+        "file": "c7f9766caa1dd8710865f727.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "The men's footballers who could be on the move in January",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T19:07:30Z",
+      "preview": {
+        "file": "9b2691aba4b55a8c145f16d2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Falcons cut former first-round pick James Pearce Jr after reported fight left teammate injured",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith",
+      "publishedAt": "2026-12-31T18:38:36Z",
+      "preview": {
+        "file": "7b4eb5c57ab330b43128b6f4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Five great Premier League free transfers, from Gullit to Okocha",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+      "publishedAt": "2026-12-31T18:00:02Z",
+      "preview": {
+        "file": "594bd2b8ea05c150216794f9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+      "publishedAt": "2026-12-31T17:43:10Z",
+      "preview": {
+        "file": "0c72ede91e8938a423f9f6ce.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Everton aiming to have new owners by summer 2027",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T17:01:59Z",
+      "preview": {
+        "file": "98d1f0de8cc8408c304d802e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "publishedAt": "2026-12-31T17:00:05Z",
+      "preview": {
+        "file": "ff415308a3dc8f8f190b7a4c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+      "publishedAt": "2026-12-31T16:15:00Z",
+      "preview": {
+        "file": "e2d7a1b3a8b05d3ced9f589b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+      "publishedAt": "2026-12-31T16:00:00Z",
+      "preview": {
+        "file": "29c42170ebf191b146dfb172.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026/",
+      "publishedAt": "2026-12-31T15:54:23Z",
+      "preview": {
+        "file": "5804f1daa04e40da2b61a7c0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "publishedAt": "2026-12-31T15:38:20Z",
+      "preview": {
+        "file": "3e00b12980020a1993926f71.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "How to Be Hopeful by Caitlin Moran audiobook review – advice for a sunnier outlook",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/books/2026/dec/31/how-to-be-hopeful-by-caitlin-moran-audiobook-review-advice-for-a-sunnier-outlook",
+      "publishedAt": "2026-12-31T15:00:53Z",
+      "preview": {
+        "file": "450b9159b4d341b3ab34e2ae.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Chicken Congee",
+      "source": "Budget Bytes",
+      "url": "https://www.budgetbytes.com/instant-pot-congee-jook/",
+      "publishedAt": "2026-12-31T14:30:00Z",
+      "preview": {
+        "file": "b47d7b14518689535bcac02d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "publishedAt": "2026-12-31T13:00:55Z",
+      "preview": {
+        "file": "c02286c49403673d3f87c558.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+      "publishedAt": "2026-12-31T12:28:31Z",
+      "preview": {
+        "file": "f0788a9e89ac10ae04d67ceb.jpg",
         "source": "og"
       }
     },
@@ -82,17 +236,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "January transfer window 2027: what every Women’s Super League club wants",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
-      "publishedAt": "2026-12-31T11:25:48Z",
-      "preview": {
-        "file": "8620ea2688ce76d2c59eb681.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "nature",
       "title": "Climate change puts migratory animals, ecosystems and local economies at risk",
       "source": "Mongabay",
@@ -104,35 +247,13 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Swimmer Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T11:04:17Z",
-      "preview": {
-        "file": "c5f38b249a6f3f179b71fd64.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "What were the most-read Scottish sport stories of 2026?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T11:04:13Z",
-      "preview": {
-        "file": "081977ea3ec93b8e79d9a89b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+      "topic": "culture",
+      "title": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
-      "publishedAt": "2026-12-31T09:24:54Z",
+      "url": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
+      "publishedAt": "2026-12-31T10:00:47Z",
       "preview": {
-        "file": "fa06ca16f74a7fe259ec8880.jpg",
+        "file": "201c41702c39c63f49e704a0.jpg",
         "source": "og"
       }
     },
@@ -148,7 +269,7 @@
       }
     },
     {
-      "topic": "books",
+      "topic": "culture",
       "title": "Books to look out for in 2027 – fiction",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction",
@@ -159,24 +280,13 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "The best, worst and weirdest of American sports in 2026",
+      "topic": "culture",
+      "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
-      "publishedAt": "2026-12-31T09:00:45Z",
+      "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+      "publishedAt": "2026-12-31T08:00:44Z",
       "preview": {
-        "file": "55e5c3c2e0c724d5a8eb8555.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Back of the net: can you identify these football moments from behind the goal? – quiz",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/31/back-of-the-net-can-you-identify-these-football-moments-from-behind-the-goal-quiz",
-      "publishedAt": "2026-12-31T08:00:46Z",
-      "preview": {
-        "file": "04152a1b069acde63ba1afca.jpg",
+        "file": "e2e63014adcd60248211eb16.jpg",
         "source": "og"
       }
     },
@@ -269,6 +379,17 @@
       }
     },
     {
+      "topic": "culture",
+      "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+      "publishedAt": "2026-12-31T05:00:44Z",
+      "preview": {
+        "file": "b9a1e544e9ac81a2f5204217.jpg",
+        "source": "og"
+      }
+    },
+    {
       "topic": "science",
       "title": "Counting Down to 2027: One",
       "source": "NASA",
@@ -313,28 +434,6 @@
       }
     },
     {
-      "topic": "nature",
-      "title": "Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026/",
-      "publishedAt": "2026-12-30T22:00:18Z",
-      "preview": {
-        "file": "1bac4c46a66c310bf948af96.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Top 10 Editor’s picks of the Mongabay Newscast for 2026",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026/",
-      "publishedAt": "2026-12-30T21:56:33Z",
-      "preview": {
-        "file": "54048b8015ed8d5c9347cf9c.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
       "source": "Ars Technica",
@@ -342,17 +441,6 @@
       "publishedAt": "2026-12-30T21:07:58Z",
       "preview": {
         "file": "bd42d7aab2fd84f4abed254a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-      "publishedAt": "2026-12-30T20:20:27Z",
-      "preview": {
-        "file": "bf6745aaf805b9dfaa8b716b.jpg",
         "source": "og"
       }
     },
@@ -366,13 +454,6 @@
         "file": "05d580353420303cc221e229.jpg",
         "source": "og"
       }
-    },
-    {
-      "topic": "science",
-      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-      "publishedAt": "2026-12-30T19:21:39Z"
     },
     {
       "topic": "games",
@@ -397,6 +478,17 @@
       }
     },
     {
+      "topic": "culture",
+      "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+      "publishedAt": "2026-12-30T15:00:23Z",
+      "preview": {
+        "file": "437f4f0654646868e1b8ddd2.jpg",
+        "source": "og"
+      }
+    },
+    {
       "topic": "food",
       "title": "Hoppin’ John",
       "source": "Budget Bytes",
@@ -404,6 +496,17 @@
       "publishedAt": "2026-12-30T14:30:00Z",
       "preview": {
         "file": "aafa6baa550aec8854b4b934.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Tarot, witchcraft, a vampire ball: how occult religion took over the US",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/books/2026/dec/30/occult-magic-new-age-spirituality-culture",
+      "publishedAt": "2026-12-30T14:00:25Z",
+      "preview": {
+        "file": "668354ccf50ef707cd96bbf9.jpg",
         "source": "og"
       }
     },
@@ -452,17 +555,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "publishedAt": "2026-12-29T18:10:01Z",
-      "preview": {
-        "file": "56da546d98b81f8cae500c36.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
       "title": "Introducing the Lunar New Year Special Edition Controller",
       "source": "Xbox Wire",
@@ -492,17 +584,6 @@
       "publishedAt": "2026-12-29T16:00:00Z",
       "preview": {
         "file": "b0d9244c3a9c9d1938fdf387.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "books",
-      "title": "The Phantom Mind by Baland Jalal review – the science of nightmares",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/books/2026/dec/29/the-phantom-mind-by-baland-jalal-review-the-science-of-nightmares",
-      "publishedAt": "2026-12-29T09:00:44Z",
-      "preview": {
-        "file": "e44e74ef00bc90eb498f4e25.jpg",
         "source": "og"
       }
     },
@@ -602,61 +683,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
-      "publishedAt": "2026-12-26T09:00:17Z",
-      "preview": {
-        "file": "52bffe30ee26142bd6b90fe3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
-      "publishedAt": "2026-12-26T08:01:16Z",
-      "preview": {
-        "file": "6ea941843c760471e1ece492.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
-      "publishedAt": "2026-12-26T08:01:16Z",
-      "preview": {
-        "file": "1e2249f60ae2bb1e6fb0f4a9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "The Guide #275: Don’t listen to us – these are your favourite films, music and TV of 2026",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/culture/2026/dec/22/dont-listen-to-us-these-are-your-favourite-films-music-and-tv-of-2026",
-      "publishedAt": "2026-12-26T08:00:18Z",
-      "preview": {
-        "file": "6471913f462c000d5ada5190.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "‘It was psychological warfare’: AJ Odudu on her I’m a Celebrity jungle nightmare",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/aj-odudu-on-her-im-a-celebrity-jungle-nightmare-mariella-frostrup",
-      "publishedAt": "2026-12-26T08:00:16Z",
-      "preview": {
-        "file": "6c5af175e4486ebef87bce32.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "travel",
       "title": "‘Sweeping views across rugged fells and a shimmering lake’: readers’ favourite UK winter walks",
       "source": "The Guardian",
@@ -664,17 +690,6 @@
       "publishedAt": "2026-12-26T07:00:17Z",
       "preview": {
         "file": "e29665b799b1ec25e214f4d3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
-      "publishedAt": "2026-12-26T06:15:13Z",
-      "preview": {
-        "file": "ece5c687d83ac7945707b5c3.jpg",
         "source": "og"
       }
     },
@@ -957,17 +972,6 @@
       "publishedAt": "2026-12-21T15:00:28Z",
       "preview": {
         "file": "d4a5ef3623dbe6c32ce60384.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Manicotti",
-      "source": "Budget Bytes",
-      "url": "https://www.budgetbytes.com/manicotti/",
-      "publishedAt": "2026-12-21T14:30:00Z",
-      "preview": {
-        "file": "2d16c7e4f3aba1e9219c19e5.jpg",
         "source": "og"
       }
     },

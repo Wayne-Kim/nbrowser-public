@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "uk",
-  "updatedAt": "2026-12-31T12:26:58Z",
-  "checkedAt": "2026-12-31T12:26:58Z",
+  "updatedAt": "2026-12-31T21:56:38Z",
+  "checkedAt": "2026-12-31T21:56:38Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Зеленський призначив стипендії ще 10 спортсменам",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4200796-zelenskij-priznaciv-stipendii-se-10-sportsmenam.html",
+      "publishedAt": "2026-12-31T18:25:00Z",
+      "preview": {
+        "file": "8d5196a08efe02549fc8cb9c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Мінкульт та МЗС підтримують рішення не транслювати концерт Віденської філармонії за участю диригента з РФ",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4200751-minkult-ta-mzs-pidtrimuut-risenna-ne-transluvati-koncert-videnskoi-filarmonii-za-ucastu-dirigenta-z-rf.html",
+      "publishedAt": "2026-12-31T15:56:00Z",
+      "preview": {
+        "file": "5f128f223c7947ff99e394ca.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Роман Лєни Лягушонкової «Мій прапор запісяв котик» екранізують",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4200699-roman-leni-lagusonkovoi-mij-prapor-zapisav-kotik-ekranizuut.html",
+      "publishedAt": "2026-12-31T13:29:00Z",
+      "preview": {
+        "file": "c91da36641c0b7eda6ec41fa.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Уболівальники обрали найкращий гол року футбольної збірної України",
@@ -34,39 +67,6 @@
       "publishedAt": "2026-12-31T11:01:42Z",
       "preview": {
         "file": "cd506304c2d49670fb06f9ed.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Археологи виявили в Єгипті давньогрецькі та давньоримські гробниці",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4200551-arheologi-viavili-v-egipti-davnogrecki-ta-davnorimski-grobnici.html",
-      "publishedAt": "2026-12-31T10:57:00Z",
-      "preview": {
-        "file": "9a20bc4ac4ff9bf47503738c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "2026 року українські футбольні, футзальні, ампфутбольні збірні зіграли 187 матчів",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4200624-2026-roku-ukrainski-futbolni-futzalni-ampfutbolni-zbirni-zigrali-187-matciv.html",
-      "publishedAt": "2026-12-31T10:24:29Z",
-      "preview": {
-        "file": "683975fc0e3c21b208336323.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Музею на Хмельниччині передали унікальні фотографії ХІХ століття",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4200430-muzeu-na-hmelniccini-peredali-unikalni-fotografii-hih-stolitta.html",
-      "publishedAt": "2026-12-30T17:44:00Z",
-      "preview": {
-        "file": "d31d4987b84a4492373f5a9d.jpg",
         "source": "og"
       }
     },

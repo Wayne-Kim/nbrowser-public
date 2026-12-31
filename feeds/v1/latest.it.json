@@ -1,28 +1,50 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2026-12-31T12:24:38Z",
-  "checkedAt": "2026-12-31T12:24:38Z",
+  "updatedAt": "2026-12-31T21:54:34Z",
+  "checkedAt": "2026-12-31T21:54:34Z",
   "items": [
     {
-      "topic": "culture",
-      "title": "Camera Torino chiude il 2026 con 101mila visitatori, il terzo miglior risultato",
+      "topic": "sports",
+      "title": "Calcio: il Real perde Coutois per tre settimane, infortunio alla caviglia",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/31/camera-torino-chiude-il-2026-con-101mila-visitatori-il-terzo-miglior-risultato_1cf608d9-cf02-45ad-84cc-dac50412e71f.html",
-      "publishedAt": "2026-12-31T12:10:16Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-real-perde-coutois-per-tre-settimane-infortunio-alla-caviglia_f91409c5-d783-455f-8940-d54945ef5d5d.html",
+      "publishedAt": "2026-12-31T16:25:26Z",
       "preview": {
-        "file": "4324ea542b1384fba7102b97.jpg",
+        "file": "8b74750a247be16dab2514c7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Nba: tredicesima vittoria consecutiva per i Celtics, male i 76ers",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/31/nba-13ma-vittoria-consecutiva-per-i-celtics-male-i-76ers_3a2d7f29-53d8-42e2-93ea-3d32ca710eeb.html",
+      "publishedAt": "2026-12-31T16:25:13Z",
+      "preview": {
+        "file": "52b4ab2ff850f46b8212a96b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Atletica: Battocletti cala il poker e vince la sua quarta BOclassic",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/31/atletica-battocletti-cala-il-poker-e-vince-la-sua-quarta-boclassic_2fdf3c3a-80eb-4272-90fe-2efd44da062a.html",
+      "publishedAt": "2026-12-31T16:23:34Z",
+      "preview": {
+        "file": "b267af44267c0318057fe226.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Emily Blunt, 'così abbiamo creato con Spielberg la voce degli alieni senza l'IA'",
+      "title": "Barbanera e il cielo del nuovo anno, ecco cosa ci aspetta nel 2027",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/31/emily-blunt-cosi-abbiamo-creato-con-spielberg-la-voce-degli-alieni_a85bf2fc-84a8-473a-b1cb-18956ef1f686.html",
-      "publishedAt": "2026-12-31T12:08:49Z",
+      "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/30/barbanera-e-il-cielo-del-nuovo-anno-ecco-cosa-ci-aspetta-nel-2027_88a7f59a-2221-42c1-8b91-18789be4f04b.html",
+      "publishedAt": "2026-12-31T16:11:24Z",
       "preview": {
-        "file": "8bc1e4bcf7c0936095568f84.jpg",
+        "file": "54707d4e5bc9b1b1a16f53ba.jpg",
         "source": "og"
       }
     },
@@ -31,9 +53,42 @@
       "title": "Il Vecchione di Altan aspetta il conto alla rovescia in piazza Maggiore",
       "source": "ANSA",
       "url": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/31/il-vecchione-di-altan-aspetta-il-conto-alla-rovescia-in-piazza-maggiore_47893a99-a249-4615-9e77-c1edfdcc078c.html",
-      "publishedAt": "2026-12-31T12:07:22Z",
+      "publishedAt": "2026-12-31T15:51:53Z",
       "preview": {
         "file": "222de7b1cdc06fcc688d4504.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Vasco Rossi, 'saluto un anno supervissuto, l'8 gennaio 2027 prima folata di musica'",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/31/vasco-rossi-saluto-un-anno-supervissuto-l8-gennaio-2027-prima-folata-di-musica_fc26a499-c399-4ade-bd98-a1b63cb0263a.html",
+      "publishedAt": "2026-12-31T15:49:37Z",
+      "preview": {
+        "file": "5a18547becc9bfe81a131003.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "WhatsApp si aggiorna per festeggiare il 2027 con animazioni dedicate al nuovo anno",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/31/whatsapp-si-aggiorna-per-festeggiare-il-2027-con-animazioni-dedicate-al-nuovo-anno_f6c46c55-8f93-421d-bc07-a9bed51ff965.html",
+      "publishedAt": "2026-12-31T13:38:31Z",
+      "preview": {
+        "file": "baaa3c17ee1b6867dfcdbae4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Snap patteggia con gli Usa per la dipendenza da social nei minori",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/31/snap-patteggia-con-gli-usa-per-la-dipendenza-da-social-nei-minori_547b8ee0-f6c7-413d-b4dd-2da05ec7f06f.html",
+      "publishedAt": "2026-12-31T13:38:11Z",
+      "preview": {
+        "file": "9fffd1fa339729a484659cb4.jpg",
         "source": "og"
       }
     },
@@ -49,39 +104,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Djokovic: \"Musetti ha giocato in modo incredibile, meritava di vincere\"",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/djokovic-lorenzo-ha-giocato-in-modo-incredibile-meritava-di-vincere_f3a6b3f4-ee5d-40d4-b052-2daf079af6f3.html",
-      "publishedAt": "2026-12-31T11:27:09Z",
-      "preview": {
-        "file": "6dafd1e9703b725f2719d34a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Calcio: Venezia a Torino senza Juan Jesus, torna Yeboah in attacco",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-venezia-a-torino-senza-juan-jesus-torna-yeboah-in-attacco_cc7d13ce-94da-40a9-bdb4-c4ca285ec5b2.html",
-      "publishedAt": "2026-12-31T10:57:40Z",
-      "preview": {
-        "file": "968f4aea2276d46a26ff0416.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Sinner saluta il 2026, \"La seconda metà non come volevo ma grato per tutto\"",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/31/sinner-saluta-il-2026-la-seconda-meta-non-come-volevo-ma-grato-per_c5a6bd13-9ee5-4bcd-94d2-cbc6de5dd576.html",
-      "publishedAt": "2026-12-31T10:55:26Z",
-      "preview": {
-        "file": "c37140bc2f1e10380c581531.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Huawei sfiderà Apple e Android fuori dalla Cina. E in patria ha già superato iPhone",
       "source": "ANSA",
@@ -89,28 +111,6 @@
       "publishedAt": "2026-12-31T10:37:54Z",
       "preview": {
         "file": "df23d2f17cb83acc0ffdfbc2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Snap patteggia con gli Usa per la dipendenza da social nei minori",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/31/snap-patteggia-con-gli-usa-per-la-dipendenza-da-social-nei-minori_547b8ee0-f6c7-413d-b4dd-2da05ec7f06f.html",
-      "publishedAt": "2026-12-31T10:36:34Z",
-      "preview": {
-        "file": "9fffd1fa339729a484659cb4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "WhatsApp si aggiorna per festeggiare il 2027 con animazioni dedicate al nuovo anno",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/31/whatsapp-si-aggiorna-per-festeggiare-il-2027-con-animazioni-dedicate-al-nuovo-anno_f6c46c55-8f93-421d-bc07-a9bed51ff965.html",
-      "publishedAt": "2026-12-31T10:34:21Z",
-      "preview": {
-        "file": "baaa3c17ee1b6867dfcdbae4.jpg",
         "source": "og"
       }
     },

@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "el",
-  "updatedAt": "2026-12-31T12:25:45Z",
-  "checkedAt": "2026-12-31T12:25:45Z",
+  "updatedAt": "2026-12-31T21:55:37Z",
+  "checkedAt": "2026-12-31T21:55:37Z",
   "items": [
     {
       "topic": "technology",
-      "title": "ΔΕΗ και Vodafone θέλουν συμφωνία για κοινή εταιρεία οπτικών ινών τον Ιανουάριο",
-      "source": "Techblog",
-      "url": "https://techblog.gr/internet/dei-kai-vodafone-theloun-symfonia-gia-koini-etaireia-optikon-inon-ton-ianouario/",
-      "publishedAt": "2026-12-31T11:58:37Z",
-      "preview": {
-        "file": "89a327a88d86580df21cc7d1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Ο λογαριασμός κινητής του Φεβρουαρίου ίσως έρθει πιο φουσκωμένος",
-      "source": "Techblog",
-      "url": "https://techblog.gr/internet/o-logariasmos-kinitis-tou-fevrouariou-isos-erthei-pio-fouskomenos/",
-      "publishedAt": "2026-12-31T10:48:28Z",
-      "preview": {
-        "file": "ceb5602051318cfe48d7a3da.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Η SpaceX χρησιμοποίησε κρυφά το Claude της Anthropic για την εκπαίδευση του Grok",
+      "title": "Κίνα: Πρωτότυπο όχημα μαγνητικής αιώρησης για τη Σελήνη με στόχο τα 200 km/h και φορτίο 2,16 τόνων",
       "source": "Techgear",
-      "url": "https://www.techgear.gr/i-spacex-chrisimopoiise-kryfa-to-claude-tis-anthropic-gia-tin-ekpaideysi-toy-grok-51954",
-      "publishedAt": "2026-12-31T07:50:00Z",
+      "url": "https://www.techgear.gr/kina-prototypo-ochima-magnitikis-aiorisis-gia-ti-selini-me-stocho-ta-200-km-h-kai-fortio-2-16-tonon-51957",
+      "publishedAt": "2026-12-31T19:32:00Z",
       "preview": {
-        "file": "3ead48a87f6dbeaf99c4e9d8.jpg",
+        "file": "4a61738b0af447aba925a0a9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Shanghai Electric Haishen: Υπεράκτια ανεμογεννήτρια 25 MW με αντοχή σε τυφώνες επιπέδου 17 και πλωτή θεμελίωση",
+      "source": "Techgear",
+      "url": "https://www.techgear.gr/shanghai-electric-haishen-yperaktia-anemogennitria-25-mw-me-antochi-se-tyfones-epipedoy-17-kai-ploti-themeliosi-51956",
+      "publishedAt": "2026-12-31T19:20:00Z",
+      "preview": {
+        "file": "08ea3f776a03b1698e2e6705.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Το μεγάλο ζουμ της Samsung ίσως αργήσει ως το Galaxy S28 Ultra",
+      "source": "Techblog",
+      "url": "https://techblog.gr/mobile/to-megalo-zoum-tis-samsung-isos-argisei-os-to-galaxy-s28-ultra/",
+      "publishedAt": "2026-12-31T13:00:52Z",
+      "preview": {
+        "file": "8d5db7895133ccc5759e43d1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "Ο κουραμπιές και οι συγγενείς του: μια γλυκιά ιστορία αιώνων",
+      "title": "Πέρα από το πανετόνε: άγνωστα γιορτινά γλυκά από τον ιταλικό Βορρά και Νότο",
       "source": "Γαστρονόμος",
-      "url": "https://www.gastronomos.gr/topikes-kouzines/o-koyrampies-kai-oi-syggeneis-toy-mia-glykia-istoria-aionon/392051/",
-      "publishedAt": "2026-12-24T11:28:36Z",
+      "url": "https://www.gastronomos.gr/topikes-kouzines/kosmos/pera-apo-to-panetone-agnosta-christoygenniatika-glyka-apo-ton-italiko-vorra-kai-noto/395831/",
+      "publishedAt": "2026-12-31T05:55:55Z",
       "preview": {
-        "file": "a6a052a77c95b0ce5f5b3f0f.jpg",
+        "file": "59fe5c71642f9357b434abb2.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "Μαγειρεύοντας έξυπνα, με λιγότερη ενέργεια",
+      "title": "Πώς στήνουμε το τέλειο γιορτινό πλατό",
       "source": "Γαστρονόμος",
-      "url": "https://www.gastronomos.gr/syntages/symvoules/mageireyontas-exypna-me-ligoteri-energeia/395099/",
-      "publishedAt": "2026-12-24T09:57:49Z",
+      "url": "https://www.gastronomos.gr/agora/proionta/pos-stinoyme-to-teleio-giortino-plato/396332/",
+      "publishedAt": "2026-12-30T17:14:49Z",
       "preview": {
-        "file": "d9a84adf667e09fdc424dcda.jpg",
+        "file": "8532f868fbef2511da91eaa3.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "Τι κρασιά και ποτά σερβίρουμε στα τραπέζια των γιορτών; Ο Κωνσταντίνος Λαζαράκης έχει το τέλειο σχέδιο",
+      "title": "5 βιβλία για τον πολιτισμό του φαγητού",
       "source": "Γαστρονόμος",
-      "url": "https://www.gastronomos.gr/oinos-pota/ti-krasia-kai-pota-serviroyme-sta-trapezia-ton-giorton-o-konstantinos-lazarakis-echei-to-teleio-schedio/394984/",
-      "publishedAt": "2026-12-24T08:30:00Z",
+      "url": "https://www.gastronomos.gr/topikes-kouzines/ellada/pente-vivlia-gia-ton-politismo-toy-fagitoy/395782/",
+      "publishedAt": "2026-12-30T16:40:09Z",
       "preview": {
-        "file": "efaac60d1b43e6ff3d932145.jpg",
+        "file": "6892380965648cddcabd75b2.jpg",
         "source": "og"
       }
     },

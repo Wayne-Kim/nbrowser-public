@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "id",
-  "updatedAt": "2026-12-31T12:25:31Z",
-  "checkedAt": "2026-12-31T12:25:31Z",
+  "updatedAt": "2026-12-31T21:55:22Z",
+  "checkedAt": "2026-12-31T21:55:22Z",
   "items": [
+    {
+      "topic": "nature",
+      "title": "Waswas Nasib Owa Jawa di Tengah Proyek Panas Bumi Gede Pangrango",
+      "source": "Mongabay Indonesia",
+      "url": "https://mongabay.co.id/2026/12/31/waswas-nasib-owa-jawa-di-tengah-proyek-panas-bumi-gede-pangrango/",
+      "publishedAt": "2026-12-31T18:00:44Z",
+      "preview": {
+        "file": "910840387382e14357c81db4.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "nature",
       "title": "Ular Viper Ini Ahli Kamuflase di Hutan Mangrove",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-31T06:55:40Z",
       "preview": {
         "file": "3474ae7371d6b91111262b0d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Misteri Seabad Terjawab: Marozi, Kucing Besar Bertotol yang Mirip Macan Tutul Ternyata Seekor Singa",
-      "source": "Mongabay Indonesia",
-      "url": "https://mongabay.co.id/2026/12/31/misteri-seabad-terjawab-marozi-kucing-besar-bertotol-yang-mirip-macan-tutul-ternyata-seekor-singa/",
-      "publishedAt": "2026-12-31T00:50:51Z",
-      "preview": {
-        "file": "edc4ef6d07a284601b4d1435.jpg",
         "source": "og"
       }
     },

@@ -1,37 +1,26 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2026-12-31T12:26:30Z",
-  "checkedAt": "2026-12-31T12:26:30Z",
+  "updatedAt": "2026-12-31T21:56:11Z",
+  "checkedAt": "2026-12-31T21:56:11Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Tusk wyśmiał polityków prawicy. Nagle wypalił o Lewandowskim",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/pilka/7,64946,33199725,tusk-wysmial-politykow-prawicy-nagle-wypalil-o-lewandowskim.html",
-      "publishedAt": "2026-12-31T12:10:00Z",
-      "preview": {
-        "file": "11f5a829546a3906fd8ccd08.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
-      "title": "W tej grze jesteś gołębiem nad prawdziwą Łodzią. \"Gra roku\" - pisze pierwszy gracz",
-      "source": "Spider’s Web",
-      "url": "https://spidersweb.pl/2026/12/krol-lodzi-gra-golab.html",
-      "publishedAt": "2026-12-31T12:00:00Z",
+      "title": "Pierwszy w pełni niklowy analog błękitu pruskiego z rekordowym przewodnictwem protonowym. Japońscy naukowcy omijają ograniczenia chemiczne",
+      "source": "CHIP",
+      "url": "https://www.chip.pl/2026/12/pierwszy-w-pelni-niklowy-analog-blekitu-pruskiego-z-rekordowym-przewodnictwem-protonowym-japonscy-naukowcy-omijaja-ograniczenia-chemiczne",
+      "publishedAt": "2026-12-31T21:38:00Z",
       "preview": {
-        "file": "0a6b0bc4e8ce50337b7d0284.jpg",
+        "file": "6994ca8a40031f7f35f24282.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Chwalińska sprawiła kolejną sensację! Tak pokonała inną nową gwiazdę",
+      "title": "Chwalińska i Hurkacz wracają do gry! Kiedy mecze United Cup? [TRANSMISJA]",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/tenis/7,64987,33199759,chwalinska-sprawila-kolejna-sensacje-tak-pokonala-inna-nowa.html",
-      "publishedAt": "2026-12-31T11:54:00Z",
+      "url": "https://www.sport.pl/tenis/7,64987,33200294,chwalinska-i-hurkacz-wracaja-do-gry-kiedy-mecze-united-cup.html",
+      "publishedAt": "2026-12-31T21:01:00Z",
       "preview": {
         "file": "63f3544e032d93f69038ad5a.jpg",
         "source": "og"
@@ -39,34 +28,45 @@
     },
     {
       "topic": "sports",
-      "title": "To dlatego Tomasiak nie stawił się na skoczni. Trener wyjaśnia",
+      "title": "Polska może stracić wielką imprezę! Wszystko przez Rosję",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/skoki/7,65074,33199726,to-dlatego-tomasiak-nie-stawil-sie-na-skoczni-trener-wyjasnia.html",
-      "publishedAt": "2026-12-31T11:42:00Z",
+      "url": "https://www.sport.pl/zimowe/7,64996,33200149,polska-moze-stracic-wielka-impreze-wszystko-przez-rosje.html",
+      "publishedAt": "2026-12-31T20:32:00Z",
       "preview": {
-        "file": "b36289449c3e8de813efa190.jpg",
+        "file": "0d53e77878ce3eb62a5cb7f4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Były kapitan uderzył w klub Ekstraklasy. \"Jedyną regularną płatnością były podatki\"",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/pilka/7,64946,33200210,byly-kapitan-uderzyl-w-klub-ekstraklasy-jedyna-regularna-platnoscia.html",
+      "publishedAt": "2026-12-31T20:03:00Z",
+      "preview": {
+        "file": "63d3ace940b6d25aacb20eb4.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Firefox ma miliony nowych użytkowników dzięki UE. Ale stracił też milion przez Windowsa",
-      "source": "Spider’s Web",
-      "url": "https://spidersweb.pl/2026/12/firefox-8-mln-nowych-uzytkownikow-dma.html",
-      "publishedAt": "2026-12-31T11:03:00Z",
-      "preview": {
-        "file": "e363f853835422f02fc8fe38.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Oblali elektryczne samochody wodą i zostawili na 30-stopniowym mrozie",
+      "title": "Ta bateria przeczy nauce i zdrowemu rozsądkowi. Ładuje się w niezwykłych okolicznościach",
       "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/byd-zamrozone-samochody-elektryczne",
-      "publishedAt": "2026-12-31T10:55:00Z",
+      "url": "https://www.chip.pl/2026/12/bateria-laduje-laduje-sie-szybciej-gdy-rosnie",
+      "publishedAt": "2026-12-31T19:56:00Z",
       "preview": {
-        "file": "bb4eb276249686bfb79089d2.jpg",
+        "file": "f4af0b550b885ce0266a4d39.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "One UI 9.5 samo ogarnie mi rezerwacje z maili. Odkryto nową funkcję w telefonach Samsunga",
+      "source": "Spider’s Web",
+      "url": "https://spidersweb.pl/2026/12/one-ui-9-5-personal-data-intelligence.html",
+      "publishedAt": "2026-12-31T18:02:00Z",
+      "preview": {
+        "file": "a1236c30306632df078cd068.jpg",
         "source": "og"
       }
     },

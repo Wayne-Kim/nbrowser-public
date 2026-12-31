@@ -1,72 +1,127 @@
 {
   "version": 1,
   "language": "es",
-  "updatedAt": "2026-12-31T12:24:35Z",
-  "checkedAt": "2026-12-31T12:24:35Z",
+  "updatedAt": "2026-12-31T21:54:31Z",
+  "checkedAt": "2026-12-31T21:54:31Z",
   "items": [
     {
-      "topic": "food",
-      "title": "Café a un euro y tiramisú a 2,50 en el corazón del barrio de Gràcia: la nueva propuesta para barceloneses",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/viajes/cafe-a-euro-tiramisu-a-2-50-corazon-barrio-gracia-nueva-propuesta-para-barceloneses",
-      "publishedAt": "2026-12-31T12:00:46Z",
+      "topic": "games",
+      "title": "Durante cuatro meses, uno de los grandes creativos de Final Fantasy atendió las llamadas de jugadores enfadados. Aquello marcaría sus siguientes videojuegos",
+      "source": "3DJuegos",
+      "url": "https://www.3djuegos.com/retro-gaming/noticias/durante-cuatro-meses-uno-grandes-creativos-final-fantasy-atendio-llamadas-jugadores-enfadados-aquello-marcaria-sus-siguientes-videojuegos",
+      "publishedAt": "2026-12-31T20:00:48Z",
       "preview": {
-        "file": "e38f3f3ab1463a83237185d7.jpg",
+        "file": "deebf169e37f86744ab941cd.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "\"Tratad bien a las mujeres\". Un desarrollador ha dado en GTA 6 con un ejemplo de masculinidad que le gustaría que imitasen los más jóvenes",
+      "title": "Shawn Layden (65 años), exjefe de PlayStation: \"En los videojuegos, todos los caminos conducen o emanan de Miyamoto\"",
       "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/tratad-bien-a-mujeres-desarrollador-ha-dado-gta-6-ejemplo-masculinidad-que-le-gustaria-que-imitasen-jovenes",
-      "publishedAt": "2026-12-31T11:46:51Z",
+      "url": "https://www.3djuegos.com/ps5/noticias/shawn-layden-65-anos-exjefe-playstation-videojuegos-todos-caminos-conducen-emanan-miyamoto",
+      "publishedAt": "2026-12-31T19:16:46Z",
       "preview": {
-        "file": "60612c3f9e575067c56d72b3.jpg",
+        "file": "7df4bfa3d89864cc47c8f990.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "El mayor fabricante de coches del mundo cierra una de sus fábricas históricas: estará parada cinco años",
+      "title": "España produce cada vez más electricidad renovable, pero un estudio advierte de lo que puede pasar cuando llega una tarde sin sol ni viento",
       "source": "Xataka",
-      "url": "https://www.xataka.com/movilidad/mayor-fabricante-coches-mundo-cierra-sus-fabricas-historicas-estara-parada-cinco-anos",
-      "publishedAt": "2026-12-31T11:30:48Z",
+      "url": "https://www.xataka.com/energia/espana-produce-cada-vez-electricidad-renovable-estudio-advierte-que-puede-pasar-cuando-llega-tarde-sol-viento",
+      "publishedAt": "2026-12-31T19:00:49Z",
       "preview": {
-        "file": "8e57b3842dee92566f861174.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "150 millones de euros, tres plantas y cuatro horas de autonomía: así es el gran complejo de baterías que Sungrow prepara en Castellón",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon",
-      "publishedAt": "2026-12-31T11:00:52Z",
-      "preview": {
-        "file": "b8ed3fe5d0aba21366c9d571.jpg",
+        "file": "dcd5694db75afe71a1f40673.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "Tarta salada de maíz y tomates cherry, una receta para compartir en la mesa",
+      "title": "Cómo transformar las sobras de Nochevieja en el mejor brunch de Año Nuevo sin complicarte",
       "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/recetas-vegetarianas/tarta-salada-maiz-tomates-cherry-receta-para-compartir-mesa",
-      "publishedAt": "2026-12-31T11:00:52Z",
+      "url": "https://www.directoalpaladar.com/recetario/como-transformar-sobras-nochevieja-mejor-brunch-ano-nuevo-complicarte",
+      "publishedAt": "2026-12-31T19:00:49Z",
       "preview": {
-        "file": "5d94b57661c089cfb66d936b.jpg",
+        "file": "789043f830181b26cb1bf26a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "A 11,5 años luz de la Tierra hay una estrella emitiendo una señal de radio que no debería estar ahí: apunta a un planeta oculto",
+      "title": "La electricidad en Europa cierra 2026 en su nivel más caro desde la crisis energética",
       "source": "Xataka",
-      "url": "https://www.xataka.com/espacio/a-11-5-anos-luz-tierra-hay-estrella-emitiendo-senal-radio-que-no-deberia-estar-ahi-apunta-a-planeta-oculto",
-      "publishedAt": "2026-12-31T10:25:20Z",
+      "url": "https://www.xataka.com/energia/electricidad-europa-cierra-2026-su-nivel-caro-crisis-energetica",
+      "publishedAt": "2026-12-31T18:30:50Z",
       "preview": {
-        "file": "340941f55edfac9154c9c6f6.jpg",
+        "file": "33b8b14063b934080bd00cc5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Qué quería decir Zhuangzi: \"El árbol torcido vive su propia vida; el recto acaba convertido en tablas\"",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/magnet/que-queria-decir-zhuangzi-arbol-torcido-vive-su-propia-vida-recto-acaba-convertido-tablas",
+      "publishedAt": "2026-12-31T18:00:53Z",
+      "preview": {
+        "file": "df26427d45778f18954db60e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Que me perdonen los fans del sándwich mixto: este emparedado de queso gallego fundido es tan bueno que lo preparo todas las semanas",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/recetas-de-sandwiches-y-bocadillos/que-me-perdonen-fans-sandwich-mixto-este-emparedado-queso-gallego-fundido-bueno-que-preparo-todas-semana",
+      "publishedAt": "2026-12-31T18:00:53Z",
+      "preview": {
+        "file": "fe0ec04819db11f2cc7211e2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Pocos lo hacen, pero es la manera más limpia, fácil y jugosa de cocinar gambas y langostinos y que nunca se te pasen",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/curso-de-cocina/pocos-hacen-manera-limpia-facil-jugosa-cocinar-gambas-langostinos-que-nunca-se-te-pasen-1",
+      "publishedAt": "2026-12-31T17:00:54Z",
+      "preview": {
+        "file": "6013dc6890d7f86b7e8fed87.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Orcas que devoran tiburones y pingüinos que recorren miles de kilómetros: seis sorprendentes hallazgos sobre fauna en 2026",
+      "source": "Mongabay",
+      "url": "https://es.mongabay.com/2026/12/orcas-devoran-tiburones-pinguinos-recorren-miles-kilometros-seis-sorprendentes-hallazgos-fauna-2026/",
+      "publishedAt": "2026-12-31T16:00:01Z",
+      "preview": {
+        "file": "90656230796fe92a0f622640.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "10 videos para entender qué pasó con el medioambiente en Latinoamérica en 2026: El Niño, tiburones, megaproyectos y más",
+      "source": "Mongabay",
+      "url": "https://es.mongabay.com/2026/12/10-videos-entender-medioambiente-latinoamerica-2026/",
+      "publishedAt": "2026-12-31T15:59:14Z",
+      "preview": {
+        "file": "5a5abba860bb155851acdcff.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "De un continente a otro: las celebraciones que dan la bienvenida al año 2027",
+      "source": "France 24",
+      "url": "https://www.france24.com/es/cultura/20261231-de-un-continente-a-otro-las-celebraciones-que-dan-la-bienvenida-al-a%C3%B1o-2027",
+      "publishedAt": "2026-12-31T13:57:11Z",
+      "preview": {
+        "file": "5fcd6d4c25b3a5de54244bd8.jpg",
         "source": "og"
       }
     },
@@ -78,50 +133,6 @@
       "publishedAt": "2026-12-31T10:22:22Z",
       "preview": {
         "file": "19b316651900a50f5b1322bf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Jordi Cruz tiene el truco perfecto para preparar una ensaladilla rusa de bar en 15 minutos: solo con el micro y sin ollas",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/consumidores/jordi-cruz-tiene-truco-perfecto-para-preparar-ensaladilla-rusa-bar-15-minutos-solo-micro-ollas",
-      "publishedAt": "2026-12-31T10:00:52Z",
-      "preview": {
-        "file": "1bd8d2101ce19a101003b5bf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Los fans rusos de Metro deberán ir contra su gobierno de Putin si quieren jugar a 2039. Para el Kremlin, los creadores son unos 'indeseables'",
-      "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/juegos/metro-2039/noticias/metro-politico-toda-saga-esta-a-poco-estrenarse-rusia-repite-que-hizo-stalker-2",
-      "publishedAt": "2026-12-31T09:30:50Z",
-      "preview": {
-        "file": "97d8d68d46fc0edaf926ce99.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "La protección de los océanos avanzó en 2026, pero la meta «30×30» sigue lejos, dicen expertos",
-      "source": "Mongabay",
-      "url": "https://es.mongabay.com/short-article/2026/12/proteccion-oceanos-avanzo-2026-meta-30x30-sigue-lejos/",
-      "publishedAt": "2026-12-30T21:43:47Z",
-      "preview": {
-        "file": "91e3ee3e7493c2f611eb0167.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Falan: un destino natural con dos ranas endémicas ahora es codiciado por la minería de plata en Colombia",
-      "source": "Mongabay",
-      "url": "https://es.mongabay.com/2026/12/falan-destino-natural-ranas-endemicas-mineria-plata-colombia/",
-      "publishedAt": "2026-12-30T21:40:43Z",
-      "preview": {
-        "file": "d94667b9b316c57406456aa8.jpg",
         "source": "og"
       }
     },
@@ -166,17 +177,6 @@
       "publishedAt": "2026-12-23T19:06:37Z",
       "preview": {
         "file": "2dd4214d3c8931c242215d40.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Casi un siglo de cine: el actor y director Clint Eastwood muere a los 96 años",
-      "source": "France 24",
-      "url": "https://www.france24.com/es/cultura/20261223-casi-un-siglo-de-cine-el-actor-y-director-clint-eastwood-muere-a-los-96-a%C3%B1os-informa-el-new-york-times",
-      "publishedAt": "2026-12-23T02:01:29Z",
-      "preview": {
-        "file": "0ec7ee75c15f17e81fdf6707.jpg",
         "source": "og"
       }
     },

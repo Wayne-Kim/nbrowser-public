@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "ca",
-  "updatedAt": "2026-12-31T12:25:33Z",
-  "checkedAt": "2026-12-31T12:25:33Z",
+  "updatedAt": "2026-12-31T21:55:25Z",
+  "checkedAt": "2026-12-31T21:55:25Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "Què commemorem el 2027?",
+      "source": "VilaWeb",
+      "url": "https://www.vilaweb.cat/noticies/que-commemorem-el-2027/",
+      "publishedAt": "2026-12-31T19:40:37Z",
+      "preview": {
+        "file": "9242bafa3a96148ad187a42c.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "culture",
       "title": "‘Volta’, el videojoc fet amb IA que converteix Barcelona en una mena de ‘GTA’",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-30T20:45:26Z",
       "preview": {
         "file": "43ff93bf109ccf93f5d5628b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Les organitzacions agràries tanquen files al voltant de la DO Cava",
-      "source": "VilaWeb",
-      "url": "https://www.vilaweb.cat/noticies/les-organitzacions-agraries-tanquen-files-al-voltant-de-la-do-cava/",
-      "publishedAt": "2026-12-30T20:40:31Z",
-      "preview": {
-        "file": "c81da2ba5f47191e0fae2ce0.jpg",
         "source": "og"
       }
     },

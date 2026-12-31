@@ -1,39 +1,61 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2026-12-31T12:24:57Z",
-  "checkedAt": "2026-12-31T12:24:57Z",
+  "updatedAt": "2026-12-31T21:54:57Z",
+  "checkedAt": "2026-12-31T21:54:57Z",
   "items": [
     {
-      "topic": "technology",
-      "title": "Это сердце видеокарт Radeon нового поколения. В драйвере Alpha Trion обнаружили упоминание трёх конфигураций GPU AT2",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/31/eto-serdce-videokart-radeon-novogo-pokoleniia-v-draivere-alpha-trion-obnaruzili-upominanie-trex-konfiguracii-gpu-at2.html",
-      "publishedAt": "2026-12-31T12:15:00Z",
+      "topic": "games",
+      "title": "С Новым Годом!",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171117/s-novyim-godom/",
+      "publishedAt": "2026-12-31T20:18:00Z",
       "preview": {
-        "file": "edba7b166da87a7056a957c6.jpg",
+        "file": "e348e7d70f208665c3ef13cb.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "С Новым, 2027 годом!",
+      "title": "В России испытали крупнейший твердотопливный ракетный двигатель, созданный частной компанией",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/31/s-novym-2027-godom.html",
-      "publishedAt": "2026-12-31T12:00:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/31/v-rossii-ispytali-krupneisii-tverdotoplivnyi-raketnyi-dvigatel-sozdannyi-castnoi-kompaniei.html",
+      "publishedAt": "2026-12-31T16:17:00Z",
       "preview": {
-        "file": "d202d59911efd5b80cff562f.jpg",
+        "file": "0ab81c819afccfe0f4b65825.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Универсальная и открытая замена Nvidia DLSS. В Apex Neural Rendering теперь есть апскейлер, генератор кадров и реконструкция лучей",
+      "title": "Китайский эксперимент по замене Airbus и Boeing своими самолетами оказался успешным: COMAC C919 и C909 перевезли 50 млн пассажиров",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/31/universalnaia-i-otkrytaia-zamena-nvidia-dlss-v-apex-neural-rendering-teper-est-apskeiler-generator-kadrov-i-rekonstrukciia-lucei.html",
-      "publishedAt": "2026-12-31T11:47:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/31/kitaiskii-eksperiment-po-zamene-airbus-i-boeing-svoimi-samoletami-okazalsia-uspesnym-comac-c919-i-c909-perevezli-50-mln-passazirov.html",
+      "publishedAt": "2026-12-31T16:11:00Z",
       "preview": {
-        "file": "29fe4663e159cb0a08048a5c.jpg",
+        "file": "5da899748af0c9f832fc5f97.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Honor задает новую планку: Honor Power 3 получит аккумулятор ёмкостью 14 000 мА·ч",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2026/12/31/honor-zadaet-novuiu-planku-honor-power-3-polucit-akkumuliator-emkostiu-14-000-mac.html",
+      "publishedAt": "2026-12-31T16:09:00Z",
+      "preview": {
+        "file": "3688527307d3b4b30f43c726.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Снежки, подарки и салюты — разработчики поделились новогодними открытками",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/74038/snezhki_podarki_i_salyuty_razrabotchiki_podelilis_novogodnimi_otkrytkami",
+      "publishedAt": "2026-12-31T13:08:33Z",
+      "preview": {
+        "file": "22645ab3cbfbe6a1bccc17f8.jpg",
         "source": "og"
       }
     },
@@ -45,28 +67,6 @@
       "publishedAt": "2026-12-31T11:28:00Z",
       "preview": {
         "file": "b18e47bb899ac7c32a79d139.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "1,9 млрд убийств и 82 млн смертей в статистке Assassin's Creed: Black Flag Resynced",
-      "source": "StopGame",
-      "url": "https://stopgame.ru/newsdata/74037/1_9_mlrd_ubiystv_i_82_mln_smertey_v_statistke_assassins_creed_black_flag_resynced",
-      "publishedAt": "2026-12-31T05:18:03Z",
-      "preview": {
-        "file": "8241a2c6d569b38f561aa6be.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Kena: Bridge of Spirits, Ghost of Yotei Legends и Party Animals вошли в PS Plus в январе",
-      "source": "Игромания",
-      "url": "https://www.igromania.ru/news/171111/kena-bridge-of-spirits-ghost-of-yotei-legends-i-party-animals-voshli-v-ps-plus-v-yanvare/",
-      "publishedAt": "2026-12-30T16:40:00Z",
-      "preview": {
-        "file": "95d2f8b88a0e99a993f601da.jpg",
         "source": "og"
       }
     },

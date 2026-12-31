@@ -1,9 +1,86 @@
 {
   "version": 1,
   "language": "vi",
-  "updatedAt": "2026-12-31T12:25:10Z",
-  "checkedAt": "2026-12-31T12:25:10Z",
+  "updatedAt": "2026-12-31T21:55:11Z",
+  "checkedAt": "2026-12-31T21:55:11Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "Dấu ấn 2026: Chuyển động mạnh mẽ của đất nước",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/dau-an-2026-chuyen-dong-manh-me-cua-dat-nuoc-100261231233550124.htm",
+      "publishedAt": "2026-12-31T16:50:00Z",
+      "preview": {
+        "file": "1142dc28622c1e198a243e8a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Ngắm những khoảnh khắc pháo hoa rực rỡ chào năm 2027 trên khắp Việt Nam",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/ngam-nhung-khoanh-khac-phao-hoa-ruc-ro-chao-nam-2027-tren-khap-viet-nam-100261231203825146.htm",
+      "publishedAt": "2026-12-31T16:49:00Z",
+      "preview": {
+        "file": "ec3b977b65d0b0c355c64ca2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Gần 2,5 triệu lượt khách dự Festival Hoa Đà Lạt 2026",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/gan-25-trieu-luot-khach-du-festival-hoa-da-lat-2026-100261231224853324.htm",
+      "publishedAt": "2026-12-31T16:07:00Z",
+      "preview": {
+        "file": "c29e7d39a18de15d4d48dcfd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "CLB Thể Công - Viettel gây khó hiểu với việc công bố HLV Thạch Bảo Khanh",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/clb-the-cong-viettel-gay-kho-hieu-voi-viec-cong-bo-hlv-thach-bao-khanh-100261231210952163.htm",
+      "publishedAt": "2026-12-31T14:46:00Z",
+      "preview": {
+        "file": "cfdaaecf74eaea13c7ca0c14.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Hẹn nhau bên hương vị biển trước thềm năm mới",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/hen-nhau-ben-huong-vi-bien-truoc-them-nam-moi-100261231153037985.htm",
+      "publishedAt": "2026-12-31T14:28:00Z",
+      "preview": {
+        "file": "b63be98c3da80077d84ff09a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Tưng bừng cả nước chào 2027",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/ha-noi-lanh-vua-du-tuyet-dep-de-don-giao-thua-chao-nam-moi-2027-100261231194536901.htm",
+      "publishedAt": "2026-12-31T12:48:00Z",
+      "preview": {
+        "file": "414940a5512970e233c19439.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Những dấu ấn nổi bật của cờ vua Việt Nam năm 2026",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/nhung-dau-an-noi-bat-cua-co-vua-viet-nam-nam-2026-100261231130958267.htm",
+      "publishedAt": "2026-12-31T12:30:00Z",
+      "preview": {
+        "file": "d5590ebf81f70c41cec8ba8e.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Xuân Son đi Nghệ An, có thể sớm đá cho Công An Nhân Dân ở Cúp quốc gia",
@@ -12,17 +89,6 @@
       "publishedAt": "2026-12-31T11:26:00Z",
       "preview": {
         "file": "c9382ee7d59dc7d0bc3cb0c4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Sẽ có đêm tưởng niệm nhạc sĩ Phạm Tuyên sau khi ông qua đời",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/se-co-dem-tuong-niem-nhac-si-pham-tuyen-sau-khi-ong-qua-doi-100261231180933058.htm",
-      "publishedAt": "2026-12-31T11:19:00Z",
-      "preview": {
-        "file": "54e6301477798c7629d1f117.jpg",
         "source": "og"
       }
     },
@@ -38,39 +104,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Dấu ấn lịch sử của esports Việt Nam trong năm 2026",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/dau-an-lich-su-cua-esports-viet-nam-trong-nam-2026-100261231170852194.htm",
-      "publishedAt": "2026-12-31T10:24:00Z",
-      "preview": {
-        "file": "3709bf302a29bd191b95cdd3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Phong Nha - Kẻ Bàng vào top 10 điểm du lịch mạo hiểm hàng đầu thế giới",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/phong-nha-ke-bang-vao-top-10-diem-du-lich-mao-hiem-hang-dau-the-gioi-100261231155945511.htm",
-      "publishedAt": "2026-12-31T09:59:00Z",
-      "preview": {
-        "file": "0f4364431b8e560295b37e07.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Đình Bắc, Lê Giang Patrik đua Quả bóng vàng: Thước đo nào cho giá trị thực?",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/dinh-bac-le-giang-patrik-dua-qua-bong-vang-thuoc-do-nao-cho-gia-tri-thuc-100261231154638962.htm",
-      "publishedAt": "2026-12-31T09:24:00Z",
-      "preview": {
-        "file": "f19a969ed1f8bb76f47af91a.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Sàn tài sản mã hóa đầu tiên được cấp phép tại Việt Nam vận hành từ ngày 5-1-2027",
       "source": "Tuổi Trẻ",
@@ -82,17 +115,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "Cấm toàn bộ xe trên nhiều phố trung tâm Hà Nội để phục vụ chương trình đón năm mới 2027",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/cam-toan-bo-xe-tren-nhieu-pho-trung-tam-ha-noi-de-phuc-vu-chuong-trinh-don-nam-moi-2027-100261231154353693.htm",
-      "publishedAt": "2026-12-31T08:59:00Z",
-      "preview": {
-        "file": "67f89bcefdc2e973f68fbf28.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Pin dự phòng bốc cháy, khói mù mịt khoang máy bay Mỹ",
       "source": "Tuổi Trẻ",
@@ -100,28 +122,6 @@
       "publishedAt": "2026-12-31T08:49:00Z",
       "preview": {
         "file": "3cf0f45308435e8ca163d39d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Cứu nữ du khách 68 tuổi bị dòng RIP cuốn ra xa bờ biển Nha Trang",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/cuu-nu-du-khach-68-tuoi-bi-dong-rip-cuon-ra-xa-bo-bien-nha-trang-10026123114504503.htm",
-      "publishedAt": "2026-12-31T08:31:00Z",
-      "preview": {
-        "file": "6e161050ceebddfa73451cd7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Lời cảm ơn từ Ban tổ chức Ngày của Phở 2026",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/loi-cam-on-tu-ban-to-chuc-ngay-cua-pho-2026-10026123114403056.htm",
-      "publishedAt": "2026-12-31T08:15:00Z",
-      "preview": {
-        "file": "93671c35c4254ff9948b4c1b.jpg",
         "source": "og"
       }
     },

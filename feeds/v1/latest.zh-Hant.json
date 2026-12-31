@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2026-12-31T12:24:25Z",
-  "checkedAt": "2026-12-31T12:24:25Z",
+  "updatedAt": "2026-12-31T21:54:20Z",
+  "checkedAt": "2026-12-31T21:54:20Z",
   "items": [
+    {
+      "topic": "games",
+      "title": "小島秀夫新年賀詞透露《OD》、《PHYSINT》開發進度",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84323/hideo-kojima-2027-new-year-message",
+      "publishedAt": "2026-12-31T21:51:29Z",
+      "preview": {
+        "file": "2af4507a430b4ab98be48176.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "EGS限免：新年第一天開搶《PAYDAY 3》4人合作搶劫FPS限時一週免費領",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84322/payday-3-is-free-to-keep-on-epic-games-store-until-january-8",
+      "publishedAt": "2026-12-31T16:24:00Z",
+      "preview": {
+        "file": "af12d38837f9a6d476a625d1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "新理論模型指早期宇宙重力塌縮曾短暫形成「天然時光機」，最終穩定為宇宙弦",
+      "source": "科技新報",
+      "url": "https://technews.tw/2027/01/01/early-universe-time-machine/",
+      "publishedAt": "2026-12-31T16:00:58Z",
+      "preview": {
+        "file": "a6e9422bd6bd8e99613bdf77.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "古巴下令美國外交官離境，美軍遠征海上基地艦將為撤離後盾",
@@ -23,39 +56,6 @@
       "publishedAt": "2026-12-31T10:10:11Z",
       "preview": {
         "file": "254556e4f3170ef50cd4fcb8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "土耳其通知美國 S-400 已離境，重返 F-35 計畫露曙光",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/31/turkey-confirmed-its-s-400s-have-left-the-country/",
-      "publishedAt": "2026-12-31T09:22:47Z",
-      "preview": {
-        "file": "0a1b78033f7f6d2984bb62d9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "任天堂公開台、日年度下載版遊戲排行榜《Pokémon Pokopia》奪冠",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84321/nintendo-reveals-annual-game-download-rankings-for-taiwan-and-japan",
-      "publishedAt": "2026-12-31T07:52:07Z",
-      "preview": {
-        "file": "1f95058cc4424365c2a76e7b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "《逆水寒》新年大版本3.1.2元旦上線 推全新劇情與免費時裝 預告守夜人集結",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84320/sword-of-justicee-new-year-update-night-watchers-teaser",
-      "publishedAt": "2026-12-31T06:15:57Z",
-      "preview": {
-        "file": "532c808741040f5cdaee7c7b.jpg",
         "source": "og"
       }
     },
@@ -83,12 +83,12 @@
     },
     {
       "topic": "food",
-      "title": "從小眾精品到日常小奢侈！便利商店精品咖啡以風味創新與跨界聯名帶動咖啡新浪潮",
+      "title": "【食驗室點評】INCOSDA「咖啡方塊酥」開袋咖啡香濃郁！餅體偏硬偏乾 少了傳統方塊酥的層層酥鬆感",
       "source": "食力",
-      "url": "https://www.foodnext.net/news/industry/paper/6111221613",
-      "publishedAt": "2026-12-30T00:00:00Z",
+      "url": "https://www.foodnext.net/news/newssafe/paper/6971220437",
+      "publishedAt": "2026-12-31T00:00:00Z",
       "preview": {
-        "file": "d52e9d31258ea0a623e6fdea.jpg",
+        "file": "5ebd83eeeca8dbc302539435.jpg",
         "source": "og"
       }
     },

@@ -1,39 +1,61 @@
 {
   "version": 1,
   "language": "ja",
-  "updatedAt": "2026-12-31T12:24:10Z",
-  "checkedAt": "2026-12-31T12:24:10Z",
+  "updatedAt": "2026-12-31T21:54:15Z",
+  "checkedAt": "2026-12-31T21:54:15Z",
   "items": [
     {
-      "topic": "technology",
-      "title": "今年のベストバイはChatGPTへの課金。人生に張ってきた伏線を回収できそうな気がしてきた",
-      "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2026-best-buy-chatgpt/",
-      "publishedAt": "2026-12-31T12:00:00Z",
+      "topic": "sports",
+      "title": "ボクシング世界4階級制覇の井岡一翔 現役引退を表明",
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99814",
+      "publishedAt": "2026-12-31T15:16:36Z",
       "preview": {
-        "file": "05edcd22a9d8985eff8d174f.jpg",
+        "file": "8d97e70fb155e29ba9339898.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "2027年 サッカー女子とラグビー男子でワールドカップ",
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261231de99787",
+      "publishedAt": "2026-12-31T15:13:15Z",
+      "preview": {
+        "file": "30fba0a3f75228b7f50e653e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "2026年を最初からやり直しても、この指輪は絶対買います：Pebble Index 01",
+      "title": "『Dune』のサンドワームが現実に？ 土を掘りながら地盤を「理解」する自律型プローブ",
       "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2612-pebble-index-review/",
-      "publishedAt": "2026-12-31T11:00:00Z",
+      "url": "https://www.gizmodo.jp/article/dune-autonomous-soil-probing-robot/",
+      "publishedAt": "2026-12-31T14:00:00Z",
       "preview": {
-        "file": "da599cd331f0fcbc98285ea3.jpg",
+        "file": "0153642d8fdc10d3a5d934e9.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "サブスクにしては高すぎる。でも月110ドルのClaudeは今年のベストバイだと言い張りたい",
+      "title": "AIが代わりに電話対応してくれる。Pixelの通話スクリーニング機能がすごい",
       "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/claude-max-best-buy-2026/",
-      "publishedAt": "2026-12-31T10:00:00Z",
+      "url": "https://www.gizmodo.jp/article/googke-pixel-phone-call-screeening-mnl/",
+      "publishedAt": "2026-12-31T13:00:00Z",
       "preview": {
-        "file": "2e9cf923ddeeb18b1345c64c.jpg",
+        "file": "38f15e679cf4d18388e76325.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "NASA、地球そのものを使って2027年へのカウントダウンを始める",
+      "source": "ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/nasa-earth-countdown-2027/",
+      "publishedAt": "2026-12-31T12:30:00Z",
+      "preview": {
+        "file": "b321b31b1f083e8d62525839.jpg",
         "source": "og"
       }
     },
@@ -130,28 +152,6 @@
       "preview": {
         "file": "4d656d9a8e63693f8200ac70.jpg",
         "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "バドミントン全日本総合選手権 宮崎友花が2年ぶり2回目の優勝",
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99485",
-      "publishedAt": "2026-12-30T11:06:00Z",
-      "preview": {
-        "file": "c9b35c6ef97b252fd806cd6a.jpg",
-        "source": "article"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "KEIRINグランプリ 初出場の犬伏湧也が優勝 東北で初めて開催",
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20261230de99530",
-      "publishedAt": "2026-12-30T10:21:14Z",
-      "preview": {
-        "file": "67b638ae9a8975b26fdcee64.jpg",
-        "source": "article"
       }
     },
     {

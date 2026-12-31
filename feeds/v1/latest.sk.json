@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "sk",
-  "updatedAt": "2026-12-31T12:26:38Z",
-  "checkedAt": "2026-12-31T12:26:38Z",
+  "updatedAt": "2026-12-31T21:56:20Z",
+  "checkedAt": "2026-12-31T21:56:20Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Špičkové hodinky Garmin padli pod 500 eur. Takúto výbavu len tak nenájdete",
+      "source": "TECHBOX",
+      "url": "https://www.techbox.sk/spickove-hodinky-garmin-padli-pod-500-eur-takuto-vybavu-len-tak-nenajdete",
+      "publishedAt": "2026-12-31T17:59:00Z",
+      "preview": {
+        "file": "98919abf1feff74e89690299.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "22 noviniek od Apple na rok 2027. Naozaj sa dočkáme až 8 iPhonov?",
+      "source": "TECHBOX",
+      "url": "https://www.techbox.sk/apple-2027-22-noviniek-8-iphonov",
+      "publishedAt": "2026-12-31T15:59:00Z",
+      "preview": {
+        "file": "b6a048243dc291712bf16e2f.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "ChatGPT mal zmeniť vyhľadávanie. Prečo stále googlime?",
@@ -12,28 +34,6 @@
       "publishedAt": "2026-12-31T12:03:00Z",
       "preview": {
         "file": "717d2b8468673e6ca5e1ad37.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Smart okuliare Meta dostali v Holandsku stopku. Kontrolka súdu nestačila",
-      "source": "TECHBOX",
-      "url": "https://www.techbox.sk/smart-okuliare-meta-holandsko-zakaz-predaja",
-      "publishedAt": "2026-12-31T09:44:00Z",
-      "preview": {
-        "file": "fb4e2939cc674842bf56a7f1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Slováci vytvorili tichý ohňostroj. Stačí vám smartfón a pomôžete psíkom",
-      "source": "TECHBOX",
-      "url": "https://www.techbox.sk/slovaci-vytvorili-tichy-ohnostroj-staci-vam-smartfon-a-pomozete-psikom",
-      "publishedAt": "2026-12-31T09:01:00Z",
-      "preview": {
-        "file": "dab3bcf2e305dfd2f34a4948.jpg",
         "source": "og"
       }
     },

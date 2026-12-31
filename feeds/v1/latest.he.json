@@ -1,17 +1,61 @@
 {
   "version": 1,
   "language": "he",
-  "updatedAt": "2026-12-31T12:24:55Z",
-  "checkedAt": "2026-12-31T12:24:55Z",
+  "updatedAt": "2026-12-31T21:54:54Z",
+  "checkedAt": "2026-12-31T21:54:54Z",
   "items": [
     {
       "topic": "sports",
-      "title": "לעיני 6,000 אוהדים: קורטואה נפצע באימון ריאל מדריד וירד מהמגרש בצליעה",
+      "title": "חיזוק מנועלת הטבלה? קייס גאנם מועמד להצטרף למכבי חיפה בינואר",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/worldsoccer/article/bkctn67g7x",
-      "publishedAt": "2026-12-31T12:10:10Z",
+      "url": "https://www.ynet.co.il/sport/israelisoccer/article/hj011fhez7l",
+      "publishedAt": "2026-12-31T21:04:23Z",
       "preview": {
-        "file": "c814a6f12af7be70710f9950.jpg",
+        "file": "4c13efd677735e504212c792.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "שנה טובה: סן אנטוניו הביסה 93:115 את שארלוט",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/article/one543295",
+      "publishedAt": "2026-12-31T20:36:37Z",
+      "preview": {
+        "file": "93f9ad994b8c77f5cc80d0d4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "התסריטאית קרוליין תומפסון (\"הסיוט שלפני חג המולד\") הלכה לעולמה",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/syvdoqnzme",
+      "publishedAt": "2026-12-31T19:36:20Z",
+      "preview": {
+        "file": "5248d016aeeccd7b48f3ed7b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "מג'ורדן הבא לקלינט איסטווד: לברון בן 42 - והאגדה ממשיכה להיכתב",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/article/rjhibkegxl",
+      "publishedAt": "2026-12-31T17:00:44Z",
+      "preview": {
+        "file": "60c459e16796a3bffca5405f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "ספייס X וטסלה נחסמו משימוש בקלוד",
+      "source": "ynet דיגיטל",
+      "url": "https://www.ynet.co.il/digital/technews/article/bygt7bem7x",
+      "publishedAt": "2026-12-31T16:42:47Z",
+      "preview": {
+        "file": "4c3974a400757de06bc2c823.jpg",
         "source": "og"
       }
     },
@@ -49,28 +93,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "אוריין גורן יהיה בסגל ברצלונה באופן קבוע כבר בעונה הבאה? הדיווח המסקרן",
-      "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/worldsoccer/article/r1fettmmmx",
-      "publishedAt": "2026-12-31T08:14:19Z",
-      "preview": {
-        "file": "7f97f84605db22c7b33f35ad.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "למכבי ת\"א יש זיכרון של דג זהב, ואלה חדשות רעות לליגה | טור",
-      "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/bknvugmfql",
-      "publishedAt": "2026-12-31T08:00:10Z",
-      "preview": {
-        "file": "9d420d17e87b931cbcc24bb0.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "אחרי הפריצה לגוגל: גם אנתרופיק סיכלה ניסיונות חדירה למערכותיה",
       "source": "ynet דיגיטל",
@@ -78,28 +100,6 @@
       "publishedAt": "2026-12-31T07:58:07Z",
       "preview": {
         "file": "b9da997dd62e33206552914f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "וודי אלן הודף את הטענה שנישא לבתו: \"זה מטופש. זה לא חוקי\"",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/hjhh00dmfme",
-      "publishedAt": "2026-12-31T07:12:43Z",
-      "preview": {
-        "file": "1b62942e727cd8fe8f8cd04f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "חגיגת הזהב של אסוס: ROG Xbox Ally X20 במבחן",
-      "source": "ynet דיגיטל",
-      "url": "https://www.ynet.co.il/digital/reviews/article/bjsrtlmg7l",
-      "publishedAt": "2026-12-30T11:55:53Z",
-      "preview": {
-        "file": "94aa5e6a3a7d50a8e922bc95.jpg",
         "source": "og"
       }
     },

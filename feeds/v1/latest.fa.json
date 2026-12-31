@@ -1,17 +1,94 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-31T12:27:01Z",
-  "checkedAt": "2026-12-31T12:27:01Z",
+  "updatedAt": "2026-12-31T21:56:42Z",
+  "checkedAt": "2026-12-31T21:56:42Z",
   "items": [
     {
-      "topic": "games",
-      "title": "فیلم Werwulf ساخته رابرت اگرز از دریافت مجوز اکران در هند محروم شد",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1651946/werwulf-banned-india-certification/",
-      "publishedAt": "2026-12-31T12:06:05Z",
+      "topic": "technology",
+      "title": "قابلیت بعدی گوگل جمنای؛ کار با گوشی بدون لمس نمایشگر",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/ai-articles/474161-gemini-live-android-screen-control/",
+      "publishedAt": "2026-12-31T21:40:00Z",
       "preview": {
-        "file": "cf17cae2d9548b18559414c1.jpg",
+        "file": "e207545351c1f39adbca8391.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "دو منظومه ستاره‌ای نزدیک آن‌قدر دنباله‌دار دارند که ردشان از زمین هم دیده می‌شود",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/space/474204-exocomets-discovered-two-star-systems/",
+      "publishedAt": "2026-12-31T21:05:00Z",
+      "preview": {
+        "file": "7a4f08f9aec179a6d139bb2a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "زندایا پردرآمدترین ستاره سینمای سال ۲۰۲۶ از نظر فروش گیشه شد؛ عبور از تام هالند با ۴.۸۳ میلیارد دلار",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1652266/zendaya-highest-grossing-actor-2026/",
+      "publishedAt": "2026-12-31T19:35:14Z",
+      "preview": {
+        "file": "bc1f26dec7cb46386e2ea72a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "محققان: نفرین مومیایی‌های مصر باستان شاید ریشه‌ای علمی داشته باشد",
+      "source": "دیجیاتو",
+      "url": "https://digiato.com/interdisciplinary/ancient-mummy-remains-may-pose-serious-health-risks-researchers-warn",
+      "publishedAt": "2026-12-31T19:30:00Z",
+      "preview": {
+        "file": "7d4ea1e4b9d2e4fbd417a216.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "پرفروش‌ترین فیلم‌های سال ۲۰۲۶ معرفی شدند؛ صدرنشینی Spider-Man: Brand New Day با فروش ۲.۵ میلیارد دلاری",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1652258/highest-grossing-movies-2026/",
+      "publishedAt": "2026-12-31T19:29:25Z",
+      "preview": {
+        "file": "92e2dbcc8037b61037e2828f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "بزرگ‌ترین طرفدار Crimson Desert آن را غنی‌ترین جهان‌باز در میان بازی‌های غیر MMO می‌داند",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1652248/crimson-deserts-biggest-fan-john-palworld-says/",
+      "publishedAt": "2026-12-31T18:57:09Z",
+      "preview": {
+        "file": "8e6f933cc866c289749da47e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "هنر ۲۰۰ ساله ایتالیایی‌ها؛ وقتی مرجان سرخ به آثار هنری ظریف تبدیل می‌شود",
+      "source": "کجارو",
+      "url": "https://www.kojaro.com/news/312267-torre-del-greco-red-coral-art/",
+      "publishedAt": "2026-12-31T14:00:00Z",
+      "preview": {
+        "file": "8f5683b00399d717a37e7577.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "کتیبه‌ی شاپور یکم و کرتیر بر کعبه‌ی زرتشت؛ مهم‌ترین سند سنگی ساسانیان",
+      "source": "کجارو",
+      "url": "https://www.kojaro.com/history-art-culture/311926-kaba-zartosht-shapur-inscriptions/",
+      "publishedAt": "2026-12-31T12:30:00Z",
+      "preview": {
+        "file": "ea92c1d7183587b43ece66a1.jpg",
         "source": "og"
       }
     },
@@ -23,83 +100,6 @@
       "publishedAt": "2026-12-31T12:00:00Z",
       "preview": {
         "file": "a1c02f2044fffc940048b885.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "سامسونگ احتمالاً برای دوربین زوم گلکسی S27 اولترا سراغ سونی می‌رود",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/mobile/474105-galaxy-s27-ultra-camera-specs/",
-      "publishedAt": "2026-12-31T11:45:00Z",
-      "preview": {
-        "file": "52b1f42327c2715c0a9423f6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "دستگاه سی‌تی اسکن جدید شرکت چینی میزان پرتوگیری را تا ۹۰ درصد کاهش می‌دهد",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/health-medical/474183-chinese-ctscanner-cuts-radiation/",
-      "publishedAt": "2026-12-31T11:25:00Z",
-      "preview": {
-        "file": "e78c53f7fac28da038b77df4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "فروش GTA 6 از مجموع فروش چهار بازی بزرگ ورزشی پیشی گرفت؛ آمار خیره‌کننده راکستار",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1652074/gta-6-surpassed-four-major-sports-hits/",
-      "publishedAt": "2026-12-31T10:44:14Z",
-      "preview": {
-        "file": "481499f49157f4010a5dfa3d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "چرا انسان‌ها در قرون وسطی شب‌ها دو بار می‌خوابیدند؟",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1652068/medieval-people-second-sleep-history/",
-      "publishedAt": "2026-12-31T10:38:44Z",
-      "preview": {
-        "file": "602875216686ca8bfebf33c1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "آنتروپیک به اتهام استفاده از ابزار جاسوسی با شکایت کاربران Claude مواجه شد",
-      "source": "دیجیاتو",
-      "url": "https://digiato.com/artificial-intelligence/anthropic-class-action-lawsuit-claude-desktop-scan",
-      "publishedAt": "2026-12-31T10:24:28Z",
-      "preview": {
-        "file": "ce5c5426af28fcd4518a46ce.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "نخستین بانک و صندوق امانت جهان در یزد!",
-      "source": "کجارو",
-      "url": "https://www.kojaro.com/iran-visit/312274-saryazd-castle-yazd-worlds-first-bank/",
-      "publishedAt": "2026-12-31T10:00:00Z",
-      "preview": {
-        "file": "e9bd490147135c2377fa155a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "ورود حدود سه میلیون گردشگر خارجی به کشور؛ تغییر نقشه سفر به ایران",
-      "source": "کجارو",
-      "url": "https://www.kojaro.com/news/312273-iran-foreign-tourists-fuel-card/",
-      "publishedAt": "2026-12-31T07:15:00Z",
-      "preview": {
-        "file": "9c84647b97e634e3de0e7e22.jpg",
         "source": "og"
       }
     },

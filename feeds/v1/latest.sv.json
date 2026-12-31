@@ -1,9 +1,64 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-31T12:26:48Z",
-  "checkedAt": "2026-12-31T12:26:48Z",
+  "updatedAt": "2026-12-31T21:56:29Z",
+  "checkedAt": "2026-12-31T21:56:29Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Nytt upplägg i Tour de Ski-sprinten: ”Aldrig gjort innan”",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/langdskidor/nytt-upplagg-i-tour-de-ski-sprinten-aldrig-gjort-innan",
+      "publishedAt": "2026-12-31T17:28:53Z",
+      "preview": {
+        "file": "1347ab2784d6194308e78c5a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Edvin Angers skadeproblem inför touren: ”Går på smärtstillande”",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/langdskidor/edvin-angers-skadeproblem-infor-touren-gar-pa-smartstillande",
+      "publishedAt": "2026-12-31T17:12:26Z",
+      "preview": {
+        "file": "a86ec5dc65bf1f532088cf84.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Playstation Plus frestar med Ghost of Yōtei Legends och Kena i januari",
+      "source": "FZ",
+      "url": "https://www.fz.se/nyhet/303937-playstation-plus-frestar-med-ghost-of-yotei-legends-och-kena-i-januari",
+      "publishedAt": "2026-12-31T17:00:00Z",
+      "preview": {
+        "file": "082d8b111faa3f9b21120fe9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Theo Stockselius om hur Sveriges succékedja ska sänka USA i JVM: ”Ta det grisiga jobbet”",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/ishockey/theo-stockselius-om-hur-sveriges-succekedja-ska-sanka-usa-i-jvm-ta-det-grisiga-jobbet",
+      "publishedAt": "2026-12-31T16:25:07Z",
+      "preview": {
+        "file": "ee96ac0e4b66f06e0b8515b9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "GTA VI verkar ha gjort det svårare att bibehålla en bra relation",
+      "source": "FZ",
+      "url": "https://www.fz.se/nyhet/303936-gta-vi-verkar-ha-gjort-det-svarare-att-bibehalla-en-bra-relation",
+      "publishedAt": "2026-12-31T15:04:00Z",
+      "preview": {
+        "file": "621e5185e9198d5bf7c2f4c0.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "games",
       "title": "Räkna inte med någon Queen's Domain-uppföljare",
@@ -12,61 +67,6 @@
       "publishedAt": "2026-12-31T12:05:00Z",
       "preview": {
         "file": "3268f972ddc931cd7c1e8a38.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Väderkaos inför Tour de Ski: ”Det går inte”",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/langdskidor/vaderkaos-infor-tour-de-ski-det-gar-inte",
-      "publishedAt": "2026-12-31T11:49:52Z",
-      "preview": {
-        "file": "ebd552a434a5f34ce308496e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Här sätts Alvar Myhlback på prov – blindrankar Sveriges bästa längdskidåkare: ”Det är fult det här!”",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/langdskidor/har-satts-alvar-myhlback-pa-prov-det-ar-fult-det-har",
-      "publishedAt": "2026-12-31T11:36:13Z",
-      "preview": {
-        "file": "a9c7501564b383c2f6e0fd47.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Nyårsquiz: Klarar du spelåret 2026 före tolvslaget?",
-      "source": "FZ",
-      "url": "https://www.fz.se/quiz/303928-nyarsquiz-klarar-du-spelaret-2026-fore-tolvslaget",
-      "publishedAt": "2026-12-31T11:00:00Z",
-      "preview": {
-        "file": "5069b923d96b8bac3d55a16d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Krabb-soulsliken Another Crab's Treasure är gratis hos Epic",
-      "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303934-krabb-soulsliken-another-crabs-treasure-ar-gratis-hos-epic",
-      "publishedAt": "2026-12-31T10:01:00Z",
-      "preview": {
-        "file": "d1064ff5f9b40ade2c00d6b0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "JVM-spelaren Viktor Klingsell vill bryta normen: ”Helt onödigt egentligen”",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/klingsell-vill-bryta-normen-helt-onodigt-egentligen",
-      "publishedAt": "2026-12-31T09:59:24Z",
-      "preview": {
-        "file": "f03f737ce6c544df3ec7add5.jpg",
         "source": "og"
       }
     },

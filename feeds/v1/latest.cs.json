@@ -1,62 +1,62 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-31T12:25:35Z",
-  "checkedAt": "2026-12-31T12:25:35Z",
+  "updatedAt": "2026-12-31T21:55:28Z",
+  "checkedAt": "2026-12-31T21:55:28Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Hokejový silvestr. Dvacítka v pikantním souboji o první místo vyzve domácí Kanadu",
+      "title": "Real Madrid koupil z Manchesteru United mimořádně talentovaného mladíka",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-u20-ms-2027-cesko-kanada-online-5604355",
-      "publishedAt": "2026-12-31T12:13:31Z",
+      "url": "https://www.sport.cz/clanek/fotbal-la-liga-real-madrid-koupil-z-manchesteru-united-mimoradne-talentovaneho-mladika-5604395",
+      "publishedAt": "2026-12-31T18:45:13Z",
       "preview": {
-        "file": "bfeb82f5da84f022cd387ce7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Rok 2026 změnil svět technologií. AI začala pracovat za nás, ohnul se iPhone a podražily telefony",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/rok-2026-ohlednuti-technologie/",
-      "publishedAt": "2026-12-31T11:00:00Z",
-      "preview": {
-        "file": "251e053019966d163a307f50.jpg",
+        "file": "c5ef99860259f8d834594a73.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "MATEMATIKA PRO ČTVRTFINÁLE: Dvacítka se může těšit na derby, hrozí ale i obhájci zlata",
+      "title": "Argentinec, který po finále MS předvedl neuvěřitelný zkrat, se stal nejlepším fotbalistou Jižní Ameriky",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-u20-ms-matematika-pro-ctvrtfinale-dvacitka-se-muze-tesit-na-derby-hrozi-ale-i-obhajci-zlata-5604357",
-      "publishedAt": "2026-12-31T10:32:35Z",
+      "url": "https://www.sport.cz/clanek/fotbal-nejlepsim-fotbalistou-jizni-ameriky-se-stal-paredes-ktery-po-konci-finale-ms-drzel-spanela-garciu-pod-krkem-5604394",
+      "publishedAt": "2026-12-31T18:37:23Z",
       "preview": {
-        "file": "e3fd722d58a52c6495ff48ab.jpg",
+        "file": "686616816d3bc6e967919dfa.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Vémolův debakl řeší i v zahraničí",
+      "title": "Šílené podmínky. Slavný závod čelí velké hrozbě, organizátoři už museli zasáhnout",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/bojove-sporty-mma-vemoluv-debakl-resi-i-v-zahranici-5604361",
-      "publishedAt": "2026-12-31T10:17:15Z",
+      "url": "https://www.sport.cz/clanek/zimni-sporty-lyzovani-silene-podminky-slavny-zavod-celi-velke-hrozbe-organizatori-uz-museli-zasahnout-5604393",
+      "publishedAt": "2026-12-31T18:26:05Z",
       "preview": {
-        "file": "2651b76e4c5842367f7d9c31.jpg",
+        "file": "6877de325e13fcb602e2798a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Důležitá bezpečnostní aktualizace míří i na starší zařízení s Androidem! Má ochránit vaše data",
+      "title": "Bezplatná aplikace GlassCamera mění iPhone v Leicu či Hasselblad. O Vánocích se stala hitem, ale má háček",
       "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/bezpecnostni-aktualizace-android-12-sifrovani/",
-      "publishedAt": "2026-12-31T07:00:00Z",
+      "url": "https://www.svetandroida.cz/glasscamera-iphone-analogova-fotoaplikace/",
+      "publishedAt": "2026-12-31T17:00:00Z",
       "preview": {
-        "file": "93031680a0a7be339b4094fb.jpg",
-        "source": "article"
+        "file": "4cb74d02ef9811e2eab799b1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Notebook, telefon i sluchátka z jedné zásuvky. 70W nabíječka Vention stojí s kódem jen 299 Kč",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/nabijecka-vention-70w-3-porty-sleva/",
+      "publishedAt": "2026-12-31T15:00:00Z",
+      "preview": {
+        "file": "66ed04fce99b048c173d2663.jpg",
+        "source": "og"
       }
     },
     {

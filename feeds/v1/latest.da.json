@@ -1,9 +1,53 @@
 {
   "version": 1,
   "language": "da",
-  "updatedAt": "2026-12-31T12:25:41Z",
-  "checkedAt": "2026-12-31T12:25:41Z",
+  "updatedAt": "2026-12-31T21:55:34Z",
+  "checkedAt": "2026-12-31T21:55:34Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "Anders Hemmingsen og hans følgere har fået nok. Her er det, de vil efterlade i 2026",
+      "source": "DR",
+      "url": "https://www.dr.dk/nyheder/kultur/anders-hemmingsen-og-hans-foelgere-har-faaet-nok-her-er-det-de-vil-efterlade-i-2026",
+      "publishedAt": "2026-12-31T15:40:20Z",
+      "preview": {
+        "file": "f9ea9d7ef286761b1e2f62f6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Stort gennembrud i kræftforskningen i 2026 får forskere til at juble: »Det er et kæmpe fremskridt«",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/krop-sundhed/stort-gennembrud-i-kraeftforskningen-i-2026-faar-forskere-til-at-juble-det-er-et-kaempe-fremskridt/",
+      "publishedAt": "2026-12-31T14:56:12Z",
+      "preview": {
+        "file": "c5cbe5309c22f11fb7aa68f5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Hvad var årets største øjeblikke i kongehuset? Stil spørgsmål til DR's kongehusredaktør",
+      "source": "DR",
+      "url": "https://www.dr.dk/nyheder/indland/hvad-var-aarets-stoerste-oejeblikke-i-kongehuset-stil-spoergsmaal-til-dr-s-kongehusredaktoer",
+      "publishedAt": "2026-12-31T13:30:00Z",
+      "preview": {
+        "file": "70ad5b883cedd23f94e7ec8b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Kan du huske, hvilke danske atleter som stoppede karrieren i 2026?",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/kan-du-huske-hvilke-danske-atleter-som-stoppede-karrieren-i-2026",
+      "publishedAt": "2026-12-31T13:07:00Z",
+      "preview": {
+        "file": "c20eb5beba804ea57ebd180c.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "science",
       "title": "Derfor var Cuba i dyb krise allerede inden USA’s angreb",
@@ -38,17 +82,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "Festen & Gæsten: Legendarisk P3-program hjælper danskerne med den store nytårsfest",
-      "source": "DR",
-      "url": "https://www.dr.dk/p3/festen-gaesten-legendarisk-p3-program-hjaelper-danskerne-med-den-store-nytaarsfest",
-      "publishedAt": "2026-12-31T09:00:00Z",
-      "preview": {
-        "file": "20b75891c601dd5518696d4d.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "Argentinsk slagsbror er årets spiller i Syd- og Nordamerika",
       "source": "DR",
@@ -67,39 +100,6 @@
       "publishedAt": "2026-12-31T08:06:00Z",
       "preview": {
         "file": "2f17fcd079f5352634627f93.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Tre ting, du måske ikke vidste om nytårstalen",
-      "source": "DR",
-      "url": "https://www.dr.dk/nyheder/kultur/reels/tre-ting-du-maaske-ikke-vidste-om-nytaarstalen",
-      "publishedAt": "2026-12-31T07:39:00Z",
-      "preview": {
-        "file": "303c9c9a496514a3e14680f5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Dansker går viralt ved at ydmyge de fodboldgale i favelaen",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/dansker-gaar-viralt-ved-ydmyge-de-fodboldgale-i-favelaen",
-      "publishedAt": "2026-12-31T07:00:00Z",
-      "preview": {
-        "file": "23613fa2b79e9735bce682ab.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "AI-forskerens bedste gæt: Hvad sker der med kunstig intelligens i 2027 – og de næste mange år?",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/teknologi/ai-forskerens-bedste-gaet-hvad-sker-der-med-kunstig-intelligens-i-2027-og-de-naeste-mange-aar/",
-      "publishedAt": "2026-12-31T03:30:00Z",
-      "preview": {
-        "file": "15e870c6296dd4e7c8f08e1c.jpg",
         "source": "og"
       }
     },

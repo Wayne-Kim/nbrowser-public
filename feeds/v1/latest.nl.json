@@ -1,9 +1,53 @@
 {
   "version": 1,
   "language": "nl",
-  "updatedAt": "2026-12-31T12:26:21Z",
-  "checkedAt": "2026-12-31T12:26:21Z",
+  "updatedAt": "2026-12-31T21:56:04Z",
+  "checkedAt": "2026-12-31T21:56:04Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "Stel dat er leven is op Mars: hoe ziet dat er dan uit?",
+      "source": "Scientias",
+      "url": "https://scientias.nl/stel-dat-er-leven-is-op-mars-hoe-ziet-dat-er-dan-uit/",
+      "publishedAt": "2026-12-31T16:00:08Z",
+      "preview": {
+        "file": "39d1ff66e1f4b9cc3683c4ce.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Deze apps op je Samsung Galaxy wil je meteen verwijderen",
+      "source": "WANT",
+      "url": "https://www.want.nl/apps-samsung-galaxy-verwijderen/",
+      "publishedAt": "2026-12-31T14:52:00Z",
+      "preview": {
+        "file": "88fbe25947d79de882a72e95.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Maakt macht ons blind voor de werkelijkheid?",
+      "source": "Scientias",
+      "url": "https://scientias.nl/maakt-macht-ons-blind-voor-de-werkelijkheid/",
+      "publishedAt": "2026-12-31T14:00:47Z",
+      "preview": {
+        "file": "c0224f82c47802bd6a2e787c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Je Android smartphone wordt veel sneller als je dit doet",
+      "source": "WANT",
+      "url": "https://www.want.nl/android-smartphone-sneller-dit-doet/",
+      "publishedAt": "2026-12-31T13:25:00Z",
+      "preview": {
+        "file": "c17a335ac3458cf34b62ba42.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "science",
       "title": "De baarmoeder is waarschijnlijk niet donker, denken wetenschappers",
@@ -27,28 +71,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "Jullie kozen: de 10 meest indrukwekkende ruimtefoto’s van 2026",
-      "source": "Scientias",
-      "url": "https://scientias.nl/ruimtefoto-jaar-2026/",
-      "publishedAt": "2026-12-31T11:00:26Z",
-      "preview": {
-        "file": "cf9c5a5165ef60c3e11ad258.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Eerste jaarwisseling met landelijk vuurwerkverbod: krijgen vogels nu eindelijk rust?",
-      "source": "Scientias",
-      "url": "https://scientias.nl/eerste-jaarwisseling-met-landelijk-vuurwerkverbod-krijgen-vogels-nu-eindelijk-rust/",
-      "publishedAt": "2026-12-31T10:02:36Z",
-      "preview": {
-        "file": "ae9700cdea5945c140fe483e.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "food",
       "title": "Oud en nieuw in Berlijn? Kijk uit als je in dit gebakje bijt",
       "source": "Foodies",
@@ -56,28 +78,6 @@
       "publishedAt": "2026-12-31T09:45:00Z",
       "preview": {
         "file": "4f0390b727efd29f8c016a1d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Deze nieuwe Gmail-functies wil je meteen proberen",
-      "source": "WANT",
-      "url": "https://www.want.nl/nieuwe-gmail-functies-proberen/",
-      "publishedAt": "2026-12-31T08:15:00Z",
-      "preview": {
-        "file": "baafe7aede1855fdc8d5865e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Netflix, Disney+ en YouTube werken veel beter op je smart-tv met deze instelling",
-      "source": "WANT",
-      "url": "https://www.want.nl/netflix-disney-youtube-beter-op-smart-tv/",
-      "publishedAt": "2026-12-31T06:21:00Z",
-      "preview": {
-        "file": "b107512381ac1c53835d9d7f.jpg",
         "source": "og"
       }
     },
