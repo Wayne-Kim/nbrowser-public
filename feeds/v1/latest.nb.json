@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "nb",
-  "updatedAt": "2026-12-30T11:58:15Z",
-  "checkedAt": "2026-12-30T22:11:11Z",
+  "updatedAt": "2026-12-31T02:48:34Z",
+  "checkedAt": "2026-12-31T02:48:34Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Professor: – Mange i Silicon Valley er i en slags KI-psykose",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/kunstig-intelligens/mener-ki-topper-har-havnet-i-en-boble-mange-i-silicon-valley-er-i-en-slags-ki-psykose/7198574",
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "preview": {
+        "file": "734f685ae4a0c8c6d67575b4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Hackere brøt seg inn og stjal kode fra Googles kraftigste KI-modeller",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/kunstig-intelligens/hackere-brot-seg-inn-og-stjal-kode-fra-googles-kraftigste-ki-modeller/7198525",
+      "publishedAt": "2026-12-30T12:55:34Z",
+      "preview": {
+        "file": "3842b879e698292b9bc50368.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Data om Claude-bruker ble samlet inn via en skjult modul",
@@ -12,28 +34,6 @@
       "publishedAt": "2026-12-30T11:12:48Z",
       "preview": {
         "file": "59c98e946210b6e1d9ddf312.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "FBI etterforsker hacking av Googles mest avanserte KI-modell",
-      "source": "Digi.no",
-      "url": "https://www.digi.no/kunstig-intelligens/fbi-etterforsker-hacking-av-googles-mest-avanserte-ki-modell/7198533",
-      "publishedAt": "2026-12-30T06:15:50Z",
-      "preview": {
-        "file": "e73a18696d08f90645ead66a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Frykter selvutviklende KI i 2027: – Kan miste kontrollen",
-      "source": "Digi.no",
-      "url": "https://www.digi.no/kunstig-intelligens/frykter-selvutviklende-ki-i-2027-kan-miste-kontrollen/7194755",
-      "publishedAt": "2026-12-30T04:00:00Z",
-      "preview": {
-        "file": "e5cc1437169da4dec1eaba69.jpg",
         "source": "og"
       }
     },

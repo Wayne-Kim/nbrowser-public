@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "th",
-  "updatedAt": "2026-12-30T22:09:40Z",
-  "checkedAt": "2026-12-30T22:09:40Z",
+  "updatedAt": "2026-12-31T02:47:30Z",
+  "checkedAt": "2026-12-31T02:47:30Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "เก๋าวัดสด! เพชรทนง เปิดบ้านวัดแกร่ง จามิล ออสมานอฟ ศึก ONE Fight Night 51",
+      "source": "มติชน",
+      "url": "https://www.matichon.co.th/sport/boxing/news_6032195",
+      "publishedAt": "2026-12-31T01:00:20Z",
+      "preview": {
+        "file": "f64407c232a578905af18a1b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "ลิเวอร์พูล รัว 5 เม็ด พลิกแซง แอสตัน วิลล่า 5-2 – เชลซี ฟอร์มโหด บุกเชือด อิปสวิช 4-0",
+      "source": "มติชน",
+      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6032210",
+      "publishedAt": "2026-12-30T22:38:52Z",
+      "preview": {
+        "file": "c2d14a926e2fabb178271500.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "อาร์เซน่อล บุกอัด ฟูแล่ม คาบ้าน 2-0 ยืนจ่าฝูงทิ้งห่าง แมนฯ ซิตี้ 6 แต้ม",
+      "source": "มติชน",
+      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6032207",
+      "publishedAt": "2026-12-30T21:45:44Z",
+      "preview": {
+        "file": "3533bbc37823ddd9f1c88bc5.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "games",
       "title": "รัสเซียระบุให้ทีมสร้าง Metro เป็น “องค์กรไม่พึงประสงค์” ใครที่ร่วมงานด้วย อาจถูกจำคุกสูงสุด 6 ปี",
@@ -12,17 +45,6 @@
       "publishedAt": "2026-12-30T18:54:53Z",
       "preview": {
         "file": "1d93d4d6e162eb6247b6ac87.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ปีนี้ยังไม่วิ่ง มาวิ่งด้วยกันปีหน้ากับ พรอมิสพร้อมวิ่ง รีแคปงานวิ่ง ตลอดปี 2026",
-      "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/thai-sport/news_6031435",
-      "publishedAt": "2026-12-30T17:00:00Z",
-      "preview": {
-        "file": "4e130b7a25abe221003e822e.jpg",
         "source": "og"
       }
     },
@@ -45,28 +67,6 @@
       "publishedAt": "2026-12-30T15:03:08Z",
       "preview": {
         "file": "6550dba1a71668b2994b1397.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ล่าฝันซีซั่น 2! ศึกลูกยาง PMYC U15 ได้เวลาเปิดรับสมัคร 1 ม.ค.นี้",
-      "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/thai-sport/news_6031418",
-      "publishedAt": "2026-12-30T15:00:34Z",
-      "preview": {
-        "file": "05ad31b717cfe85f93c71c25.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ไทยเตรียมเป็นเจ้าภาพ มวยไทยนักเรียนโลก 2027 ดันเยาวชนทั่วโลกสัมผัสศิลปะแม่ไม้มวยไทย",
-      "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/boxing/news_6031784",
-      "publishedAt": "2026-12-30T14:00:09Z",
-      "preview": {
-        "file": "ccb4f38913ba731927a1b3de.jpg",
         "source": "og"
       }
     },

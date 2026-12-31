@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "tr",
-  "updatedAt": "2026-12-30T22:09:38Z",
-  "checkedAt": "2026-12-30T22:09:38Z",
+  "updatedAt": "2026-12-31T02:47:28Z",
+  "checkedAt": "2026-12-31T02:47:28Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "TÜBİTAK BiGG Yatırım Programı'nda 103 girişimci 'Mükemmeliyet Mührü' aldı",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/bilim-teknoloji/tubitak-bigg-yatirim-programinda-103-girisimci-mukemmeliyet-muhru-aldi-968523.html",
+      "publishedAt": "2026-12-31T00:57:00Z",
+      "preview": {
+        "file": "308c6367180dd66e9e2d9881.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "iOS 27 ile iPhone’da videodan fotoğraf almak için ekran görüntüsü gerekmiyor",
@@ -100,17 +111,6 @@
       "publishedAt": "2026-12-30T08:28:00Z",
       "preview": {
         "file": "26e08a5502bde6e88126df8f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Claude'un uygulamasında bilgisayarları inceleyen yerleşik modül bulunduğu iddiası",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/bilim-teknoloji/claudeun-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi-968173.html",
-      "publishedAt": "2026-12-28T20:10:00Z",
-      "preview": {
-        "file": "9f91821f687c2fd82dd10694.jpg",
         "source": "og"
       }
     },

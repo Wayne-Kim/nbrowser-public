@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "es",
-  "updatedAt": "2026-12-30T22:09:07Z",
-  "checkedAt": "2026-12-30T22:09:07Z",
+  "updatedAt": "2026-12-31T02:47:09Z",
+  "checkedAt": "2026-12-31T02:47:09Z",
   "items": [
     {
       "topic": "nature",
@@ -137,6 +137,17 @@
       }
     },
     {
+      "topic": "sports",
+      "title": "Muere el portero brasileño Diógenes junto a su bebé, su madre y la niñera en un accidente de lancha",
+      "source": "France 24",
+      "url": "https://www.france24.com/es/deportes/20261230-muere-el-futbolista-brasile%C3%B1o-di%C3%B3genes-junto-a-su-beb%C3%A9-su-madre-y-la-ni%C3%B1era-en-un-accidente-de-lancha",
+      "publishedAt": "2026-12-30T15:18:09Z",
+      "preview": {
+        "file": "13f9d25bc02270969d96185b.jpg",
+        "source": "og"
+      }
+    },
+    {
       "topic": "culture",
       "title": "En imágenes: la vuelta de la Navidad y sus tradiciones por el mundo",
       "source": "France 24",
@@ -188,17 +199,6 @@
       "publishedAt": "2026-12-12T00:47:58Z",
       "preview": {
         "file": "d866bd0b4933d3fe3c6b9ee2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "El Supremo español confirma la absolución de Dani Alves por falta de pruebas",
-      "source": "France 24",
-      "url": "https://www.france24.com/es/deportes/20261209-el-supremo-espa%C3%B1ol-confirma-la-absoluci%C3%B3n-de-dani-alves-por-falta-de-pruebas",
-      "publishedAt": "2026-12-09T13:51:49Z",
-      "preview": {
-        "file": "cbbae334c91c6382dc281874.jpg",
         "source": "og"
       }
     },

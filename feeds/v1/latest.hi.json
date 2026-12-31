@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "hi",
-  "updatedAt": "2026-12-30T22:09:54Z",
-  "checkedAt": "2026-12-30T22:09:54Z",
+  "updatedAt": "2026-12-31T02:47:41Z",
+  "checkedAt": "2026-12-31T02:47:41Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "SA vs IND: भारत से हार मानने के बाद साउथ अफ्रीका ने कैसे जीती WT20I सीरीज? ब्राजील जैसा कमाल किया",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/south-africa-beat-india-in-womens-t20i-series-4008342.html",
+      "publishedAt": "2026-12-31T02:36:52Z",
+      "preview": {
+        "file": "d962b77a0e468b305c1009b4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Instagram पर साल 2026 में आए ये 5 कमाल के फीचर्स, क्या आपने भी कभी किया ट्राई?",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/technology/instagram-2026-new-features-ai-voice-effects-stories-dm-instants-updates-details-4008016.html",
+      "publishedAt": "2026-12-31T02:30:57Z",
+      "preview": {
+        "file": "8fad29d0f75617d90f8f8fab.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "केन विलियमसन नहीं, ‘सर केन विलियमसन’ कहिए… ‘नाइटहुड’ पाने वाले बने न्यूजीलैंड के दूसरे क्रिकेटर",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/photo-gallery/cricket-photos/sir-kane-williamson-knighthood-for-his-services-to-cricket-4008304.html",
+      "publishedAt": "2026-12-31T01:32:51Z",
+      "preview": {
+        "file": "711b4eafad2388028930f3c1.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "श्रेयस अय्यर की बहन ने ऐसा क्या किया कि लोग गौतम गंभीर को ट्रोल कर रहे हैं? देखें Video",
@@ -27,28 +60,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "कौन हैं टॉमी सिमसैक, जिन्हें बनाया गया टीम इंडिया का हेड फिजियो, 11 सेकेंड में दौड़ते हैं 100 मीटर",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/photo-gallery/cricket-photos/who-is-tommy-simsek-team-india-new-physio-bcci-4007972.html",
-      "publishedAt": "2026-12-30T12:10:00Z",
-      "preview": {
-        "file": "e2a49639a835b109e55d049f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Video: फील्डर के माथे पर लगी गेंद, दूसरे खिलाड़ी ने लपका हैरतअंगेज कैच, BBL में दिखा अनोखा नजारा",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/tanveer-sangha-catch-the-ball-after-ball-hits-hugo-burdon-head-bbl-sydney-thunder-vs-perth-scorchers-video-4007920.html",
-      "publishedAt": "2026-12-30T11:27:23Z",
-      "preview": {
-        "file": "75f4a6275432bc74ceaf3ddc.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "एलन मस्क की Starlink को भारत सरकार की हरी झंडी, Jio और OneWeb को भी मिला लाइसेंस; अब आगे क्या होगा?",
       "source": "TV9 भारतवर्ष",
@@ -67,17 +78,6 @@
       "publishedAt": "2026-12-30T10:11:02Z",
       "preview": {
         "file": "77f7037f5959bd0f95216a77.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Airtel यूजर्स को झटका! 279 रुपये वाला डेटा पैक हुआ महंगा, अब खर्च करने होंगे इतने रुपये",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/technology/airtel-data-pack-price-hike-makes-279-recharge-plan-costlier-now-at-300-rupees-4007758.html",
-      "publishedAt": "2026-12-30T09:31:46Z",
-      "preview": {
-        "file": "8a04e24bfc46533e0de17d9a.jpg",
         "source": "og"
       }
     },

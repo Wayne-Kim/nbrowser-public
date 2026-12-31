@@ -1,9 +1,53 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2026-12-30T22:08:56Z",
-  "checkedAt": "2026-12-30T22:08:56Z",
+  "updatedAt": "2026-12-31T02:46:59Z",
+  "checkedAt": "2026-12-31T02:46:59Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "記憶體漲價反噬 PC 市場，日本新品賣不動、中古電腦銷量增五成",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/31/japan-used-pc/",
+      "publishedAt": "2026-12-31T02:41:36Z",
+      "preview": {
+        "file": "c53f66aeb62ef88978e0fbbd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "微軟開發者推廣人員撰文「我受夠軟體了」，稱工程技能如今大致無用",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/31/a-microsoft-developer-says-engineering-skills-are-largely-useless-now/",
+      "publishedAt": "2026-12-31T02:40:03Z",
+      "preview": {
+        "file": "f0ce7695645b5e3604c2714b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "中國買家赴韓現金掃貨輝達管制 GPU，美方恐擴大列管韓企並強制追蹤晶片",
+      "source": "科技新報",
+      "url": "https://technews.tw/2026/12/31/south-korea-transshipping-nvidia-chips/",
+      "publishedAt": "2026-12-31T02:30:45Z",
+      "preview": {
+        "file": "4fbffd59579d3b94385fb380.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "【食驗室點評】北斗鎮農會「香菇油蔥香菜乾拌麵」整包香菜加下去還是吃不出香菜味！在地食材反被油蔥醬搶走風頭",
+      "source": "食力",
+      "url": "https://www.foodnext.net/news/newssafe/paper/6111220518",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "preview": {
+        "file": "612e5da97348fa0144ea0d8c.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "games",
       "title": "2027年第一季DRAM合約價格漲幅趨緩，NAND快閃記憶體有降價趨勢",
@@ -27,35 +71,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "使用率過低，Google 將移除 Pixel 手機「相機教練」功能",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/30/google-is-killing-camera-coach-on-pixel-phones/",
-      "publishedAt": "2026-12-30T10:24:03Z"
-    },
-    {
-      "topic": "technology",
-      "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/30/ft-exposes-illegal-nvidia-chip-trade-china-tech-industry/",
-      "publishedAt": "2026-12-30T10:00:04Z",
-      "preview": {
-        "file": "8d6e29fed1e7f4baf53b0207.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "成大團隊開發再生工程新技術，營建廢料轉化為超高性能混凝土",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/30/ultra-high-performance-concrete-uhpc/",
-      "publishedAt": "2026-12-30T09:59:00Z",
-      "preview": {
-        "file": "3acfe66ddea53eef4394f68e.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "food",
       "title": "從小眾精品到日常小奢侈！便利商店精品咖啡以風味創新與跨界聯名帶動咖啡新浪潮",
       "source": "食力",
@@ -74,17 +89,6 @@
       "publishedAt": "2026-12-30T00:00:00Z",
       "preview": {
         "file": "63c5fae585f581b5f8af3466.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "高蛋白豆漿如何做到濃郁又滑順？提高蛋白質含量必須克服哪些食品加工難題？",
-      "source": "食力",
-      "url": "https://www.foodnext.net/science/machining/paper/6851222249",
-      "publishedAt": "2026-12-30T00:00:00Z",
-      "preview": {
-        "file": "b3adb2aeff5c693ee5a396d3.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2026-12-30T22:11:22Z",
-  "checkedAt": "2026-12-30T22:11:22Z",
+  "updatedAt": "2026-12-31T02:48:40Z",
+  "checkedAt": "2026-12-31T02:48:40Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Kompletny blamaż Casha i spółki. A wygrywali już 2:0 z Liverpoolem!",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/pilka/7,65080,33199232,kompletny-blamaz-casha-i-spolki-a-wygrywali-juz-2-0.html",
+      "publishedAt": "2026-12-30T22:19:00Z",
+      "preview": {
+        "file": "27c6ae5f13e6747c4bae1324.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Zatrudnili Michniewicza i się zaczęło. Wielka burza we Wrocławiu",
@@ -34,17 +45,6 @@
       "publishedAt": "2026-12-30T20:34:00Z",
       "preview": {
         "file": "f8273dbcdef3b949aff9cd0d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Prawie trzygodzinny bój w finale Pucharu Polski! Sensacja w karnych",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/hokej/7,64952,33199261,prawie-trzygodzinny-boj-w-finale-pucharu-polski-sensacja-w.html",
-      "publishedAt": "2026-12-30T20:12:00Z",
-      "preview": {
-        "file": "8e3c8a0dd93a57d3e4ef00da.jpg",
         "source": "og"
       }
     },

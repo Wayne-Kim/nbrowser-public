@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-30T22:10:25Z",
-  "checkedAt": "2026-12-30T22:10:25Z",
+  "updatedAt": "2026-12-31T02:47:49Z",
+  "checkedAt": "2026-12-31T02:47:49Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Home Assistant: programujeme vlastní zařízení pro Matter",
+      "source": "Root.cz",
+      "url": "https://www.root.cz/clanky/home-assistant-programujeme-vlastni-zarizeni-pro-matter/",
+      "publishedAt": "2026-12-30T23:00:10Z",
+      "preview": {
+        "file": "65e927be88ecc67fdff61343.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Arsenal otočil zápas na hřišti Fulhamu a vede Premier League o šest bodů",
@@ -28,12 +39,12 @@
     },
     {
       "topic": "sports",
-      "title": "Bitva posledních pro Vítkovice. Tyčka měla výborný zákrok, holka šikovná, smál se gólman Hrachovina",
+      "title": "Třinec zakončil rok třetí porážkou v řadě. Poslední třetina byla selhání, připustil obránce Pyrochta",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-extraliga-bitva-poslednich-pro-vitkovice-tycka-mela-vyborny-zakrok-holka-sikovna-smal-se-golman-hrachovina-5604343",
-      "publishedAt": "2026-12-30T21:15:54Z",
+      "url": "https://www.sport.cz/clanek/hokej-extraliga-trinec-zakoncil-rok-treti-porazkou-v-rade-posledni-tretina-byla-selhani-pripustil-obrance-pyrochta-5604346",
+      "publishedAt": "2026-12-30T21:23:55Z",
       "preview": {
-        "file": "d44eab66d92c2ceaeaeafe49.jpg",
+        "file": "b0d90178842b7bd81d94a622.jpg",
         "source": "og"
       }
     },
@@ -45,17 +56,6 @@
       "publishedAt": "2026-12-30T17:00:00Z",
       "preview": {
         "file": "2916f63cc6e4b34e1a45e661.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "2TB externí SSD pod 5 tisíc? Srovnali jsme ceny na Alze a ORICO Portable SSD vychází s kódem nejlépe",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/orico-portable-ssd-2tb-sleva-srovnani-cen/",
-      "publishedAt": "2026-12-30T15:00:00Z",
-      "preview": {
-        "file": "c122d886a3b5339b41aa5bd4.jpg",
         "source": "og"
       }
     },

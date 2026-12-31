@@ -1,15 +1,15 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2026-12-30T22:09:10Z",
-  "checkedAt": "2026-12-30T22:09:10Z",
+  "updatedAt": "2026-12-31T02:47:12Z",
+  "checkedAt": "2026-12-31T02:47:12Z",
   "items": [
     {
       "topic": "sports",
       "title": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
       "source": "ANSA",
       "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html",
-      "publishedAt": "2026-12-30T22:06:49Z",
+      "publishedAt": "2026-12-30T23:13:42Z",
       "preview": {
         "file": "eb9f9ac27886dbf93e27ddb5.jpg",
         "source": "og"
@@ -17,23 +17,34 @@
     },
     {
       "topic": "sports",
-      "title": "Musetti batte Djokovic e vince il Six Kings Slam",
+      "title": "Premier: l'Arsenal allunga in testa, lo United vince ancora",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/musetti-batte-djokovic-e-vince-il-six-kings-slam_1946f4bc-52d1-423c-9888-d07e302bf458.html",
-      "publishedAt": "2026-12-30T21:19:12Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/premier-larsenal-allunga-in-testa-lo-united-vince-ancora_99a58cf2-6786-4a09-8f46-05ea91e03555.html",
+      "publishedAt": "2026-12-30T22:45:25Z",
       "preview": {
-        "file": "8ddba682dfe4774fa8fb34f6.jpg",
+        "file": "c877f78f39f337ded6446089.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "La Rai sospende Bellama', Diaco: 'Sono un soldato, rispetterò la decisione'",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html",
+      "publishedAt": "2026-12-30T22:25:49Z",
+      "preview": {
+        "file": "b67ccac3ce00a6a69503d6f6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Diogenes morto in mare, per il calcio del Brasile un'altra fine d'anno tragica",
+      "title": "Djokovic \"Lorenzo ha giocato in modo incredibile, meritava di vincere\"",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/30/brasile-morto-il-portiere-del-santos-diogenes-il-corpo-ritrovato-dopo-la-tragedia_e63ffdfd-80dd-44ff-88db-fd37c25663ea.html",
-      "publishedAt": "2026-12-30T20:24:00Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/djokovic-lorenzo-ha-giocato-in-modo-incredibile-meritava-di-vincere_f3a6b3f4-ee5d-40d4-b052-2daf079af6f3.html",
+      "publishedAt": "2026-12-30T22:21:21Z",
       "preview": {
-        "file": "ca1a914008cc29d113fd899c.jpg",
+        "file": "6dafd1e9703b725f2719d34a.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-30T19:09:35Z",
       "preview": {
         "file": "59dfb59279638c3505e27bce.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Riprende l'attività del teatro Quirino di Roma",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/30/riprende-lattivita-del-teatro-quirino-di-roma_5be25e49-cc7e-4f11-ad3b-10d7eb326102.html",
-      "publishedAt": "2026-12-30T19:00:51Z",
-      "preview": {
-        "file": "1cdb1505ef2a220535b6773c.jpg",
         "source": "og"
       }
     },

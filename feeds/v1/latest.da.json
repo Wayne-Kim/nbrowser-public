@@ -1,22 +1,44 @@
 {
   "version": 1,
   "language": "da",
-  "updatedAt": "2026-12-30T22:10:32Z",
-  "checkedAt": "2026-12-30T22:10:32Z",
+  "updatedAt": "2026-12-31T02:47:56Z",
+  "checkedAt": "2026-12-31T02:47:56Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Blogindlæg: Det er (mere) kompliceret",
+      "source": "Version2",
+      "url": "https://www.version2.dk/holdning/det-er-mere-kompliceret",
+      "publishedAt": "2026-12-31T00:21:14Z",
+      "preview": {
+        "file": "e729c90e7dfec7f28d451b1c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Dårlig opførsel indbringer russisk superstjerne en fyreseddel i NHL",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/ishockey/daarlig-opfoersel-indbringer-russisk-superstjerne-en-fyreseddel-i-nhl",
+      "publishedAt": "2026-12-30T22:36:57Z",
+      "preview": {
+        "file": "59879f258942bb30fcf29489.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018",
+      "publishedAt": "2026-12-30T22:18:12Z"
+    },
     {
       "topic": "sports",
       "title": "Crystal Palace skuffer på hjemmebane",
       "source": "DR",
       "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790",
       "publishedAt": "2026-12-30T21:35:48Z"
-    },
-    {
-      "topic": "sports",
-      "title": "United lægger afstand til nedrykningsstregen med anden sejr på fire dage",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold",
-      "publishedAt": "2026-12-30T21:23:00Z"
     },
     {
       "topic": "culture",
@@ -30,17 +52,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Aalborg siger farvel til svensk bagspiller",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold",
-      "publishedAt": "2026-12-30T20:10:00Z",
-      "preview": {
-        "file": "bf0f4afb83bc7bc54ea50f66.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "'De malkes som køer': Gucci-boss undskylder kommentar om pengestærke kunder",
       "source": "DR",
@@ -48,6 +59,17 @@
       "publishedAt": "2026-12-30T19:00:00Z",
       "preview": {
         "file": "f40579de5a1a2fe76c4ec7f6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Hvorfor får nogle mennesker skader på skulderens sener? Genetiske forskelle kan være en vigtig del af svaret",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/krop-sundhed/hvorfor-faar-nogle-mennesker-skader-paa-skulderens-sener-genetiske-forskelle-kan-vaere-en-vigtig-del-af-svaret/",
+      "publishedAt": "2026-12-30T16:50:00Z",
+      "preview": {
+        "file": "636a960cdfda92ec9a0e1977.jpg",
         "source": "og"
       }
     },
@@ -92,28 +114,6 @@
       "publishedAt": "2026-12-30T07:18:00Z",
       "preview": {
         "file": "65614eee610d8ce4905fff15.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Synspunkt: Hvad cyberpakken mangler: Danmarks cybersikkerhed stopper ikke ved statens ressortgrænser",
-      "source": "Version2",
-      "url": "https://www.version2.dk/holdning/hvad-cyberpakken-mangler-danmarks-cybersikkerhed-stopper-ikke-ved-statens-ressortgraenser",
-      "publishedAt": "2026-12-30T05:00:00Z",
-      "preview": {
-        "file": "0406ac39ca4b55818c5261b0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Sådan dropper du dit nytårsforsæt med god samvittighed",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/kultur-samfund/saadan-dropper-du-dit-nytaarsforsaet-med-god-samvittighed/",
-      "publishedAt": "2026-12-30T03:30:00Z",
-      "preview": {
-        "file": "aeae5a934b52f6edca2375a5.jpg",
         "source": "og"
       }
     },

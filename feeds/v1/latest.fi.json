@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "fi",
-  "updatedAt": "2026-12-30T22:10:36Z",
-  "checkedAt": "2026-12-30T22:10:36Z",
+  "updatedAt": "2026-12-31T02:48:04Z",
+  "checkedAt": "2026-12-31T02:48:04Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Manchester United teki lisää eroa putoamisviivaan, Arsenal kasvatti sarjajohtoaan",
+      "source": "Yle Urheilu",
+      "url": "https://yle.fi/a/74-20264569?origin=rss",
+      "publishedAt": "2026-12-30T22:27:28Z",
+      "preview": {
+        "file": "48a9c0389471089a4018eff2.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Tampa Bay Lightning hyllytti Nikita Kutšerovin ilman palkkaa",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-30T19:41:38Z",
       "preview": {
         "file": "5133a6faa1a3da3dc500a0ec.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Lukko kukisti SaiPan SM-liigan huippuottelussa – Jokerit vaikeuksien kautta voittoon Kouvolassa",
-      "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20264563?origin=rss",
-      "publishedAt": "2026-12-30T19:13:58Z",
-      "preview": {
-        "file": "823ad8aa06f96ac6d74111a2.jpg",
         "source": "og"
       }
     },

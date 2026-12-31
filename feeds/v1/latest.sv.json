@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-30T22:11:51Z",
-  "checkedAt": "2026-12-30T22:11:51Z",
+  "updatedAt": "2026-12-31T02:48:55Z",
+  "checkedAt": "2026-12-31T02:48:55Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Rally-VM 2027: Oliver Solbergs jakt på VM-guldet",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/rally/rally-vm-2027-oliver-solbergs-jakt-pa-vm-guldet",
+      "publishedAt": "2026-12-31T00:09:14Z",
+      "preview": {
+        "file": "3d41a328a84fa30550348be8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "EM-kval: Sveriges väg till EM i fotboll 2028",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/fotboll/em-kval-sveriges-vag-till-em-i-fotboll-2028",
+      "publishedAt": "2026-12-30T22:39:54Z",
+      "preview": {
+        "file": "3c9715268e4435151ebb7ffc.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Strauss Mann rök ihop med Björklöven-fansen: ”Gay-gester”",
@@ -23,28 +45,6 @@
       "publishedAt": "2026-12-30T21:35:53Z",
       "preview": {
         "file": "cf3f7e49c1a80744fe31d1c9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Skellefteå vann rivalmötet med Björklöven – efter Nilséns drömdebut",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/skelleftea-vann-rivalmotet-med-bjorkloven-efter-nilsens-dromdebut",
-      "publishedAt": "2026-12-30T20:32:21Z",
-      "preview": {
-        "file": "822837d6a5eba41f3a049599.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Djurgården vann – efter omdiskuterad utvisning",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/djurgarden-vann-trots-omdiskuterad-utvisning",
-      "publishedAt": "2026-12-30T20:26:02Z",
-      "preview": {
-        "file": "f53d056025206916756ce7f4.jpg",
         "source": "og"
       }
     },

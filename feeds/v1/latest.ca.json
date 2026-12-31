@@ -1,8 +1,8 @@
 {
   "version": 1,
   "language": "ca",
-  "updatedAt": "2026-12-30T22:10:22Z",
-  "checkedAt": "2026-12-30T22:10:22Z",
+  "updatedAt": "2026-12-31T02:47:47Z",
+  "checkedAt": "2026-12-31T02:47:47Z",
   "items": [
     {
       "topic": "culture",
@@ -17,23 +17,23 @@
     },
     {
       "topic": "culture",
+      "title": "Les organitzacions agràries tanquen files al voltant de la DO Cava",
+      "source": "VilaWeb",
+      "url": "https://www.vilaweb.cat/noticies/les-organitzacions-agraries-tanquen-files-al-voltant-de-la-do-cava/",
+      "publishedAt": "2026-12-30T20:40:31Z",
+      "preview": {
+        "file": "c81da2ba5f47191e0fae2ce0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
       "title": "Els països bàltics i Ucraïna es neguen a emetre el concert de Cap d’Any de Viena per l’elecció d’un director rus",
       "source": "VilaWeb",
       "url": "https://www.vilaweb.cat/noticies/els-paisos-baltics-i-ucraina-es-neguen-a-emetre-el-concert-de-cap-dany-de-viena-per-leleccio-dun-director-rus/",
       "publishedAt": "2026-12-30T20:38:07Z",
       "preview": {
         "file": "85ad4f04536a8e48edba76e3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Junts denuncia que la residència Narrar Barcelona es va anunciar sense cap expedient administratiu",
-      "source": "VilaWeb",
-      "url": "https://www.vilaweb.cat/noticies/junts-denuncia-residencia-narrar-barcelona-expedient-administratiu/",
-      "publishedAt": "2026-12-30T19:06:13Z",
-      "preview": {
-        "file": "ebe16098296bbc54b9c89ff8.jpg",
         "source": "og"
       }
     },

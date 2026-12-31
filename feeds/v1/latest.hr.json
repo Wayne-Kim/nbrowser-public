@@ -1,39 +1,39 @@
 {
   "version": 1,
   "language": "hr",
-  "updatedAt": "2026-12-30T22:10:42Z",
-  "checkedAt": "2026-12-30T22:10:42Z",
+  "updatedAt": "2026-12-31T02:48:09Z",
+  "checkedAt": "2026-12-31T02:48:09Z",
   "items": [
     {
       "topic": "sports",
-      "title": "UŽIVO Liverpool gubio 2:0 pa preokrenuo golom zaboravljenog asa",
+      "title": "Josip Iličić osvojio veteransku Kutiju šibica",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/josip-ilicic-osvojio-veteransku-kutiju-sibica/2874528.aspx",
+      "publishedAt": "2026-12-30T22:53:51Z",
+      "preview": {
+        "file": "3c6e93fdc868bfe8011ca63f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Šarić s Efesom razbio Barcelonu u Euroligi",
+      "source": "Index.hr",
+      "url": "https://www.index.hr/sport/clanak/saric-s-efesom-razbio-barcelonu-u-euroligi/2874525.aspx",
+      "publishedAt": "2026-12-30T22:38:54Z",
+      "preview": {
+        "file": "34b5d62fd1468f59b3ff33ec.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "VIDEO Liverpool gubio 2:0 pa zabio pet komada. Arsenal na +6, United se budi",
       "source": "Index.hr",
       "url": "https://www.index.hr/sport/clanak/od-2030-spektakl-premier-lige-igraju-arsenal-united-liverpool-i-chelsea/2874441.aspx",
-      "publishedAt": "2026-12-30T22:01:00Z",
+      "publishedAt": "2026-12-30T22:18:00Z",
       "preview": {
         "file": "a6acabcd88438f1724daac9a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Arsenalu ovo nije uspjelo u 140 godina postojanja",
-      "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/arsenalu-ovo-nije-uspjelo-u-140-godina-postojanja/2874518.aspx",
-      "publishedAt": "2026-12-30T21:59:58Z",
-      "preview": {
-        "file": "82ebeba0a03fdbffb9ae6d40.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "KHL Sisak u golijadi srušio lidera Alpske lige",
-      "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/khl-sisak-u-golijadi-srusio-lidera-alpske-lige/2874517.aspx",
-      "publishedAt": "2026-12-30T21:50:21Z",
-      "preview": {
-        "file": "2faf7663e29f7c82ccc09e27.jpg",
         "source": "og"
       }
     },

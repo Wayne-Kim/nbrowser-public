@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "de",
-  "updatedAt": "2026-12-30T22:09:02Z",
-  "checkedAt": "2026-12-30T22:09:02Z",
+  "updatedAt": "2026-12-31T02:47:04Z",
+  "checkedAt": "2026-12-31T02:47:04Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Elon Musk hat offenbar Zugang zu Anthropic-KI bei SpaceX und Tesla kurzzeitig gekappt",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/netzwelt/elon-musk-hat-offenbar-zugang-zu-anthropic-ki-bei-spacex-und-tesla-kurzzeitig-gekappt-a-a1e97bf7-7a52-48c6-8074-1c112756d2db",
+      "publishedAt": "2026-12-30T22:26:00Z",
+      "preview": {
+        "file": "22e4597310f6a5aaeb7196f6.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Alexander Zverev verliert Spiel um Platz drei beim »Six Kings Slam«",
@@ -39,7 +50,7 @@
     },
     {
       "topic": "culture",
-      "title": "Schauspielerin Gudrun Ritter ist tot",
+      "title": "Gudrun Ritter: Schauspielerin ist tot",
       "source": "DER SPIEGEL",
       "url": "https://www.spiegel.de/kultur/schauspielerin-gudrun-ritter-ist-tot-a-352e98a2-eabc-4e40-85f0-f50f8caf8e96",
       "publishedAt": "2026-12-30T17:09:00Z",
@@ -104,17 +115,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "Frankreich laut Premierminister von beispielloser Welle von Cyberangriffen betroffen",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee",
-      "publishedAt": "2026-12-30T14:51:00Z",
-      "preview": {
-        "file": "0fa6f83af0e759aa54f0dad5.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "FC Santos: Teamkollege von Neymar bei Bootsunglück mit Familie gestorben",
       "source": "DER SPIEGEL",
@@ -171,23 +171,23 @@
     },
     {
       "topic": "travel",
-      "title": "Winterwandern: Fünf Routen für ein verlängertes Wochenende im Schnee",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2",
-      "publishedAt": "2026-12-19T04:30:00Z",
-      "preview": {
-        "file": "282e7353572f7faa1677bb62.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
       "title": "Weihnachtsgeschenke: Acht Reise-Bücher für Fernweh unter 50 Euro",
       "source": "DER SPIEGEL",
       "url": "https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro-a-21775c2e-81bb-4592-8505-9412e6f5e07a",
       "publishedAt": "2026-12-19T04:30:00Z",
       "preview": {
         "file": "fdb3eb06634d1dd90f314c86.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Winterwandern: Fünf Routen für ein verlängertes Wochenende im Schnee",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2",
+      "publishedAt": "2026-12-19T04:30:00Z",
+      "preview": {
+        "file": "282e7353572f7faa1677bb62.jpg",
         "source": "og"
       }
     },

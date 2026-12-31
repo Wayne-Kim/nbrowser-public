@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "ta",
-  "updatedAt": "2026-12-30T11:58:42Z",
-  "checkedAt": "2026-12-30T22:11:54Z",
+  "updatedAt": "2026-12-31T02:48:56Z",
+  "checkedAt": "2026-12-31T02:48:56Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "ஜன.1 முதல் புது ரூல்! பேங்க் கஸ்டமர்களுக்கு ரூ.25,000 இழப்பீடு! எப்படி பெறலாம்?",
+      "source": "கிஸ்பாட்",
+      "url": "https://tamil.gizbot.com/news/new-rbi-rules-from-january-1-2027-bank-customers-must-know-this-rs-25000-compensation-process-tamil-075089.html",
+      "publishedAt": "2026-12-31T01:27:20Z",
+      "preview": {
+        "file": "6191531c1562abab430c541f.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "ஜனவரி 31-க்கு கெடு.. வாட்ஸ்அப் யூசர்களுக்கு வரப்போகும் புதிய வெரிஃபிகேஷன்.. ஆதார் கார்டு கட்டாயமா?",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-30T09:11:18Z",
       "preview": {
         "file": "6c0f8b5e560f9edfeb5deed8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "ரூ.17,499 விலையில் இப்படிவொரு மாடலா? 6500mAh பேட்டரி, 120Hz டிஸ்பிளேவுடன் விவோ 5ஜி போன்!",
-      "source": "கிஸ்பாட்",
-      "url": "https://tamil.gizbot.com/mobile/vivo-t6-lite-5g-india-price-leaked-at-rs-17499-january-5-launch-tipped-expected-specifications-075083.html",
-      "publishedAt": "2026-12-30T07:47:43Z",
-      "preview": {
-        "file": "bcbe8ce1b72ebb969bd72758.jpg",
         "source": "og"
       }
     },

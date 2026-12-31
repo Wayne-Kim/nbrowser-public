@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "ja",
-  "updatedAt": "2026-12-30T22:08:49Z",
-  "checkedAt": "2026-12-30T22:08:49Z",
+  "updatedAt": "2026-12-31T02:46:53Z",
+  "checkedAt": "2026-12-31T02:46:53Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "水筒は思い切って極少サイズ。「重いから置いていこ」が一切なくなった",
+      "source": "ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/hydroflask-microhydro-bestbuy-review/",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "preview": {
+        "file": "c3a6c620f8e4f422c91c829b.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "どうした、Nothing…シースルーでなく光らないPhone (4c)",
@@ -85,17 +96,6 @@
       "publishedAt": "2026-12-30T13:00:00Z",
       "preview": {
         "file": "f5ac7bd3c0b1081986c64fec.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "アプリも、アカウント登録も不要。URLを開いてヒューマノイドをつつき放題です",
-      "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2612-highlanders-humanoid-browser-demo/",
-      "publishedAt": "2026-12-30T12:30:00Z",
-      "preview": {
-        "file": "ee95a686057f08864889115a.jpg",
         "source": "og"
       }
     },
