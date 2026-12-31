@@ -1,39 +1,50 @@
 {
   "version": 1,
   "language": "th",
-  "updatedAt": "2026-12-31T02:47:30Z",
-  "checkedAt": "2026-12-31T02:47:30Z",
+  "updatedAt": "2026-12-31T12:25:06Z",
+  "checkedAt": "2026-12-31T12:25:06Z",
   "items": [
     {
       "topic": "sports",
-      "title": "เก๋าวัดสด! เพชรทนง เปิดบ้านวัดแกร่ง จามิล ออสมานอฟ ศึก ONE Fight Night 51",
+      "title": "ดอร์ทมุนด์เล็งยืมฟริมปงช่วยลุ้นแชมป์ แต่ตัวนักเตะไม่อยากย้าย",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/boxing/news_6032195",
-      "publishedAt": "2026-12-31T01:00:20Z",
+      "url": "https://www.matichon.co.th/sport/footballinter/news_6032664",
+      "publishedAt": "2026-12-31T11:00:54Z",
       "preview": {
-        "file": "f64407c232a578905af18a1b.jpg",
+        "file": "4f6b00405590ceb3e0e78370.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "ลิเวอร์พูล รัว 5 เม็ด พลิกแซง แอสตัน วิลล่า 5-2 – เชลซี ฟอร์มโหด บุกเชือด อิปสวิช 4-0",
+      "title": "ออมสินนั่งสำรอง ซอลต์ เลก คว้าชัย 3-1 เซต วอลเลย์บอลลีกวัน สหรัฐ",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6032210",
-      "publishedAt": "2026-12-30T22:38:52Z",
+      "url": "https://www.matichon.co.th/sport/sport-inter/news_6032734",
+      "publishedAt": "2026-12-31T09:00:16Z",
       "preview": {
-        "file": "c2d14a926e2fabb178271500.jpg",
+        "file": "6a0fe5916148749cf25d413f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "อาร์เซน่อล บุกอัด ฟูแล่ม คาบ้าน 2-0 ยืนจ่าฝูงทิ้งห่าง แมนฯ ซิตี้ 6 แต้ม",
+      "title": "เสธ.หมึก เตรียมจัด ทัวร์ ออฟ ไทยแลนด์ 2027 อย่างยิ่งใหญ่ พร้อมจัดทัพรายการนานาชาติให้นักปั่นไทยล่าแต้มโอลิมปิก 2028",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6032207",
-      "publishedAt": "2026-12-30T21:45:44Z",
+      "url": "https://www.matichon.co.th/sport/thai-sport/news_6032713",
+      "publishedAt": "2026-12-31T08:10:58Z",
       "preview": {
-        "file": "3533bbc37823ddd9f1c88bc5.jpg",
+        "file": "6cd383ee6462ba3e9b9ead45.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "เบบี้โจลี่สตาร์ ออกละคร Roblox เรื่องใหม่ “อเวนเจอร์ ดูมดา” เรียกเสียงฮาระดับโลกาวินาศ รับชมได้แล้วตอนนี้",
+      "source": "GamingDose",
+      "url": "https://www.gamingdose.com/news/%e0%b9%80%e0%b8%9a%e0%b8%9a%e0%b8%b5%e0%b9%89%e0%b9%82%e0%b8%88%e0%b8%a5%e0%b8%b5%e0%b9%88%e0%b8%aa%e0%b8%95%e0%b8%b2%e0%b8%a3%e0%b9%8c-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%a5%e0%b8%b0%e0%b8%84%e0%b8%a3/",
+      "publishedAt": "2026-12-31T06:51:34Z",
+      "preview": {
+        "file": "36881ba75ce5c8ad6ff2fcf5.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-30T15:59:32Z",
       "preview": {
         "file": "c530b0f86d9065ad40aaf47f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "นักแสดงตัวละคร Kordell Grant ใน GTA VI มองว่า การเล่นเกมเป็นการเสียเวลา ซึ่งดันเข้ากับตัวละครซะงั้น",
-      "source": "GamingDose",
-      "url": "https://www.gamingdose.com/news/michael-jai-white-gaming-wasted-time/",
-      "publishedAt": "2026-12-30T15:03:08Z",
-      "preview": {
-        "file": "6550dba1a71668b2994b1397.jpg",
         "source": "og"
       }
     },

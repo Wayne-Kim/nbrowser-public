@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "id",
-  "updatedAt": "2026-12-31T02:47:44Z",
-  "checkedAt": "2026-12-31T02:47:44Z",
+  "updatedAt": "2026-12-31T12:25:31Z",
+  "checkedAt": "2026-12-31T12:25:31Z",
   "items": [
+    {
+      "topic": "nature",
+      "title": "Ular Viper Ini Ahli Kamuflase di Hutan Mangrove",
+      "source": "Mongabay Indonesia",
+      "url": "https://mongabay.co.id/2026/12/31/ular-viper-ini-ahli-kamuflase-di-hutan-mangrove/",
+      "publishedAt": "2026-12-31T08:15:19Z",
+      "preview": {
+        "file": "57420abf5a09979205b8423d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Saat Musim Kawin, Katak Betina Pura-pura Mati Hindari Jantan",
+      "source": "Mongabay Indonesia",
+      "url": "https://mongabay.co.id/2026/12/31/saat-musim-kawin-katak-betina-pura-pura-mati-hindari-jantan/",
+      "publishedAt": "2026-12-31T06:55:40Z",
+      "preview": {
+        "file": "3474ae7371d6b91111262b0d.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "nature",
       "title": "Misteri Seabad Terjawab: Marozi, Kucing Besar Bertotol yang Mirip Macan Tutul Ternyata Seekor Singa",
@@ -12,28 +34,6 @@
       "publishedAt": "2026-12-31T00:50:51Z",
       "preview": {
         "file": "edc4ef6d07a284601b4d1435.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Menyelisik Remedi APRIL Group",
-      "source": "Mongabay Indonesia",
-      "url": "https://mongabay.co.id/2026/12/30/menyelisik-remedi-april-group/",
-      "publishedAt": "2026-12-30T23:45:28Z",
-      "preview": {
-        "file": "381e1ab27e0f7e6d6b629b0c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Krisis Air Bersih Bebani Anak Perempuan di Sumba Tengah",
-      "source": "Mongabay Indonesia",
-      "url": "https://mongabay.co.id/2026/12/30/krisis-air-bersih-bebani-anak-perempuan-di-sumba-tengah/",
-      "publishedAt": "2026-12-30T22:52:55Z",
-      "preview": {
-        "file": "2d58ee4ab95d4c9024d50c22.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "nb",
-  "updatedAt": "2026-12-31T02:48:34Z",
-  "checkedAt": "2026-12-31T02:48:34Z",
+  "updatedAt": "2026-12-31T12:26:20Z",
+  "checkedAt": "2026-12-31T12:26:20Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Ordbøkene har fått nok av KI",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/it-bransjen/ordbokene-har-fatt-nok-av-ki/7192264",
+      "publishedAt": "2026-12-31T04:00:00Z",
+      "preview": {
+        "file": "ed421e13f5f88c60cf9262b6.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Professor: – Mange i Silicon Valley er i en slags KI-psykose",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-30T12:55:34Z",
       "preview": {
         "file": "3842b879e698292b9bc50368.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Data om Claude-bruker ble samlet inn via en skjult modul",
-      "source": "Digi.no",
-      "url": "https://www.digi.no/kunstig-intelligens/data-om-claude-bruker-ble-samlet-inn-via-en-skjult-modul/7198595",
-      "publishedAt": "2026-12-30T11:12:48Z",
-      "preview": {
-        "file": "59c98e946210b6e1d9ddf312.jpg",
         "source": "og"
       }
     },

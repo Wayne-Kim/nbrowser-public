@@ -1,138 +1,149 @@
 {
   "version": 1,
   "language": "vi",
-  "updatedAt": "2026-12-31T02:47:34Z",
-  "checkedAt": "2026-12-31T02:47:34Z",
+  "updatedAt": "2026-12-31T12:25:10Z",
+  "checkedAt": "2026-12-31T12:25:10Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Thái Sơn Nam TP.HCM nhận Cúp vô địch futsal nữ quốc gia",
+      "title": "Xuân Son đi Nghệ An, có thể sớm đá cho Công An Nhân Dân ở Cúp quốc gia",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/thai-son-nam-tphcm-nhan-cup-vo-dich-futsal-nu-quoc-gia-10026123107442755.htm",
-      "publishedAt": "2026-12-31T01:27:00Z",
+      "url": "https://tuoitre.vn/xuan-son-di-nghe-an-co-the-som-da-cho-cong-an-nhan-dan-o-cup-quoc-gia-100261231174813998.htm",
+      "publishedAt": "2026-12-31T11:26:00Z",
       "preview": {
-        "file": "3a8c66ae6b9b2ceabeebfc69.jpg",
+        "file": "c9382ee7d59dc7d0bc3cb0c4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Sẽ có đêm tưởng niệm nhạc sĩ Phạm Tuyên sau khi ông qua đời",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/se-co-dem-tuong-niem-nhac-si-pham-tuyen-sau-khi-ong-qua-doi-100261231180933058.htm",
+      "publishedAt": "2026-12-31T11:19:00Z",
+      "preview": {
+        "file": "54e6301477798c7629d1f117.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Nhiều khu 'đất vàng', 'đất kim cương' ở trung tâm Đà Nẵng được chuyển làm công viên",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/nhieu-khu-dat-vang-dat-kim-cuong-o-trung-tam-da-nang-duoc-chuyen-lam-cong-vien-100261231162735911.htm",
+      "publishedAt": "2026-12-31T10:41:00Z",
+      "preview": {
+        "file": "2f7a6a8a289bf4dc8a325017.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Năm 2026 rực rỡ của Fabian Ruiz",
+      "title": "Dấu ấn lịch sử của esports Việt Nam trong năm 2026",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nam-2026-ruc-ro-cua-fabian-ruiz-100261231072454058.htm",
-      "publishedAt": "2026-12-31T00:50:00Z",
+      "url": "https://tuoitre.vn/dau-an-lich-su-cua-esports-viet-nam-trong-nam-2026-100261231170852194.htm",
+      "publishedAt": "2026-12-31T10:24:00Z",
       "preview": {
-        "file": "e60201f448490c14b5b01548.jpg",
+        "file": "3709bf302a29bd191b95cdd3.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "Đắk Lắk tổ chức lễ chào cờ, đón ánh sáng đầu năm tại Mũi Đại Lãnh",
+      "title": "Phong Nha - Kẻ Bàng vào top 10 điểm du lịch mạo hiểm hàng đầu thế giới",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/dak-lak-to-chuc-le-chao-co-don-anh-sang-dau-nam-tai-mui-dai-lanh-100261231013904309.htm",
-      "publishedAt": "2026-12-31T00:46:00Z",
+      "url": "https://tuoitre.vn/phong-nha-ke-bang-vao-top-10-diem-du-lich-mao-hiem-hang-dau-the-gioi-100261231155945511.htm",
+      "publishedAt": "2026-12-31T09:59:00Z",
       "preview": {
-        "file": "4894b771e6871018a6ccd6b7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Lịch trình, chuỗi sự kiện giao thừa Đà Nẵng 2027 tối 31-12",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/lich-trinh-chuoi-su-kien-giao-thua-da-nang-2027-toi-31-12-100261231064516951.htm",
-      "publishedAt": "2026-12-31T00:45:00Z",
-      "preview": {
-        "file": "5e2d094cf09f5d396c1a87b1.jpg",
+        "file": "0f4364431b8e560295b37e07.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Bảng xếp hạng Ngoại hạng Anh sau vòng 18: Man United đứng thứ 15",
+      "title": "Đình Bắc, Lê Giang Patrik đua Quả bóng vàng: Thước đo nào cho giá trị thực?",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/bang-xep-hang-ngoai-hang-anh-sau-vong-18-man-united-dung-thu-15-100261231071923275.htm",
-      "publishedAt": "2026-12-31T00:34:00Z",
+      "url": "https://tuoitre.vn/dinh-bac-le-giang-patrik-dua-qua-bong-vang-thuoc-do-nao-cho-gia-tri-thuc-100261231154638962.htm",
+      "publishedAt": "2026-12-31T09:24:00Z",
       "preview": {
-        "file": "356ac836c8bcf03644ffe28a.jpg",
+        "file": "f19a969ed1f8bb76f47af91a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Một năm thế giới toán học chao đảo vì AI: Hàng trăm bài toán khó được giải, nhà toán học bật khóc",
+      "title": "Sàn tài sản mã hóa đầu tiên được cấp phép tại Việt Nam vận hành từ ngày 5-1-2027",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/mot-nam-the-gioi-toan-hoc-chao-dao-vi-ai-hang-tram-bai-toan-kho-duoc-giai-nha-toan-hoc-bat-khoc-100261230104201302.htm",
-      "publishedAt": "2026-12-31T00:19:00Z",
+      "url": "https://tuoitre.vn/san-tai-san-ma-hoa-dau-tien-duoc-cap-phep-tai-viet-nam-van-hanh-tu-ngay-5-1-2027-10026123115520902.htm",
+      "publishedAt": "2026-12-31T09:03:00Z",
       "preview": {
-        "file": "05293ea438406aa8613c2b51.jpg",
+        "file": "8b06fa1d46d60d69144f33dc.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Thế giới ăn gì để cầu may mắn trong dịp năm mới?",
+      "title": "Cấm toàn bộ xe trên nhiều phố trung tâm Hà Nội để phục vụ chương trình đón năm mới 2027",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/the-gioi-an-gi-de-cau-may-man-trong-dip-nam-moi-100261230100353311.htm",
-      "publishedAt": "2026-12-30T23:51:00Z",
+      "url": "https://tuoitre.vn/cam-toan-bo-xe-tren-nhieu-pho-trung-tam-ha-noi-de-phuc-vu-chuong-trinh-don-nam-moi-2027-100261231154353693.htm",
+      "publishedAt": "2026-12-31T08:59:00Z",
       "preview": {
-        "file": "ecec02ed21df09d0cf50bc9d.jpg",
+        "file": "67f89bcefdc2e973f68fbf28.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Pin dự phòng bốc cháy, khói mù mịt khoang máy bay Mỹ",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/pin-du-phong-boc-chay-khoi-mu-mit-khoang-may-bay-my-100261231140348352.htm",
+      "publishedAt": "2026-12-31T08:49:00Z",
+      "preview": {
+        "file": "3cf0f45308435e8ca163d39d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "Người trẻ mách nhau những điểm ngắm pháo hoa đẹp đêm nay",
+      "title": "Cứu nữ du khách 68 tuổi bị dòng RIP cuốn ra xa bờ biển Nha Trang",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nguoi-tre-mach-nhau-nhung-diem-ngam-phao-hoa-dep-dem-nay-100261230220701396.htm",
-      "publishedAt": "2026-12-30T23:45:00Z",
+      "url": "https://tuoitre.vn/cuu-nu-du-khach-68-tuoi-bi-dong-rip-cuon-ra-xa-bo-bien-nha-trang-10026123114504503.htm",
+      "publishedAt": "2026-12-31T08:31:00Z",
       "preview": {
-        "file": "e3d8691870c785b4b72c0f57.jpg",
+        "file": "6e161050ceebddfa73451cd7.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Độc giả Tuổi Trẻ mong chờ điều gì ở Giai phẩm Xuân 2027?",
+      "title": "Lời cảm ơn từ Ban tổ chức Ngày của Phở 2026",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/doc-gia-tuoi-tre-mong-cho-dieu-gi-o-giai-pham-xuan-2027-100261230144415548.htm",
-      "publishedAt": "2026-12-30T22:00:00Z",
+      "url": "https://tuoitre.vn/loi-cam-on-tu-ban-to-chuc-ngay-cua-pho-2026-10026123114403056.htm",
+      "publishedAt": "2026-12-31T08:15:00Z",
       "preview": {
-        "file": "91102eeb230cf7f8330c3b4f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Có những điều mùa xuân muốn giữ lại",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/co-nhung-dieu-mua-xuan-muon-giu-lai-10026123014530646.htm",
-      "publishedAt": "2026-12-30T12:39:00Z",
-      "preview": {
-        "file": "de95e288be084481add917ac.jpg",
+        "file": "93671c35c4254ff9948b4c1b.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Lần đầu tiên 5 'ông trùm' AI ra điều trần trước Quốc hội Mỹ",
+      "title": "SpaceX bị tố 'mượn' AI đối thủ huấn luyện Grok, tỉ phú Elon Musk phản pháo gì?",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/lan-dau-tien-5-ong-trum-ai-ra-dieu-tran-truoc-quoc-hoi-my-100261230154345949.htm",
-      "publishedAt": "2026-12-30T10:07:00Z",
+      "url": "https://tuoitre.vn/spacex-bi-to-muon-ai-doi-thu-huan-luyen-grok-ti-phu-elon-musk-phan-phao-gi-100261231133545407.htm",
+      "publishedAt": "2026-12-31T07:06:00Z",
       "preview": {
-        "file": "f642690119942f1edf0d54c5.jpg",
+        "file": "be5bd3a4325d6765b4c71f71.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "technology",
-      "title": "Giám đốc AI của Meta phải xin lỗi vì gọi con người là ‘những kẻ đần độn’",
+      "topic": "science",
+      "title": "Thụy Điển phát triển vắc xin chống vi khuẩn HP, mở hướng ngăn ung thư dạ dày",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/giam-doc-ai-cua-meta-phai-xin-loi-vi-goi-con-nguoi-la-nhung-ke-dan-don-100261230162016911.htm",
-      "publishedAt": "2026-12-30T10:00:00Z",
+      "url": "https://tuoitre.vn/thuy-dien-phat-trien-vac-xin-chong-vi-khuan-hp-mo-huong-ngan-ung-thu-da-day-100261231102618039.htm",
+      "publishedAt": "2026-12-31T03:59:00Z",
       "preview": {
-        "file": "3696fe8c08e6671def5d1472.jpg",
+        "file": "309ab9bbcb39043a0768e5c9.jpg",
         "source": "og"
       }
     },
@@ -155,17 +166,6 @@
       "publishedAt": "2026-12-30T03:36:00Z",
       "preview": {
         "file": "94e9cdfee28486488d6d36d2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "ISS hoàn tất sửa chữa hệ thống làm mát sau 3 chuyến đi bộ ngoài không gian",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/iss-hoan-tat-sua-chua-he-thong-lam-mat-sau-3-chuyen-di-bo-ngoai-khong-gian-100261230071630824.htm",
-      "publishedAt": "2026-12-30T00:50:00Z",
-      "preview": {
-        "file": "5c6863ed02bd4da166ef1a81.jpg",
         "source": "og"
       }
     },

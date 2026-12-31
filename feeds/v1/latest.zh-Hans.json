@@ -1,68 +1,72 @@
 {
   "version": 1,
   "language": "zh-Hans",
-  "updatedAt": "2026-12-31T02:46:56Z",
-  "checkedAt": "2026-12-31T02:46:56Z",
+  "updatedAt": "2026-12-31T12:24:17Z",
+  "checkedAt": "2026-12-31T12:24:17Z",
   "items": [
     {
       "topic": "technology",
-      "title": "思特威推出 6800 万像素 1:1 方形手机 CMOS 传感器，明年 Q2 量产",
+      "title": "韩国 2 公斤两轮月球车明年奔月，冲击该国首次月面行驶",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/050/148.htm",
-      "publishedAt": "2026-12-31T02:36:09Z",
+      "url": "https://www.ithome.com/1/050/632.htm",
+      "publishedAt": "2026-12-31T12:03:21Z",
       "preview": {
-        "file": "e00ffa0a131ea68cbc66dacc.jpg",
-        "source": "article"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "新《X战警》会有牌皇和野兽，但应该会换演员",
-      "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/xzjmovie/65058/xin-xzhan-jing-hui-you-pai-huang-he-ye-shou-dan-ying-gai-hui-huan-yan-yuan",
-      "publishedAt": "2026-12-31T02:35:19Z",
-      "preview": {
-        "file": "d9784b1699852fae029f05ea.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "消息称 LG Display 计划 2027Q4 推出 26.5\" QHD 750Hz WOLED 显示器面板",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/050/147.htm",
-      "publishedAt": "2026-12-31T02:23:33Z",
-      "preview": {
-        "file": "0e6f60bc7d2f10d2d6508fe7.jpg",
+        "file": "a7c048624966cf7f1ef637fa.jpg",
         "source": "article"
       }
     },
     {
       "topic": "technology",
-      "title": "卢伟冰发文告别 2026：明年内存还要涨，Q3 是从业以来最难一季",
+      "title": "让索尼 PS Portal 变身安卓掌机：搭载高通骁龙 680 + 4GB 内存，开发者成功刷入 Android 15",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/050/145.htm",
-      "publishedAt": "2026-12-31T02:22:25Z"
+      "url": "https://www.ithome.com/1/050/621.htm",
+      "publishedAt": "2026-12-31T12:00:22Z",
+      "preview": {
+        "file": "c82970089b59bf27f88047c4.jpg",
+        "source": "article"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "原“死了么”App 团队完成近 1000 万融资，估值 2 亿元",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/050/620.htm",
+      "publishedAt": "2026-12-31T11:49:53Z",
+      "preview": {
+        "file": "65d5b534372968646d38f329.jpg",
+        "source": "article"
+      }
     },
     {
       "topic": "games",
-      "title": "2027年首批PlayStation Plus游戏确认",
+      "title": "《妖骰奇谭》CG预告：大圣收徒",
       "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/playstation-plus/65056/2027nian-shou-pi-playstation-plusyou-xi-que-ren",
-      "publishedAt": "2026-12-31T02:22:14Z",
+      "url": "https://www.ign.com.cn/topic/65051/yao-tou-qi-tan-cgyu-gao-da-sheng-shou-tu",
+      "publishedAt": "2026-12-31T06:00:21Z",
       "preview": {
-        "file": "645d14989090fa08ddd1c992.jpg",
+        "file": "eb4c4df70a31060309aa5f45.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "俄罗斯将开发商4A Games列为“不受欢迎”组织",
+      "title": "未上映版《神奇四侠》的毁灭博士演员呼吁发行该片",
       "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/metro-2039/65055/e-luo-si-jiang-kai-fa-shang-4a-gameslie-wei-bu-shou-huan-ying-zu-zhi",
-      "publishedAt": "2026-12-31T02:10:06Z",
+      "url": "https://www.ign.com.cn/fu-chou-zhe-lian-meng-5hui-mie-zhi-ri/65067/wei-shang-ying-ban-shen-qi-si-xia-de-hui-mie-bo-shi-yan-yuan-hu-xu-fa-xing-gai-pian",
+      "publishedAt": "2026-12-31T03:14:47Z",
       "preview": {
-        "file": "e0f678167cc75fc69189208b.jpg",
+        "file": "02bed8c632f70760d6e9bf1e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "据报德普将回归《加勒比海盗6》,但不是主角",
+      "source": "IGN 中国",
+      "url": "https://www.ign.com.cn/pirates-of-the-caribbean-5/65066/ju-bao-de-pu-jiang-hui-gui-jia-le-bi-hai-dao-6-dan-bu-shi-zhu-jiao",
+      "publishedAt": "2026-12-31T02:48:06Z",
+      "preview": {
+        "file": "e7e3926b9598e5c6d048ef7c.jpg",
         "source": "og"
       }
     },

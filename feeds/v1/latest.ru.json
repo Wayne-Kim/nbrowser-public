@@ -1,50 +1,61 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2026-12-31T02:47:22Z",
-  "checkedAt": "2026-12-31T02:47:22Z",
+  "updatedAt": "2026-12-31T12:24:57Z",
+  "checkedAt": "2026-12-31T12:24:57Z",
   "items": [
     {
       "topic": "technology",
-      "title": "В Китае построили ветряную турбину мощностью 25 МВт, которая выдерживает тайфуны 17-й категории",
+      "title": "Это сердце видеокарт Radeon нового поколения. В драйвере Alpha Trion обнаружили упоминание трёх конфигураций GPU AT2",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/31/v-kitae-postroili-vetrianuiu-turbinu-moshhnostiu-25-mvt-kotoraia-vyderzivaet-taifuny-17-i-kategorii.html",
-      "publishedAt": "2026-12-31T02:42:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/31/eto-serdce-videokart-radeon-novogo-pokoleniia-v-draivere-alpha-trion-obnaruzili-upominanie-trex-konfiguracii-gpu-at2.html",
+      "publishedAt": "2026-12-31T12:15:00Z",
       "preview": {
-        "file": "169bff4617424e0c5d2d7e84.jpg",
+        "file": "edba7b166da87a7056a957c6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Илон Маск анонсировал ИИ Grok 5, который превосходит существующие передовые модели",
+      "title": "С Новым, 2027 годом!",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/31/ilon-mask-anonsiroval-ii-grok-5-kotoryi-prevosxodit-sushhestvuiushhie-peredovye-modeli.html",
-      "publishedAt": "2026-12-31T02:29:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/31/s-novym-2027-godom.html",
+      "publishedAt": "2026-12-31T12:00:00Z",
       "preview": {
-        "file": "64ff6482452b1a87ea123de1.jpg",
+        "file": "d202d59911efd5b80cff562f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Компактный экран 6,39 дюйма, 7000 мАч, 66 Вт и 200 Мп. Раскрыты характеристики Huawei Nova 17 Pro и Nova 17",
+      "title": "Универсальная и открытая замена Nvidia DLSS. В Apex Neural Rendering теперь есть апскейлер, генератор кадров и реконструкция лучей",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/31/kompaktnyi-ekran-639-diuima-7000-mac-66-vt-i-200-mp-raskryty-xarakteristiki-huawei-nova-17-pro-i-nova-17.html",
-      "publishedAt": "2026-12-31T02:16:00Z",
+      "url": "https://www.ixbt.com/news/2026/12/31/universalnaia-i-otkrytaia-zamena-nvidia-dlss-v-apex-neural-rendering-teper-est-apskeiler-generator-kadrov-i-rekonstrukciia-lucei.html",
+      "publishedAt": "2026-12-31T11:47:00Z",
       "preview": {
-        "file": "e20b63829b2787e5226526e7.jpg",
+        "file": "29fe4663e159cb0a08048a5c.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Самые популярные новости, статьи и обзоры за 2026 год",
-      "source": "StopGame",
-      "url": "https://stopgame.ru/newsdata/74025/samye_populyarnye_novosti_stati_i_reviewy_za_2026_god",
-      "publishedAt": "2026-12-30T17:05:08Z",
+      "title": "Бывший глава студий PlayStation назвал «консольные войны» во многом лишь «театральщиной»",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171112/byivshij-glava-studij-playstation-nazval-konsolnyie-vojnyi-vo-mnogom-lish-teatralschinoj/",
+      "publishedAt": "2026-12-31T11:28:00Z",
       "preview": {
-        "file": "024c62c3274d8c5699c9e29c.jpg",
+        "file": "b18e47bb899ac7c32a79d139.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "1,9 млрд убийств и 82 млн смертей в статистке Assassin's Creed: Black Flag Resynced",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/74037/1_9_mlrd_ubiystv_i_82_mln_smertey_v_statistke_assassins_creed_black_flag_resynced",
+      "publishedAt": "2026-12-31T05:18:03Z",
+      "preview": {
+        "file": "8241a2c6d569b38f561aa6be.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-30T16:40:00Z",
       "preview": {
         "file": "95d2f8b88a0e99a993f601da.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Resident Evil Requiem и Subnautuca 2 среди самых успешных игр в Steam за 2026-й",
-      "source": "StopGame",
-      "url": "https://stopgame.ru/newsdata/74035/resident_evil_requiem_i_subnautuca_2_sredi_samyh_uspeshnyh_igr_v_steam_za_2026_y",
-      "publishedAt": "2026-12-30T16:01:16Z",
-      "preview": {
-        "file": "4f4119ff35d81b270c33c6ab.jpg",
         "source": "og"
       }
     },

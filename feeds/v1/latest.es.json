@@ -1,9 +1,108 @@
 {
   "version": 1,
   "language": "es",
-  "updatedAt": "2026-12-31T02:47:09Z",
-  "checkedAt": "2026-12-31T02:47:09Z",
+  "updatedAt": "2026-12-31T12:24:35Z",
+  "checkedAt": "2026-12-31T12:24:35Z",
   "items": [
+    {
+      "topic": "food",
+      "title": "Café a un euro y tiramisú a 2,50 en el corazón del barrio de Gràcia: la nueva propuesta para barceloneses",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/viajes/cafe-a-euro-tiramisu-a-2-50-corazon-barrio-gracia-nueva-propuesta-para-barceloneses",
+      "publishedAt": "2026-12-31T12:00:46Z",
+      "preview": {
+        "file": "e38f3f3ab1463a83237185d7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "\"Tratad bien a las mujeres\". Un desarrollador ha dado en GTA 6 con un ejemplo de masculinidad que le gustaría que imitasen los más jóvenes",
+      "source": "3DJuegos",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/tratad-bien-a-mujeres-desarrollador-ha-dado-gta-6-ejemplo-masculinidad-que-le-gustaria-que-imitasen-jovenes",
+      "publishedAt": "2026-12-31T11:46:51Z",
+      "preview": {
+        "file": "60612c3f9e575067c56d72b3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "El mayor fabricante de coches del mundo cierra una de sus fábricas históricas: estará parada cinco años",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/movilidad/mayor-fabricante-coches-mundo-cierra-sus-fabricas-historicas-estara-parada-cinco-anos",
+      "publishedAt": "2026-12-31T11:30:48Z",
+      "preview": {
+        "file": "8e57b3842dee92566f861174.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "150 millones de euros, tres plantas y cuatro horas de autonomía: así es el gran complejo de baterías que Sungrow prepara en Castellón",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon",
+      "publishedAt": "2026-12-31T11:00:52Z",
+      "preview": {
+        "file": "b8ed3fe5d0aba21366c9d571.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Tarta salada de maíz y tomates cherry, una receta para compartir en la mesa",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/recetas-vegetarianas/tarta-salada-maiz-tomates-cherry-receta-para-compartir-mesa",
+      "publishedAt": "2026-12-31T11:00:52Z",
+      "preview": {
+        "file": "5d94b57661c089cfb66d936b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "A 11,5 años luz de la Tierra hay una estrella emitiendo una señal de radio que no debería estar ahí: apunta a un planeta oculto",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/espacio/a-11-5-anos-luz-tierra-hay-estrella-emitiendo-senal-radio-que-no-deberia-estar-ahi-apunta-a-planeta-oculto",
+      "publishedAt": "2026-12-31T10:25:20Z",
+      "preview": {
+        "file": "340941f55edfac9154c9c6f6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "La estrategia de Dominga: financiar organizaciones que marchan a favor del proyecto minero",
+      "source": "Mongabay",
+      "url": "https://es.mongabay.com/video/2026/12/la-estrategia-de-dominga-financiar-organizaciones-que-marchan-a-favor-del-proyecto-minero/",
+      "publishedAt": "2026-12-31T10:22:22Z",
+      "preview": {
+        "file": "19b316651900a50f5b1322bf.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Jordi Cruz tiene el truco perfecto para preparar una ensaladilla rusa de bar en 15 minutos: solo con el micro y sin ollas",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/consumidores/jordi-cruz-tiene-truco-perfecto-para-preparar-ensaladilla-rusa-bar-15-minutos-solo-micro-ollas",
+      "publishedAt": "2026-12-31T10:00:52Z",
+      "preview": {
+        "file": "1bd8d2101ce19a101003b5bf.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Los fans rusos de Metro deberán ir contra su gobierno de Putin si quieren jugar a 2039. Para el Kremlin, los creadores son unos 'indeseables'",
+      "source": "3DJuegos",
+      "url": "https://www.3djuegos.com/juegos/metro-2039/noticias/metro-politico-toda-saga-esta-a-poco-estrenarse-rusia-repite-que-hizo-stalker-2",
+      "publishedAt": "2026-12-31T09:30:50Z",
+      "preview": {
+        "file": "97d8d68d46fc0edaf926ce99.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "nature",
       "title": "La protección de los océanos avanzó en 2026, pero la meta «30×30» sigue lejos, dicen expertos",
@@ -23,105 +122,6 @@
       "publishedAt": "2026-12-30T21:40:43Z",
       "preview": {
         "file": "d94667b9b316c57406456aa8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Si te gustó STALKER 2, prepárate. El shooter postapocalíptico sorprende con un nuevo tráiler y demuestra que todavía tiene historia que contar",
-      "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/juegos/stalker-2-heart-of-chernobyl/noticias/te-gusto-stalker-2-preparate-shooter-postapocaliptico-sorprende-nuevo-trailer-demuestra-que-todavia-tiene-historia-que-contar",
-      "publishedAt": "2026-12-30T20:00:49Z",
-      "preview": {
-        "file": "9d2e1c65ac25426ea274c523.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Viuda a los 27 años y en uno de los peores momentos de la historia de Europa: aún así, pasó a la historia como La Gran Dama del champán",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/enologia/viuda-a-27-anos-uno-peores-momentos-historia-europa-asi-paso-a-historia-como-gran-dama-champan-1",
-      "publishedAt": "2026-12-30T19:00:48Z",
-      "preview": {
-        "file": "bfeea927b60d84d5e35a7901.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Corea del Sur está viviendo algo que no se veía desde hacía siete décadas: un año sin una sola adopción extranjera",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/magnet/corea-sur-esta-viviendo-algo-que-no-se-veia-siete-decadas-ano-sola-adopcion-extranjera",
-      "publishedAt": "2026-12-30T19:00:47Z",
-      "preview": {
-        "file": "858ff321a524b371b85bc3a0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Bosques sagrados: albergan gran biodiversidad, pero muchos se están achicando",
-      "source": "Mongabay",
-      "url": "https://es.mongabay.com/short-article/2026/12/bosques-sagrados-albergan-gran-biodiversidad-muchos-estan-achicando/",
-      "publishedAt": "2026-12-30T19:00:32Z",
-      "preview": {
-        "file": "aa1bd11706cb073f1c34aa6a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Los metros y tranvías de cinco ciudades españolas van a consumir casi 950 GWh de electricidad en tres años. Ya sabemos quién se encargará de suministrarla",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/energia/metros-tranvias-cinco-ciudades-espanolas-van-a-consumir-casi-950-gwh-electricidad-tres-anos-sabemos-quien-se-encargara-suministrarla",
-      "publishedAt": "2026-12-30T18:30:54Z",
-      "preview": {
-        "file": "bb8ffad688af45929b33f7b9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Cuando Dreamcast se hundía, SEGA lanzó un RPG en el que tu misión era salvar a la propia SEGA",
-      "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/retro-gaming/noticias/cuando-dreamcast-se-hundia-sega-lanzo-rpg-que-tu-mision-era-salvar-a-propia-sega",
-      "publishedAt": "2026-12-30T18:30:54Z",
-      "preview": {
-        "file": "0eff707cf9488b790c7f39f2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Tartar de fuet: un aperitivo tan fácil como resultón",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/recetas-de-aperitivos/tartar-fuet-aperitivo-facil-como-resulton",
-      "publishedAt": "2026-12-30T18:00:49Z",
-      "preview": {
-        "file": "5421ea8d6b7c0b91a8381dbd.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Un pueblo de menos de 300 habitantes puede ingresar dos millones de euros gracias a un parque solar, pero hay letra pequeña",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/energia/pueblo-300-habitantes-puede-ingresar-dos-millones-euros-gracias-a-parque-solar-hay-letra-pequena",
-      "publishedAt": "2026-12-30T17:30:49Z",
-      "preview": {
-        "file": "8d0286ea1ae638be5a6cf8c9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Cuando no sé qué cenar entre fiestas siempre hago esta pasta de Jamie Oliver: está lista en 12 minutos",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/recetas-de-pasta/cuando-no-se-que-cenar-fiestas-siempre-hago-esta-pasta-jamie-oliver-esta-lista-12-minutos",
-      "publishedAt": "2026-12-30T17:00:49Z",
-      "preview": {
-        "file": "6cba9c282018cacc5df35ce0.jpg",
         "source": "og"
       }
     },

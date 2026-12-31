@@ -1,39 +1,61 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2026-12-31T02:46:59Z",
-  "checkedAt": "2026-12-31T02:46:59Z",
+  "updatedAt": "2026-12-31T12:24:25Z",
+  "checkedAt": "2026-12-31T12:24:25Z",
   "items": [
     {
       "topic": "technology",
-      "title": "記憶體漲價反噬 PC 市場，日本新品賣不動、中古電腦銷量增五成",
+      "title": "古巴下令美國外交官離境，美軍遠征海上基地艦將為撤離後盾",
       "source": "科技新報",
-      "url": "https://technews.tw/2026/12/31/japan-used-pc/",
-      "publishedAt": "2026-12-31T02:41:36Z",
+      "url": "https://technews.tw/2026/12/31/us-navys-esb-uss-williams-will-provide-options-for-the-situation-in-cuba/",
+      "publishedAt": "2026-12-31T10:13:52Z",
       "preview": {
-        "file": "c53f66aeb62ef88978e0fbbd.jpg",
+        "file": "39b1b53986943fb94bed3d88.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "微軟開發者推廣人員撰文「我受夠軟體了」，稱工程技能如今大致無用",
+      "title": "美晶片管制法將上路，路透揭中國晶片廠仰賴外國設備面臨挑戰",
       "source": "科技新報",
-      "url": "https://technews.tw/2026/12/31/a-microsoft-developer-says-engineering-skills-are-largely-useless-now/",
-      "publishedAt": "2026-12-31T02:40:03Z",
+      "url": "https://technews.tw/2026/12/31/us-chip-controls-china-foundries-foreign-equipment-challenges/",
+      "publishedAt": "2026-12-31T10:10:11Z",
       "preview": {
-        "file": "f0ce7695645b5e3604c2714b.jpg",
+        "file": "254556e4f3170ef50cd4fcb8.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "中國買家赴韓現金掃貨輝達管制 GPU，美方恐擴大列管韓企並強制追蹤晶片",
+      "title": "土耳其通知美國 S-400 已離境，重返 F-35 計畫露曙光",
       "source": "科技新報",
-      "url": "https://technews.tw/2026/12/31/south-korea-transshipping-nvidia-chips/",
-      "publishedAt": "2026-12-31T02:30:45Z",
+      "url": "https://technews.tw/2026/12/31/turkey-confirmed-its-s-400s-have-left-the-country/",
+      "publishedAt": "2026-12-31T09:22:47Z",
       "preview": {
-        "file": "4fbffd59579d3b94385fb380.jpg",
+        "file": "0a1b78033f7f6d2984bb62d9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "任天堂公開台、日年度下載版遊戲排行榜《Pokémon Pokopia》奪冠",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84321/nintendo-reveals-annual-game-download-rankings-for-taiwan-and-japan",
+      "publishedAt": "2026-12-31T07:52:07Z",
+      "preview": {
+        "file": "1f95058cc4424365c2a76e7b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "《逆水寒》新年大版本3.1.2元旦上線 推全新劇情與免費時裝 預告守夜人集結",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84320/sword-of-justicee-new-year-update-night-watchers-teaser",
+      "publishedAt": "2026-12-31T06:15:57Z",
+      "preview": {
+        "file": "532c808741040f5cdaee7c7b.jpg",
         "source": "og"
       }
     },
@@ -49,24 +71,13 @@
       }
     },
     {
-      "topic": "games",
-      "title": "2027年第一季DRAM合約價格漲幅趨緩，NAND快閃記憶體有降價趨勢",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84312/dram-contract-price-increases-to-moderate-in-1q27-and-nand-flash-prices-turn-downward",
-      "publishedAt": "2026-12-30T19:00:00Z",
+      "topic": "food",
+      "title": "餐飲品牌遇到奧客就該提告嗎？採取法律行動前必須評估的3大品牌風險",
+      "source": "食力",
+      "url": "https://www.foodnext.net/column/columnist/paper/6591222875",
+      "publishedAt": "2026-12-31T00:00:00Z",
       "preview": {
-        "file": "ffd6be0987c37987751ef679.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "三星首款1100Hz電競螢幕售NT$24900，2027年1月4日在台上市",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84311/samsung-launches-odyssey-g6-s27hg602ec-1100-hz-gaming-monitor-in-taiwan",
-      "publishedAt": "2026-12-30T18:00:00Z",
-      "preview": {
-        "file": "574b3bb9bb0ea29e28507ddc.jpg",
+        "file": "b5cff3411ba00c141df07a86.jpg",
         "source": "og"
       }
     },
@@ -78,17 +89,6 @@
       "publishedAt": "2026-12-30T00:00:00Z",
       "preview": {
         "file": "d52e9d31258ea0a623e6fdea.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "豆漿包裝掀起數字戰！蛋白質含量為何成為品牌競爭的新籌碼？",
-      "source": "食力",
-      "url": "https://www.foodnext.net/news/newstrack/paper/6231222201",
-      "publishedAt": "2026-12-30T00:00:00Z",
-      "preview": {
-        "file": "63c5fae585f581b5f8af3466.jpg",
         "source": "og"
       }
     },

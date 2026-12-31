@@ -1,39 +1,94 @@
 {
   "version": 1,
   "language": "he",
-  "updatedAt": "2026-12-31T02:47:20Z",
-  "checkedAt": "2026-12-31T02:47:20Z",
+  "updatedAt": "2026-12-31T12:24:55Z",
+  "checkedAt": "2026-12-31T12:24:55Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "לעיני 6,000 אוהדים: קורטואה נפצע באימון ריאל מדריד וירד מהמגרש בצליעה",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/worldsoccer/article/bkctn67g7x",
+      "publishedAt": "2026-12-31T12:10:10Z",
+      "preview": {
+        "file": "c814a6f12af7be70710f9950.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "השנה שהייתה: מרוץ הבינה המלאכותית הגיע לנקודת רתיחה",
+      "source": "ynet דיגיטל",
+      "url": "https://www.ynet.co.il/digital/technology/article/sy700nt7zml",
+      "publishedAt": "2026-12-31T10:42:38Z",
+      "preview": {
+        "file": "dd20a86b9e4a7f993a3d886e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "השחקן ואיש המרלבורו פיטר ווקר הלך לעולמו בגיל 99",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/sjbb4t7m7g",
+      "publishedAt": "2026-12-31T08:39:11Z",
+      "preview": {
+        "file": "00da45666e4a52e6edb78d00.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "הקללות, הבאגים, התעלומה במלון בחדרה - ודודו טופז: משחק המחשב שהפך לקאלט",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/s1wivdzf7l",
+      "publishedAt": "2026-12-31T08:28:49Z",
+      "preview": {
+        "file": "ce4a2ffda0d77ba8c9e656db.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "אוריין גורן יהיה בסגל ברצלונה באופן קבוע כבר בעונה הבאה? הדיווח המסקרן",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/worldsoccer/article/r1fettmmmx",
+      "publishedAt": "2026-12-31T08:14:19Z",
+      "preview": {
+        "file": "7f97f84605db22c7b33f35ad.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "למכבי ת\"א יש זיכרון של דג זהב, ואלה חדשות רעות לליגה | טור",
       "source": "ynet ספורט",
       "url": "https://www.ynet.co.il/sport/article/bknvugmfql",
-      "publishedAt": "2026-12-30T23:30:00Z",
+      "publishedAt": "2026-12-31T08:00:10Z",
       "preview": {
         "file": "9d420d17e87b931cbcc24bb0.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "sports",
-      "title": "79 דקות לחלאילי, פאלאס נכנעה 2:0 לבורנמות'",
-      "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/one543169",
-      "publishedAt": "2026-12-30T22:18:48Z",
+      "topic": "technology",
+      "title": "אחרי הפריצה לגוגל: גם אנתרופיק סיכלה ניסיונות חדירה למערכותיה",
+      "source": "ynet דיגיטל",
+      "url": "https://www.ynet.co.il/digital/technews/article/syrugtqfxx",
+      "publishedAt": "2026-12-31T07:58:07Z",
       "preview": {
-        "file": "f1280124ca190cb708c1cc89.jpg",
+        "file": "b9da997dd62e33206552914f.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "sports",
-      "title": "הפתעה בריאד: לורנצו מוזטי גבר על ג'וקוביץ' וזכה ב-6 מיליון דולר",
-      "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/hkrbe117fqg",
-      "publishedAt": "2026-12-30T22:07:25Z",
+      "topic": "culture",
+      "title": "וודי אלן הודף את הטענה שנישא לבתו: \"זה מטופש. זה לא חוקי\"",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/hjhh00dmfme",
+      "publishedAt": "2026-12-31T07:12:43Z",
       "preview": {
-        "file": "9ade0bc87ba029b4a61d61fc.jpg",
+        "file": "1b62942e727cd8fe8f8cd04f.jpg",
         "source": "og"
       }
     },
@@ -45,61 +100,6 @@
       "publishedAt": "2026-12-30T11:55:53Z",
       "preview": {
         "file": "94aa5e6a3a7d50a8e922bc95.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "הבינה המלאכותית מסכמת לכם את החדשות? יש משהו שכדאי שתדעו",
-      "source": "ynet דיגיטל",
-      "url": "https://www.ynet.co.il/digital/technews/article/rjuwvsmz7g",
-      "publishedAt": "2026-12-30T09:47:32Z",
-      "preview": {
-        "file": "0ffbf68ccd9a3d82721fc87f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "\"בני אדם כל כך טיפשים\": ההקלטה המביכה של ראש ה-AI במטא",
-      "source": "ynet דיגיטל",
-      "url": "https://www.ynet.co.il/digital/technews/article/sjt8gvgmqe",
-      "publishedAt": "2026-12-30T08:52:13Z",
-      "preview": {
-        "file": "c0ab6d3cb9b1d8829bcb27e5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "בגיל 87 אלכס אנסקי נפרד מהרדיו: \"רציתי להתחיל חיים חדשים\"",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/rka1ivffqx",
-      "publishedAt": "2026-12-30T08:11:46Z",
-      "preview": {
-        "file": "99c81a2fe6ab54506d348e09.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "היא פרצה רק בגיל 33. היום הבמאים הגדולים בהוליווד עומדים אצלה בתור",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/r1poia1mxx",
-      "publishedAt": "2026-12-30T06:07:33Z",
-      "preview": {
-        "file": "b1178fe5d1ed3edd6bee1b9a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "ב\"האחת\" הסתכלנו לטייסים בעיניים. ב\"הדור הבא\" כבר אי-אפשר",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/sk4gbobzmg",
-      "publishedAt": "2026-12-30T06:05:13Z",
-      "preview": {
-        "file": "323a8310498a22d4d4b253f1.jpg",
         "source": "og"
       }
     },

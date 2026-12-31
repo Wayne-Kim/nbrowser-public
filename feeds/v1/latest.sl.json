@@ -1,105 +1,105 @@
 {
   "version": 1,
   "language": "sl",
-  "updatedAt": "2026-12-30T22:11:45Z",
-  "checkedAt": "2026-12-30T22:11:45Z",
+  "updatedAt": "2026-12-31T12:26:41Z",
+  "checkedAt": "2026-12-31T12:26:41Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Nova lekcija za Aleksandra Sekulića (VIDEO)",
+      "title": "Bo Domnu in Niki Prevc načrte prekrižala nevihta Erik?",
       "source": "Sportklub",
-      "url": "https://sportklub.si/kosarka/evroliga/evroliga-20-krog-2026-27/",
-      "publishedAt": "2026-12-30T21:56:16Z",
+      "url": "https://sportklub.si/zimski-sporti/bo-domnu-in-niki-prevc-nacrte-prekrizala-nevihta-erik/",
+      "publishedAt": "2026-12-31T12:07:15Z",
       "preview": {
-        "file": "00e08b853ea632c5cad54a1a.jpg",
+        "file": "3f9fb42dce5999e636220e41.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "United zmagal drugič zapored, Arsenal pobegnil (VIDEO)",
+      "title": "Vremenska loterija: Nika Prevc nadaljuje lov na zlatega orla",
       "source": "Sportklub",
-      "url": "https://sportklub.si/nogomet/premier-liga/anglesko-prvenstvo-18-krog-2/",
-      "publishedAt": "2026-12-30T21:28:26Z",
+      "url": "https://sportklub.si/zimski-sporti/nika-lovi-zlatega-orla-slaba-napoved-ob-pogledu-v-nebo/",
+      "publishedAt": "2026-12-31T11:24:51Z",
       "preview": {
-        "file": "1c2bd15540561139eb4bd79f.jpg",
+        "file": "913b9957b58f4de91a508fe6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Zmaji leto zaključili z domačim porazom",
+      "title": "V Mariboru zavrelo: trener naj bi žalil in poniževal otroke",
       "source": "Sportklub",
-      "url": "https://sportklub.si/hokej/liga-ice/poraz-olimpije-ki-je-v-zadnji-tretjini-nekoliko-popravila-vtis/",
-      "publishedAt": "2026-12-30T20:49:40Z",
+      "url": "https://sportklub.si/hokej/v-mariboru-zavrelo-trener-naj-bi-zalil-in-ponizeval-otroke/",
+      "publishedAt": "2026-12-31T11:00:55Z",
       "preview": {
-        "file": "fd4fdb951d2b16742b2111c7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Hekerji ukradli kodo dveh Googlovih Geminijev",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/hekerji-ukradli-kodo-dveh-googlovih-geminijev/255053/",
-      "publishedAt": "2026-12-30T17:00:00Z",
-      "preview": {
-        "file": "4150dd3f1be1b567d7028ae3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "NLB in Gorenjska banka omejili dostop iz tujine",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/nlb-in-gorenjska-banka-omejili-dostop-iz-tujine/255056/",
-      "publishedAt": "2026-12-30T16:54:00Z",
-      "preview": {
-        "file": "86bbf31c29d153fc0413b86d.jpg",
+        "file": "8a7900c0f99189df39ce6c02.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "V gorah za zimo netipične razmere, vseeno sta nujna dobro načrtovanje in ustrezna oprema",
+      "title": "Koliko risov živi pri nas, ni znano, saj se opazovanje ne izvaja",
       "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/v-gorah-za-zimo-netipicne-razmere-vseeno-sta-nujna-dobro-nacrtovanje-in-ustrezna-oprema/804756",
-      "publishedAt": "2026-12-30T15:14:34Z",
+      "url": "https://www.rtvslo.si/zabava-in-slog/koliko-risov-zivi-pri-nas-ni-znano-saj-se-opazovanje-ne-izvaja/804796",
+      "publishedAt": "2026-12-31T09:31:06Z",
       "preview": {
-        "file": "5ad0e56f9ab6150658a099bb.jpg",
+        "file": "c7e6f0fee1b365394e72eaa8.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Laibach se vračajo v Maribor",
+      "title": "Šef konglomerata Kering se je opravičil, ker je stranke označil za molzne krave",
       "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/laibach-se-vracajo-v-maribor/804731",
-      "publishedAt": "2026-12-30T13:19:43Z",
+      "url": "https://www.rtvslo.si/zabava-in-slog/sef-konglomerata-kering-se-je-opravicil-ker-je-stranke-oznacil-za-molzne-krave/804793",
+      "publishedAt": "2026-12-31T09:03:25Z",
       "preview": {
-        "file": "7e8aace25f1cea75c96f3c94.jpg",
+        "file": "83f61a64e2ff0f302b2e1d04.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Grki nebo razsvetlili z lampijončki, polnimi želja",
+      "title": "Avtomobili se bodo parkirali sami, volan pa ne bo več povezan s kolesi",
       "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/grki-nebo-razsvetlili-z-lampijoncki-polnimi-zelja/804719",
-      "publishedAt": "2026-12-30T11:58:38Z",
+      "url": "https://www.rtvslo.si/zabava-in-slog/avtomobili-se-bodo-parkirali-sami-volan-pa-ne-bo-vec-povezan-s-kolesi/804380",
+      "publishedAt": "2026-12-31T08:35:43Z",
       "preview": {
-        "file": "a85c95c60b99895a7718a0e7.jpg",
+        "file": "80de12557d18a5a6ed7d5c35.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Šestindvajset let pozneje je Freenet 1.0 tu",
+      "title": "Avstralski trgovec v hekerskem napadu izgubil milijardo dolarjev",
       "source": "Monitor",
-      "url": "https://www.monitor.si/novica/sestindvajset-let-pozneje-je-freenet-1-0-tu/255028/",
-      "publishedAt": "2026-12-30T04:00:00Z",
+      "url": "https://www.monitor.si/novica/avstralski-trgovec-v-hekerskem-napadu-izgubil-milijardo-dolarjev/255061/",
+      "publishedAt": "2026-12-31T07:00:00Z",
       "preview": {
-        "file": "9ad28c9182eedbfe08f46bf5.jpg",
+        "file": "7e9af046df6b8b7d574253fe.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Srečno 2027",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/srecno-2027/255060/",
+      "publishedAt": "2026-12-31T06:54:45Z",
+      "preview": {
+        "file": "2fa60acc5c428e9785ba461a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Microsoftova tehnična podpora za aktivacijo uporabila kar piratski crack",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/microsoftova-tehnicna-podpora-za-aktivacijo-uporabila-kar-piratski-crack/255054/",
+      "publishedAt": "2026-12-31T04:00:00Z",
+      "preview": {
+        "file": "a48fb188adc4606da4765adb.jpg",
         "source": "og"
       }
     },

@@ -1,116 +1,138 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2026-12-31T02:47:12Z",
-  "checkedAt": "2026-12-31T02:47:12Z",
+  "updatedAt": "2026-12-31T12:24:38Z",
+  "checkedAt": "2026-12-31T12:24:38Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
+      "topic": "culture",
+      "title": "Camera Torino chiude il 2026 con 101mila visitatori, il terzo miglior risultato",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html",
-      "publishedAt": "2026-12-30T23:13:42Z",
+      "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/31/camera-torino-chiude-il-2026-con-101mila-visitatori-il-terzo-miglior-risultato_1cf608d9-cf02-45ad-84cc-dac50412e71f.html",
+      "publishedAt": "2026-12-31T12:10:16Z",
       "preview": {
-        "file": "eb9f9ac27886dbf93e27ddb5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Premier: l'Arsenal allunga in testa, lo United vince ancora",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/premier-larsenal-allunga-in-testa-lo-united-vince-ancora_99a58cf2-6786-4a09-8f46-05ea91e03555.html",
-      "publishedAt": "2026-12-30T22:45:25Z",
-      "preview": {
-        "file": "c877f78f39f337ded6446089.jpg",
+        "file": "4324ea542b1384fba7102b97.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "La Rai sospende Bellama', Diaco: 'Sono un soldato, rispetterò la decisione'",
+      "title": "Emily Blunt, 'così abbiamo creato con Spielberg la voce degli alieni senza l'IA'",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_f4f16150-c2ed-4d61-aa90-0793067a0458.html",
-      "publishedAt": "2026-12-30T22:25:49Z",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/31/emily-blunt-cosi-abbiamo-creato-con-spielberg-la-voce-degli-alieni_a85bf2fc-84a8-473a-b1cb-18956ef1f686.html",
+      "publishedAt": "2026-12-31T12:08:49Z",
       "preview": {
-        "file": "b67ccac3ce00a6a69503d6f6.jpg",
+        "file": "8bc1e4bcf7c0936095568f84.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Il Vecchione di Altan aspetta il conto alla rovescia in piazza Maggiore",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/libri/libro_in_piazza/2026/12/31/il-vecchione-di-altan-aspetta-il-conto-alla-rovescia-in-piazza-maggiore_47893a99-a249-4615-9e77-c1edfdcc078c.html",
+      "publishedAt": "2026-12-31T12:07:22Z",
+      "preview": {
+        "file": "222de7b1cdc06fcc688d4504.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Al via il caricamento del propellente sulla navetta spaziale Starliner",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/31/al-via-il-caricamento-del-propellente-sulla-navetta-spaziale-starliner_ccfd97c4-96e2-4905-b084-e390a9645128.html",
+      "publishedAt": "2026-12-31T11:34:27Z",
+      "preview": {
+        "file": "0e368bbbb54836aa6556a58f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Djokovic \"Lorenzo ha giocato in modo incredibile, meritava di vincere\"",
+      "title": "Djokovic: \"Musetti ha giocato in modo incredibile, meritava di vincere\"",
       "source": "ANSA",
       "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/djokovic-lorenzo-ha-giocato-in-modo-incredibile-meritava-di-vincere_f3a6b3f4-ee5d-40d4-b052-2daf079af6f3.html",
-      "publishedAt": "2026-12-30T22:21:21Z",
+      "publishedAt": "2026-12-31T11:27:09Z",
       "preview": {
         "file": "6dafd1e9703b725f2719d34a.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "culture",
-      "title": "Sorrento accende il 2027 nel mito di Lucio Dalla tra cinema e alta cucina",
+      "topic": "sports",
+      "title": "Calcio: Venezia a Torino senza Juan Jesus, torna Yeboah in attacco",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/sorrento-accende-il-2027-nel-mito-di-lucio-dalla-tra-cinema-e-alta_1c6f733b-8675-4930-8376-17bd39b7b60f.html",
-      "publishedAt": "2026-12-30T19:39:22Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-venezia-a-torino-senza-juan-jesus-torna-yeboah-in-attacco_cc7d13ce-94da-40a9-bdb4-c4ca285ec5b2.html",
+      "publishedAt": "2026-12-31T10:57:40Z",
       "preview": {
-        "file": "06a0a6126fecc78f5e20a76c.jpg",
+        "file": "968f4aea2276d46a26ff0416.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "culture",
-      "title": "Umbria Jazz Winter al via, Orvieto si accende di musica",
+      "topic": "sports",
+      "title": "Sinner saluta il 2026, \"La seconda metà non come volevo ma grato per tutto\"",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/30/umbria-jazz-winter-al-via-orvieto-si-accende-di-musica_d55b8c75-4644-4a49-b160-a8a12a16b692.html",
-      "publishedAt": "2026-12-30T19:09:35Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/31/sinner-saluta-il-2026-la-seconda-meta-non-come-volevo-ma-grato-per_c5a6bd13-9ee5-4bcd-94d2-cbc6de5dd576.html",
+      "publishedAt": "2026-12-31T10:55:26Z",
       "preview": {
-        "file": "59dfb59279638c3505e27bce.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": ">ANSA-FOCUS/ Meta alza bandiera bianca, definitiva la multa da 25 milioni del Garante",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/30/ansa-focus-meta-alza-bandiera-bianca-definitiva-la-multa-da-25-milioni-del_073554d9-dafd-42a2-9b8e-59000362112a.html",
-      "publishedAt": "2026-12-30T16:57:03Z",
-      "preview": {
-        "file": "64a1f63984da1701536af205.jpg",
+        "file": "c37140bc2f1e10380c581531.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Snapchat pagherà 500 milioni di dollari per chiudere una disputa con 39 Stati Usa",
+      "title": "Huawei sfiderà Apple e Android fuori dalla Cina. E in patria ha già superato iPhone",
       "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/30/snapchat-paghera-500-milioni-di-dollari-per-chiudere-una-disputa-con_8e555dd8-6081-48d8-b181-16ee2d938da6.html",
-      "publishedAt": "2026-12-30T16:46:23Z",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/31/huawei-sfidera-apple-e-android-fuori-dalla-cina.-e-in-patria-ha-gia-superato_2c92d72b-2ea5-4285-a6b6-7dd0533b1c0c.html",
+      "publishedAt": "2026-12-31T10:37:54Z",
       "preview": {
-        "file": "e4245b38655efcf4f73eff25.jpg",
+        "file": "df23d2f17cb83acc0ffdfbc2.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Nel 2027 arriva Nora, il robot umanoide pensato per il mondo dello spettacolo",
+      "title": "Snap patteggia con gli Usa per la dipendenza da social nei minori",
       "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/30/nel-2027-arriva-nora-il-robot-umanoide-pensato-per-il-mondo-dello_8639edd8-625c-4b7c-94e8-9bb18ba29a10.html",
-      "publishedAt": "2026-12-30T16:39:11Z",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/31/snap-patteggia-con-gli-usa-per-la-dipendenza-da-social-nei-minori_547b8ee0-f6c7-413d-b4dd-2da05ec7f06f.html",
+      "publishedAt": "2026-12-31T10:36:34Z",
       "preview": {
-        "file": "de2d48fcd3098d3b9704cf3d.jpg",
+        "file": "9fffd1fa339729a484659cb4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "WhatsApp si aggiorna per festeggiare il 2027 con animazioni dedicate al nuovo anno",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/31/whatsapp-si-aggiorna-per-festeggiare-il-2027-con-animazioni-dedicate-al-nuovo-anno_f6c46c55-8f93-421d-bc07-a9bed51ff965.html",
+      "publishedAt": "2026-12-31T10:34:21Z",
+      "preview": {
+        "file": "baaa3c17ee1b6867dfcdbae4.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "I pianeti più grandi crescono divorando quelli nascenti",
+      "title": "Trasportato ai confini del mondo quantistico il più grande oggetto di sempre",
       "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/i-pianeti-piu-grandi-crescono-divorando-quelli-nascenti-_6620de0d-f743-4cac-934e-e8902cb5fb72.html",
-      "publishedAt": "2026-12-30T16:33:57Z",
+      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/31/trasportato-ai-confini-del-mondo-quantistico-il-piu-grande-oggetto-di-sempre_1badc233-fbcf-474e-aee9-7f4895103d08.html",
+      "publishedAt": "2026-12-31T07:10:17Z",
       "preview": {
-        "file": "a1f53c50a8c1c343590a9ac0.jpg",
+        "file": "1217701884cce08ac459dac1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Così il tumore del seno silenzia il sistema immunitario",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/cosi-il-tumore-al-seno-silenzia-il-sistema-immunitario-_dc5b7a63-0f77-4dc2-a8f7-8e283ee7c61c.html",
+      "publishedAt": "2026-12-31T07:08:35Z",
+      "preview": {
+        "file": "8a1ab5a99ff52b4f21b4e3b9.jpg",
         "source": "og"
       }
     },
@@ -122,28 +144,6 @@
       "publishedAt": "2026-12-30T16:31:41Z",
       "preview": {
         "file": "36579c0ef251032bb48c460b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Una fontana di neuroni fa crescere il cervello di polpi e calamari",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/una-fontana-di-neuroni-fa-crescere-il-cervello-di-polpi-e-calamari_f4d235bc-944a-4e7d-be62-ad904b789cdd.html",
-      "publishedAt": "2026-12-30T16:28:42Z",
-      "preview": {
-        "file": "1a663d96469c0979c03999e0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Onde gravitazionali, Gemme è il nuovo direttore dell'osservatorio europeo",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/30/onde-gravitazionali-gemme-e-il-nuovo-direttore-dellosservatorio-europeo_561240f5-e391-4c74-8a5c-6fb584cf9578.html",
-      "publishedAt": "2026-12-30T16:23:46Z",
-      "preview": {
-        "file": "caa51e9652aa185d8d46d7bb.jpg",
         "source": "og"
       }
     },

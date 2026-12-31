@@ -1,39 +1,61 @@
 {
   "version": 1,
   "language": "uk",
-  "updatedAt": "2026-12-30T22:12:01Z",
-  "checkedAt": "2026-12-30T22:12:01Z",
+  "updatedAt": "2026-12-31T12:26:58Z",
+  "checkedAt": "2026-12-31T12:26:58Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Норвегія перемогла у Різдвяній гонці з біатлону",
+      "title": "Уболівальники обрали найкращий гол року футбольної збірної України",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4200487-norvegia-peremogla-u-rizdvanij-gonci-z-biatlonu.html",
-      "publishedAt": "2026-12-30T20:42:00Z",
+      "url": "https://www.ukrinform.ua/rubric-sports/4200662-ubolivalniki-obrali-najkrasij-gol-roku-futbolnoi-zbirnoi-ukraini.html",
+      "publishedAt": "2026-12-31T12:06:54Z",
       "preview": {
-        "file": "99c2cefff1220b2ee296a984.jpg",
+        "file": "55c7ab093eb1322508b52810.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Його ім’я назавжди вписане в історію і духовне життя України",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4200496-jogo-ima-nazavzdi-vpisane-v-istoriu-i-duhovne-zitta-ukraini.html",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "preview": {
+        "file": "e01c670dd3d68a72e271025b.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "До розкладу етапів Кубка світу з гірських лиж внесені зміни",
+      "title": "Магучіх і Оліслагерс закінчують рік з однаковою кількістю очок у рейтингу",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4200485-do-rozkladu-etapiv-kubka-svitu-z-girskih-liz-vneseno-zmini.html",
-      "publishedAt": "2026-12-30T20:07:00Z",
+      "url": "https://www.ukrinform.ua/rubric-sports/4200641-magucih-i-olislagers-zakincuut-rik-z-odnakovou-kilkistu-ocok-u-rejtingu.html",
+      "publishedAt": "2026-12-31T11:01:42Z",
       "preview": {
-        "file": "6fb28f80fdbd3cd0dffe03d8.jpg",
+        "file": "cd506304c2d49670fb06f9ed.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Археологи виявили в Єгипті давньогрецькі та давньоримські гробниці",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4200551-arheologi-viavili-v-egipti-davnogrecki-ta-davnorimski-grobnici.html",
+      "publishedAt": "2026-12-31T10:57:00Z",
+      "preview": {
+        "file": "9a20bc4ac4ff9bf47503738c.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Асистентом Реброва у «Аль-Вахда» став екс-коуч київського «Динамо»",
+      "title": "2026 року українські футбольні, футзальні, ампфутбольні збірні зіграли 187 матчів",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4200483-asistentom-rebrova-u-alvahda-stav-ekskouc-kiivskogo-dinamo.html",
-      "publishedAt": "2026-12-30T19:42:00Z",
+      "url": "https://www.ukrinform.ua/rubric-sports/4200624-2026-roku-ukrainski-futbolni-futzalni-ampfutbolni-zbirni-zigrali-187-matciv.html",
+      "publishedAt": "2026-12-31T10:24:29Z",
       "preview": {
-        "file": "afae7dca8ca94a04b107a10a.jpg",
+        "file": "683975fc0e3c21b208336323.jpg",
         "source": "og"
       }
     },
@@ -45,28 +67,6 @@
       "publishedAt": "2026-12-30T17:44:00Z",
       "preview": {
         "file": "d31d4987b84a4492373f5a9d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Мінкульт презентував нові реалізовані проєкти та ініціативи «Тисячовесни»",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4200422-minkult-prezentuvav-novi-realizovani-proekti-ta-iniciativi-tisacovesni.html",
-      "publishedAt": "2026-12-30T17:22:00Z",
-      "preview": {
-        "file": "53e312b85daaf263e558fe00.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Країни Балтії відмовилися транслювати новорічний концерт Віденської філармонії за участю диригента з РФ",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4200342-kraini-baltii-vidmovilisa-transluvati-novoricnij-koncert-videnskoi-filarmonii-za-ucastu-dirigenta-z-rf.html",
-      "publishedAt": "2026-12-30T17:00:00Z",
-      "preview": {
-        "file": "5f128f223c7947ff99e394ca.jpg",
         "source": "og"
       }
     },

@@ -1,17 +1,50 @@
 {
   "version": 1,
   "language": "hu",
-  "updatedAt": "2026-12-30T22:10:46Z",
-  "checkedAt": "2026-12-30T22:10:46Z",
+  "updatedAt": "2026-12-31T12:25:59Z",
+  "checkedAt": "2026-12-31T12:25:59Z",
   "items": [
     {
       "topic": "science",
-      "title": "Gyilkolja az SSD-ket az Nvidia alkalmazása?",
+      "title": "Megpróbálták feltörni az Anthropic rendszereit",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261230_nvidia-alkalmazas-indexelesi-hibaja",
-      "publishedAt": "2026-12-30T19:03:00Z",
+      "url": "https://hvg.hu/tudomany/20261231_anthropic-mesterseges-intelligencia-kibertamadas-hackertamadas",
+      "publishedAt": "2026-12-31T12:03:00Z",
       "preview": {
-        "file": "23390f4b0449adf9d90df26d.jpg",
+        "file": "e81d3015f9c2214047586eb8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Otthagyta Hollywood édenkertjét, hogy a maga útját járja: Clint Eastwood, a csendes amerikai",
+      "source": "HVG",
+      "url": "https://hvg.hu/360/20261231_elhunyt-clint-eastwood-filmre-termett-samsontol-mr-kowalskiig-csendes-amerikai-hvg",
+      "publishedAt": "2026-12-31T11:30:00Z",
+      "preview": {
+        "file": "bb909a87fb1d2a376483428a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "A kutató szerint csak idő kérdése: leálló internetet, óriási áramszüneteket, káoszt okozhat egy napvihar",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20261231_napvihar-napkitores-hatasa-tanulmany",
+      "publishedAt": "2026-12-31T11:03:00Z",
+      "preview": {
+        "file": "549e28fa35853c5db4674f95.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Hackertámadások sorozata érte a horvátországi bankokat, köztük az OTP-t is",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20261231_hackertamadas-horvatorszag-otp-ikea-bankok",
+      "publishedAt": "2026-12-31T10:03:06Z",
+      "preview": {
+        "file": "6e4563ceae56b58f27b83d35.jpg",
         "source": "og"
       }
     },
@@ -23,28 +56,6 @@
       "publishedAt": "2026-12-30T18:05:05Z",
       "preview": {
         "file": "e44c043becdb9fd91f62b226.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Van egy sokkal fontosabb kérdés annál, hogy mennyi ultrafeldolgozott élelmiszert eszik",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261230_ultrafeldolgozott-elelmiszer-etkezes-taplalkozas",
-      "publishedAt": "2026-12-30T18:03:00Z",
-      "preview": {
-        "file": "8e81fe7f30f3e8f31bc58f95.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Francia kormányfő: óriási kibertámadási hullámot indítottak el Franciaország ellen",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261230_franciaorszag-lecornu-hackertamadas",
-      "publishedAt": "2026-12-30T17:27:33Z",
-      "preview": {
-        "file": "8a24f7014b5d509f6ce9f1f6.jpg",
         "source": "og"
       }
     },
@@ -67,17 +78,6 @@
       "publishedAt": "2026-12-30T14:39:05Z",
       "preview": {
         "file": "1d4bc49bc2f80c230b022b5b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "A Bécsi Filharmonikusok védelmükbe vették az orosz karmestert, aki az újévi koncertjüket vezényli majd",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261230_becsi-filharmonikusok-ujevi-koncert-orosz-karmester-tiltakozas-ukrajna",
-      "publishedAt": "2026-12-30T14:05:20Z",
-      "preview": {
-        "file": "f590130c2e721432d62ed181.jpg",
         "source": "og"
       }
     },

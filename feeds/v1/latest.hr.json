@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "hr",
-  "updatedAt": "2026-12-31T02:48:09Z",
-  "checkedAt": "2026-12-31T02:48:09Z",
+  "updatedAt": "2026-12-31T12:25:55Z",
+  "checkedAt": "2026-12-31T12:25:55Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Josip Iličić osvojio veteransku Kutiju šibica",
+      "title": "Četverostruki prvak Hrvatske je pred gašenjem",
       "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/josip-ilicic-osvojio-veteransku-kutiju-sibica/2874528.aspx",
-      "publishedAt": "2026-12-30T22:53:51Z",
+      "url": "https://www.index.hr/sport/clanak/cetverostruki-prvak-hrvatske-je-pred-gasenjem/2874699.aspx",
+      "publishedAt": "2026-12-31T12:15:13Z",
       "preview": {
-        "file": "3c6e93fdc868bfe8011ca63f.jpg",
+        "file": "5ef24b184bef4d693a17c0c3.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Šarić s Efesom razbio Barcelonu u Euroligi",
+      "title": "Koliko Dinamu zapravo treba Luka Modrić?",
       "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/saric-s-efesom-razbio-barcelonu-u-euroligi/2874525.aspx",
-      "publishedAt": "2026-12-30T22:38:54Z",
+      "url": "https://www.index.hr/sport/clanak/koliko-dinamu-zapravo-treba-luka-modric/2874690.aspx",
+      "publishedAt": "2026-12-31T11:54:39Z",
       "preview": {
-        "file": "34b5d62fd1468f59b3ff33ec.jpg",
+        "file": "b2dc5da7e9fb5a3b6e01bf01.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "VIDEO Liverpool gubio 2:0 pa zabio pet komada. Arsenal na +6, United se budi",
+      "title": "Real sprema udar. Želi Haalanda i zvijezdu Bayerna",
       "source": "Index.hr",
-      "url": "https://www.index.hr/sport/clanak/od-2030-spektakl-premier-lige-igraju-arsenal-united-liverpool-i-chelsea/2874441.aspx",
-      "publishedAt": "2026-12-30T22:18:00Z",
+      "url": "https://www.index.hr/sport/clanak/real-sprema-udar-zeli-haalanda-i-zvijezdu-bayerna/2874691.aspx",
+      "publishedAt": "2026-12-31T11:48:00Z",
       "preview": {
-        "file": "a6acabcd88438f1724daac9a.jpg",
+        "file": "ab85ea5dde1b1001b7938070.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Blagdanski popravak u orbiti: astronauti nakon gotovo 19 sati rada vratili hlađenje ISS-a",
+      "title": "Stari koderi protiv modernog AI-ja – i dalje izvrsni",
       "source": "Bug",
-      "url": "https://www.bug.hr/dogadjaji/blagdanski-popravak-u-orbiti-astronauti-nakon-gotovo-19-sati-rada-vratili-65596",
-      "publishedAt": "2026-12-30T19:33:00Z",
+      "url": "https://www.bug.hr/programiranje/stari-koderi-protiv-modernog-ai-ja--i-dalje-izvrsni-65578",
+      "publishedAt": "2026-12-31T11:00:00Z",
       "preview": {
-        "file": "dd9be47158c56af12b0480cb.jpg",
+        "file": "7bd1d8585ed5f70d4a450d84.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Beč ulaže stotine milijuna eura u 16 novih vjetroelektrana, kao dio šireg plana",
+      "title": "TCL napokon planira predstaviti OLED televizore",
       "source": "Bug",
-      "url": "https://www.bug.hr/energetika/bec-ulaze-stotine-milijuna-eura-u-16-novih-vjetroelektrana-kao-dio-sireg-plana-65599",
-      "publishedAt": "2026-12-30T18:19:00Z",
+      "url": "https://www.bug.hr/televizori/tcl-napokon-planira-predstaviti-oled-televizore-65588",
+      "publishedAt": "2026-12-31T08:49:00Z",
       "preview": {
-        "file": "4f71d5d0a2fcf70045d07c42.jpg",
+        "file": "bd2fc650acfce01290c5b6cf.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Netokracija je bila izložena kibernetičkom napadu, problem je riješen",
+      "title": "Što ste najviše čitali na Netokraciji u 2026.?",
       "source": "Netokracija",
-      "url": "https://www.netokracija.com/netokracija-kiberneticki-napad-250599",
-      "publishedAt": "2026-12-30T17:52:21Z",
+      "url": "https://www.netokracija.com/sto-ste-najvise-citali-na-netokraciji-u-2026-250469",
+      "publishedAt": "2026-12-31T08:21:38Z",
       "preview": {
-        "file": "abcacd52f6a4516747bf1922.jpg",
+        "file": "e1fc4a0ed9f078473bc608e6.jpg",
         "source": "article"
       }
     },

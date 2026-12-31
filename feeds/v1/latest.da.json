@@ -1,9 +1,108 @@
 {
   "version": 1,
   "language": "da",
-  "updatedAt": "2026-12-31T02:47:56Z",
-  "checkedAt": "2026-12-31T02:47:56Z",
+  "updatedAt": "2026-12-31T12:25:41Z",
+  "checkedAt": "2026-12-31T12:25:41Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "Derfor var Cuba i dyb krise allerede inden USA’s angreb",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/kultur-samfund/derfor-var-cuba-i-dyb-krise-allerede-inden-usas-angreb/",
+      "publishedAt": "2026-12-31T10:40:00Z",
+      "preview": {
+        "file": "25ede29a83721a0e8ec4f315.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "'Marlboro Man' er død i en alder af 99 år",
+      "source": "DR",
+      "url": "https://www.dr.dk/nyheder/kultur/marlboro-man-er-doed-i-en-alder-af-99-aar",
+      "publishedAt": "2026-12-31T10:01:32Z",
+      "preview": {
+        "file": "bd8d61bc7938d31264f1d1ef.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Gense de største danske sportsøjeblikke måned for måned",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/gense-de-stoerste-danske-sportsoejeblikke-maaned-maaned",
+      "publishedAt": "2026-12-31T10:00:00Z",
+      "preview": {
+        "file": "2fc4444a73df56acb554e864.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Festen & Gæsten: Legendarisk P3-program hjælper danskerne med den store nytårsfest",
+      "source": "DR",
+      "url": "https://www.dr.dk/p3/festen-gaesten-legendarisk-p3-program-hjaelper-danskerne-med-den-store-nytaarsfest",
+      "publishedAt": "2026-12-31T09:00:00Z",
+      "preview": {
+        "file": "20b75891c601dd5518696d4d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Argentinsk slagsbror er årets spiller i Syd- og Nordamerika",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold",
+      "publishedAt": "2026-12-31T08:23:00Z",
+      "preview": {
+        "file": "739b3cfd22d9f84967e0e43b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "DNA-detektiver finder tegn på, hvornår moderne hunde begyndte at opstå",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/naturvidenskab/dna-detektiver-finder-tegn-paa-hvornaar-moderne-hunde-begyndte-at-opstaa/",
+      "publishedAt": "2026-12-31T08:06:00Z",
+      "preview": {
+        "file": "2f17fcd079f5352634627f93.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Tre ting, du måske ikke vidste om nytårstalen",
+      "source": "DR",
+      "url": "https://www.dr.dk/nyheder/kultur/reels/tre-ting-du-maaske-ikke-vidste-om-nytaarstalen",
+      "publishedAt": "2026-12-31T07:39:00Z",
+      "preview": {
+        "file": "303c9c9a496514a3e14680f5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Dansker går viralt ved at ydmyge de fodboldgale i favelaen",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/dansker-gaar-viralt-ved-ydmyge-de-fodboldgale-i-favelaen",
+      "publishedAt": "2026-12-31T07:00:00Z",
+      "preview": {
+        "file": "23613fa2b79e9735bce682ab.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "AI-forskerens bedste gæt: Hvad sker der med kunstig intelligens i 2027 – og de næste mange år?",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/teknologi/ai-forskerens-bedste-gaet-hvad-sker-der-med-kunstig-intelligens-i-2027-og-de-naeste-mange-aar/",
+      "publishedAt": "2026-12-31T03:30:00Z",
+      "preview": {
+        "file": "15e870c6296dd4e7c8f08e1c.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Blogindlæg: Det er (mere) kompliceret",
@@ -12,64 +111,6 @@
       "publishedAt": "2026-12-31T00:21:14Z",
       "preview": {
         "file": "e729c90e7dfec7f28d451b1c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Dårlig opførsel indbringer russisk superstjerne en fyreseddel i NHL",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/ishockey/daarlig-opfoersel-indbringer-russisk-superstjerne-en-fyreseddel-i-nhl",
-      "publishedAt": "2026-12-30T22:36:57Z",
-      "preview": {
-        "file": "59879f258942bb30fcf29489.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018",
-      "publishedAt": "2026-12-30T22:18:12Z"
-    },
-    {
-      "topic": "sports",
-      "title": "Crystal Palace skuffer på hjemmebane",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790",
-      "publishedAt": "2026-12-30T21:35:48Z"
-    },
-    {
-      "topic": "culture",
-      "title": "Annette Heick har lagt stemme til Disney-figur i 30 år. Nu takker hun af",
-      "source": "DR",
-      "url": "https://www.dr.dk/nyheder/kultur/annette-heick-har-lagt-stemme-til-disney-figur-i-30-aar-nu-takker-hun-af",
-      "publishedAt": "2026-12-30T21:13:43Z",
-      "preview": {
-        "file": "bce5862f6332197102ba4e7b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "'De malkes som køer': Gucci-boss undskylder kommentar om pengestærke kunder",
-      "source": "DR",
-      "url": "https://www.dr.dk/nyheder/kultur/de-malkes-som-koeer-gucci-boss-undskylder-kommentar-om-pengestaerke-kunder",
-      "publishedAt": "2026-12-30T19:00:00Z",
-      "preview": {
-        "file": "f40579de5a1a2fe76c4ec7f6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Hvorfor får nogle mennesker skader på skulderens sener? Genetiske forskelle kan være en vigtig del af svaret",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/krop-sundhed/hvorfor-faar-nogle-mennesker-skader-paa-skulderens-sener-genetiske-forskelle-kan-vaere-en-vigtig-del-af-svaret/",
-      "publishedAt": "2026-12-30T16:50:00Z",
-      "preview": {
-        "file": "636a960cdfda92ec9a0e1977.jpg",
         "source": "og"
       }
     },
@@ -92,39 +133,6 @@
       "publishedAt": "2026-12-30T13:00:00Z",
       "preview": {
         "file": "3d1639a2a430de854ca9e7da.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Nytårsquiz 2026: Fulgte du med i året, der gik?",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/kultur-samfund/nytaarsquiz-2026-fulgte-du-med-i-aaret-der-gik/",
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "preview": {
-        "file": "d3bb5ac00fa8af12e7565d61.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Historien om berømt dræber-dino skal måske skrives om",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/naturvidenskab/historien-om-beroemt-draeber-dino-skal-maaske-skrives-om/",
-      "publishedAt": "2026-12-30T07:18:00Z",
-      "preview": {
-        "file": "65614eee610d8ce4905fff15.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Vil du opleve de store filmstjerner? Så skal du i teatret i 2027",
-      "source": "DR",
-      "url": "https://www.dr.dk/nyheder/kultur/vil-du-opleve-de-store-filmstjerner-saa-skal-du-i-teatret-i-2027",
-      "publishedAt": "2026-12-29T18:32:00Z",
-      "preview": {
-        "file": "ec20f3c278ab2c4787301099.jpg",
         "source": "og"
       }
     },

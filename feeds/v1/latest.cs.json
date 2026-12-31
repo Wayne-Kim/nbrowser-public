@@ -1,9 +1,64 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-31T02:47:49Z",
-  "checkedAt": "2026-12-31T02:47:49Z",
+  "updatedAt": "2026-12-31T12:25:35Z",
+  "checkedAt": "2026-12-31T12:25:35Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Hokejový silvestr. Dvacítka v pikantním souboji o první místo vyzve domácí Kanadu",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/hokej-u20-ms-2027-cesko-kanada-online-5604355",
+      "publishedAt": "2026-12-31T12:13:31Z",
+      "preview": {
+        "file": "bfeb82f5da84f022cd387ce7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Rok 2026 změnil svět technologií. AI začala pracovat za nás, ohnul se iPhone a podražily telefony",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/rok-2026-ohlednuti-technologie/",
+      "publishedAt": "2026-12-31T11:00:00Z",
+      "preview": {
+        "file": "251e053019966d163a307f50.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "MATEMATIKA PRO ČTVRTFINÁLE: Dvacítka se může těšit na derby, hrozí ale i obhájci zlata",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/hokej-u20-ms-matematika-pro-ctvrtfinale-dvacitka-se-muze-tesit-na-derby-hrozi-ale-i-obhajci-zlata-5604357",
+      "publishedAt": "2026-12-31T10:32:35Z",
+      "preview": {
+        "file": "e3fd722d58a52c6495ff48ab.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Vémolův debakl řeší i v zahraničí",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/bojove-sporty-mma-vemoluv-debakl-resi-i-v-zahranici-5604361",
+      "publishedAt": "2026-12-31T10:17:15Z",
+      "preview": {
+        "file": "2651b76e4c5842367f7d9c31.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Důležitá bezpečnostní aktualizace míří i na starší zařízení s Androidem! Má ochránit vaše data",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/bezpecnostni-aktualizace-android-12-sifrovani/",
+      "publishedAt": "2026-12-31T07:00:00Z",
+      "preview": {
+        "file": "93031680a0a7be339b4094fb.jpg",
+        "source": "article"
+      }
+    },
     {
       "topic": "technology",
       "title": "Home Assistant: programujeme vlastní zařízení pro Matter",
@@ -12,61 +67,6 @@
       "publishedAt": "2026-12-30T23:00:10Z",
       "preview": {
         "file": "65e927be88ecc67fdff61343.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Arsenal otočil zápas na hřišti Fulhamu a vede Premier League o šest bodů",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/fotbal-premier-league-arsenal-otocil-zapas-na-hristi-fulhamu-5604351",
-      "publishedAt": "2026-12-30T21:33:17Z",
-      "preview": {
-        "file": "6e2c79e42676de0aaefc5f18.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Jasná výhra. Voborníková neměla při testu velkou konkurenci",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/zimni-sporty-biatlon-jasna-vyhra-vobornikova-nemela-pri-testu-velkou-konkurenci-5604338",
-      "publishedAt": "2026-12-30T21:30:38Z",
-      "preview": {
-        "file": "2c64cc7ab95c26555800ae0f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Třinec zakončil rok třetí porážkou v řadě. Poslední třetina byla selhání, připustil obránce Pyrochta",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-extraliga-trinec-zakoncil-rok-treti-porazkou-v-rade-posledni-tretina-byla-selhani-pripustil-obrance-pyrochta-5604346",
-      "publishedAt": "2026-12-30T21:23:55Z",
-      "preview": {
-        "file": "b0d90178842b7bd81d94a622.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Samsung představil obří 200Mpx senzor pro mobily. Galaxy S27 Ultra ho ale nejspíš nedostane",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/samsung-isocell-hpu-200mpx-senzor-galaxy-s27-ultra/",
-      "publishedAt": "2026-12-30T17:00:00Z",
-      "preview": {
-        "file": "2916f63cc6e4b34e1a45e661.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Softwarová sklizeň (30. 12. 2026): multiplatformní klient pro SSH",
-      "source": "Root.cz",
-      "url": "https://www.root.cz/clanky/softwarova-sklizen-30-12-2026-multiplatformni-klient-pro-ssh/",
-      "publishedAt": "2026-12-29T23:00:10Z",
-      "preview": {
-        "file": "e1b926c1fdafa04ab0ccc0f8.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "ca",
-  "updatedAt": "2026-12-31T02:47:47Z",
-  "checkedAt": "2026-12-31T02:47:47Z",
+  "updatedAt": "2026-12-31T12:25:33Z",
+  "checkedAt": "2026-12-31T12:25:33Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "‘Volta’, el videojoc fet amb IA que converteix Barcelona en una mena de ‘GTA’",
+      "source": "VilaWeb",
+      "url": "https://www.vilaweb.cat/noticies/volta-videojoc-ia-barcelona-gta/",
+      "publishedAt": "2026-12-31T09:14:22Z",
+      "preview": {
+        "file": "55c2ebe3f19f6fb10b66e17f.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "culture",
       "title": "Per què mengem raïm per Cap d’Any? D’on ve la tradició?",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-30T20:40:31Z",
       "preview": {
         "file": "c81da2ba5f47191e0fae2ce0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Els països bàltics i Ucraïna es neguen a emetre el concert de Cap d’Any de Viena per l’elecció d’un director rus",
-      "source": "VilaWeb",
-      "url": "https://www.vilaweb.cat/noticies/els-paisos-baltics-i-ucraina-es-neguen-a-emetre-el-concert-de-cap-dany-de-viena-per-leleccio-dun-director-rus/",
-      "publishedAt": "2026-12-30T20:38:07Z",
-      "preview": {
-        "file": "85ad4f04536a8e48edba76e3.jpg",
         "source": "og"
       }
     },

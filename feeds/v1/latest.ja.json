@@ -1,28 +1,94 @@
 {
   "version": 1,
   "language": "ja",
-  "updatedAt": "2026-12-31T02:46:53Z",
-  "checkedAt": "2026-12-31T02:46:53Z",
+  "updatedAt": "2026-12-31T12:24:10Z",
+  "checkedAt": "2026-12-31T12:24:10Z",
   "items": [
     {
       "topic": "technology",
-      "title": "水筒は思い切って極少サイズ。「重いから置いていこ」が一切なくなった",
+      "title": "今年のベストバイはChatGPTへの課金。人生に張ってきた伏線を回収できそうな気がしてきた",
       "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/hydroflask-microhydro-bestbuy-review/",
-      "publishedAt": "2026-12-31T00:00:00Z",
+      "url": "https://www.gizmodo.jp/article/2026-best-buy-chatgpt/",
+      "publishedAt": "2026-12-31T12:00:00Z",
       "preview": {
-        "file": "c3a6c620f8e4f422c91c829b.jpg",
+        "file": "05edcd22a9d8985eff8d174f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "どうした、Nothing…シースルーでなく光らないPhone (4c)",
+      "title": "2026年を最初からやり直しても、この指輪は絶対買います：Pebble Index 01",
       "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/nothing-phone-4c/",
-      "publishedAt": "2026-12-30T22:00:00Z",
+      "url": "https://www.gizmodo.jp/article/2612-pebble-index-review/",
+      "publishedAt": "2026-12-31T11:00:00Z",
       "preview": {
-        "file": "de2ba830a522286e723b8191.jpg",
+        "file": "da599cd331f0fcbc98285ea3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "サブスクにしては高すぎる。でも月110ドルのClaudeは今年のベストバイだと言い張りたい",
+      "source": "ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/claude-max-best-buy-2026/",
+      "publishedAt": "2026-12-31T10:00:00Z",
+      "preview": {
+        "file": "2e9cf923ddeeb18b1345c64c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "eムック 『気候テック企業10 停滞する世界で挑む主役たち』特集号",
+      "source": "MITテクノロジーレビュー",
+      "url": "https://www.technologyreview.jp/s/396496/emook-vol-92-has-just-arrived/",
+      "publishedAt": "2026-12-31T09:49:47Z",
+      "preview": {
+        "file": "25dd0abb9eb842e00c39ab0f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "母娘5度目の韓国旅で出会ったグルメ3選！ 湯気ふわふわ～、食べたらもちもち～なスチーム食パンにやられました。",
+      "source": "オレンジページ",
+      "url": "https://www.orangepage.net/opeditor/yummy/363446",
+      "publishedAt": "2026-12-31T08:00:00Z",
+      "preview": {
+        "file": "905191150d3e342610bb820a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "【お正月】年末年始のごちそう太りを防ぐ！管理栄養士が食べ過ぎないために意識している３つのコツ",
+      "source": "オレンジページ",
+      "url": "https://www.orangepage.net/opeditor/theme/363504",
+      "publishedAt": "2026-12-31T08:00:00Z",
+      "preview": {
+        "file": "5cdf57a6e3eb218946477a85.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "ホームベーカリー、買うならどれ？料理家に聞く選び方＆人気メーカーおすすめ11選【2027最新】",
+      "source": "オレンジページ",
+      "url": "https://www.orangepage.net/news-daily/343960",
+      "publishedAt": "2026-12-31T06:48:33Z",
+      "preview": {
+        "file": "3b1cc90e47ecedd8f4dbcc34.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "幕末の剣士と江夏豊に通じる勝負の哲学 宮城谷昌光×江夏豊 司馬遼太郎真剣勝負（中編）",
+      "source": "本の話",
+      "url": "https://books.bunshun.jp/articles/-/11625",
+      "publishedAt": "2026-12-31T03:00:00Z",
+      "preview": {
+        "file": "fbec7a90cd4db5fc2371c528.jpg",
         "source": "og"
       }
     },
@@ -43,28 +109,6 @@
       "source": "MITテクノロジーレビュー",
       "url": "https://www.technologyreview.jp/s/397014/this-invisible-light-could-make-indoor-air-safer/",
       "publishedAt": "2026-12-30T21:39:49Z"
-    },
-    {
-      "topic": "science",
-      "title": "宇宙時代70年の節目、2027年の宇宙開発は「初」づくし",
-      "source": "MITテクノロジーレビュー",
-      "url": "https://www.technologyreview.jp/s/396944/whats-next-in-space-for-2027/",
-      "publishedAt": "2026-12-30T21:13:37Z",
-      "preview": {
-        "file": "2fb2d9cc53ab895864d24b0a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "正月前に家中のお餅、食べきっちゃう？まさかの「唐揚げ風！背徳アレンジ」が絶品すぎ",
-      "source": "オレンジページ",
-      "url": "https://www.orangepage.net/news-daily/359694",
-      "publishedAt": "2026-12-30T21:00:00Z",
-      "preview": {
-        "file": "4543203c50b0cce7297b2c7b.jpg",
-        "source": "og"
-      }
     },
     {
       "topic": "sports",
@@ -89,17 +133,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "高さ300メートル。非常識にもほどがあるジェットコースターが計画中",
-      "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/2612-megalodon-roller-coaster-305m/",
-      "publishedAt": "2026-12-30T13:00:00Z",
-      "preview": {
-        "file": "f5ac7bd3c0b1081986c64fec.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "バドミントン全日本総合選手権 宮崎友花が2年ぶり2回目の優勝",
       "source": "NHK",
@@ -119,28 +152,6 @@
       "preview": {
         "file": "67b638ae9a8975b26fdcee64.jpg",
         "source": "article"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "【松屋の殿堂入りメニュー】にんにく全開「シュクメルリ鍋定食」が全国で復活！ 2027年1/5日から発売！",
-      "source": "オレンジページ",
-      "url": "https://www.orangepage.net/news-daily/362297",
-      "publishedAt": "2026-12-30T09:00:00Z",
-      "preview": {
-        "file": "71bb2fb5df694c5a7c8941dc.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "ずっと欲しかった包丁をついに購入！大切に使いたい一生ものの野菜包丁",
-      "source": "オレンジページ",
-      "url": "https://www.orangepage.net/opeditor/lifestyle/363437",
-      "publishedAt": "2026-12-30T08:00:00Z",
-      "preview": {
-        "file": "e0a4640183b72f0bf88fd065.jpg",
-        "source": "og"
       }
     },
     {
@@ -173,17 +184,6 @@
       "publishedAt": "2026-12-29T03:00:00Z",
       "preview": {
         "file": "b0511c4bd237e160608a843f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "books",
-      "title": "「小説を書いていないと、人間が嫌いになりすぎてしまうんです」。“走る”作家と“走らない”選考委員が語る、ランニング、創作、京都での大学生活。 森見登美彦×森山世衣対談【前編】",
-      "source": "本の話",
-      "url": "https://books.bunshun.jp/articles/-/11598",
-      "publishedAt": "2026-12-29T03:00:00Z",
-      "preview": {
-        "file": "c36aa4fe914a0cfa5c70860b.jpg",
         "source": "og"
       }
     },

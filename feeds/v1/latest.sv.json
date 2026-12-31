@@ -1,50 +1,94 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-31T02:48:55Z",
-  "checkedAt": "2026-12-31T02:48:55Z",
+  "updatedAt": "2026-12-31T12:26:48Z",
+  "checkedAt": "2026-12-31T12:26:48Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Rally-VM 2027: Oliver Solbergs jakt på VM-guldet",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/rally/rally-vm-2027-oliver-solbergs-jakt-pa-vm-guldet",
-      "publishedAt": "2026-12-31T00:09:14Z",
+      "topic": "games",
+      "title": "Räkna inte med någon Queen's Domain-uppföljare",
+      "source": "FZ",
+      "url": "https://www.fz.se/nyhet/303935-rakna-inte-med-nagon-queens-domain-uppfoljare",
+      "publishedAt": "2026-12-31T12:05:00Z",
       "preview": {
-        "file": "3d41a328a84fa30550348be8.jpg",
+        "file": "3268f972ddc931cd7c1e8a38.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "EM-kval: Sveriges väg till EM i fotboll 2028",
+      "title": "Väderkaos inför Tour de Ski: ”Det går inte”",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/fotboll/em-kval-sveriges-vag-till-em-i-fotboll-2028",
-      "publishedAt": "2026-12-30T22:39:54Z",
+      "url": "https://www.svt.se/sport/langdskidor/vaderkaos-infor-tour-de-ski-det-gar-inte",
+      "publishedAt": "2026-12-31T11:49:52Z",
       "preview": {
-        "file": "3c9715268e4435151ebb7ffc.jpg",
+        "file": "ebd552a434a5f34ce308496e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Strauss Mann rök ihop med Björklöven-fansen: ”Gay-gester”",
+      "title": "Här sätts Alvar Myhlback på prov – blindrankar Sveriges bästa längdskidåkare: ”Det är fult det här!”",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/strauss-mann-rok-ihop-med-bjorkloven-fansen-gay-gester",
-      "publishedAt": "2026-12-30T22:04:17Z",
+      "url": "https://www.svt.se/sport/langdskidor/har-satts-alvar-myhlback-pa-prov-det-ar-fult-det-har",
+      "publishedAt": "2026-12-31T11:36:13Z",
       "preview": {
-        "file": "4ff43ba48c60775ec2769c38.jpg",
+        "file": "a9c7501564b383c2f6e0fd47.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Tack för klurandet, Fail Fail Succeed - Inom kort börjar Indiespelklubben nr 10",
+      "title": "Nyårsquiz: Klarar du spelåret 2026 före tolvslaget?",
       "source": "FZ",
-      "url": "https://www.fz.se/spelklubb/303930-tack-for-klurandet-fail-fail-succeed-inom-kort-borjar-indiespelklubben-nr-10",
-      "publishedAt": "2026-12-30T21:35:53Z",
+      "url": "https://www.fz.se/quiz/303928-nyarsquiz-klarar-du-spelaret-2026-fore-tolvslaget",
+      "publishedAt": "2026-12-31T11:00:00Z",
       "preview": {
-        "file": "cf3f7e49c1a80744fe31d1c9.jpg",
+        "file": "5069b923d96b8bac3d55a16d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Krabb-soulsliken Another Crab's Treasure är gratis hos Epic",
+      "source": "FZ",
+      "url": "https://www.fz.se/nyhet/303934-krabb-soulsliken-another-crabs-treasure-ar-gratis-hos-epic",
+      "publishedAt": "2026-12-31T10:01:00Z",
+      "preview": {
+        "file": "d1064ff5f9b40ade2c00d6b0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "JVM-spelaren Viktor Klingsell vill bryta normen: ”Helt onödigt egentligen”",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/ishockey/klingsell-vill-bryta-normen-helt-onodigt-egentligen",
+      "publishedAt": "2026-12-31T09:59:24Z",
+      "preview": {
+        "file": "f03f737ce6c544df3ec7add5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Trenderna från 2026 som vi lämnar bakom oss",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/trenderna-fran-2026-som-vi-lamnar-bakom-oss",
+      "publishedAt": "2026-12-31T08:47:34Z",
+      "preview": {
+        "file": "18917427ffd14f82bba63e63.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Litteraturåret 2026: böckerna, debatterna och drömmarna",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/litteraturaret-2026-bockerna-debatterna-och-drommarna",
+      "publishedAt": "2026-12-31T04:30:08Z",
+      "preview": {
+        "file": "cd00e70277098412d1045f4a.jpg",
         "source": "og"
       }
     },
@@ -60,39 +104,6 @@
       }
     },
     {
-      "topic": "games",
-      "title": "Naganannan är årets Grand Champion i FZ High Score",
-      "source": "FZ",
-      "url": "https://www.fz.se/artikel/303927-naganannan-ar-arets-grand-champion-i-fz-high-score",
-      "publishedAt": "2026-12-30T17:00:00Z",
-      "preview": {
-        "file": "b03dd1b45c3aa9a95ca8c90f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Så tycker Harry Potter-fans om nya serien: ”Magin är borta”",
-      "source": "SVT",
-      "url": "https://www.svt.se/kultur/sa-tycker-harry-potter-fans-om-nya-serien-magin-ar-borta",
-      "publishedAt": "2026-12-30T15:53:31Z",
-      "preview": {
-        "file": "84697a345dcd0f6cf569fdd3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Saber: \"Jurassic Park: Survival måste slå folk med häpnad\"",
-      "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303926-saber-jurassic-park-survival-maste-sla-folk-med-hapnad",
-      "publishedAt": "2026-12-30T15:04:00Z",
-      "preview": {
-        "file": "471ce12d5c739fa59dba3a60.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Veckans fråga: Hur mycket har datorn kostat i år?",
       "source": "SweClockers",
@@ -100,17 +111,6 @@
       "publishedAt": "2026-12-30T11:00:00Z",
       "preview": {
         "file": "939d00eba906f6e4be2089e6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Prisbelönt författare anklagad för AI-fusk",
-      "source": "SVT",
-      "url": "https://www.svt.se/kultur/prisbelont-forfattare-anklagad-for-ai-fusk",
-      "publishedAt": "2026-12-30T08:41:59Z",
-      "preview": {
-        "file": "45a689b713c2408ce1f6039d.jpg",
         "source": "og"
       }
     },

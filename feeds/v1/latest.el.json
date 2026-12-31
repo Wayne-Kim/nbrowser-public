@@ -1,37 +1,41 @@
 {
   "version": 1,
   "language": "el",
-  "updatedAt": "2026-12-30T22:10:33Z",
-  "checkedAt": "2026-12-30T22:10:33Z",
+  "updatedAt": "2026-12-31T12:25:45Z",
+  "checkedAt": "2026-12-31T12:25:45Z",
   "items": [
     {
       "topic": "technology",
-      "title": "PlayStation Plus Ιανουαρίου 2027: Τέσσερα δωρεάν games, ξεχωρίζουν τα Ghost of Yōtei Legends και Kena: Bridge of Spirits",
-      "source": "Techgear",
-      "url": "https://www.techgear.gr/playstation-plus-ianoyarioy-2027-tessera-dorean-games-xechorizoyn-ta-ghost-of-y-tei-legends-kai-kena-bridge-of-spirits-51952",
-      "publishedAt": "2026-12-30T20:28:43Z",
-      "preview": {
-        "file": "c69480947c022e1693289e4e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Δωρεάν για 24 ώρες το Another Crab's Treasure στο Epic Games Store",
-      "source": "Techgear",
-      "url": "https://www.techgear.gr/dorean-gia-24-ores-to-another-crab-s-treasure-sto-epic-games-store-51951",
-      "publishedAt": "2026-12-30T20:00:00Z",
-      "preview": {
-        "file": "d7e865ab61bd3f70b8f5edcb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Κι αν είσαι 40, ίσως σου ζητήσουν απόδειξη ότι καλύπτεις το όριο των 15",
+      "title": "ΔΕΗ και Vodafone θέλουν συμφωνία για κοινή εταιρεία οπτικών ινών τον Ιανουάριο",
       "source": "Techblog",
-      "url": "https://techblog.gr/internet/ki-an-eisai-40-isos-sou-zitisoun-apodeixi-oti-kalypteis-to-orio-ton-15/",
-      "publishedAt": "2026-12-30T05:02:02Z"
+      "url": "https://techblog.gr/internet/dei-kai-vodafone-theloun-symfonia-gia-koini-etaireia-optikon-inon-ton-ianouario/",
+      "publishedAt": "2026-12-31T11:58:37Z",
+      "preview": {
+        "file": "89a327a88d86580df21cc7d1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Ο λογαριασμός κινητής του Φεβρουαρίου ίσως έρθει πιο φουσκωμένος",
+      "source": "Techblog",
+      "url": "https://techblog.gr/internet/o-logariasmos-kinitis-tou-fevrouariou-isos-erthei-pio-fouskomenos/",
+      "publishedAt": "2026-12-31T10:48:28Z",
+      "preview": {
+        "file": "ceb5602051318cfe48d7a3da.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Η SpaceX χρησιμοποίησε κρυφά το Claude της Anthropic για την εκπαίδευση του Grok",
+      "source": "Techgear",
+      "url": "https://www.techgear.gr/i-spacex-chrisimopoiise-kryfa-to-claude-tis-anthropic-gia-tin-ekpaideysi-toy-grok-51954",
+      "publishedAt": "2026-12-31T07:50:00Z",
+      "preview": {
+        "file": "3ead48a87f6dbeaf99c4e9d8.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "food",

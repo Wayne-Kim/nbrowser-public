@@ -1,105 +1,105 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-31T02:49:04Z",
-  "checkedAt": "2026-12-31T02:49:04Z",
+  "updatedAt": "2026-12-31T12:27:01Z",
+  "checkedAt": "2026-12-31T12:27:01Z",
   "items": [
     {
-      "topic": "technology",
-      "title": "طراح بوگاتی‌های مدرن، ابرخودروی شخصی‌اش را به نمایش گذاشت",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/car/474039-bugatti-frank-heyl-custom-veyron/",
-      "publishedAt": "2026-12-31T02:30:00Z",
-      "preview": {
-        "file": "d67a1af3c7964ba6d0470546.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
-      "title": "ساتوشی ناکاموتو احتمالاً استخراج بیت‌کوین‌های اولیه را با یک پلی استیشن ۳ انجام داده است",
+      "title": "فیلم Werwulf ساخته رابرت اگرز از دریافت مجوز اکران در هند محروم شد",
       "source": "گیمفا",
-      "url": "https://gamefa.com/1651902/satoshi-nakamoto-may-mined-bitcoin-with-ps3/",
-      "publishedAt": "2026-12-31T01:09:23Z",
+      "url": "https://gamefa.com/1651946/werwulf-banned-india-certification/",
+      "publishedAt": "2026-12-31T12:06:05Z",
       "preview": {
-        "file": "7db440373b341e3619b7519e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "نشانه‌های تازه‌ای از توسعه بازی Alan Wake 3 فاش شد",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1651897/remedy-might-confirmed-working-alan-wake-3/",
-      "publishedAt": "2026-12-31T00:49:50Z",
-      "preview": {
-        "file": "16eb18bc0e38ca49493b5bba.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "کشف اطلاعات جدید نشان می‌دهد پلی‌ استیشن ۶ ظاهراً برای عرضه آماده است",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1651894/ps6s-hardware-seems-primed-for-release/",
-      "publishedAt": "2026-12-31T00:36:37Z",
-      "preview": {
-        "file": "a6618b60c79c3a3462882d22.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "باتری در حد پاوربانک، نمایشگر در حد تبلت؛ گوشی جدید آنر در آستانه رونمایی است",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/mobile/474037-honor-x90-pro-max-launch-date/",
-      "publishedAt": "2026-12-30T23:15:00Z",
-      "preview": {
-        "file": "33cd708b507c16ee99d7dd9c.jpg",
+        "file": "cf17cae2d9548b18559414c1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "بخش حاکم‌نشین ارگ بم و عمارت چهارفصل؛ از خانه‌ی حاکم بر فراز صخره تا برج دیده‌بانی",
+      "title": "پیشنهاد وسوسه‌انگیز یونان به شهرنشینان؛ ۱۰ هزار یورو برای زندگی در روستا",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/history-art-culture/311935-bam-governor-chahar-fasl/",
-      "publishedAt": "2026-12-30T20:30:00Z",
+      "url": "https://www.kojaro.com/news/312269-greece-rural-relocation-grant/",
+      "publishedAt": "2026-12-31T12:00:00Z",
       "preview": {
-        "file": "4414287775dbbfda6e9f6ecf.jpg",
+        "file": "a1c02f2044fffc940048b885.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "چرا آسمان شب تاریک است؟",
+      "title": "سامسونگ احتمالاً برای دوربین زوم گلکسی S27 اولترا سراغ سونی می‌رود",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/mobile/474105-galaxy-s27-ultra-camera-specs/",
+      "publishedAt": "2026-12-31T11:45:00Z",
+      "preview": {
+        "file": "52b1f42327c2715c0a9423f6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "دستگاه سی‌تی اسکن جدید شرکت چینی میزان پرتوگیری را تا ۹۰ درصد کاهش می‌دهد",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/health-medical/474183-chinese-ctscanner-cuts-radiation/",
+      "publishedAt": "2026-12-31T11:25:00Z",
+      "preview": {
+        "file": "e78c53f7fac28da038b77df4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "فروش GTA 6 از مجموع فروش چهار بازی بزرگ ورزشی پیشی گرفت؛ آمار خیره‌کننده راکستار",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1652074/gta-6-surpassed-four-major-sports-hits/",
+      "publishedAt": "2026-12-31T10:44:14Z",
+      "preview": {
+        "file": "481499f49157f4010a5dfa3d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "چرا انسان‌ها در قرون وسطی شب‌ها دو بار می‌خوابیدند؟",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1652068/medieval-people-second-sleep-history/",
+      "publishedAt": "2026-12-31T10:38:44Z",
+      "preview": {
+        "file": "602875216686ca8bfebf33c1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "آنتروپیک به اتهام استفاده از ابزار جاسوسی با شکایت کاربران Claude مواجه شد",
       "source": "دیجیاتو",
-      "url": "https://digiato.com/astronomy/why-night-sky-is-dark",
-      "publishedAt": "2026-12-30T19:30:00Z",
+      "url": "https://digiato.com/artificial-intelligence/anthropic-class-action-lawsuit-claude-desktop-scan",
+      "publishedAt": "2026-12-31T10:24:28Z",
       "preview": {
-        "file": "d4d491af32945e8dbc78eac9.jpg",
+        "file": "ce5c5426af28fcd4518a46ce.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "قدم زدن روی ابرها در ویتنام؛ ماجرای پلی معلق بر فراز جنگل‌های انبوه",
+      "title": "نخستین بانک و صندوق امانت جهان در یزد!",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/tourism/312216-rong-may-glass-bridge/",
-      "publishedAt": "2026-12-30T17:00:00Z",
+      "url": "https://www.kojaro.com/iran-visit/312274-saryazd-castle-yazd-worlds-first-bank/",
+      "publishedAt": "2026-12-31T10:00:00Z",
       "preview": {
-        "file": "96ba5657d3ec027da0786437.jpg",
+        "file": "e9bd490147135c2377fa155a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "آبشار خون در قطب جنوب را ببینید",
+      "title": "ورود حدود سه میلیون گردشگر خارجی به کشور؛ تغییر نقشه سفر به ایران",
       "source": "کجارو",
-      "url": "https://www.kojaro.com/tourism/312255-blood-falls-antarctica/",
-      "publishedAt": "2026-12-30T14:30:00Z",
+      "url": "https://www.kojaro.com/news/312273-iran-foreign-tourists-fuel-card/",
+      "publishedAt": "2026-12-31T07:15:00Z",
       "preview": {
-        "file": "913f8786a069dac6497cc450.jpg",
+        "file": "9c84647b97e634e3de0e7e22.jpg",
         "source": "og"
       }
     },

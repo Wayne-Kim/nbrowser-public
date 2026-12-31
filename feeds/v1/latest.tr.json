@@ -1,9 +1,64 @@
 {
   "version": 1,
   "language": "tr",
-  "updatedAt": "2026-12-31T02:47:28Z",
-  "checkedAt": "2026-12-31T02:47:28Z",
+  "updatedAt": "2026-12-31T12:25:03Z",
+  "checkedAt": "2026-12-31T12:25:03Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Xiaomi 18’in Avrupa yolculuğu için kötü haber HyperOS cephesinden geldi",
+      "source": "Teknoblog",
+      "url": "https://www.teknoblog.com/xiaomi-18-global-hyperos/",
+      "publishedAt": "2026-12-31T12:16:00Z",
+      "preview": {
+        "file": "efc83b97a4517674d2933947.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "iPhone 20 Pro’ya ait olduğu söylenen camın kenarı düz çizgileri büküyor",
+      "source": "Teknoblog",
+      "url": "https://www.teknoblog.com/iphone-20-pro-ekran-cami/",
+      "publishedAt": "2026-12-31T12:05:00Z",
+      "preview": {
+        "file": "1e46b1b1980d90bd73a51827.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "MetroFlow İstanbul’da tünele girince kalan durakları tarifeden hesaplıyor",
+      "source": "Teknoblog",
+      "url": "https://www.teknoblog.com/metroflow-istanbul-tunel-takibi/",
+      "publishedAt": "2026-12-31T11:54:00Z",
+      "preview": {
+        "file": "ab26bd3c8a3125f038d68ffb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "CSO Ada Ankara, yeni yılda birçok etkinliğe ev sahipliği yapacak",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/cso-ada-ankara-yeni-yilda-bircok-etkinlige-ev-sahipligi-yapacak-968602.html",
+      "publishedAt": "2026-12-31T09:26:00Z",
+      "preview": {
+        "file": "4de4053083e983c117ceaed2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Prof. Dr. Gazi Yaşargil'in bilimsel mirasına TÜBİTAK'tan anlamlı ödül",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/bilim-teknoloji/prof-dr-gazi-yasargilin-bilimsel-mirasina-tubitaktan-anlamli-odul-968574.html",
+      "publishedAt": "2026-12-31T07:38:00Z",
+      "preview": {
+        "file": "668ffa37b3b2240053d109b8.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "science",
       "title": "TÜBİTAK BiGG Yatırım Programı'nda 103 girişimci 'Mükemmeliyet Mührü' aldı",
@@ -12,39 +67,6 @@
       "publishedAt": "2026-12-31T00:57:00Z",
       "preview": {
         "file": "308c6367180dd66e9e2d9881.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "iOS 27 ile iPhone’da videodan fotoğraf almak için ekran görüntüsü gerekmiyor",
-      "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/ios-27-fotograflar-ozellikleri/",
-      "publishedAt": "2026-12-30T20:55:00Z",
-      "preview": {
-        "file": "895968a7cb785cff094a925e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "vivo T6 Lite 5G’nin pil kapasitesi ve tasarımı belli oldu",
-      "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/vivo-t6-lite-5g-pili/",
-      "publishedAt": "2026-12-30T20:46:00Z",
-      "preview": {
-        "file": "2302909455b90d70889cb478.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "MacBook’un kapağını açıp kapatarak akordeon çalabilirsiniz",
-      "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/macbook-lidcordion-akordeon/",
-      "publishedAt": "2026-12-30T20:34:00Z",
-      "preview": {
-        "file": "a776f58358463ad93d94e085.jpg",
         "source": "og"
       }
     },
@@ -78,28 +100,6 @@
       "publishedAt": "2026-12-30T09:40:00Z",
       "preview": {
         "file": "6e8d3d19bbe24923f70c2a5e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Kültür ve sanat dünyası 2026'da yıldız isimlerini kaybetti",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/kultur-sanat/kultur-ve-sanat-dunyasi-2026da-yildiz-isimlerini-kaybetti-968430.html",
-      "publishedAt": "2026-12-30T08:47:00Z",
-      "preview": {
-        "file": "53173660e3df473840812d1b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "TÜBİTAKtan Görünmezlik Pelerini için çağrı: GÖLGE Projesi başlıyor",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/bilim-teknoloji/tubitaktan-gorunmezlik-pelerini-icin-cagri-golge-projesi-basliyor-968425.html",
-      "publishedAt": "2026-12-30T08:32:00Z",
-      "preview": {
-        "file": "1a82f4471ab310cf1d15c90d.jpg",
         "source": "og"
       }
     },
