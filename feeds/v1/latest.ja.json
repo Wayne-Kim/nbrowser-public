@@ -1,9 +1,49 @@
 {
   "version": 1,
   "language": "ja",
-  "updatedAt": "2026-12-31T21:54:15Z",
-  "checkedAt": "2026-12-31T21:54:15Z",
+  "updatedAt": "2027-01-01T02:46:44Z",
+  "checkedAt": "2027-01-01T02:46:44Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "万が一の災害に備えて水と食料、そして「Wi-Fiも備蓄」しておこう",
+      "source": "ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/bosaiyo-mobile-wifi-ans117/",
+      "publishedAt": "2027-01-01T01:00:00Z",
+      "preview": {
+        "file": "99fdf72ebff0969f67272fe0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "もっちり暖かい。デザイン・履き心地、両方グッドなGU×エンジニアド ガーメンツのフリースパンツ",
+      "source": "ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/gu-engineered-garments-fleece-pants/",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "preview": {
+        "file": "d56d4904d4c2eac9709f6902.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "今、大分が宇宙でアツい。宇宙港を目指す熱気と課題",
+      "source": "ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/oita-spaceport-dream-chaser/",
+      "publishedAt": "2026-12-31T23:00:00Z",
+      "preview": {
+        "file": "8626fb39756722c6b2def02d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "枯れるにはまだ早い！ 60過ぎたら、何をやっても許される。シニアよ、欲望を解き放て！『最後の果実』 ほか",
+      "source": "本の話",
+      "url": "https://books.bunshun.jp/articles/-/11577",
+      "publishedAt": "2026-12-31T22:00:00Z"
+    },
     {
       "topic": "sports",
       "title": "ボクシング世界4階級制覇の井岡一翔 現役引退を表明",
@@ -23,39 +63,6 @@
       "publishedAt": "2026-12-31T15:13:15Z",
       "preview": {
         "file": "30fba0a3f75228b7f50e653e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "『Dune』のサンドワームが現実に？ 土を掘りながら地盤を「理解」する自律型プローブ",
-      "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/dune-autonomous-soil-probing-robot/",
-      "publishedAt": "2026-12-31T14:00:00Z",
-      "preview": {
-        "file": "0153642d8fdc10d3a5d934e9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "AIが代わりに電話対応してくれる。Pixelの通話スクリーニング機能がすごい",
-      "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/googke-pixel-phone-call-screeening-mnl/",
-      "publishedAt": "2026-12-31T13:00:00Z",
-      "preview": {
-        "file": "38f15e679cf4d18388e76325.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "NASA、地球そのものを使って2027年へのカウントダウンを始める",
-      "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/nasa-earth-countdown-2027/",
-      "publishedAt": "2026-12-31T12:30:00Z",
-      "preview": {
-        "file": "b321b31b1f083e8d62525839.jpg",
         "source": "og"
       }
     },
@@ -173,17 +180,6 @@
       "publishedAt": "2026-12-29T03:00:01Z",
       "preview": {
         "file": "a262f3eff2ce923895fd97b0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "books",
-      "title": "「僕は本が出た直後は一切感想を見ないようにしている」。作家にとって切実な“周囲から寄せられる期待”と、“自分の書きたい気持ち”のバランス。 森見登美彦×森山世衣対談【後編】",
-      "source": "本の話",
-      "url": "https://books.bunshun.jp/articles/-/11599",
-      "publishedAt": "2026-12-29T03:00:00Z",
-      "preview": {
-        "file": "b0511c4bd237e160608a843f.jpg",
         "source": "og"
       }
     },

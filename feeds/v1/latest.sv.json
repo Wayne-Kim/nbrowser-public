@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2026-12-31T21:56:29Z",
-  "checkedAt": "2026-12-31T21:56:29Z",
+  "updatedAt": "2027-01-01T02:48:53Z",
+  "checkedAt": "2027-01-01T02:48:53Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Landeskog målskytt när Colorado föll i Winter Classic",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/ishockey/landeskog-malskytt-nar-colorado-foll-i-winter-classic",
+      "publishedAt": "2027-01-01T02:27:58Z",
+      "preview": {
+        "file": "6400a9fd14b3f77717551373.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Philip Broberg slår sitt målrekord i segern",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/ishockey/philip-broberg-slar-sitt-malrekord-i-segern",
+      "publishedAt": "2026-12-31T22:44:56Z",
+      "preview": {
+        "file": "5195b0c8a2f846a36c1acc08.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Nytt upplägg i Tour de Ski-sprinten: ”Aldrig gjort innan”",
@@ -16,17 +38,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Edvin Angers skadeproblem inför touren: ”Går på smärtstillande”",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/langdskidor/edvin-angers-skadeproblem-infor-touren-gar-pa-smartstillande",
-      "publishedAt": "2026-12-31T17:12:26Z",
-      "preview": {
-        "file": "a86ec5dc65bf1f532088cf84.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
       "title": "Playstation Plus frestar med Ghost of Yōtei Legends och Kena i januari",
       "source": "FZ",
@@ -34,17 +45,6 @@
       "publishedAt": "2026-12-31T17:00:00Z",
       "preview": {
         "file": "082d8b111faa3f9b21120fe9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Theo Stockselius om hur Sveriges succékedja ska sänka USA i JVM: ”Ta det grisiga jobbet”",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/theo-stockselius-om-hur-sveriges-succekedja-ska-sanka-usa-i-jvm-ta-det-grisiga-jobbet",
-      "publishedAt": "2026-12-31T16:25:07Z",
-      "preview": {
-        "file": "ee96ac0e4b66f06e0b8515b9.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2026-12-31T21:54:57Z",
-  "checkedAt": "2026-12-31T21:54:57Z",
+  "updatedAt": "2027-01-01T02:47:39Z",
+  "checkedAt": "2027-01-01T02:47:39Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Маск сдержал обещание: Grok 5 создал гонку по всему Сан-Франциско, и ее доведут до релиза",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2027/01/01/mask-sderzal-obeshhanie-grok-5-sozdal-gonku-po-vsemu-san-francisko-i-ee-dovedut-do-reliza.html",
+      "publishedAt": "2027-01-01T01:40:00Z",
+      "preview": {
+        "file": "183f251c2d2bcf1612c3bd1d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Суперкомпьютер Илона Маска оказался настолько громким, что SpaceX строит вокруг него стену высотой с 6-этажный дом",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2027/01/01/superkompiuter-ilona-maska-okazalsia-nastolko-gromkim-cto-spacex-stroit-vokrug-nego-stenu-vysotoi-s-6-etaznyi-dom.html",
+      "publishedAt": "2027-01-01T01:08:00Z",
+      "preview": {
+        "file": "98af9c7455e7b9a56f921366.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "37 запусков одной и той же ступени и 136 полетов Falcon 9: SpaceX подвела итоги 2026 года",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2027/01/01/37-zapuskov-odnoi-i-toi-ze-stupeni-i-136-poletov-falcon-9-spacex-podvela-itogi-2026-goda.html",
+      "publishedAt": "2027-01-01T01:01:00Z",
+      "preview": {
+        "file": "570c438254484cc0ec368079.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "games",
       "title": "С Новым Годом!",
@@ -16,35 +49,13 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "В России испытали крупнейший твердотопливный ракетный двигатель, созданный частной компанией",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/31/v-rossii-ispytali-krupneisii-tverdotoplivnyi-raketnyi-dvigatel-sozdannyi-castnoi-kompaniei.html",
-      "publishedAt": "2026-12-31T16:17:00Z",
+      "topic": "games",
+      "title": "Payday 3 можно бесплатно забрать в Epic Games Store в течение недели",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171116/payday-3-mozhno-besplatno-zabrat-v-epic-games-store-v-techenie-nedeli/",
+      "publishedAt": "2026-12-31T16:08:57Z",
       "preview": {
-        "file": "0ab81c819afccfe0f4b65825.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Китайский эксперимент по замене Airbus и Boeing своими самолетами оказался успешным: COMAC C919 и C909 перевезли 50 млн пассажиров",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/31/kitaiskii-eksperiment-po-zamene-airbus-i-boeing-svoimi-samoletami-okazalsia-uspesnym-comac-c919-i-c909-perevezli-50-mln-passazirov.html",
-      "publishedAt": "2026-12-31T16:11:00Z",
-      "preview": {
-        "file": "5da899748af0c9f832fc5f97.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Honor задает новую планку: Honor Power 3 получит аккумулятор ёмкостью 14 000 мА·ч",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2026/12/31/honor-zadaet-novuiu-planku-honor-power-3-polucit-akkumuliator-emkostiu-14-000-mac.html",
-      "publishedAt": "2026-12-31T16:09:00Z",
-      "preview": {
-        "file": "3688527307d3b4b30f43c726.jpg",
+        "file": "82c30acaa61677eded188f96.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-31T13:08:33Z",
       "preview": {
         "file": "22645ab3cbfbe6a1bccc17f8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Бывший глава студий PlayStation назвал «консольные войны» во многом лишь «театральщиной»",
-      "source": "Игромания",
-      "url": "https://www.igromania.ru/news/171112/byivshij-glava-studij-playstation-nazval-konsolnyie-vojnyi-vo-mnogom-lish-teatralschinoj/",
-      "publishedAt": "2026-12-31T11:28:00Z",
-      "preview": {
-        "file": "b18e47bb899ac7c32a79d139.jpg",
         "source": "og"
       }
     },

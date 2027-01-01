@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "uk",
-  "updatedAt": "2026-12-31T21:56:38Z",
-  "checkedAt": "2026-12-31T21:56:38Z",
+  "updatedAt": "2027-01-01T02:49:02Z",
+  "checkedAt": "2027-01-01T02:49:02Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Жіночу збірну Білорусі усунули від участі в юніорському ЧС із хокею",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4200823-zinocu-zbirnu-bilorusi-usunuli-vid-ucasti-v-uniorskomu-cs-iz-hokeu.html",
+      "publishedAt": "2027-01-01T00:29:00Z",
+      "preview": {
+        "file": "29d2d3c7637b3c11953f8986.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Зеленський призначив стипендії ще 10 спортсменам",
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-31T12:00:00Z",
       "preview": {
         "file": "e01c670dd3d68a72e271025b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Магучіх і Оліслагерс закінчують рік з однаковою кількістю очок у рейтингу",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4200641-magucih-i-olislagers-zakincuut-rik-z-odnakovou-kilkistu-ocok-u-rejtingu.html",
-      "publishedAt": "2026-12-31T11:01:42Z",
-      "preview": {
-        "file": "cd506304c2d49670fb06f9ed.jpg",
         "source": "og"
       }
     },

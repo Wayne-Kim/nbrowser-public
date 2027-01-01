@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2026-12-31T21:55:28Z",
-  "checkedAt": "2026-12-31T21:55:28Z",
+  "updatedAt": "2027-01-01T02:48:09Z",
+  "checkedAt": "2027-01-01T02:48:09Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Slováci po nevydařené první třetině padli s Finy",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/hokej-u20-ms-slovaci-po-nevydarene-prvni-tretine-padli-s-finy-5604401",
+      "publishedAt": "2026-12-31T23:05:15Z",
+      "preview": {
+        "file": "6b4c507c278fbf90cee3477e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Rok 2026 optikou open-source světa",
+      "source": "Root.cz",
+      "url": "https://www.root.cz/clanky/rok-2026-optikou-open-source-sveta/",
+      "publishedAt": "2026-12-31T23:00:00Z",
+      "preview": {
+        "file": "62be771a17e84bd1edcf651c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Brankář Postava prožil v NHL třetinu hrůzy",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/hokej-nhl-brankar-postava-prozil-v-nhl-tretinu-hruzy-5604398",
+      "publishedAt": "2026-12-31T21:46:00Z",
+      "preview": {
+        "file": "ff41f3b74995c01ba2ee1a6b.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Real Madrid koupil z Manchesteru United mimořádně talentovaného mladíka",
@@ -16,28 +49,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Argentinec, který po finále MS předvedl neuvěřitelný zkrat, se stal nejlepším fotbalistou Jižní Ameriky",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/fotbal-nejlepsim-fotbalistou-jizni-ameriky-se-stal-paredes-ktery-po-konci-finale-ms-drzel-spanela-garciu-pod-krkem-5604394",
-      "publishedAt": "2026-12-31T18:37:23Z",
-      "preview": {
-        "file": "686616816d3bc6e967919dfa.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Šílené podmínky. Slavný závod čelí velké hrozbě, organizátoři už museli zasáhnout",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/zimni-sporty-lyzovani-silene-podminky-slavny-zavod-celi-velke-hrozbe-organizatori-uz-museli-zasahnout-5604393",
-      "publishedAt": "2026-12-31T18:26:05Z",
-      "preview": {
-        "file": "6877de325e13fcb602e2798a.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Bezplatná aplikace GlassCamera mění iPhone v Leicu či Hasselblad. O Vánocích se stala hitem, ale má háček",
       "source": "Svět Androida",
@@ -45,17 +56,6 @@
       "publishedAt": "2026-12-31T17:00:00Z",
       "preview": {
         "file": "4cb74d02ef9811e2eab799b1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Notebook, telefon i sluchátka z jedné zásuvky. 70W nabíječka Vention stojí s kódem jen 299 Kč",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/nabijecka-vention-70w-3-porty-sleva/",
-      "publishedAt": "2026-12-31T15:00:00Z",
-      "preview": {
-        "file": "66ed04fce99b048c173d2663.jpg",
         "source": "og"
       }
     },

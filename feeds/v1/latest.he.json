@@ -1,9 +1,64 @@
 {
   "version": 1,
   "language": "he",
-  "updatedAt": "2026-12-31T21:54:54Z",
-  "checkedAt": "2026-12-31T21:54:54Z",
+  "updatedAt": "2027-01-01T02:47:37Z",
+  "checkedAt": "2027-01-01T02:47:37Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "השבוע שבו דני אבדיה גילה את הצד הלא נעים בלהיות כוכב NBA",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/article/hjbofq4z7x",
+      "publishedAt": "2026-12-31T23:30:00Z",
+      "preview": {
+        "file": "20726f288baefbdd8d55a5a6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "חשיפה | ינאי איים לתבוע את הפועל ת\"א בכדורגל: \"אוהדיכם קיללו אותי\"",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/israelisoccer/article/rj76q4eg7l",
+      "publishedAt": "2026-12-31T23:30:00Z",
+      "preview": {
+        "file": "8aa604da749b9249604708d3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "שחר חסון מספר איך הפך למלך הקומדיה ומה המחיר שהוא משלם",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/yokra15002985",
+      "publishedAt": "2026-12-31T22:00:00Z",
+      "preview": {
+        "file": "5de97e8c2b3fe885b10b1f63.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "איפה הילד / רענן שקד",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/yokra15005440",
+      "publishedAt": "2026-12-31T22:00:00Z",
+      "preview": {
+        "file": "9813d02a201d52091be264f8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "על דובים ואנשים / שלמה ארצי",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/yokra15005229",
+      "publishedAt": "2026-12-31T22:00:00Z",
+      "preview": {
+        "file": "458a0d29d7c3b9d67240d7ab.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "חיזוק מנועלת הטבלה? קייס גאנם מועמד להצטרף למכבי חיפה בינואר",
@@ -12,39 +67,6 @@
       "publishedAt": "2026-12-31T21:04:23Z",
       "preview": {
         "file": "4c13efd677735e504212c792.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "שנה טובה: סן אנטוניו הביסה 93:115 את שארלוט",
-      "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/one543295",
-      "publishedAt": "2026-12-31T20:36:37Z",
-      "preview": {
-        "file": "93f9ad994b8c77f5cc80d0d4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "התסריטאית קרוליין תומפסון (\"הסיוט שלפני חג המולד\") הלכה לעולמה",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/syvdoqnzme",
-      "publishedAt": "2026-12-31T19:36:20Z",
-      "preview": {
-        "file": "5248d016aeeccd7b48f3ed7b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "מג'ורדן הבא לקלינט איסטווד: לברון בן 42 - והאגדה ממשיכה להיכתב",
-      "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/rjhibkegxl",
-      "publishedAt": "2026-12-31T17:00:44Z",
-      "preview": {
-        "file": "60c459e16796a3bffca5405f.jpg",
         "source": "og"
       }
     },
@@ -67,28 +89,6 @@
       "publishedAt": "2026-12-31T10:42:38Z",
       "preview": {
         "file": "dd20a86b9e4a7f993a3d886e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "השחקן ואיש המרלבורו פיטר ווקר הלך לעולמו בגיל 99",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/sjbb4t7m7g",
-      "publishedAt": "2026-12-31T08:39:11Z",
-      "preview": {
-        "file": "00da45666e4a52e6edb78d00.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "הקללות, הבאגים, התעלומה במלון בחדרה - ודודו טופז: משחק המחשב שהפך לקאלט",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/s1wivdzf7l",
-      "publishedAt": "2026-12-31T08:28:49Z",
-      "preview": {
-        "file": "ce4a2ffda0d77ba8c9e656db.jpg",
         "source": "og"
       }
     },

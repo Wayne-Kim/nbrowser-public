@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "hi",
-  "updatedAt": "2026-12-31T21:55:19Z",
-  "checkedAt": "2026-12-31T21:55:19Z",
+  "updatedAt": "2027-01-01T02:48:00Z",
+  "checkedAt": "2027-01-01T02:48:00Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "LA 2028: टीम इंडिया की ओलंपिक में डायरेक्ट एंट्री, मगर पाकिस्तान को क्यों नहीं मिली जगह?",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/indian-cricket-team-australia-britain-south-africa-qualify-los-angeles-olympics-2028-4009288.html",
+      "publishedAt": "2027-01-01T02:32:53Z",
+      "preview": {
+        "file": "57a6aadb037443a73ecffcb3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Happy New Year 2027: सबसे खास होगी आपकी नए साल की बधाई! WhatsApp से Instagram तक ऐसे भेजें GIF और स्टिकर्स",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/technology/happy-new-year-2027-wishes-send-gif-stickers-whatsapp-instagram-facebook-know-4008865.html",
+      "publishedAt": "2027-01-01T01:30:03Z",
+      "preview": {
+        "file": "0c417b2be36e756a5e23c3b0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Team India Full Schedule 2027: वर्ल्ड चैंपियन बनने का मौका, इस टीम से होगी सबसे बड़ी सीरीज, जानिए टीम इंडिया का शेड्यूल",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/indian-cricket-team-full-schedule-matches-fixtures-in-2027-team-india-4008568.html",
+      "publishedAt": "2027-01-01T00:31:44Z",
+      "preview": {
+        "file": "11d5452c5492d17759e062b9.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "IND vs ZIM: जिम्बाब्वे के खिलाफ कितने वनडे मैच हारी है टीम इंडिया? जानें हैरान करने वाले आंकड़े",
@@ -12,28 +45,6 @@
       "publishedAt": "2026-12-31T17:30:49Z",
       "preview": {
         "file": "70ae8ff452c22981f833e0fd.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "एक साल में तोड़े 35 रिकॉर्ड, अब 2027 में ये 5 बड़े कमाल सकते हैं वैभव सूर्यवंशी",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/vaibhav-sooryavanshi-could-break-these-5-records-in-2027-4008702.html",
-      "publishedAt": "2026-12-31T16:31:33Z",
-      "preview": {
-        "file": "4d8610290868d740798b17bf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "वैभव सूर्यवंशी ही नहीं इन 10 नए खिलाड़ियों ने भी जमाई 2026 में धाक",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/11-young-cricket-stars-who-shone-in-2026-including-vaibhav-sooryavanshi-sonny-baker-lhuan-dre-pretorious-4008665.html",
-      "publishedAt": "2026-12-31T15:31:00Z",
-      "preview": {
-        "file": "3787c4e1760d6105d93dc05b.jpg",
         "source": "og"
       }
     },
@@ -67,17 +78,6 @@
       "publishedAt": "2026-12-31T08:54:33Z",
       "preview": {
         "file": "a063b8a6541111a723381a3d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "फोन से SIM निकाला तो बंद हो जाएगा WhatsApp-Telegram? 1 जनवरी से लागू होने जा रहा सरकार का नया नियम",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/technology/sim-binding-rule-whatsapp-telegram-user-keep-registered-sim-on-phone-1-january-4008606.html",
-      "publishedAt": "2026-12-31T07:31:52Z",
-      "preview": {
-        "file": "d920147f87299d42c3060997.jpg",
         "source": "og"
       }
     },

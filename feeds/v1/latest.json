@@ -1,75 +1,424 @@
 {
   "version": 1,
   "language": "ko",
-  "updatedAt": "2026-12-31T21:53:38Z",
-  "checkedAt": "2026-12-31T21:53:38Z",
+  "updatedAt": "2027-01-01T02:45:48Z",
+  "checkedAt": "2027-01-01T02:45:48Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "◇내일의 경기(2·3일)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231148900007",
-      "publishedAt": "2026-12-31T21:15:59Z"
-    },
-    {
-      "topic": "sports",
-      "title": "◇오늘의 경기(1일)",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231148800007",
-      "publishedAt": "2026-12-31T21:15:57Z"
-    },
-    {
       "topic": "technology",
-      "title": "[신년사] 배경훈 부총리 \"프론티어 AI 본격 착수...피지컬 AI 세계 1강 도전\"",
+      "title": "미 FCC, 스타클라우드의 우주 데이터센터 위성 8만8000개 승인",
       "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219079",
-      "publishedAt": "2026-12-31T21:00:00Z",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219092",
+      "publishedAt": "2027-01-01T02:35:49Z",
       "preview": {
-        "file": "1ba7edbb0dc5bccf8bef20bf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "[신년사] 배충식 KAIST 총장 \"AI 교육 혁신, 창의성·판단력 인재 양성\"",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219040",
-      "publishedAt": "2026-12-31T21:00:00Z",
-      "preview": {
-        "file": "f31c02a7d69c90a5eca7b7e7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "2027년 ‘AI 곱하기 10’…기술도 세상을 바꾸는 속도도 빨라진다",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219080",
-      "publishedAt": "2026-12-31T20:45:00Z",
-      "preview": {
-        "file": "4a8b8f0a8cc603539c9987fe.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "2027년에도 태극전사는 달린다…진천의 새벽 깨우는 국가대표들",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231112500007",
-      "publishedAt": "2026-12-31T20:33:14Z",
-      "preview": {
-        "file": "d3f611eff8252d0dc3054b43.jpg",
+        "file": "90ec784eb4bf137c9f4620ed.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "동그랑땡",
+      "title": "에어프라이어 요리 통삼겹살 굽기 100% 성공하는 레시피",
       "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089149",
-      "publishedAt": "2026-12-31T19:21:27Z",
+      "url": "https://www.10000recipe.com/recipe/7089165",
+      "publishedAt": "2027-01-01T02:28:14Z",
       "preview": {
-        "file": "c5c829ba7ea56675f75fb5f2.jpg",
+        "file": "940b1a6ba2471fc004f1ff57.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219090",
+      "publishedAt": "2027-01-01T02:24:49Z",
+      "preview": {
+        "file": "4a6341fcdbee39b90dcab897.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "작년 티켓예매액 1위 뮤지컬 '드라큘라'·2위 '겨울왕국'",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101035800005",
+      "publishedAt": "2027-01-01T02:21:57Z",
+      "preview": {
+        "file": "06af1888b396f0f9d2669f81.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "새송이버섯 들깨무침 만드는 법 볶지 말고 무쳐 드세요.",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089163",
+      "publishedAt": "2027-01-01T02:21:31Z",
+      "preview": {
+        "file": "e827a729ec6af632ae9713fc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "막걸리가 절로 생각나는 바삭바삭 부추깻잎부침개 만드는 법",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089162",
+      "publishedAt": "2027-01-01T02:16:55Z",
+      "preview": {
+        "file": "c9f3159c2e33b534aa2a3b9d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "국내 연구진, 기억·추론·행동 통합한 로봇 AI 공개...학습 GPU 시간 82분의 1",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219085",
+      "publishedAt": "2027-01-01T02:15:00Z",
+      "preview": {
+        "file": "48b93e58efdb3a31fbea418b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "버섯크림파스타 생크림 없이 우유로 진하게, 홈파티 양송이버섯요리",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089161",
+      "publishedAt": "2027-01-01T02:08:47Z",
+      "preview": {
+        "file": "a8770a658c56800feb64d189.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "떡만두국 끓이기",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089160",
+      "publishedAt": "2027-01-01T02:06:05Z",
+      "preview": {
+        "file": "6f971bead9e419b4c8e49641.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "스포티파이 인기 AI 가수 청취자 반년 새 42%↓...플랫폼도 잇단 제재",
+      "source": "AI타임스",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219091",
+      "publishedAt": "2027-01-01T02:02:11Z",
+      "preview": {
+        "file": "9d9c6a01481bd8771f3e3f8c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "K리그1 대전, 광주 중원 누빈 문민서 영입",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101034700007",
+      "publishedAt": "2027-01-01T01:58:53Z",
+      "preview": {
+        "file": "23c1fccd8331a57faf8ded92.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "[신년사] 강진모 당구연맹 회장 \"여성리그 신설·지역 클럽팀 창단\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101033400007",
+      "publishedAt": "2027-01-01T01:39:55Z",
+      "preview": {
+        "file": "6bc663de5ce1c4e809949c87.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "K리그1 제주 대표이사에 배정한 SK에너지 부문장 선임",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101033000007",
+      "publishedAt": "2027-01-01T01:34:35Z",
+      "preview": {
+        "file": "89e0fd5d7ff0f563f0ef2d8d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "K리그1 강원, 195㎝ 크로아티아 중앙수비수 마트코 영입",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101032000007",
+      "publishedAt": "2027-01-01T01:20:03Z",
+      "preview": {
+        "file": "12fb77895d4c65d62b4676d9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101028500005",
+      "publishedAt": "2027-01-01T01:08:19Z",
+      "preview": {
+        "file": "58df49b293ad6f069b5cffb5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "시민구단 성공 신화 광주FC. 어쩌다 '존폐 기로'에",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231062000054",
+      "publishedAt": "2027-01-01T01:05:01Z",
+      "preview": {
+        "file": "5b399e00629cb91fa4a8f441.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "[매장탐방] 크리스마스 특수보다 GTA 6·마법사의 밤?",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786659",
+      "publishedAt": "2027-01-01T01:01:00Z",
+      "preview": {
+        "file": "7cfcd181b770a3454a739521.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "[이구동성] 이제 게임이랑 안 놀아…?",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786728",
+      "publishedAt": "2027-01-01T01:00:00Z",
+      "preview": {
+        "file": "75431b75df11e882ee614596.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "NHL MVP 출신 쿠체로프, 이례적인 '무기한 출전정지' 중징계",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101029000007",
+      "publishedAt": "2027-01-01T00:54:39Z",
+      "preview": {
+        "file": "81d20f52daef4db9828ae429.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "EPL 최연소 득점·우승 다우먼, 17세 생일에 아스널과 프로 계약",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101027600007",
+      "publishedAt": "2027-01-01T00:41:04Z",
+      "preview": {
+        "file": "a811811577d0f495793ce4dc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "일본 야구대표팀 감독 \"프리미어12에 빅리거 합류 추진\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101026500007",
+      "publishedAt": "2027-01-01T00:20:09Z",
+      "preview": {
+        "file": "52b53f609ff54372e0641058.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "코다리조림",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089159",
+      "publishedAt": "2026-12-31T23:59:36Z",
+      "preview": {
+        "file": "9191ce06d9a1f850c2320b70.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "[신년사] 강유정 문체부 장관 \"'대체불가 문화강국' 향해 나아갈 것\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101021200005",
+      "publishedAt": "2026-12-31T23:50:45Z",
+      "preview": {
+        "file": "5bc6c93902eae47a3b76622f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "매운 돼지갈비찜",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089157",
+      "publishedAt": "2026-12-31T23:45:31Z",
+      "preview": {
+        "file": "d780aec36ee182525ed8213a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "사발렌카, 페더러의 옛 코치와 동행…새 시즌 반등 노린다",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101022800007",
+      "publishedAt": "2026-12-31T23:44:51Z",
+      "preview": {
+        "file": "e9be78cc3bb548b689d3d283.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "[신년사] 윤영달 PBA 총재 \"신뢰 다지고 프로당구 저변 넓히는 해\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101022300007",
+      "publishedAt": "2026-12-31T23:40:11Z",
+      "preview": {
+        "file": "3f3650db9fb9493f8b3c509a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "냉동우삼겹 된장찌개",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089156",
+      "publishedAt": "2026-12-31T23:34:06Z",
+      "preview": {
+        "file": "4788420128e5658390d0f864.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "한국 야구, 2026년 WBSC 세계랭킹 5위로 마감",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20270101021100007",
+      "publishedAt": "2026-12-31T23:28:56Z",
+      "preview": {
+        "file": "ee70506c381ad60068cb9ad3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "고든램지 허브크러스트양갈비",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089155",
+      "publishedAt": "2026-12-31T23:25:46Z",
+      "preview": {
+        "file": "ee364d58f354e9966fabace0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "육수 필요 없는 5분 떡국",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089154",
+      "publishedAt": "2026-12-31T23:12:51Z",
+      "preview": {
+        "file": "e92642983a1c94fce6e39050.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "시금치무침 레시피, 액젓 매실청으로 감칠맛 살린 시금치나물 만들기",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089153",
+      "publishedAt": "2026-12-31T23:12:05Z",
+      "preview": {
+        "file": "77e9d0b41b08cbd8b1bed7e0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "밥도둑 깻잎지 만들기(깻잎장아찌)",
+      "source": "만개의레시피",
+      "url": "https://www.10000recipe.com/recipe/7089152",
+      "publishedAt": "2026-12-31T23:07:11Z",
+      "preview": {
+        "file": "68216610fef2bbd2a7387bc8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "[신년사] 권오갑 프로축구연맹 총재 \"재정 건전화 제도 강화\"",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261231107700007",
+      "publishedAt": "2026-12-31T23:00:04Z",
+      "preview": {
+        "file": "877dd66fbbd287feb97d873d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "워드웰 하우스 개발사 신작 공포게임 '네버웰' 공개",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786776",
+      "publishedAt": "2026-12-31T22:47:04Z",
+      "preview": {
+        "file": "620a9c23906b192cbbf055a4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "서울 등 실제 지하철 노선 배경 철도 신호 게임, 스팀 출시",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786775",
+      "publishedAt": "2026-12-31T22:42:36Z",
+      "preview": {
+        "file": "b194576366bca13ee5765fdc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "모바일 RPG 보스 사냥단, 4인 협동 최종 보스 콘텐츠 추가",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786770",
+      "publishedAt": "2026-12-31T22:39:30Z",
+      "preview": {
+        "file": "c56555d923755450c28c6cdf.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "귤 까서 선물하는 웹게임 '아이 필드 유 언 오렌지' 공개",
+      "source": "게임메카",
+      "url": "https://www.gamemeca.com/view.php?gid=1786768",
+      "publishedAt": "2026-12-31T22:38:22Z",
+      "preview": {
+        "file": "6c6afaa8ca40896fd068de46.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "가라쓰 도자기 체험부터 우레시노 온천까지 연인을 위한 사가 여행 [일본 사가현 문화 기행 ③]",
+      "source": "트래비 해외여행",
+      "url": "https://www.travie.com/news/articleView.html?idxno=56344",
+      "publishedAt": "2026-12-31T22:00:00Z",
+      "preview": {
+        "file": "453868ebfa88b7936bf21a0a.jpg",
         "source": "og"
       }
     },
@@ -81,237 +430,6 @@
       "publishedAt": "2026-12-31T17:05:11Z",
       "preview": {
         "file": "5907f95a39946141723d324e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "안양서도 이어진 농구영신 '흥행 불패'…5천500명 매진 열기",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231167351007",
-      "publishedAt": "2026-12-31T15:20:50Z",
-      "preview": {
-        "file": "0d4b0f8eb2a3650a11915d77.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "'농구영신 대승' 유도훈 감독 \"부상 없이 새해도 흐름 이어지길\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20270101000400007",
-      "publishedAt": "2026-12-31T15:14:17Z",
-      "preview": {
-        "file": "3ed0b69865658fa745cf2998.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "[신년사] 이용수 축구협회장 대행 \"비판 무겁게 새기겠다\"",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231080000007",
-      "publishedAt": "2026-12-31T15:00:32Z",
-      "preview": {
-        "file": "ba9606d4cf5a4b0cc99ef377.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "순살 닭곰탕",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089147",
-      "publishedAt": "2026-12-31T14:44:39Z",
-      "preview": {
-        "file": "679257ba32e6d14f37c30222.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "단팥소를 듬뿍넣은 녹차만주",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089146",
-      "publishedAt": "2026-12-31T14:39:29Z",
-      "preview": {
-        "file": "aede3d0e44f7c9dac3f3c541.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "프로농구 정관장, 농구영신 최초 1·2위 맞대결 대승…선두 질주",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231165051007",
-      "publishedAt": "2026-12-31T14:25:44Z",
-      "preview": {
-        "file": "45b8fe98eedd45fdb52618cc.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "호박잎전 만드는 법 호박잎 부침개 여름철 별미 호박잎 요리",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089145",
-      "publishedAt": "2026-12-31T14:23:26Z",
-      "preview": {
-        "file": "410d24b65c047cb78a434da6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "얼큰하고 칼칼한 경상도식 소고기 무국.",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089144",
-      "publishedAt": "2026-12-31T14:20:34Z",
-      "preview": {
-        "file": "86e33c2ca3cdbb07d36d0a47.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "양파장아찌 담그는 법 아삭한 양파 오이장아찌 간장 비율 레시피",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089143",
-      "publishedAt": "2026-12-31T14:19:36Z",
-      "preview": {
-        "file": "2e6b40e01d67b47d357af513.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "가지양파볶음",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089142",
-      "publishedAt": "2026-12-31T14:19:03Z",
-      "preview": {
-        "file": "cd539a01bc74c06e285913f8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "들기름 막국수 만드는 법 메밀국수 들기름 양념장 레시피 간단 한 끼 메뉴",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089141",
-      "publishedAt": "2026-12-31T14:15:33Z",
-      "preview": {
-        "file": "4ca16a47d537e33fd1e0f9e5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "호박잎 된장찌개 끓이는 법 구수한 호박잎 된장국 레시피 여름 집밥 요리",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089140",
-      "publishedAt": "2026-12-31T14:11:45Z",
-      "preview": {
-        "file": "360195013f4ca9fa69b2e3e4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "가지 완자 조림 만들기 간장 조림장 레시피 여름 반찬 가지 요리",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089139",
-      "publishedAt": "2026-12-31T14:08:05Z",
-      "preview": {
-        "file": "4bba1e89aef645465d9e7a03.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "복숭아 병조림 만들기 백도 복숭아 통조림 달콤한 여름 과일 요리",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089138",
-      "publishedAt": "2026-12-31T14:04:59Z",
-      "preview": {
-        "file": "bd7b7d6c8c9536f7cab871c2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "감자베이컨말이",
-      "source": "만개의레시피",
-      "url": "https://www.10000recipe.com/recipe/7089137",
-      "publishedAt": "2026-12-31T14:04:21Z",
-      "preview": {
-        "file": "fb1e2745a5e6b0b5a8617737.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "해외 진출 고민한 김진규, 전북에 남는다…재계약 합의",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231166900007",
-      "publishedAt": "2026-12-31T13:35:24Z",
-      "preview": {
-        "file": "978600dd5a1861c943923f17.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "남자 배구 현대캐피탈, 우리카드 완파…2위로 점프하며 새해맞이",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231163352007",
-      "publishedAt": "2026-12-31T12:51:47Z",
-      "preview": {
-        "file": "c172530ffdbab1c56d9f107f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "'1순위 신인' 이동근 결승 3점포…프로농구 kt, 소노에 역전승",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231165000007",
-      "publishedAt": "2026-12-31T12:26:35Z",
-      "preview": {
-        "file": "795da480ab31255e72196aa7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "K리그1 울산, 호주 국가대표 사령탑 출신 포포비치 감독 선임",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231159100007",
-      "publishedAt": "2026-12-31T10:39:52Z",
-      "preview": {
-        "file": "363bb48c66b5f7a21b4a6b45.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "광주FC 감독 경질 논란 확산…감독·사외이사 잇단 반발",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231155400054",
-      "publishedAt": "2026-12-31T10:18:47Z",
-      "preview": {
-        "file": "f314904d1ce3aa07be8ac288.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "MS 개발자, 앱 개발을 '잔디 깎기'에 비유...\"코딩 기술 거의 쓸모없어\"",
-      "source": "AI타임스",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219078",
-      "publishedAt": "2026-12-31T08:45:15Z",
-      "preview": {
-        "file": "859639ceabe591dae4650b89.jpg",
         "source": "og"
       }
     },
@@ -360,61 +478,6 @@
       }
     },
     {
-      "topic": "games",
-      "title": "만리장성에 타일 까는 게임 '타일 더 그레이트 월' 발표",
-      "source": "게임메카",
-      "url": "https://www.gamemeca.com/view.php?gid=1786742",
-      "publishedAt": "2026-12-31T05:59:45Z",
-      "preview": {
-        "file": "6f9d2046eced71916a4f0ea9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "노후된 메카로 괴물에게 맞서는 '프로젝트 나이트' 공개",
-      "source": "게임메카",
-      "url": "https://www.gamemeca.com/view.php?gid=1786740",
-      "publishedAt": "2026-12-31T05:57:35Z",
-      "preview": {
-        "file": "51782691642d360983595313.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "신규 경쟁 콘텐츠, 스타 세일러 '아레나' 출시한다",
-      "source": "게임메카",
-      "url": "https://www.gamemeca.com/view.php?gid=1786727",
-      "publishedAt": "2026-12-31T05:55:22Z",
-      "preview": {
-        "file": "37a3a161fd5d3eaae87081d6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "신년과 함께 찾아온 도로시, 니케 '도로시: 갓데스' 출시",
-      "source": "게임메카",
-      "url": "https://www.gamemeca.com/view.php?gid=1786714",
-      "publishedAt": "2026-12-31T05:49:56Z",
-      "preview": {
-        "file": "615075a03bd7d1f73ea0396f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "카카오게임즈, 청각장애 학생 뮤지컬 관람 지원",
-      "source": "게임메카",
-      "url": "https://www.gamemeca.com/view.php?gid=1786738",
-      "publishedAt": "2026-12-31T05:49:42Z",
-      "preview": {
-        "file": "5c7e88a82a61e7af0a6adf97.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "수림문학상 수상 정지상 작가, 생명의전화에 자살예방 기부금",
       "source": "연합뉴스",
@@ -422,17 +485,6 @@
       "publishedAt": "2026-12-31T05:48:46Z",
       "preview": {
         "file": "bd69ba830d3b40d0c3e4d256.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "턴제 로그라이크 RPG, 로그 타이스 내년 1월 스팀 출시",
-      "source": "게임메카",
-      "url": "https://www.gamemeca.com/view.php?gid=1786729",
-      "publishedAt": "2026-12-31T05:36:14Z",
-      "preview": {
-        "file": "3438a627321c84655e4902ac.jpg",
         "source": "og"
       }
     },
@@ -481,17 +533,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "BTS, 올해 월드투어 483만명 동원…77회 공연 전석 매진",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231071500005",
-      "publishedAt": "2026-12-31T02:54:20Z",
-      "preview": {
-        "file": "d9638ef3e9fb4011d5dcd36e.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "nature",
       "title": "‘용기 지킴이’의 기록은 지금 분석중!",
       "source": "그린피스",
@@ -499,28 +540,6 @@
       "publishedAt": "2026-12-31T02:28:38Z",
       "preview": {
         "file": "18f74786bed008b1ce97a658.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "하이원리조트, M650 박물관 입장료 50% 지역상품권으로 환급",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231072300062",
-      "publishedAt": "2026-12-31T02:17:52Z",
-      "preview": {
-        "file": "d46ca1f3eaba53448c6fe2eb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "서울윈터페스티벌 방문객 1천만 넘어…새해에도 축제 계속",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261231040700004",
-      "publishedAt": "2026-12-31T02:15:01Z",
-      "preview": {
-        "file": "7beee1b3b0e03aeb2d26b5e6.jpg",
         "source": "og"
       }
     },
@@ -1022,17 +1041,6 @@
       "publishedAt": "2026-12-21T01:15:18Z",
       "preview": {
         "file": "70ffce9911dcd6808231db32.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "의자가 이렇게 멋있어도 되나? 코펜하겐에서 발견한 디자인의 매력",
-      "source": "트래비 해외여행",
-      "url": "https://www.travie.com/news/articleView.html?idxno=56292",
-      "publishedAt": "2026-12-20T23:00:00Z",
-      "preview": {
-        "file": "86b03b8ba5d9ec70fa4fe26f.jpg",
         "source": "og"
       }
     },

@@ -1,17 +1,39 @@
 {
   "version": 1,
   "language": "ro",
-  "updatedAt": "2026-12-31T21:56:16Z",
-  "checkedAt": "2026-12-31T21:56:16Z",
+  "updatedAt": "2027-01-01T02:48:45Z",
+  "checkedAt": "2027-01-01T02:48:45Z",
   "items": [
     {
       "topic": "science",
-      "title": "Pasărea care memorează durata sunetelor unui cântec. Experimentul prin care cercetătorii au intervenit în procesul de memorare",
+      "title": "Autoritățile din SUA cer avertismente pentru medicamentele din clasa GLP-1",
       "source": "Descoperă",
-      "url": "https://www.descopera.ro/stiinta/21178052-pasarea-care-memoreaza-durata-sunetelor-unui-cantec-experimentul-prin-care-cercetatorii-au-intervenit-in-procesul-de-memorare",
-      "publishedAt": "2026-12-31T15:00:37Z",
+      "url": "https://www.descopera.ro/dnews/21178031-autoritatile-din-sua-cer-avertismente-pentru-medicamentele-din-clasa-glp-1",
+      "publishedAt": "2027-01-01T01:00:48Z",
       "preview": {
-        "file": "2fd8e36f406eb6457abd81a9.jpg",
+        "file": "f3e9835e71b1269ac74ce807.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Un oraș din România intră în industria spațială cu o investiție de 3 milioane de euro",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/dnews/21177999-un-oras-din-romania-intra-in-industria-spatiala-cu-o-investitie-de-3-milioane-de-euro",
+      "publishedAt": "2027-01-01T00:00:32Z",
+      "preview": {
+        "file": "a440895cd755b479d25dee27.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Chiar și în plin război, Ucraina a reușit să-și crească producția energetică în 2026",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/dnews/21177965-chiar-si-in-plin-razboi-ucraina-a-reusit-sa-si-creasca-productia-energetica-in-2026",
+      "publishedAt": "2026-12-31T23:00:16Z",
+      "preview": {
+        "file": "13093ebe76a1fb1a630f3afb.jpg",
         "source": "og"
       }
     },
@@ -23,28 +45,6 @@
       "publishedAt": "2026-12-31T14:07:35Z",
       "preview": {
         "file": "da3c26ac5cd1a0bede29eea7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "De ce cadavrele furnicilor parazitate de „ciuperca The last of us” rezistă mult mai mult decât credeau cercetătorii?",
-      "source": "Descoperă",
-      "url": "https://www.descopera.ro/natura/21177146-de-ce-cadavrele-furnicilor-parazitate-de-ciuperca-the-last-of-us-rezista-mult-mai-mult-decat-credeau-cercetatorii",
-      "publishedAt": "2026-12-31T14:00:49Z",
-      "preview": {
-        "file": "f3b4abcc8ed0e869e6018694.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Povestea mai puțin cunoscută a ascensiunii lui Richard Nixon. Pasărea cu penaj auriu care a devenit un indiciu într-un celebru dosar de spionaj",
-      "source": "Descoperă",
-      "url": "https://www.descopera.ro/istorie/21178082-povestea-mai-putin-cunoscuta-a-ascensiunii-lui-richard-nixon-pasarea-cu-penaj-auriu-care-a-devenit-un-indiciu-intr-un-celebru-dosar-de-spionaj",
-      "publishedAt": "2026-12-31T13:00:34Z",
-      "preview": {
-        "file": "5ab0e54816f064792314d0b7.jpg",
         "source": "og"
       }
     },

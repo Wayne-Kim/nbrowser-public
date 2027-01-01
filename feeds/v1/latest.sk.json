@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "sk",
-  "updatedAt": "2026-12-31T21:56:20Z",
-  "checkedAt": "2026-12-31T21:56:20Z",
+  "updatedAt": "2027-01-01T02:48:48Z",
+  "checkedAt": "2027-01-01T02:48:48Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Šťastný nový rok 2027! A pevné nervy, budeme ich potrebovať",
+      "source": "TECHBOX",
+      "url": "https://www.techbox.sk/stastny-novy-rok-2027-a-pevne-nervy-budeme-ich-potrebovat",
+      "publishedAt": "2026-12-31T22:59:00Z",
+      "preview": {
+        "file": "ef95cc7aef9314378eea849b.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Špičkové hodinky Garmin padli pod 500 eur. Takúto výbavu len tak nenájdete",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-31T15:59:00Z",
       "preview": {
         "file": "b6a048243dc291712bf16e2f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "ChatGPT mal zmeniť vyhľadávanie. Prečo stále googlime?",
-      "source": "TECHBOX",
-      "url": "https://www.techbox.sk/chatgpt-mal-zmenit-vyhladavanie-preco-stale-googlime",
-      "publishedAt": "2026-12-31T12:03:00Z",
-      "preview": {
-        "file": "717d2b8468673e6ca5e1ad37.jpg",
         "source": "og"
       }
     },

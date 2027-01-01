@@ -1,9 +1,53 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2026-12-31T21:54:20Z",
-  "checkedAt": "2026-12-31T21:54:20Z",
+  "updatedAt": "2027-01-01T02:47:10Z",
+  "checkedAt": "2027-01-01T02:47:10Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "哈伯首度觀測「磁虹吸」現象，系外行星逸散氫氣反常衝向母恆星",
+      "source": "科技新報",
+      "url": "https://technews.tw/2027/01/01/hubble-observes-magnetic-siphon-young-star-strips-planet-atmosphere/",
+      "publishedAt": "2027-01-01T02:30:52Z",
+      "preview": {
+        "file": "845ef1a31cff6418f0f57460.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "英特爾背景程式忙什麼？一天寫入 SSD 達 11.5GB",
+      "source": "科技新報",
+      "url": "https://technews.tw/2027/01/01/intel-cip/",
+      "publishedAt": "2027-01-01T02:00:54Z",
+      "preview": {
+        "file": "abef1a2018926385ac29421f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？",
+      "source": "科技新報",
+      "url": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
+      "publishedAt": "2027-01-01T02:00:20Z",
+      "preview": {
+        "file": "54ccad81b890826e22b38579.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "【食驗室點評】胡媽媽灶腳「黃金貝雞絲寶」海陸雙蛋白質、開封即食方便備餐！油汁比例與雞絲口感仍有改善空間",
+      "source": "食力",
+      "url": "https://www.foodnext.net/news/newssafe/paper/6471221182",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "preview": {
+        "file": "33d6aca773a38902a17fd2db.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "games",
       "title": "小島秀夫新年賀詞透露《OD》、《PHYSINT》開發進度",
@@ -27,39 +71,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "新理論模型指早期宇宙重力塌縮曾短暫形成「天然時光機」，最終穩定為宇宙弦",
-      "source": "科技新報",
-      "url": "https://technews.tw/2027/01/01/early-universe-time-machine/",
-      "publishedAt": "2026-12-31T16:00:58Z",
-      "preview": {
-        "file": "a6e9422bd6bd8e99613bdf77.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "古巴下令美國外交官離境，美軍遠征海上基地艦將為撤離後盾",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/31/us-navys-esb-uss-williams-will-provide-options-for-the-situation-in-cuba/",
-      "publishedAt": "2026-12-31T10:13:52Z",
-      "preview": {
-        "file": "39b1b53986943fb94bed3d88.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "美晶片管制法將上路，路透揭中國晶片廠仰賴外國設備面臨挑戰",
-      "source": "科技新報",
-      "url": "https://technews.tw/2026/12/31/us-chip-controls-china-foundries-foreign-equipment-challenges/",
-      "publishedAt": "2026-12-31T10:10:11Z",
-      "preview": {
-        "file": "254556e4f3170ef50cd4fcb8.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "food",
       "title": "【食驗室點評】北斗鎮農會「香菇油蔥香菜乾拌麵」整包香菜加下去還是吃不出香菜味！在地食材反被油蔥醬搶走風頭",
       "source": "食力",
@@ -78,17 +89,6 @@
       "publishedAt": "2026-12-31T00:00:00Z",
       "preview": {
         "file": "b5cff3411ba00c141df07a86.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "【食驗室點評】INCOSDA「咖啡方塊酥」開袋咖啡香濃郁！餅體偏硬偏乾 少了傳統方塊酥的層層酥鬆感",
-      "source": "食力",
-      "url": "https://www.foodnext.net/news/newssafe/paper/6971220437",
-      "publishedAt": "2026-12-31T00:00:00Z",
-      "preview": {
-        "file": "5ebd83eeeca8dbc302539435.jpg",
         "source": "og"
       }
     },

@@ -1,28 +1,46 @@
 {
   "version": 1,
   "language": "fa",
-  "updatedAt": "2026-12-31T21:56:42Z",
-  "checkedAt": "2026-12-31T21:56:42Z",
+  "updatedAt": "2027-01-01T02:49:05Z",
+  "checkedAt": "2027-01-01T02:49:05Z",
   "items": [
     {
-      "topic": "technology",
-      "title": "قابلیت بعدی گوگل جمنای؛ کار با گوشی بدون لمس نمایشگر",
-      "source": "زومیت",
-      "url": "https://www.zoomit.ir/ai-articles/474161-gemini-live-android-screen-control/",
-      "publishedAt": "2026-12-31T21:40:00Z",
+      "topic": "games",
+      "title": "هیدئو کوجیما اطلاعات تازه‌ای از روند توسعه بازی ترسناک OD منتشر کرد",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1652313/hideo-kojima-shares-update-horror-game-od/",
+      "publishedAt": "2027-01-01T02:35:40Z",
       "preview": {
-        "file": "e207545351c1f39adbca8391.jpg",
+        "file": "ea8cd87ab3789f3fcb5656c0.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "دو منظومه ستاره‌ای نزدیک آن‌قدر دنباله‌دار دارند که ردشان از زمین هم دیده می‌شود",
+      "title": "حذف سه دهه اسناد زیست‌محیطی آمریکا به تعویق افتاد",
       "source": "زومیت",
-      "url": "https://www.zoomit.ir/space/474204-exocomets-discovered-two-star-systems/",
-      "publishedAt": "2026-12-31T21:05:00Z",
+      "url": "https://www.zoomit.ir/energy-environment/474163-epa-delays-web-archive-shutdown/",
+      "publishedAt": "2027-01-01T02:30:00Z"
+    },
+    {
+      "topic": "games",
+      "title": "بازیگر GTA 6 منظورش از «اتلاف وقت» دانستن بازی‌های ویدیویی را روشن کرد",
+      "source": "گیمفا",
+      "url": "https://gamefa.com/1652298/gta-6-kordell-actor-clarifies-comments/",
+      "publishedAt": "2027-01-01T02:20:10Z",
       "preview": {
-        "file": "7a4f08f9aec179a6d139bb2a.jpg",
+        "file": "91faa583db13c84b5fef865d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "آمریکا الگوریتم‌های رمزنگاری در معرض تهدید هوش مصنوعی را معرفی کرد",
+      "source": "زومیت",
+      "url": "https://www.zoomit.ir/ai-articles/474162-us-agencies-warn-cryptography-risks/",
+      "publishedAt": "2026-12-31T23:15:00Z",
+      "preview": {
+        "file": "4d05011edb1335c52e41019c.jpg",
         "source": "og"
       }
     },
@@ -45,28 +63,6 @@
       "publishedAt": "2026-12-31T19:30:00Z",
       "preview": {
         "file": "7d4ea1e4b9d2e4fbd417a216.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "پرفروش‌ترین فیلم‌های سال ۲۰۲۶ معرفی شدند؛ صدرنشینی Spider-Man: Brand New Day با فروش ۲.۵ میلیارد دلاری",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1652258/highest-grossing-movies-2026/",
-      "publishedAt": "2026-12-31T19:29:25Z",
-      "preview": {
-        "file": "92e2dbcc8037b61037e2828f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "بزرگ‌ترین طرفدار Crimson Desert آن را غنی‌ترین جهان‌باز در میان بازی‌های غیر MMO می‌داند",
-      "source": "گیمفا",
-      "url": "https://gamefa.com/1652248/crimson-deserts-biggest-fan-john-palworld-says/",
-      "publishedAt": "2026-12-31T18:57:09Z",
-      "preview": {
-        "file": "8e6f933cc866c289749da47e.jpg",
         "source": "og"
       }
     },

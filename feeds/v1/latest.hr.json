@@ -1,17 +1,28 @@
 {
   "version": 1,
   "language": "hr",
-  "updatedAt": "2026-12-31T21:55:47Z",
-  "checkedAt": "2026-12-31T21:55:47Z",
+  "updatedAt": "2027-01-01T02:48:21Z",
+  "checkedAt": "2027-01-01T02:48:21Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Je li Satoshi rudario bitcoin na PlayStationu 3? Trag postoji, dokaz ne",
+      "title": "Astronomi riješili 80 godina staru zagonetku o kemijskom sastavu međuzvjezdanog plina",
       "source": "Bug",
-      "url": "https://www.bug.hr/kriptovalute/je-li-satoshi-rudario-bitcoin-na-playstationu-3-trag-postoji-dokaz-ne-65617",
-      "publishedAt": "2026-12-31T20:51:00Z",
+      "url": "https://www.bug.hr/astronomija/astronomi-rijesili-80-godina-staru-zagonetku-o-kemijskom-sastavu-medjuzvjezdanog-65612",
+      "publishedAt": "2027-01-01T00:05:00Z",
       "preview": {
-        "file": "96dd9adf818d8bf4f366bff6.jpg",
+        "file": "f91721209725f037dbc030a1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Sretna vam Nova godina!",
+      "source": "Bug",
+      "url": "https://www.bug.hr/dogadjaji/sretna-vam-nova-godina-65631",
+      "publishedAt": "2026-12-31T23:00:00Z",
+      "preview": {
+        "file": "3e70be024d16b538e566c7c6.jpg",
         "source": "og"
       }
     },
@@ -45,17 +56,6 @@
       "publishedAt": "2026-12-31T19:16:00Z",
       "preview": {
         "file": "3de371d4037f406b4eeedf4e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Ja, pa ja, pa opet ja: 2027. godina u kojoj glumim glavnu ulogu",
-      "source": "Bug",
-      "url": "https://www.bug.hr/komentar/ja-pa-ja-pa-opet-ja-2027-godina-u-kojoj-glumim-glavnu-ulogu-65609",
-      "publishedAt": "2026-12-31T17:45:00Z",
-      "preview": {
-        "file": "6b35b3dc4bbf09bc57021abc.jpg",
         "source": "og"
       }
     },

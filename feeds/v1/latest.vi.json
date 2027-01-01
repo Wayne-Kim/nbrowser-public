@@ -1,9 +1,97 @@
 {
   "version": 1,
   "language": "vi",
-  "updatedAt": "2026-12-31T21:55:11Z",
-  "checkedAt": "2026-12-31T21:55:11Z",
+  "updatedAt": "2027-01-01T02:47:49Z",
+  "checkedAt": "2027-01-01T02:47:49Z",
   "items": [
+    {
+      "topic": "travel",
+      "title": "Bộ ảnh Hà Nội xưa cực hiếm của Pierre Dieulefils",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/bo-anh-ha-noi-xua-cuc-hiem-cua-pierre-dieulefils-100261231103605105.htm",
+      "publishedAt": "2027-01-01T01:50:00Z",
+      "preview": {
+        "file": "d81dd3b6280d11c535d86f0a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Sáng đầu năm 2027, người dân TP.HCM xuống phố chạy bộ, cà phê sớm",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/sang-dau-nam-2027-nguoi-dan-tphcm-xuong-pho-chay-bo-ca-phe-som-100270101074641508.htm",
+      "publishedAt": "2027-01-01T01:44:00Z",
+      "preview": {
+        "file": "d48e94d00b2ace6b001b6f10.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Hiến kế phát triển TP.HCM: Đánh thức nguồn lực văn hóa đô thị",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/hien-ke-phat-trien-tphcm-danh-thuc-nguon-luc-van-hoa-do-thi-100270101081045958.htm",
+      "publishedAt": "2027-01-01T01:42:00Z",
+      "preview": {
+        "file": "98d3db3b52e8a9cbe88dd341.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Phát hiện hai loài thu hải đường mới trên vách đá Phong Nha - Kẻ Bàng",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/phat-hien-hai-loai-thu-hai-duong-moi-tren-vach-da-phong-nha-ke-bang-100261231160033169.htm",
+      "publishedAt": "2027-01-01T01:28:00Z",
+      "preview": {
+        "file": "f9665338e1c775ab3e4840e5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Cầu thủ Việt kiều Pháp của CLB Hà Nội khao khát thi đấu cho tuyển Việt Nam",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/cau-thu-viet-kieu-phap-cua-clb-ha-noi-khao-khat-thi-dau-cho-tuyen-viet-nam-100270101073231052.htm",
+      "publishedAt": "2027-01-01T00:44:00Z",
+      "preview": {
+        "file": "67999d499a9dae56f252f556.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "10 dấu ấn nổi bật của TP.HCM năm 2026",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/10-dau-an-noi-bat-cua-tphcm-nam-2026-100261224212026283.htm",
+      "publishedAt": "2026-12-31T23:30:00Z",
+      "preview": {
+        "file": "4eb20a3e1873a2d41fab3a05.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "'Thần đồng' của Arsenal mừng sinh nhật 17 bằng bản hợp đồng chuyên nghiệp đầu tiên",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/than-dong-cua-arsenal-mung-sinh-nhat-17-bang-ban-hop-dong-chuyen-nghiep-dau-tien-10027010105543359.htm",
+      "publishedAt": "2026-12-31T23:23:00Z",
+      "preview": {
+        "file": "4fc75241b79aeb813ac10595.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Những dấu ấn đáng tự hào của bóng đá Việt Nam trong năm 2026",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/dau-an-dang-tu-hao-cua-bong-da-viet-nam-trong-nam-2026-100261229152225965.htm",
+      "publishedAt": "2026-12-31T23:00:00Z",
+      "preview": {
+        "file": "88fae3e9306410f673d6b0ed.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "culture",
       "title": "Dấu ấn 2026: Chuyển động mạnh mẽ của đất nước",
@@ -23,83 +111,6 @@
       "publishedAt": "2026-12-31T16:49:00Z",
       "preview": {
         "file": "ec3b977b65d0b0c355c64ca2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Gần 2,5 triệu lượt khách dự Festival Hoa Đà Lạt 2026",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/gan-25-trieu-luot-khach-du-festival-hoa-da-lat-2026-100261231224853324.htm",
-      "publishedAt": "2026-12-31T16:07:00Z",
-      "preview": {
-        "file": "c29e7d39a18de15d4d48dcfd.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "CLB Thể Công - Viettel gây khó hiểu với việc công bố HLV Thạch Bảo Khanh",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/clb-the-cong-viettel-gay-kho-hieu-voi-viec-cong-bo-hlv-thach-bao-khanh-100261231210952163.htm",
-      "publishedAt": "2026-12-31T14:46:00Z",
-      "preview": {
-        "file": "cfdaaecf74eaea13c7ca0c14.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Hẹn nhau bên hương vị biển trước thềm năm mới",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/hen-nhau-ben-huong-vi-bien-truoc-them-nam-moi-100261231153037985.htm",
-      "publishedAt": "2026-12-31T14:28:00Z",
-      "preview": {
-        "file": "b63be98c3da80077d84ff09a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Tưng bừng cả nước chào 2027",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/ha-noi-lanh-vua-du-tuyet-dep-de-don-giao-thua-chao-nam-moi-2027-100261231194536901.htm",
-      "publishedAt": "2026-12-31T12:48:00Z",
-      "preview": {
-        "file": "414940a5512970e233c19439.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Những dấu ấn nổi bật của cờ vua Việt Nam năm 2026",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nhung-dau-an-noi-bat-cua-co-vua-viet-nam-nam-2026-100261231130958267.htm",
-      "publishedAt": "2026-12-31T12:30:00Z",
-      "preview": {
-        "file": "d5590ebf81f70c41cec8ba8e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Xuân Son đi Nghệ An, có thể sớm đá cho Công An Nhân Dân ở Cúp quốc gia",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/xuan-son-di-nghe-an-co-the-som-da-cho-cong-an-nhan-dan-o-cup-quoc-gia-100261231174813998.htm",
-      "publishedAt": "2026-12-31T11:26:00Z",
-      "preview": {
-        "file": "c9382ee7d59dc7d0bc3cb0c4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Nhiều khu 'đất vàng', 'đất kim cương' ở trung tâm Đà Nẵng được chuyển làm công viên",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nhieu-khu-dat-vang-dat-kim-cuong-o-trung-tam-da-nang-duoc-chuyen-lam-cong-vien-100261231162735911.htm",
-      "publishedAt": "2026-12-31T10:41:00Z",
-      "preview": {
-        "file": "2f7a6a8a289bf4dc8a325017.jpg",
         "source": "og"
       }
     },
@@ -155,17 +166,6 @@
       "publishedAt": "2026-12-30T05:41:00Z",
       "preview": {
         "file": "22a28a8bcab7c41e2f19ac45.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Khí thải máy bay khiến lưu huỳnh trong tầng bình lưu tăng gấp 5 lần",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/khi-thai-may-bay-khien-luu-huynh-trong-tang-binh-luu-tang-gap-5-lan-100261230100306836.htm",
-      "publishedAt": "2026-12-30T03:36:00Z",
-      "preview": {
-        "file": "94e9cdfee28486488d6d36d2.jpg",
         "source": "og"
       }
     },

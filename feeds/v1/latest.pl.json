@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2026-12-31T21:56:11Z",
-  "checkedAt": "2026-12-31T21:56:11Z",
+  "updatedAt": "2027-01-01T02:48:43Z",
+  "checkedAt": "2027-01-01T02:48:43Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Energia z idealnego dwuwymiarowego labiryntu. Polscy badacze pokazują, jak geometria porów rewolucjonizuje superkondensatory",
+      "source": "CHIP",
+      "url": "https://www.chip.pl/2027/01/energia-z-idealnego-dwuwymiarowego-labiryntu-polscy-badacze-pokazuja-jak-geometria-porow-rewolucjonizuje-superkondensatory",
+      "publishedAt": "2026-12-31T23:01:00Z",
+      "preview": {
+        "file": "00bbc2e3081a8842c17f9552.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Pierwszy w pełni niklowy analog błękitu pruskiego z rekordowym przewodnictwem protonowym. Japońscy naukowcy omijają ograniczenia chemiczne",
@@ -45,17 +56,6 @@
       "publishedAt": "2026-12-31T20:03:00Z",
       "preview": {
         "file": "63d3ace940b6d25aacb20eb4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Ta bateria przeczy nauce i zdrowemu rozsądkowi. Ładuje się w niezwykłych okolicznościach",
-      "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/bateria-laduje-laduje-sie-szybciej-gdy-rosnie",
-      "publishedAt": "2026-12-31T19:56:00Z",
-      "preview": {
-        "file": "f4af0b550b885ce0266a4d39.jpg",
         "source": "og"
       }
     },

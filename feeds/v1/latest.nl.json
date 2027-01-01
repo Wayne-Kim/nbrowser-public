@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "nl",
-  "updatedAt": "2026-12-31T21:56:04Z",
-  "checkedAt": "2026-12-31T21:56:04Z",
+  "updatedAt": "2027-01-01T02:48:37Z",
+  "checkedAt": "2027-01-01T02:48:37Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "2027 begint met een blauwe knikker: de aarde vanuit het heelal",
+      "source": "Scientias",
+      "url": "https://scientias.nl/2027-earth-rises/",
+      "publishedAt": "2027-01-01T00:00:59Z",
+      "preview": {
+        "file": "a33f5ff58133a93f729bae75.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "science",
       "title": "Stel dat er leven is op Mars: hoe ziet dat er dan uit?",
@@ -45,17 +56,6 @@
       "publishedAt": "2026-12-31T13:25:00Z",
       "preview": {
         "file": "c17a335ac3458cf34b62ba42.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "De baarmoeder is waarschijnlijk niet donker, denken wetenschappers",
-      "source": "Scientias",
-      "url": "https://scientias.nl/de-baarmoeder-is-waarschijnlijk-niet-donker-denken-wetenschappers/",
-      "publishedAt": "2026-12-31T12:00:36Z",
-      "preview": {
-        "file": "b10283968f6f3f8a2835e621.jpg",
         "source": "og"
       }
     },

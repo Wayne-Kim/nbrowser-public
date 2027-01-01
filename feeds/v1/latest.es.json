@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "es",
-  "updatedAt": "2026-12-31T21:54:31Z",
-  "checkedAt": "2026-12-31T21:54:31Z",
+  "updatedAt": "2027-01-01T02:47:27Z",
+  "checkedAt": "2027-01-01T02:47:27Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "Las pérdidas de la política, la cultura y el arte en 2026",
+      "source": "France 24",
+      "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261231-las-p%C3%A9rdidas-de-la-pol%C3%ADtica-la-cultura-y-el-arte-en-2026",
+      "publishedAt": "2026-12-31T23:43:46Z",
+      "preview": {
+        "file": "9362f995c29579e4e0b7e46c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Los 10 deportistas que rompieron los límites en 2026",
+      "source": "France 24",
+      "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261231-los-10-deportistas-que-rompieron-los-l%C3%ADmites-en-2026",
+      "publishedAt": "2026-12-31T22:57:43Z",
+      "preview": {
+        "file": "a81e3e23ac1b9993bbdfaf23.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "¿Por qué todo se ve igual?: la estética de la IA invade el espacio público",
+      "source": "France 24",
+      "url": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261231-por-qu%C3%A9-todo-se-ve-igual-la-est%C3%A9tica-de-la-ia-invade-el-espacio-p%C3%BAblico",
+      "publishedAt": "2026-12-31T22:44:06Z",
+      "preview": {
+        "file": "3e74fe62c74232533b7ed78a.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "games",
       "title": "Durante cuatro meses, uno de los grandes creativos de Final Fantasy atendió las llamadas de jugadores enfadados. Aquello marcaría sus siguientes videojuegos",
@@ -159,28 +192,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "En imágenes: la vuelta de la Navidad y sus tradiciones por el mundo",
-      "source": "France 24",
-      "url": "https://www.france24.com/es/cultura/20261225-en-im%C3%A1genes-la-vuelta-de-la-navidad-y-sus-tradiciones-por-el-mundo",
-      "publishedAt": "2026-12-25T17:40:45Z",
-      "preview": {
-        "file": "408ae5e17ae111a4f3e4cba1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "En imágenes: del vaquero solitario al antihéroe legendario, Clint Eastwood en diez papeles clave",
-      "source": "France 24",
-      "url": "https://www.france24.com/es/cultura/20261223-en-im%C3%A1genes-del-vaquero-solitario-al-antih%C3%A9roe-legendario-clint-eastwood-en-diez-papeles-clave",
-      "publishedAt": "2026-12-23T19:06:37Z",
-      "preview": {
-        "file": "2dd4214d3c8931c242215d40.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "Inminente veredicto en el caso Maradona: ¿quiénes son los acusados y a qué penas se enfrentan?",
       "source": "France 24",
@@ -188,17 +199,6 @@
       "publishedAt": "2026-12-21T02:28:06Z",
       "preview": {
         "file": "6ae45533612de30d141ed83b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Colombia contra Inglaterra y España en el grupo de Australia: así fue el sorteo del Mundial femenino 2027",
-      "source": "France 24",
-      "url": "https://www.france24.com/es/deportes/20261212-colombia-contra-inglaterra-y-espa%C3%B1a-en-el-grupo-de-australia-as%C3%AD-fue-el-sorteo-del-mundial-femenino-2027",
-      "publishedAt": "2026-12-12T00:47:58Z",
-      "preview": {
-        "file": "d866bd0b4933d3fe3c6b9ee2.jpg",
         "source": "og"
       }
     },
