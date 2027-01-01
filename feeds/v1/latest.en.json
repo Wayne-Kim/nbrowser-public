@@ -1,39 +1,303 @@
 {
   "version": 1,
   "language": "en",
-  "updatedAt": "2027-01-01T02:46:35Z",
-  "checkedAt": "2027-01-01T02:46:35Z",
+  "updatedAt": "2027-01-01T12:52:51Z",
+  "checkedAt": "2027-01-01T12:52:51Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Mitchell Starc drops fitness hint ahead of must-win Sydney Test against New Zealand",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/2027/jan/01/mitchell-starc-drops-fitness-hint-ahead-of-must-win-sydney-test-against-new-zealand",
-      "publishedAt": "2027-01-01T02:27:02Z",
+      "title": "Patterson-White can handle decider - Atkinson",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T12:36:19Z",
       "preview": {
-        "file": "d6386bd3ed4033e4a0c395e2.jpg",
+        "file": "4718879b7457c76f446640d1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+      "title": "Millwall v Wolves, transfer window opens, Gabriel ‘fulfilling dream’ at Madrid: football news – live",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
-      "publishedAt": "2027-01-01T02:26:31Z",
+      "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+      "publishedAt": "2027-01-01T12:36:03Z",
       "preview": {
-        "file": "27f322972fb74564ab8eaed8.jpg",
+        "file": "a36acbc8efd2339ff5924d11.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+      "title": "PDC world darts quarter-finals: Soutar v Joyce, Anderson v Smith, and more – live",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
-      "publishedAt": "2027-01-01T02:11:14Z",
+      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+      "publishedAt": "2027-01-01T12:20:23Z",
       "preview": {
-        "file": "ed680c888693626d13781bbf.jpg",
+        "file": "67d11153fa91b7f3ada915d9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Glasgow's Brown agrees shock Edinburgh move",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm5yygedxn7no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T12:17:38Z",
+      "preview": {
+        "file": "a8953d5275b88cb1e4674f7e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Gus Atkinson says ‘there’s a lot more thought’ under new England regime",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/gus-atkinson-england-cricket-mccullum-fleming",
+      "publishedAt": "2027-01-01T12:16:03Z",
+      "preview": {
+        "file": "ec28ab8e15c52711a8b3cc8d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "The best recent poetry – review roundup",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/books/2027/jan/01/the-best-recent-poetry-review-roundup",
+      "publishedAt": "2027-01-01T12:00:18Z",
+      "preview": {
+        "file": "6b90af18fe433894345d5970.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
+      "publishedAt": "2027-01-01T12:00:18Z",
+      "preview": {
+        "file": "3daa610d45e5184c71e7c433.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Darts player’s amputated toe, pickled in vodka for 27 years, sells for £5,000",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
+      "publishedAt": "2027-01-01T11:58:39Z",
+      "preview": {
+        "file": "44729d7e5a43225923efcb34.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Burrow & Chase inspire Bengals to win over Ravens",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/american-football/videos/c6x22jye7v7vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T11:39:16Z",
+      "preview": {
+        "file": "9d0bd719fc1cec1240a39c3e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Black Sea sturgeon win protection for spawning grounds in Georgia river",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
+      "publishedAt": "2027-01-01T11:36:03Z",
+      "preview": {
+        "file": "2904e8ab434d9700ac6004f7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+      "publishedAt": "2027-01-01T11:33:45Z",
+      "preview": {
+        "file": "3d1b4deffa4ce7c06aefdce2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Ten storylines to follow in Irish motorsport in 2027",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/motorsport/articles/cm8xxlqkpqp9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T11:12:23Z",
+      "preview": {
+        "file": "0a6bb6b6b51f590b7e60a9d8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T11:01:11Z",
+      "preview": {
+        "file": "6fdca75d8bc40decbae6208e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "MVP release 'hundreds' of fighters as PFL brand dropped",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cw622vrdng14o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T10:53:25Z",
+      "preview": {
+        "file": "b7596f92b877c74319aadb7d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "Alice Winn: ‘Bridget Jones’s Diary is still one of the funniest books I’ve ever read’",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/books/2027/jan/01/alice-winn-bridget-joness-diary-is-still-one-of-the-funniest-books-ive-ever-read",
+      "publishedAt": "2027-01-01T10:00:16Z",
+      "preview": {
+        "file": "a742fc92b5dd591c3477c38c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "Books to look out for in 2027 – nonfiction",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/culture/2027/jan/01/books-to-look-out-for-in-2027-nonfiction",
+      "publishedAt": "2027-01-01T09:00:14Z",
+      "preview": {
+        "file": "531da916d53a9283935e77eb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Why saving South Asia’s pangolins requires cross-border action: Interview with Priyan Perera",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2027/01/why-saving-south-asias-pangolins-requires-cross-border-action-interview-with-priyan-perera/",
+      "publishedAt": "2027-01-01T08:02:59Z",
+      "preview": {
+        "file": "4a9cccda9895ac963d126a2e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Eight-year-old Miss Little Environment Kenya Marren Akeyo’s 2027 New Year’s Wishes",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2027/01/eight-year-old-miss-little-environment-kenya-marren-akeyos-2027-new-years-wishes/",
+      "publishedAt": "2027-01-01T08:00:59Z",
+      "preview": {
+        "file": "ee6e30f77d9917aebd7531aa.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Snapshots of hope: 5 wildlife sightings that researchers celebrated in 2026",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026/",
+      "publishedAt": "2027-01-01T07:50:59Z",
+      "preview": {
+        "file": "8d98504695bbd95548f16245.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "10 blissful beach holidays: readers’ favourite European coastal escapes",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/travel/2027/jan/01/10-best-beach-holidays-europe-readers-travel-favourite",
+      "publishedAt": "2027-01-01T07:00:12Z",
+      "preview": {
+        "file": "5c57b9a177aa0c908aaa9df9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "Fleeting: Encounters on London Buses by Michèle Roberts review – a brilliant portrait of connection",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/books/2027/jan/01/fleeting-encounters-on-london-buses-by-michele-roberts-review-a-brilliant-portrait-of-connection",
+      "publishedAt": "2027-01-01T07:00:12Z",
+      "preview": {
+        "file": "18a07526a98dd0fef39039fb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "From tulips to giant water lilies: four stories of threatened plants from 2026",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2027/01/from-tulips-to-giant-water-lilies-four-stories-of-threatened-plants-from-2026/",
+      "publishedAt": "2027-01-01T06:41:31Z",
+      "preview": {
+        "file": "5b56958f590a0f7631139837.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "‘What are we supposed to live on?’ Residents of Chilean town react to rare-earth mining plans",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans/",
+      "publishedAt": "2027-01-01T05:28:17Z",
+      "preview": {
+        "file": "13cb5759a30efa06c3878099.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "publishedAt": "2027-01-01T05:05:00Z",
+      "preview": {
+        "file": "0f5d9bfa914d3651a1647823.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "2027 and Still Counting",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "publishedAt": "2027-01-01T05:00:00Z",
+      "preview": {
+        "file": "18fa57dc04605300cdf66388.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Study cites ‘deeply concerning’ shift from subsistence to commercial wildlife hunting in Laos",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos/",
+      "publishedAt": "2027-01-01T03:03:51Z",
+      "preview": {
+        "file": "20dbb3090aaefab57fe88ed2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa/",
+      "publishedAt": "2027-01-01T03:02:03Z",
+      "preview": {
+        "file": "de64406795e77da5b692ce27.jpg",
         "source": "og"
       }
     },
@@ -71,105 +335,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
-      "publishedAt": "2027-01-01T00:00:05Z",
-      "preview": {
-        "file": "a5f7e9dab7a874044403cac3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
-      "publishedAt": "2027-01-01T00:00:05Z",
-      "preview": {
-        "file": "d59d84b707cc802c869cedb5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
-      "publishedAt": "2026-12-31T22:14:30Z",
-      "preview": {
-        "file": "2807e1ac5d7dc55568fdf3da.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "'Ronnie O'Sullivan of racing' Loughnane caps record year with five-timer",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T21:02:04Z",
-      "preview": {
-        "file": "7a4630d1365d0b5e95a0afec.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T20:39:11Z",
-      "preview": {
-        "file": "5e10cdabfe233347641cfd5c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Everton to open talks with Espanyol striker Fernandez",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T20:03:49Z",
-      "preview": {
-        "file": "c9fd415c2c1c382178193e97.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Black football pioneer Stacey dies aged 82",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T19:48:17Z",
-      "preview": {
-        "file": "c7f9766caa1dd8710865f727.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "The men's footballers who could be on the move in January",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T19:07:30Z",
-      "preview": {
-        "file": "9b2691aba4b55a8c145f16d2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Everton aiming to have new owners by summer 2027",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T17:01:59Z",
-      "preview": {
-        "file": "98d1f0de8cc8408c304d802e.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "What’s Up: January 2027 Skywatching Tips from NASA",
       "source": "NASA",
@@ -200,17 +365,6 @@
       "preview": {
         "file": "5804f1daa04e40da2b61a7c0.jpg",
         "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Artemis III SLS Short Stack Rolls Out",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
-      "publishedAt": "2026-12-31T15:38:20Z",
-      "preview": {
-        "file": "3e00b12980020a1993926f71.jpg",
-        "source": "article"
       }
     },
     {
@@ -258,28 +412,6 @@
       }
     },
     {
-      "topic": "books",
-      "title": "What we’re reading: writers and readers on the books they enjoyed in December",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/books/2026/dec/31/what-were-reading-writers-and-readers-on-the-books-they-enjoyed-in-december",
-      "publishedAt": "2026-12-31T11:30:48Z",
-      "preview": {
-        "file": "4baeaabf386f6e45155b4e54.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Climate change puts migratory animals, ecosystems and local economies at risk",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/climate-change-puts-migratory-animals-ecosystems-and-local-economies-at-risk/",
-      "publishedAt": "2026-12-31T11:23:42Z",
-      "preview": {
-        "file": "08a27103598c922b81d29333.jpg",
-        "source": "article"
-      }
-    },
-    {
       "topic": "culture",
       "title": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
       "source": "The Guardian",
@@ -287,17 +419,6 @@
       "publishedAt": "2026-12-31T10:00:47Z",
       "preview": {
         "file": "201c41702c39c63f49e704a0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Nigerian billionaire Dangote’s ambitious refinery plan in Kenya faces land rights test",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/nigerian-billionaire-dangotes-ambitious-refinery-plan-in-kenya-faces-land-rights-test/",
-      "publishedAt": "2026-12-31T09:23:05Z",
-      "preview": {
-        "file": "9707af0bdf691bc3095b129e.jpg",
         "source": "og"
       }
     },
@@ -324,39 +445,6 @@
       }
     },
     {
-      "topic": "nature",
-      "title": "Officially declared extinct in 2026: A look back at some of the species we lost",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/officially-declared-extinct-in-2026-a-look-back-at-some-of-the-species-we-lost/",
-      "publishedAt": "2026-12-31T07:46:24Z",
-      "preview": {
-        "file": "053a8bd5fdc651d19cd003c6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "The local costs of mining in 2026",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/the-local-costs-of-mining-in-2026/",
-      "publishedAt": "2026-12-31T07:06:58Z",
-      "preview": {
-        "file": "c719a8406729908b66e675f5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Maasai women are cleaning up a Kenyan river, but the biggest threats lie beyond their reach",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/maasai-women-are-cleaning-up-a-kenyan-river-but-the-biggest-threats-lie-beyond-their-reach/",
-      "publishedAt": "2026-12-31T07:00:56Z",
-      "preview": {
-        "file": "ef5d243ae73fc97d17d1c1fe.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "travel",
       "title": "Berlin’s low-key river island: a tour of Moabit, the central neighbourhood surrounded by water",
       "source": "The Guardian",
@@ -368,50 +456,6 @@
       }
     },
     {
-      "topic": "books",
-      "title": "The Shame by Makenna Goodman review – a profound portrait of a woman’s inner life",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/books/2026/dec/31/the-shame-by-makenna-goodman-review-a-profound-portrait-of-a-womans-inner-life",
-      "publishedAt": "2026-12-31T07:00:44Z",
-      "preview": {
-        "file": "2fe03ffaacf1e8eb746262ee.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "Satellites are getting better at telling forests from plantations",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations/",
-      "publishedAt": "2026-12-31T05:54:35Z",
-      "preview": {
-        "file": "b2dc4bab878772f73ac85bf3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "nature",
-      "title": "As Dal Lake changes, Kashmir’s lotus harvesters face a shrinking livelihood",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/as-dal-lake-changes-kashmirs-lotus-harvesters-face-a-shrinking-livelihood/",
-      "publishedAt": "2026-12-31T05:37:52Z",
-      "preview": {
-        "file": "3df18b9aac0619aee3840834.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "APOD: 2026 December 31 – A Year of Launches",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-      "publishedAt": "2026-12-31T05:05:00Z",
-      "preview": {
-        "file": "36d49c5dfe3b6f8f4b831cea.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
       "source": "The Guardian",
@@ -419,17 +463,6 @@
       "publishedAt": "2026-12-31T05:00:44Z",
       "preview": {
         "file": "b9a1e544e9ac81a2f5204217.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Counting Down to 2027: One",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
-      "publishedAt": "2026-12-31T05:00:00Z",
-      "preview": {
-        "file": "f9d904f2e3fcdd83b9b8be1e.jpg",
         "source": "og"
       }
     },
@@ -511,17 +544,6 @@
       }
     },
     {
-      "topic": "books",
-      "title": "Death’s a Bitch by Eloise Rodger review – a deal with Death drives a darkly fun debut",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/books/2026/dec/30/deaths-a-bitch-by-eloise-rodger-review-a-deal-with-death-drives-a-darkly-fun-debut",
-      "publishedAt": "2026-12-30T09:00:17Z",
-      "preview": {
-        "file": "a467f4aef48018ba9933c1ff.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "travel",
       "title": "Anglesey in miniature: a two-day winter walk around Holy Island",
       "source": "The Guardian",
@@ -529,17 +551,6 @@
       "publishedAt": "2026-12-30T07:00:15Z",
       "preview": {
         "file": "7c8208142f7bfcd3d9c0c134.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "books",
-      "title": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
-      "publishedAt": "2026-12-30T07:00:14Z",
-      "preview": {
-        "file": "0c61cce8ae1cb447ce40a3a7.jpg",
         "source": "og"
       }
     },
@@ -972,17 +983,6 @@
       "publishedAt": "2026-12-21T15:00:28Z",
       "preview": {
         "file": "d4a5ef3623dbe6c32ce60384.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "The Christmas I broke the rules: I skied for the first time, with a hangover – and slid down the slope on my butt",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/21/the-christmas-i-broke-the-rules-i-skied-for-the-first-time-with-a-hangover-and-slid-down-the-slope-on-my-butt",
-      "publishedAt": "2026-12-21T07:00:29Z",
-      "preview": {
-        "file": "4dc5b820db2e2d43dc4b584a.jpg",
         "source": "og"
       }
     },

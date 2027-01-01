@@ -1,39 +1,61 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2027-01-01T02:47:10Z",
-  "checkedAt": "2027-01-01T02:47:10Z",
+  "updatedAt": "2027-01-01T12:53:10Z",
+  "checkedAt": "2027-01-01T12:53:10Z",
   "items": [
     {
-      "topic": "technology",
-      "title": "哈伯首度觀測「磁虹吸」現象，系外行星逸散氫氣反常衝向母恆星",
-      "source": "科技新報",
-      "url": "https://technews.tw/2027/01/01/hubble-observes-magnetic-siphon-young-star-strips-planet-atmosphere/",
-      "publishedAt": "2027-01-01T02:30:52Z",
+      "topic": "games",
+      "title": "YOASOBI台北城市應援啟動！101電話亭、板南線車廂打造「超惑星」樂園",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84335/yoasobi-super-planet-taipei-101-mrt-city-events-2027",
+      "publishedAt": "2027-01-01T12:11:46Z",
       "preview": {
-        "file": "845ef1a31cff6418f0f57460.jpg",
+        "file": "783ffeaf038b7d6e005f5b5b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "繼任天堂後索尼對美國政府開告 要求退還川普關稅",
+      "source": "4Gamers",
+      "url": "https://www.4gamers.com.tw/news/detail/84334/sony-follows-nintendo-in-suing-the-us-government",
+      "publishedAt": "2027-01-01T12:07:30Z",
+      "preview": {
+        "file": "b316df5c908eb4b969412f8a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "英特爾背景程式忙什麼？一天寫入 SSD 達 11.5GB",
+      "title": "血液檢查可揪出 75% 阿茲海默症誤判，台灣參與跨國研究",
       "source": "科技新報",
-      "url": "https://technews.tw/2027/01/01/intel-cip/",
-      "publishedAt": "2027-01-01T02:00:54Z",
+      "url": "https://technews.tw/2027/01/01/a-simple-blood-test-catches-3-out-of-4-alzheimers-diagnostic-errors/",
+      "publishedAt": "2027-01-01T08:30:56Z",
       "preview": {
-        "file": "abef1a2018926385ac29421f.jpg",
+        "file": "7366b8b7a5384c307cf1645e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？",
+      "title": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
       "source": "科技新報",
-      "url": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
-      "publishedAt": "2027-01-01T02:00:20Z",
+      "url": "https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/",
+      "publishedAt": "2027-01-01T07:45:45Z",
       "preview": {
-        "file": "54ccad81b890826e22b38579.jpg",
+        "file": "e97aa199a274c7b11b65913f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "長毛象復活、太空旅館、載人登火星：這些喊出 2026 年達成的科技承諾全數跳票",
+      "source": "科技新報",
+      "url": "https://technews.tw/2027/01/01/space-hotels-and-wooly-mammoths-these-wild-2026-predictions-were-way-off/",
+      "publishedAt": "2027-01-01T07:15:30Z",
+      "preview": {
+        "file": "d138f5694eb3e387b9ec15d4.jpg",
         "source": "og"
       }
     },
@@ -45,28 +67,6 @@
       "publishedAt": "2027-01-01T00:00:00Z",
       "preview": {
         "file": "33d6aca773a38902a17fd2db.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "小島秀夫新年賀詞透露《OD》、《PHYSINT》開發進度",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84323/hideo-kojima-2027-new-year-message",
-      "publishedAt": "2026-12-31T21:51:29Z",
-      "preview": {
-        "file": "2af4507a430b4ab98be48176.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "EGS限免：新年第一天開搶《PAYDAY 3》4人合作搶劫FPS限時一週免費領",
-      "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84322/payday-3-is-free-to-keep-on-epic-games-store-until-january-8",
-      "publishedAt": "2026-12-31T16:24:00Z",
-      "preview": {
-        "file": "af12d38837f9a6d476a625d1.jpg",
         "source": "og"
       }
     },

@@ -1,39 +1,61 @@
 {
   "version": 1,
   "language": "fr",
-  "updatedAt": "2026-12-31T21:54:24Z",
-  "checkedAt": "2026-12-31T21:54:24Z",
+  "updatedAt": "2027-01-01T12:53:15Z",
+  "checkedAt": "2027-01-01T12:53:15Z",
   "items": [
     {
       "topic": "science",
-      "title": "Un trou noir proche de la Terre, les mystérieux « petits points rouges », 900 millions de galaxies… en 2026, l’Univers nous a réservé d’étonnantes surprises",
+      "title": "La course contre la montre est lancée : la NSA révèle les systèmes de chiffrement à remplacer face aux progrès de l’IA",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-trou-noir-proche-terre-mysterieux-petits-points-rouges-900-millions-galaxies-2026-univers-nous-reserve-etonnantes-surprises-140073/",
-      "publishedAt": "2026-12-31T19:08:36Z",
+      "url": "https://www.futura-sciences.com/tech/actualites/cryptographie-course-montre-lancee-nsa-revele-systemes-chiffrement-remplacer-face-progres-ia-140639/",
+      "publishedAt": "2027-01-01T11:23:31Z",
       "preview": {
-        "file": "a7e045866e995c3ec7a1425a.jpg",
+        "file": "b7ad3728ebbd6b4af1d5230e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Le monde accueille 2027, découvrez les festivités en images !",
+      "source": "France 24",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-le-monde-accueille-2027-d%C3%A9couvrez-les-festivit%C3%A9s-en-images",
+      "publishedAt": "2027-01-01T10:58:28Z",
+      "preview": {
+        "file": "74a7d834c79bbea61178b5b7.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Vessie hyperactive : ces médicaments soupçonnés de favoriser la démence ne feraient pas pire que l'autre traitement",
+      "title": "Un ferrailleur américain a failli faire fondre un œuf en or acheté environ 14 000 dollars : c'était un œuf impérial de Fabergé disparu",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/sante/actualites/medicaments-vessie-hyperactive-ces-medicaments-soupconnes-favoriser-demence-ne-feraient-pas-pire-autre-traitement-k8p9-140517/",
-      "publishedAt": "2026-12-31T17:00:00Z",
+      "url": "https://www.futura-sciences.com/sciences/actualites/histoire-ferrailleur-americain-failli-faire-fondre-oeuf-or-achete-environ-14-000-dollars-cetait-oeuf-imperial-faberge-disparu-prf21-140245/",
+      "publishedAt": "2027-01-01T10:29:23Z",
       "preview": {
-        "file": "4c806695578f7fb7df5727a5.jpg",
+        "file": "bd858d70214153ab82cfe938.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Il y a 4 000 ans, les Babyloniens faisaient déjà des promesses pour la nouvelle année : voici ce qu’est devenue cette étrange tradition",
+      "title": "Sous la boue de deux lacs du Yucatán, les chercheurs découvrent une pollution au mercure laissée par les Mayas",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/sciences/actualites/reveillon-il-y-4-000-ans-babyloniens-faisaient-deja-promesses-nouvelle-annee-voici-ce-quest-devenue-cette-etrange-tradition-140594/",
-      "publishedAt": "2026-12-31T16:03:25Z",
+      "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-sous-boue-deux-lacs-yucatan-chercheurs-decouvrent-pollution-mercure-laissee-mayas-k8p9-140522/",
+      "publishedAt": "2027-01-01T09:00:00Z",
       "preview": {
-        "file": "3ffb955eaf3d86741493925b.jpg",
+        "file": "e1fb44bae93671b5f676dfd0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "nature",
+      "title": "Les vœux de Marren Akeyo, 8 ans, miss Little Environment Kenya 2026",
+      "source": "Mongabay",
+      "url": "https://fr.mongabay.com/2027/01/les-voeux-de-marren-akeyo-8-ans-miss-little-environment-kenya-2026/",
+      "publishedAt": "2027-01-01T07:00:31Z",
+      "preview": {
+        "file": "6cf3d561a15f9f4450d93066.jpg",
         "source": "og"
       }
     },
@@ -71,17 +93,6 @@
       }
     },
     {
-      "topic": "nature",
-      "title": "Oléoduc Niger-Bénin : Derrière le pétrole, le prix fort à payer pour les communautés et les territoires",
-      "source": "Mongabay",
-      "url": "https://fr.mongabay.com/2026/12/oleoduc-niger-benin-derriere-le-petrole-le-prix-fort-a-payer-pour-les-communautes-et-les-territoires/",
-      "publishedAt": "2026-12-30T13:24:00Z",
-      "preview": {
-        "file": "8611951c89126bc0ed255f28.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
       "title": "Comment les jeux indés modernes s’inspirent de l’ère PlayStation originale",
       "source": "PlayStation.Blog France",
@@ -111,17 +122,6 @@
       "publishedAt": "2026-12-27T16:17:22Z",
       "preview": {
         "file": "ed3cda59ac2d57c4cd15cee6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "La chanson de Noël la plus vendue au monde est... \"White Christmas\" !",
-      "source": "France 24",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-chanson-de-no%C3%ABl-la-plus-vendue-au-monde-white-christmas-bing-crosby-irving-berlin-white-christmas-musique-culture-prime",
-      "publishedAt": "2026-12-26T17:38:57Z",
-      "preview": {
-        "file": "2dd62547632dd9e858fd513d.jpg",
         "source": "og"
       }
     },

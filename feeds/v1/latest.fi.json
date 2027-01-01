@@ -1,41 +1,48 @@
 {
   "version": 1,
   "language": "fi",
-  "updatedAt": "2027-01-01T02:48:16Z",
-  "checkedAt": "2027-01-01T02:48:16Z",
+  "updatedAt": "2027-01-01T12:54:14Z",
+  "checkedAt": "2027-01-01T12:54:14Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Suomi kaatoi Slovakian 6–2 nuorten MM-kisoissa",
+      "title": "Tour de Skin avausmatka tarjosi ”šokkia kropalle” – kolmelle suomalaiselle tärkeä etu seuraavalle etapille",
       "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20264728?origin=rss",
-      "publishedAt": "2026-12-31T23:33:35Z",
+      "url": "https://yle.fi/a/74-20264769?origin=rss",
+      "publishedAt": "2027-01-01T11:22:40Z",
       "preview": {
-        "file": "5a487ec668ee6e1d438b9173.jpg",
+        "file": "b61dfed9e9c177ba781f0d82.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Suomi varmisti vähintään lohkon kakkospaikan – Jesse Pärssinen: Meille on ihan sama, kuka tulee vastaan",
+      "title": "Mikä oli viime vuoden sykähdyttävin urheiluhetki? Äänestä suosikkiasi kymmenen kärkiehdokkaan joukosta",
       "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20264720?origin=rss",
-      "publishedAt": "2026-12-31T19:55:09Z",
+      "url": "https://yle.fi/a/74-20264623?origin=rss",
+      "publishedAt": "2027-01-01T10:01:35Z",
       "preview": {
-        "file": "997627d03ae2f809849020d7.jpg",
+        "file": "40345c16e13d94c1904dfd32.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Real Madrid nappasi ManUn nuoren timantin JJ Gabrielin",
+      "title": "Jääkiekkoliiton puheenjohtajalta tiukkaa kritiikkiä kapinaseurojen väitteille: ”Kaikki on hyvin epäselvää”",
       "source": "Yle Urheilu",
-      "url": "https://yle.fi/a/74-20264718?origin=rss",
-      "publishedAt": "2026-12-31T18:36:04Z",
+      "url": "https://yle.fi/a/74-20264763?origin=rss",
+      "publishedAt": "2027-01-01T09:54:14Z",
       "preview": {
-        "file": "4e7fb6af0b2b82f1f61d08d5.jpg",
+        "file": "a2e675a32ce84e0e3cc5f274.jpg",
         "source": "og"
       }
+    },
+    {
+      "topic": "food",
+      "title": "Tämä on paras kebab – 9000 äänesti, voittajasta ei epäselvyyttä",
+      "source": "Ilta-Sanomat",
+      "url": "https://www.is.fi/ruokala/art-2000012513192.html",
+      "publishedAt": "2027-01-01T09:00:00Z"
     },
     {
       "topic": "food",
@@ -56,17 +63,6 @@
       "publishedAt": "2026-12-30T12:15:00Z",
       "preview": {
         "file": "2ce39cffaebe70625fabbdf4.jpg",
-        "source": "article"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Tämä suomalaisten tapa hedelmä­osastolla teettää kassalla turhaa työtä",
-      "source": "Ilta-Sanomat",
-      "url": "https://www.is.fi/ruokala/art-2000012479142.html",
-      "publishedAt": "2026-12-29T13:15:00Z",
-      "preview": {
-        "file": "5f71b55d2c90bbb163f2e72b.jpg",
         "source": "article"
       }
     },

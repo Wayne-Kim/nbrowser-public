@@ -1,72 +1,83 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2027-01-01T02:48:53Z",
-  "checkedAt": "2027-01-01T02:48:53Z",
+  "updatedAt": "2027-01-01T12:54:59Z",
+  "checkedAt": "2027-01-01T12:54:59Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Landeskog målskytt när Colorado föll i Winter Classic",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/landeskog-malskytt-nar-colorado-foll-i-winter-classic",
-      "publishedAt": "2027-01-01T02:27:58Z",
+      "topic": "games",
+      "title": "Mastodontprojektet Skyblivion har till slut fått ett släppdatum",
+      "source": "FZ",
+      "url": "https://www.fz.se/nyhet/303940-mastodontprojektet-skyblivion-har-till-slut-fatt-ett-slappdatum",
+      "publishedAt": "2027-01-01T12:06:00Z",
       "preview": {
-        "file": "6400a9fd14b3f77717551373.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Philip Broberg slår sitt målrekord i segern",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/ishockey/philip-broberg-slar-sitt-malrekord-i-segern",
-      "publishedAt": "2026-12-31T22:44:56Z",
-      "preview": {
-        "file": "5195b0c8a2f846a36c1acc08.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Nytt upplägg i Tour de Ski-sprinten: ”Aldrig gjort innan”",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/langdskidor/nytt-upplagg-i-tour-de-ski-sprinten-aldrig-gjort-innan",
-      "publishedAt": "2026-12-31T17:28:53Z",
-      "preview": {
-        "file": "1347ab2784d6194308e78c5a.jpg",
+        "file": "9a862c6c11d94255146e01b1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Playstation Plus frestar med Ghost of Yōtei Legends och Kena i januari",
+      "title": "2027 års första Indiespelklubb - Huntdown anmäler sig till rakning",
       "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303937-playstation-plus-frestar-med-ghost-of-yotei-legends-och-kena-i-januari",
-      "publishedAt": "2026-12-31T17:00:00Z",
+      "url": "https://www.fz.se/spelklubb/303931-2027-ars-forsta-indiespelklubb-huntdown-anmaler-sig-till-rakning",
+      "publishedAt": "2027-01-01T11:00:00Z",
       "preview": {
-        "file": "082d8b111faa3f9b21120fe9.jpg",
+        "file": "f29f60747eb33955863606ed.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Stark start av Frida Karlsson i Tour de Ski: ”Bådar gott inför i morgon”",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/langdskidor/stark-start-av-frida-karlsson-i-tour-de-ski",
+      "publishedAt": "2027-01-01T10:53:22Z",
+      "preview": {
+        "file": "a455840d4bec48930c32607b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Edvin Anger inledde Tour de Ski med stavincident: ”Tråkigt”",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/langdskidor/edvin-anger-inledde-tour-de-ski-med-stavincident",
+      "publishedAt": "2027-01-01T10:45:37Z",
+      "preview": {
+        "file": "3f828879d8cf3c720371f430.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Maja Dahlqvist skrällde och vann duell med Linn Svahn: ”Helt sjukt”",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/langdskidor/maja-dahlqvist-vann-duell-med-linn-svahn",
+      "publishedAt": "2027-01-01T10:35:06Z",
+      "preview": {
+        "file": "714f65bcc4333a9465049a6e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "GTA VI verkar ha gjort det svårare att bibehålla en bra relation",
+      "title": "Kojima Productions skräckspel OD går in i en \"avgörande utvecklingsfas\" i år",
       "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303936-gta-vi-verkar-ha-gjort-det-svarare-att-bibehalla-en-bra-relation",
-      "publishedAt": "2026-12-31T15:04:00Z",
+      "url": "https://www.fz.se/nyhet/303939-kojima-productions-skrackspel-od-gar-in-i-en-avgorande-utvecklingsfas-i-ar",
+      "publishedAt": "2027-01-01T10:01:00Z",
       "preview": {
-        "file": "621e5185e9198d5bf7c2f4c0.jpg",
+        "file": "6c61629ba032e04c79e72c09.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "games",
-      "title": "Räkna inte med någon Queen's Domain-uppföljare",
-      "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303935-rakna-inte-med-nagon-queens-domain-uppfoljare",
-      "publishedAt": "2026-12-31T12:05:00Z",
+      "topic": "culture",
+      "title": "Internationellt genombrott och Trumpbråk – så var Zara Larssons 2026",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/internationellt-genombrott-och-trumpbrak-sa-var-zara-larssons-2026",
+      "publishedAt": "2027-01-01T04:30:08Z",
       "preview": {
-        "file": "3268f972ddc931cd7c1e8a38.jpg",
+        "file": "acfde47e456887cf90b47e97.jpg",
         "source": "og"
       }
     },
@@ -89,17 +100,6 @@
       "publishedAt": "2026-12-31T04:30:08Z",
       "preview": {
         "file": "cd00e70277098412d1045f4a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Flera länder stoppar nyårskonsert med rysk dirigent",
-      "source": "SVT",
-      "url": "https://www.svt.se/kultur/flera-lander-stoppar-nyarskonsert-med-rysk-dirigent",
-      "publishedAt": "2026-12-30T19:53:07Z",
-      "preview": {
-        "file": "6d4f09dc423101023303f5d6.jpg",
         "source": "og"
       }
     },

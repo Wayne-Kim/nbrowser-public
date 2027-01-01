@@ -1,9 +1,97 @@
 {
   "version": 1,
   "language": "es",
-  "updatedAt": "2027-01-01T02:47:27Z",
-  "checkedAt": "2027-01-01T02:47:27Z",
+  "updatedAt": "2027-01-01T12:53:21Z",
+  "checkedAt": "2027-01-01T12:53:21Z",
   "items": [
+    {
+      "topic": "games",
+      "title": "Los padres de Baldur's Gate 3 prefieren quedarse atrás antes que depender de Epic Games. La resistencia a Unreal Engine 5 tiene mucho que decir",
+      "source": "3DJuegos",
+      "url": "https://www.3djuegos.com/juegos/baldurs-gate-3/noticias/padres-baldur-s-gate-3-prefieren-quedarse-atras-depender-epic-games-resistencia-a-unreal-engine-5-tiene-mucho-que-decir",
+      "publishedAt": "2027-01-01T12:30:48Z",
+      "preview": {
+        "file": "a71a1dfb7f94cc8288d388be.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Una empresa ha diseñado un electrodoméstico con dos RTX 4090. La idea es aprovechar algo que solemos desperdiciar",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/empresa-ha-disenado-electrodomestico-dos-rtx-4090-idea-aprovechar-algo-que-solemos-desperdiciar",
+      "publishedAt": "2027-01-01T12:00:51Z",
+      "preview": {
+        "file": "3c82ceb6fd13035244f4905d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "En España se nos está yendo la olla con el turismo",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/opinion/espana-se-nos-esta-yendo-olla-turismo",
+      "publishedAt": "2027-01-01T11:30:50Z",
+      "preview": {
+        "file": "8f210e2237f3719bda7e7f14.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+      "publishedAt": "2027-01-01T11:00:48Z",
+      "preview": {
+        "file": "487ebf4689fbcd9a0397c783.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Arroz blanco mexicano, la guarnición más clásica para acompañar carnes, pescados y guisos",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/recetas-de-arroces/arroz-blanco-mexicano-guarnicion-clasica-para-acompanar-carnes-pescados-guisos",
+      "publishedAt": "2027-01-01T11:00:48Z",
+      "preview": {
+        "file": "14a7114c724fdf09a32b1b21.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Hay una campaña de Dungeons & Dragons que nació para fastidiar a los jugadores más presumidos. Hoy, es uno de los desafíos más icónicos del RPG",
+      "source": "3DJuegos",
+      "url": "https://www.3djuegos.com/fenomeno-fan/noticias/hay-campana-dungeons-dragons-que-nacio-para-fastidiar-a-jugadores-presumidos-hoy-uno-desafios-iconicos-rpg",
+      "publishedAt": "2027-01-01T10:16:46Z",
+      "preview": {
+        "file": "a2457ca75e981792f6d9ea94.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Biel Medina, 22 años, de reponer en Mercadona a llevar la comunicación de un eurodiputado en Bruselas",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/consumidores/biel-medina-22-anos-reponer-mercadona-a-llevar-comunicacion-eurodiputado-bruselas",
+      "publishedAt": "2027-01-01T10:00:51Z",
+      "preview": {
+        "file": "d215ab49c181edb2e604630e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Alfonso, panadero: “Para guardar el pan dos o tres días”, el truco está en combinar papel y algodón",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/consumidores/alfonso-panadero-para-guardar-pan-dos-tres-dias-truco-esta-combinar-papel-algodon",
+      "publishedAt": "2027-01-01T09:00:47Z",
+      "preview": {
+        "file": "5baa1bc2c197e659d369cee6.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "culture",
       "title": "Las pérdidas de la política, la cultura y el arte en 2026",
@@ -34,94 +122,6 @@
       "publishedAt": "2026-12-31T22:44:06Z",
       "preview": {
         "file": "3e74fe62c74232533b7ed78a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Durante cuatro meses, uno de los grandes creativos de Final Fantasy atendió las llamadas de jugadores enfadados. Aquello marcaría sus siguientes videojuegos",
-      "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/retro-gaming/noticias/durante-cuatro-meses-uno-grandes-creativos-final-fantasy-atendio-llamadas-jugadores-enfadados-aquello-marcaria-sus-siguientes-videojuegos",
-      "publishedAt": "2026-12-31T20:00:48Z",
-      "preview": {
-        "file": "deebf169e37f86744ab941cd.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Shawn Layden (65 años), exjefe de PlayStation: \"En los videojuegos, todos los caminos conducen o emanan de Miyamoto\"",
-      "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/ps5/noticias/shawn-layden-65-anos-exjefe-playstation-videojuegos-todos-caminos-conducen-emanan-miyamoto",
-      "publishedAt": "2026-12-31T19:16:46Z",
-      "preview": {
-        "file": "7df4bfa3d89864cc47c8f990.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "España produce cada vez más electricidad renovable, pero un estudio advierte de lo que puede pasar cuando llega una tarde sin sol ni viento",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/energia/espana-produce-cada-vez-electricidad-renovable-estudio-advierte-que-puede-pasar-cuando-llega-tarde-sol-viento",
-      "publishedAt": "2026-12-31T19:00:49Z",
-      "preview": {
-        "file": "dcd5694db75afe71a1f40673.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Cómo transformar las sobras de Nochevieja en el mejor brunch de Año Nuevo sin complicarte",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/recetario/como-transformar-sobras-nochevieja-mejor-brunch-ano-nuevo-complicarte",
-      "publishedAt": "2026-12-31T19:00:49Z",
-      "preview": {
-        "file": "789043f830181b26cb1bf26a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "La electricidad en Europa cierra 2026 en su nivel más caro desde la crisis energética",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/energia/electricidad-europa-cierra-2026-su-nivel-caro-crisis-energetica",
-      "publishedAt": "2026-12-31T18:30:50Z",
-      "preview": {
-        "file": "33b8b14063b934080bd00cc5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Qué quería decir Zhuangzi: \"El árbol torcido vive su propia vida; el recto acaba convertido en tablas\"",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/magnet/que-queria-decir-zhuangzi-arbol-torcido-vive-su-propia-vida-recto-acaba-convertido-tablas",
-      "publishedAt": "2026-12-31T18:00:53Z",
-      "preview": {
-        "file": "df26427d45778f18954db60e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Que me perdonen los fans del sándwich mixto: este emparedado de queso gallego fundido es tan bueno que lo preparo todas las semanas",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/recetas-de-sandwiches-y-bocadillos/que-me-perdonen-fans-sandwich-mixto-este-emparedado-queso-gallego-fundido-bueno-que-preparo-todas-semana",
-      "publishedAt": "2026-12-31T18:00:53Z",
-      "preview": {
-        "file": "fe0ec04819db11f2cc7211e2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Pocos lo hacen, pero es la manera más limpia, fácil y jugosa de cocinar gambas y langostinos y que nunca se te pasen",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/curso-de-cocina/pocos-hacen-manera-limpia-facil-jugosa-cocinar-gambas-langostinos-que-nunca-se-te-pasen-1",
-      "publishedAt": "2026-12-31T17:00:54Z",
-      "preview": {
-        "file": "6013dc6890d7f86b7e8fed87.jpg",
         "source": "og"
       }
     },

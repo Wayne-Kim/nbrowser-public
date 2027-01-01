@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "ro",
-  "updatedAt": "2027-01-01T02:48:45Z",
-  "checkedAt": "2027-01-01T02:48:45Z",
+  "updatedAt": "2027-01-01T12:54:48Z",
+  "checkedAt": "2027-01-01T12:54:48Z",
   "items": [
     {
       "topic": "science",
-      "title": "Autoritățile din SUA cer avertismente pentru medicamentele din clasa GLP-1",
+      "title": "Lemurul aye-aye, animalul care „ascultă” interiorul copacilor cu un singur deget. Secretul descoperit cu ajutorul unui robot",
       "source": "Descoperă",
-      "url": "https://www.descopera.ro/dnews/21178031-autoritatile-din-sua-cer-avertismente-pentru-medicamentele-din-clasa-glp-1",
-      "publishedAt": "2027-01-01T01:00:48Z",
+      "url": "https://www.descopera.ro/natura/21178103-lemurul-aye-aye-animalul-care-asculta-interiorul-copacilor-cu-un-singur-deget-secretul-descoperit-cu-ajutorul-unui-robot",
+      "publishedAt": "2027-01-01T12:30:13Z",
       "preview": {
-        "file": "f3e9835e71b1269ac74ce807.jpg",
+        "file": "eb7f7f21e132c408416aba6c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Gabriela Ruse, traseu dificil la Brisbane – românca debutează împotriva Alyciei Parks / Begu, meci decisiv în calificări",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/gabriela-ruse-traseu-dificil-la-brisbane-romanca-debuteaza-impotriva-alyciei-parks-begu-meci-decisiv-in-calificari.html",
+      "publishedAt": "2027-01-01T12:13:16Z",
+      "preview": {
+        "file": "296ec648c99fa3fcbcea1f42.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Un oraș din România intră în industria spațială cu o investiție de 3 milioane de euro",
+      "title": "Păsările care frecventează „saunele” naturii. Ce au descoperit cercetătorii în apropierea izvoarelor vulcanice",
       "source": "Descoperă",
-      "url": "https://www.descopera.ro/dnews/21177999-un-oras-din-romania-intra-in-industria-spatiala-cu-o-investitie-de-3-milioane-de-euro",
-      "publishedAt": "2027-01-01T00:00:32Z",
+      "url": "https://www.descopera.ro/stiinta/21178157-pasarile-care-frecventeaza-saunele-naturii-ce-au-descoperit-cercetatorii-in-apropierea-izvoarelor-vulcanice",
+      "publishedAt": "2027-01-01T12:00:18Z",
       "preview": {
-        "file": "a440895cd755b479d25dee27.jpg",
+        "file": "baf8316afeb01c1bf44488e1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Aryna Sabalenka, schimbare interesantă pentru 2027: va colabora cu Severin Luthi, fostul antrenor al lui Roger Federer",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/aryna-sabalenka-schimbare-interesanta-pentru-2027-va-colabora-cu-severin-luthi-fostul-antrenor-al-lui-roger-federer.html",
+      "publishedAt": "2027-01-01T08:15:54Z",
+      "preview": {
+        "file": "abf03a501bbc14f5799f7e1b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Ce l-a convins pe Max Verstappen să nu se retragă din Formula 1 în 2026",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/ce-l-a-convins-pe-max-verstappen-sa-nu-se-retraga-din-formula-1-in-2026.html",
+      "publishedAt": "2027-01-01T07:00:39Z",
+      "preview": {
+        "file": "25f72a19f6086426fe6b7df3.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Chiar și în plin război, Ucraina a reușit să-și crească producția energetică în 2026",
+      "title": "Adoptarea Calendarului iulian. Cine a fost iniţiatorul acestui demers",
       "source": "Descoperă",
-      "url": "https://www.descopera.ro/dnews/21177965-chiar-si-in-plin-razboi-ucraina-a-reusit-sa-si-creasca-productia-energetica-in-2026",
-      "publishedAt": "2026-12-31T23:00:16Z",
+      "url": "https://www.descopera.ro/cultura/14946839-adoptarea-calendarului-iulian-cine-a-fost-initiatorul-acestui-demers",
+      "publishedAt": "2027-01-01T05:35:00Z",
       "preview": {
-        "file": "13093ebe76a1fb1a630f3afb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Thibaut Courtois, indisponibil timp de trei săptămâni pentru Real Madrid",
-      "source": "G4Media",
-      "url": "https://www.g4media.ro/thibaut-courtois-indisponibil-timp-de-trei-saptamani-pentru-real-madrid.html",
-      "publishedAt": "2026-12-31T14:07:35Z",
-      "preview": {
-        "file": "da3c26ac5cd1a0bede29eea7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Un fotbalist important al lui Chivu, în vizorul lui Tottenham Hotspurs",
-      "source": "G4Media",
-      "url": "https://www.g4media.ro/un-fotbalist-important-al-lui-chivu-in-vizorul-lui-tottenham-hotspurs.html",
-      "publishedAt": "2026-12-31T12:19:24Z",
-      "preview": {
-        "file": "dbff5ff0e42bdadba6051e24.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Scandal în teqballul românesc. Campionii mondiali și europeni cer plecarea președintelui federației: „Vrem să câștigăm viitorul acestui sport. Nu este proprietatea unei singure per",
-      "source": "G4Media",
-      "url": "https://www.g4media.ro/scandal-in-teqballul-romanesc-campionii-mondiali-si-europeni-cer-plecarea-presedintelui-federatiei-vrem-sa-castigam-viitorul-acestui-sport-nu-este-proprietatea-unei-singure-persoane.html",
-      "publishedAt": "2026-12-31T11:27:58Z",
-      "preview": {
-        "file": "7fc99cb5afe19f396a063979.jpg",
+        "file": "e3f23670d2e2702e326b96d4.jpg",
         "source": "og"
       }
     },

@@ -1,39 +1,35 @@
 {
   "version": 1,
   "language": "el",
-  "updatedAt": "2026-12-31T21:55:37Z",
-  "checkedAt": "2026-12-31T21:55:37Z",
+  "updatedAt": "2027-01-01T12:54:12Z",
+  "checkedAt": "2027-01-01T12:54:12Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Κίνα: Πρωτότυπο όχημα μαγνητικής αιώρησης για τη Σελήνη με στόχο τα 200 km/h και φορτίο 2,16 τόνων",
-      "source": "Techgear",
-      "url": "https://www.techgear.gr/kina-prototypo-ochima-magnitikis-aiorisis-gia-ti-selini-me-stocho-ta-200-km-h-kai-fortio-2-16-tonon-51957",
-      "publishedAt": "2026-12-31T19:32:00Z",
-      "preview": {
-        "file": "4a61738b0af447aba925a0a9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Shanghai Electric Haishen: Υπεράκτια ανεμογεννήτρια 25 MW με αντοχή σε τυφώνες επιπέδου 17 και πλωτή θεμελίωση",
-      "source": "Techgear",
-      "url": "https://www.techgear.gr/shanghai-electric-haishen-yperaktia-anemogennitria-25-mw-me-antochi-se-tyfones-epipedoy-17-kai-ploti-themeliosi-51956",
-      "publishedAt": "2026-12-31T19:20:00Z",
-      "preview": {
-        "file": "08ea3f776a03b1698e2e6705.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Το μεγάλο ζουμ της Samsung ίσως αργήσει ως το Galaxy S28 Ultra",
+      "title": "Τι να δεις στο Netflix τον Ιανουάριο: Πρώτο το 3 Body Problem",
       "source": "Techblog",
-      "url": "https://techblog.gr/mobile/to-megalo-zoum-tis-samsung-isos-argisei-os-to-galaxy-s28-ultra/",
-      "publishedAt": "2026-12-31T13:00:52Z",
+      "url": "https://techblog.gr/internet/ti-na-deis-sto-netflix-ton-ianouario-proto-to-3-body-problem/",
+      "publishedAt": "2027-01-01T12:00:02Z"
+    },
+    {
+      "topic": "technology",
+      "title": "iPhone 20 Pro: Νέα διαρροή για οθόνη χωρίς ορατά bezels",
+      "source": "Techblog",
+      "url": "https://techblog.gr/mobile/iphone-20-pro-nea-diarroi-gia-othoni-choris-orata-bezels/",
+      "publishedAt": "2027-01-01T11:00:55Z",
       "preview": {
-        "file": "8d5db7895133ccc5759e43d1.jpg",
+        "file": "9693de4056aff6757fc6ae6a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Ελλάδα: Σε ισχύ το όριο 15 ετών στα social media από 1η Ιανουαρίου 2027 με απενεργοποιήσεις από Meta και TikTok",
+      "source": "Techgear",
+      "url": "https://www.techgear.gr/ellada-se-ischy-to-orio-15-eton-sta-social-media-apo-1i-ianoyarioy-2027-me-apenergopoiiseis-apo-meta-kai-tiktok-51960",
+      "publishedAt": "2027-01-01T09:43:00Z",
+      "preview": {
+        "file": "3eae324fe19881500a892900.jpg",
         "source": "og"
       }
     },

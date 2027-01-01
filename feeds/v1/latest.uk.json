@@ -1,28 +1,61 @@
 {
   "version": 1,
   "language": "uk",
-  "updatedAt": "2027-01-01T02:49:02Z",
-  "checkedAt": "2027-01-01T02:49:02Z",
+  "updatedAt": "2027-01-01T12:55:08Z",
+  "checkedAt": "2027-01-01T12:55:08Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Жіночу збірну Білорусі усунули від участі в юніорському ЧС із хокею",
+      "topic": "culture",
+      "title": "Віртуальні мандри: на Прикарпатті створили інтерактивну мапу «Сильвети Покуття»",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4200823-zinocu-zbirnu-bilorusi-usunuli-vid-ucasti-v-uniorskomu-cs-iz-hokeu.html",
-      "publishedAt": "2027-01-01T00:29:00Z",
+      "url": "https://www.ukrinform.ua/rubric-culture/4200955-virtualni-mandri-na-prikarpatti-stvorili-interaktivnu-mapu-silveti-pokutta.html",
+      "publishedAt": "2027-01-01T12:17:34Z",
       "preview": {
-        "file": "29d2d3c7637b3c11953f8986.jpg",
+        "file": "ea74255c466c41df770712f6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Зеленський призначив стипендії ще 10 спортсменам",
+      "title": "Ястремська потрапила до списку учасниць основної сітки Australian Open",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4200796-zelenskij-priznaciv-stipendii-se-10-sportsmenam.html",
-      "publishedAt": "2026-12-31T18:25:00Z",
+      "url": "https://www.ukrinform.ua/rubric-sports/4200953-astremska-potrapila-do-spisku-ucasnic-osnovnoi-sitki-australian-open.html",
+      "publishedAt": "2027-01-01T12:08:22Z",
       "preview": {
-        "file": "8d5196a08efe02549fc8cb9c.jpg",
+        "file": "df694810fbc9b16ef56ac2f4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Українці виграли за рік 31 одиночний титул World Tennis Tour",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4200932-ukrainci-vigrali-za-rik-31-odinocnij-titul-world-tennis-tour.html",
+      "publishedAt": "2027-01-01T11:21:00Z",
+      "preview": {
+        "file": "a0c511caa339166dd91fea32.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "ФК «Карпати» подовжив контракт із капітаном команди Бабоглом",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4200921-fk-karpati-podovziv-kontrakt-iz-kapitanom-komandi-baboglom.html",
+      "publishedAt": "2027-01-01T10:58:00Z",
+      "preview": {
+        "file": "a232897887663d0964d1b87a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Василь Ільчишин, директор Кременецько-Почаївського історико-архітектурного заповідника",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4200620-vasil-ilcisin-direktor-kremeneckopocaivskogo-istorikoarhitekturnogo-zapovidnika.html",
+      "publishedAt": "2027-01-01T10:00:00Z",
+      "preview": {
+        "file": "dc59f7f2c7bc95d1309c7159.jpg",
         "source": "og"
       }
     },
@@ -34,39 +67,6 @@
       "publishedAt": "2026-12-31T15:56:00Z",
       "preview": {
         "file": "5f128f223c7947ff99e394ca.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Роман Лєни Лягушонкової «Мій прапор запісяв котик» екранізують",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4200699-roman-leni-lagusonkovoi-mij-prapor-zapisav-kotik-ekranizuut.html",
-      "publishedAt": "2026-12-31T13:29:00Z",
-      "preview": {
-        "file": "c91da36641c0b7eda6ec41fa.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Уболівальники обрали найкращий гол року футбольної збірної України",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4200662-ubolivalniki-obrali-najkrasij-gol-roku-futbolnoi-zbirnoi-ukraini.html",
-      "publishedAt": "2026-12-31T12:06:54Z",
-      "preview": {
-        "file": "55c7ab093eb1322508b52810.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Його ім’я назавжди вписане в історію і духовне життя України",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4200496-jogo-ima-nazavzdi-vpisane-v-istoriu-i-duhovne-zitta-ukraini.html",
-      "publishedAt": "2026-12-31T12:00:00Z",
-      "preview": {
-        "file": "e01c670dd3d68a72e271025b.jpg",
         "source": "og"
       }
     },

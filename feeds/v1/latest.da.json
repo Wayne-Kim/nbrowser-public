@@ -1,9 +1,86 @@
 {
   "version": 1,
   "language": "da",
-  "updatedAt": "2026-12-31T21:55:34Z",
-  "checkedAt": "2026-12-31T21:55:34Z",
+  "updatedAt": "2027-01-01T12:54:09Z",
+  "checkedAt": "2027-01-01T12:54:09Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Dansk træner tager tøjlerne i polsk topklub",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold",
+      "publishedAt": "2027-01-01T12:10:00Z",
+      "preview": {
+        "file": "b41a2eb2da3b662e8a2f5ab9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Dansker smadrer sin egen rekord igen, igen: 'Det er fantastisk'",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/atletik/flyvende-loeber-smadrer-sin-egen-danske-rekord-igen-igen",
+      "publishedAt": "2027-01-01T10:51:18Z",
+      "preview": {
+        "file": "96544da03d06d4bbfe2adc7d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Schmeichel råder Riemer til at udpege ny førstemålmand",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13134111",
+      "publishedAt": "2027-01-01T09:21:08Z",
+      "preview": {
+        "file": "87bf5f251d1f043dd181c2bb.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "»Spektakulært« fund i Egypten: 3.200 år gammelt gravkammer knyttes til Ramses II’s familie",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/kultur-samfund/arkaeologer-i-egypten-har-udgravet-en-3-200-aar-gammel-gravskakt-og-tre-sarkofager-fra-ramses-iis-familie/",
+      "publishedAt": "2027-01-01T08:56:00Z",
+      "preview": {
+        "file": "d445255fb34d1b79de58bb7c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "'Denne suppe føles som et kram dagen efter nytår'",
+      "source": "DR",
+      "url": "https://www.dr.dk/nyheder/kultur/anbefalinger/denne-suppe-foeles-som-et-kram-dagen-efter-nytaar",
+      "publishedAt": "2027-01-01T08:31:00Z",
+      "preview": {
+        "file": "235a654655d1c896bf3e054e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Hørte du det? Tre nye sange blev sunget af DR Pigekoret",
+      "source": "DR",
+      "url": "https://www.dr.dk/det-bedste-fra-dr/reels/hoerte-du-det-tre-nye-sange-blev-sunget-af-dr-pigekoret",
+      "publishedAt": "2027-01-01T06:00:00Z",
+      "preview": {
+        "file": "c1ac559aff30cd5aaed9f7cf.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Kig op i januar: Se en død komet – og en levende",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/rummet/kig-op-i-januar-se-baade-en-doed-og-en-levende-komet/",
+      "publishedAt": "2027-01-01T03:25:00Z",
+      "preview": {
+        "file": "f870923424af8a82c080b1da.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "culture",
       "title": "Anders Hemmingsen og hans følgere har fået nok. Her er det, de vil efterlade i 2026",
@@ -23,83 +100,6 @@
       "publishedAt": "2026-12-31T14:56:12Z",
       "preview": {
         "file": "c5cbe5309c22f11fb7aa68f5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Hvad var årets største øjeblikke i kongehuset? Stil spørgsmål til DR's kongehusredaktør",
-      "source": "DR",
-      "url": "https://www.dr.dk/nyheder/indland/hvad-var-aarets-stoerste-oejeblikke-i-kongehuset-stil-spoergsmaal-til-dr-s-kongehusredaktoer",
-      "publishedAt": "2026-12-31T13:30:00Z",
-      "preview": {
-        "file": "70ad5b883cedd23f94e7ec8b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Kan du huske, hvilke danske atleter som stoppede karrieren i 2026?",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/kan-du-huske-hvilke-danske-atleter-som-stoppede-karrieren-i-2026",
-      "publishedAt": "2026-12-31T13:07:00Z",
-      "preview": {
-        "file": "c20eb5beba804ea57ebd180c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Derfor var Cuba i dyb krise allerede inden USA’s angreb",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/kultur-samfund/derfor-var-cuba-i-dyb-krise-allerede-inden-usas-angreb/",
-      "publishedAt": "2026-12-31T10:40:00Z",
-      "preview": {
-        "file": "25ede29a83721a0e8ec4f315.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "'Marlboro Man' er død i en alder af 99 år",
-      "source": "DR",
-      "url": "https://www.dr.dk/nyheder/kultur/marlboro-man-er-doed-i-en-alder-af-99-aar",
-      "publishedAt": "2026-12-31T10:01:32Z",
-      "preview": {
-        "file": "bd8d61bc7938d31264f1d1ef.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Gense de største danske sportsøjeblikke måned for måned",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/gense-de-stoerste-danske-sportsoejeblikke-maaned-maaned",
-      "publishedAt": "2026-12-31T10:00:00Z",
-      "preview": {
-        "file": "2fc4444a73df56acb554e864.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Argentinsk slagsbror er årets spiller i Syd- og Nordamerika",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold",
-      "publishedAt": "2026-12-31T08:23:00Z",
-      "preview": {
-        "file": "739b3cfd22d9f84967e0e43b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "DNA-detektiver finder tegn på, hvornår moderne hunde begyndte at opstå",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/naturvidenskab/dna-detektiver-finder-tegn-paa-hvornaar-moderne-hunde-begyndte-at-opstaa/",
-      "publishedAt": "2026-12-31T08:06:00Z",
-      "preview": {
-        "file": "2f17fcd079f5352634627f93.jpg",
         "source": "og"
       }
     },

@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "or",
-  "updatedAt": "2026-12-29T00:08:26Z",
-  "checkedAt": "2026-12-31T21:56:09Z",
+  "updatedAt": "2027-01-01T12:54:43Z",
+  "checkedAt": "2027-01-01T12:54:43Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "IND vs ZIM: ସଚିନଙ୍କ ଆଉ ଏକ ରେକର୍ଡ ଭାଙ୍ଗିବା ଦ୍ୱାରଦେଶରେ ବିରାଟ କୋହଲି",
+      "source": "ଓଡ଼ିଶା ରିପୋର୍ଟର",
+      "url": "https://odishareporter.in/sports/cricket/virat-kohli-eyes-sachin-tendulkars-kolkata-odi-record-in-series-opener-12975350",
+      "publishedAt": "2027-01-01T09:02:33Z",
+      "preview": {
+        "file": "2342ae66dd81d799da7c47a0.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Gautam Gambhir: ବିରାଟ କୋହଲିଙ୍କ ନାଁ ଧରି ଗମ୍ଭୀରଙ୍କୁ ଚିଡ଼ାଇଲେ ଦର୍ଶକ, ଆଉ ତା’ପରେ...",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-27T17:09:09Z",
       "preview": {
         "file": "ca853f6609318cbf928be3da.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "IND vs SL: ବାରବାଟୀ ଟି-୨୦ରେ ନୂଆ ବିଶ୍ୱ ରେକର୍ଡ କଲେ ଈଶାନ କିଶନ ଓ ଅର୍ଶଦୀପ ସିଂହ",
-      "source": "ଓଡ଼ିଶା ରିପୋର୍ଟର",
-      "url": "https://odishareporter.in/sports/cricket/ishan-kishan-and-arshdeep-singh-make-history-in-barabati-stadium-12947448",
-      "publishedAt": "2026-12-25T09:05:41Z",
-      "preview": {
-        "file": "eefb57c49e8164663e2cc5fb.jpg",
         "source": "og"
       }
     },

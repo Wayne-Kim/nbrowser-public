@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "ca",
-  "updatedAt": "2027-01-01T02:48:06Z",
-  "checkedAt": "2027-01-01T02:48:06Z",
+  "updatedAt": "2027-01-01T12:54:02Z",
+  "checkedAt": "2027-01-01T12:54:02Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "Unes 3.800 neules guarneixen l’església d’Ariany per reivindicar la tradició mallorquina",
+      "source": "VilaWeb",
+      "url": "https://www.vilaweb.cat/noticies/neules-esglesia-ariany-tradicio-nadal-mallorca/",
+      "publishedAt": "2027-01-01T11:54:06Z",
+      "preview": {
+        "file": "c24e60893e030d2567c9de78.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "culture",
       "title": "A quina hora i on podem veure el tradicional concert de Cap d’Any de Viena?",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-31T19:40:55Z",
       "preview": {
         "file": "c8ab61a2ebcd4707e1ade4e2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "El 2027, any d’aniversaris literaris: poseu-vos a prova amb el ‘Què sé jo?’",
-      "source": "VilaWeb",
-      "url": "https://www.vilaweb.cat/noticies/2027-any-aniversaris-literaris-poseu-vos-a-prova-que-se-jo/",
-      "publishedAt": "2026-12-31T19:40:43Z",
-      "preview": {
-        "file": "883338a050c786f76ecae61e.jpg",
         "source": "og"
       }
     },

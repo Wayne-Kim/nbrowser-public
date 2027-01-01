@@ -1,39 +1,61 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2027-01-01T02:47:39Z",
-  "checkedAt": "2027-01-01T02:47:39Z",
+  "updatedAt": "2027-01-01T12:53:30Z",
+  "checkedAt": "2027-01-01T12:53:30Z",
   "items": [
     {
-      "topic": "technology",
-      "title": "Маск сдержал обещание: Grok 5 создал гонку по всему Сан-Франциско, и ее доведут до релиза",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2027/01/01/mask-sderzal-obeshhanie-grok-5-sozdal-gonku-po-vsemu-san-francisko-i-ee-dovedut-do-reliza.html",
-      "publishedAt": "2027-01-01T01:40:00Z",
+      "topic": "games",
+      "title": "Skyblivion — фанатский ремейк Oblivion﻿ на базе Skyrim — выйдет 20 марта 2027 года",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171118/skyblivion-fanatskij-remejk-oblivion-na-baze-skyrim-vyijdet-20-marta-2027-goda/",
+      "publishedAt": "2027-01-01T12:28:10Z",
       "preview": {
-        "file": "183f251c2d2bcf1612c3bd1d.jpg",
+        "file": "744b0e77726f5e451d993033.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Суперкомпьютер Илона Маска оказался настолько громким, что SpaceX строит вокруг него стену высотой с 6-этажный дом",
+      "title": "Этот игровой ноутбук Asus получит CPU Intel нового поколения. В Сеть попали характеристики нового TUF Gaming F14",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2027/01/01/superkompiuter-ilona-maska-okazalsia-nastolko-gromkim-cto-spacex-stroit-vokrug-nego-stenu-vysotoi-s-6-etaznyi-dom.html",
-      "publishedAt": "2027-01-01T01:08:00Z",
+      "url": "https://www.ixbt.com/news/2027/01/01/etot-igrovoi-noutbuk-asus-polucit-cpu-intel-novogo-pokoleniia-v-set-popali-xarakteristiki-novogo-tuf-gaming-f14.html",
+      "publishedAt": "2027-01-01T12:17:00Z",
       "preview": {
-        "file": "98af9c7455e7b9a56f921366.jpg",
+        "file": "d14c9ed89476189f59e29287.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "37 запусков одной и той же ступени и 136 полетов Falcon 9: SpaceX подвела итоги 2026 года",
+      "title": "Теперь к Mac на Silicon можно подключить дискретные видеокарты AMD и Nvidia многих поколений. Вышел драйвер Windfall с открытым исходным кодом",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2027/01/01/37-zapuskov-odnoi-i-toi-ze-stupeni-i-136-poletov-falcon-9-spacex-podvela-itogi-2026-goda.html",
-      "publishedAt": "2027-01-01T01:01:00Z",
+      "url": "https://www.ixbt.com/news/2027/01/01/teper-k-mac-na-silicon-mozno-podkliucit-diskretnye-videokarty-amd-i-nvidia-mnogix-pokolenii-vysel-draiver-windfall-s-otkrytym-isxodnym-kodom.html",
+      "publishedAt": "2027-01-01T12:09:00Z",
       "preview": {
-        "file": "570c438254484cc0ec368079.jpg",
+        "file": "0d7c9c1f29d70237c223c0e2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Вот бы со всеми GeForce и Radeon так. Производительность Arc B580 всего за год выросла на 55%, если тестировать в Linux",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2027/01/01/vot-by-so-vsemi-geforce-i-radeon-tak-proizvoditelnost-arc-b580-vsego-za-god-vyrosla-na-55-esli-testirovat-v-linux.html",
+      "publishedAt": "2027-01-01T12:02:00Z",
+      "preview": {
+        "file": "dc0afd0d7e2ba6ddfdd6b12f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Skyblivion выйдет 20 марта — смотрим новый видеодневник",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/74039/skyblivion_vyydet_20_marta_smotrim_novyy_videodnevnik",
+      "publishedAt": "2027-01-01T03:32:11Z",
+      "preview": {
+        "file": "31120c041e2cae6e2a096d5f.jpg",
         "source": "og"
       }
     },
@@ -45,28 +67,6 @@
       "publishedAt": "2026-12-31T20:18:00Z",
       "preview": {
         "file": "e348e7d70f208665c3ef13cb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Payday 3 можно бесплатно забрать в Epic Games Store в течение недели",
-      "source": "Игромания",
-      "url": "https://www.igromania.ru/news/171116/payday-3-mozhno-besplatno-zabrat-v-epic-games-store-v-techenie-nedeli/",
-      "publishedAt": "2026-12-31T16:08:57Z",
-      "preview": {
-        "file": "82c30acaa61677eded188f96.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Снежки, подарки и салюты — разработчики поделились новогодними открытками",
-      "source": "StopGame",
-      "url": "https://stopgame.ru/newsdata/74038/snezhki_podarki_i_salyuty_razrabotchiki_podelilis_novogodnimi_otkrytkami",
-      "publishedAt": "2026-12-31T13:08:33Z",
-      "preview": {
-        "file": "22645ab3cbfbe6a1bccc17f8.jpg",
         "source": "og"
       }
     },

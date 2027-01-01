@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "nb",
-  "updatedAt": "2026-12-31T21:56:02Z",
-  "checkedAt": "2026-12-31T21:56:02Z",
+  "updatedAt": "2027-01-01T12:54:38Z",
+  "checkedAt": "2027-01-01T12:54:38Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Rekorddyrt å forsikre seg mot mislighold hos KI-selskapene",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/kunstig-intelligens/rekorddyrt-a-forsikre-seg-mot-mislighold-hos-ki-selskapene/7198600",
+      "publishedAt": "2027-01-01T04:00:00Z",
+      "preview": {
+        "file": "7e5fa0c34566c7e18d785d0e.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Voksne barn er de digitale velferds-tjenestenes helpdesk",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-31T04:00:00Z",
       "preview": {
         "file": "ed421e13f5f88c60cf9262b6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Professor: – Mange i Silicon Valley er i en slags KI-psykose",
-      "source": "Digi.no",
-      "url": "https://www.digi.no/kunstig-intelligens/mener-ki-topper-har-havnet-i-en-boble-mange-i-silicon-valley-er-i-en-slags-ki-psykose/7198574",
-      "publishedAt": "2026-12-30T15:00:00Z",
-      "preview": {
-        "file": "734f685ae4a0c8c6d67575b4.jpg",
         "source": "og"
       }
     },

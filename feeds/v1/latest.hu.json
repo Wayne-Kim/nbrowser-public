@@ -1,9 +1,64 @@
 {
   "version": 1,
   "language": "hu",
-  "updatedAt": "2026-12-31T21:55:52Z",
-  "checkedAt": "2026-12-31T21:55:52Z",
+  "updatedAt": "2027-01-01T12:54:23Z",
+  "checkedAt": "2027-01-01T12:54:23Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "15 jóslat 2027-re: az év, amikor eldőlhet az emberiség és a szuperintelligencia sorsa",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20270101_mustafa-suleyman-microsoft-ai-joslatok-2027",
+      "publishedAt": "2027-01-01T11:03:00Z",
+      "preview": {
+        "file": "190cbd8616de6cd17d0d8ed9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Hatodszorra is Szoboszlai nyerte a magyar aranylabdát",
+      "source": "HVG",
+      "url": "https://hvg.hu/sport/20270101_hatodszorra-is-szoboszlai-nyerte-a-magyar-aranylabdat",
+      "publishedAt": "2027-01-01T09:24:35Z",
+      "preview": {
+        "file": "ca334a4ac21c1209ede0ea3e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Meghalt a La Bamba című dallal világhíressé vált Los Lobos alapítója, Louie Pérez",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20270101_meghalt-a-la-bamba-cimu-dallal-hiresse-valt-zenekart-alapito-louie-perez",
+      "publishedAt": "2027-01-01T08:52:02Z",
+      "preview": {
+        "file": "fa7591195b62aa04f477bc58.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Mától újra vígan akciózhatnak a könyvkiadók",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20270101_matol-ujra-vigan-akciozhatnak-a-konyvkiadok",
+      "publishedAt": "2027-01-01T07:08:11Z",
+      "preview": {
+        "file": "5bf687cd4c622c5b3f930763.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Azt hiszi, jól mos fogat? Lehet, hogy ebben téved",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20270101_helyes-fogmosas-tanacsok-fogorvos",
+      "publishedAt": "2027-01-01T07:03:00Z",
+      "preview": {
+        "file": "b6feccc0ef94a9000f062bf0.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "science",
       "title": "Csernobilra hajazó katasztrófát jósol az AI keresztapja",
@@ -27,50 +82,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "Saját elektromos autót nyomtatott egy amerikai mérnök, közlekedni is lehet vele",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261231_3d-nyomtatas-elektromos-auto",
-      "publishedAt": "2026-12-31T18:03:00Z",
-      "preview": {
-        "file": "b9a6b6fd46e3281586d22adb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Alkoholmentes italok az igaziak ízével? A mesterséges intelligencia megoldja",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261231_alkoholmentes-italok-eloallitasa-mesterseges-intelligencia",
-      "publishedAt": "2026-12-31T17:03:00Z",
-      "preview": {
-        "file": "a3722fe704550847788422ac.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "„Itt most mindenki szorong. Azt hiszem, ez az ország nagyon beteg, és régóta az” – in memoriam Mészáros Márta",
-      "source": "HVG",
-      "url": "https://hvg.hu/360/20261231_201641-meszaros-marta-hvg-portre-interju",
-      "publishedAt": "2026-12-31T13:00:00Z",
-      "preview": {
-        "file": "be2617f5bf3444e5b09259a0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Otthagyta Hollywood édenkertjét, hogy a maga útját járja: Clint Eastwood, a csendes amerikai",
-      "source": "HVG",
-      "url": "https://hvg.hu/360/20261231_elhunyt-clint-eastwood-filmre-termett-samsontol-mr-kowalskiig-csendes-amerikai-hvg",
-      "publishedAt": "2026-12-31T11:30:00Z",
-      "preview": {
-        "file": "bb909a87fb1d2a376483428a.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "Görbicz Anita lemondott a Győri ETO KC elnöki tisztségéről",
       "source": "HVG",
@@ -89,17 +100,6 @@
       "publishedAt": "2026-12-30T13:30:54Z",
       "preview": {
         "file": "e3c6a7eb9bfbe63a7db14cb9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Milák edzője: Ez volt a kísérletező évünk, ami „túl jól” is sikerült",
-      "source": "HVG",
-      "url": "https://hvg.hu/sport/20261230_szabo-almos-milak-kristof-nemzeti-kincs-akit-meg-kell-becsulni",
-      "publishedAt": "2026-12-30T10:15:31Z",
-      "preview": {
-        "file": "c707e7f52ea837876f102630.jpg",
         "source": "og"
       }
     },

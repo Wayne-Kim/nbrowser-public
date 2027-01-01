@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "nl",
-  "updatedAt": "2027-01-01T02:48:37Z",
-  "checkedAt": "2027-01-01T02:48:37Z",
+  "updatedAt": "2027-01-01T12:54:40Z",
+  "checkedAt": "2027-01-01T12:54:40Z",
   "items": [
     {
       "topic": "science",
-      "title": "2027 begint met een blauwe knikker: de aarde vanuit het heelal",
+      "title": "Is depressie een ziekte van het hele lichaam?",
       "source": "Scientias",
-      "url": "https://scientias.nl/2027-earth-rises/",
-      "publishedAt": "2027-01-01T00:00:59Z",
+      "url": "https://scientias.nl/is-depressie-een-ziekte-van-het-hele-lichaam/",
+      "publishedAt": "2027-01-01T12:00:37Z",
       "preview": {
-        "file": "a33f5ff58133a93f729bae75.jpg",
+        "file": "b6743dc34b5933d2cac1c496.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Je iPhone wordt beter met opdrachten: zo maak je de beste",
+      "source": "WANT",
+      "url": "https://www.want.nl/iphone-beter-snelkoppelingen/",
+      "publishedAt": "2027-01-01T10:54:00Z",
+      "preview": {
+        "file": "3e49830d671490005f220e14.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Stel dat er leven is op Mars: hoe ziet dat er dan uit?",
+      "title": "Waarom water drinken je kater niet gaat tegenhouden",
       "source": "Scientias",
-      "url": "https://scientias.nl/stel-dat-er-leven-is-op-mars-hoe-ziet-dat-er-dan-uit/",
-      "publishedAt": "2026-12-31T16:00:08Z",
+      "url": "https://scientias.nl/waarom-water-drinken-je-kater-niet-gaat-tegenhouden/",
+      "publishedAt": "2027-01-01T10:11:37Z",
       "preview": {
-        "file": "39d1ff66e1f4b9cc3683c4ce.jpg",
+        "file": "007464e6173ebf4cf0a7f11c.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Deze apps op je Samsung Galaxy wil je meteen verwijderen",
+      "title": "Zoveel geld leveren zonnepanelen op in 2027 na afschaffing salderen",
       "source": "WANT",
-      "url": "https://www.want.nl/apps-samsung-galaxy-verwijderen/",
-      "publishedAt": "2026-12-31T14:52:00Z",
+      "url": "https://www.want.nl/zoveel-geld-zonnepanelen-in-2027/",
+      "publishedAt": "2027-01-01T08:23:00Z",
       "preview": {
-        "file": "88fbe25947d79de882a72e95.jpg",
+        "file": "41bbd54c117e7c685ed89ba7.jpg",
         "source": "og"
       }
     },
     {
       "topic": "science",
-      "title": "Maakt macht ons blind voor de werkelijkheid?",
+      "title": "Niet alleen wat je eet, maar ook hoe: zo worden insecten smakelijker",
       "source": "Scientias",
-      "url": "https://scientias.nl/maakt-macht-ons-blind-voor-de-werkelijkheid/",
-      "publishedAt": "2026-12-31T14:00:47Z",
+      "url": "https://scientias.nl/niet-alleen-wat-je-eet-maar-ook-hoe-zo-worden-insecten-smakelijker/",
+      "publishedAt": "2027-01-01T07:30:17Z",
       "preview": {
-        "file": "c0224f82c47802bd6a2e787c.jpg",
+        "file": "2aa94449f32a1755b17fd1d8.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Je Android smartphone wordt veel sneller als je dit doet",
+      "title": "Deze Google TV-instellingen wil je meteen aanpassen",
       "source": "WANT",
-      "url": "https://www.want.nl/android-smartphone-sneller-dit-doet/",
-      "publishedAt": "2026-12-31T13:25:00Z",
+      "url": "https://www.want.nl/google-tv-instellingen-aanpassen/",
+      "publishedAt": "2027-01-01T06:03:00Z",
       "preview": {
-        "file": "c17a335ac3458cf34b62ba42.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Films op je smart-tv worden nog beter in het donker met deze instelling",
-      "source": "WANT",
-      "url": "https://www.want.nl/films-smart-tv-donker-instelling/",
-      "publishedAt": "2026-12-31T11:32:00Z",
-      "preview": {
-        "file": "631e0c01a2a7b6e3ebd560d9.jpg",
+        "file": "01c22388894db316608435b9.jpg",
         "source": "og"
       }
     },

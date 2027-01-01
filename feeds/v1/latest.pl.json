@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2027-01-01T02:48:43Z",
-  "checkedAt": "2027-01-01T02:48:43Z",
+  "updatedAt": "2027-01-01T12:54:45Z",
+  "checkedAt": "2027-01-01T12:54:45Z",
   "items": [
     {
+      "topic": "sports",
+      "title": "Turniej Czterech Skoczni. O której konkurs w Ga-Pa? Gdzie oglądać? [TRANSMISJA, ZMIANA GODZINY]",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/skoki/7,65074,33200748,turniej-czterech-skoczni-o-ktorej-konkurs-w-ga-pa-gdzie-ogladac.html",
+      "publishedAt": "2027-01-01T12:35:00Z",
+      "preview": {
+        "file": "a4b4a9639a80dadd3c42668b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Chwalińska zapomniała, gdzie gra. Rywalka nie wiedziała, co się dzieje",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/tenis/7,64987,33200739,chwalinska-zapomniala-gdzie-gra-rywalka-nie-wiedziala-co.html",
+      "publishedAt": "2027-01-01T12:09:00Z",
+      "preview": {
+        "file": "50f8236b139a9f87723c23e8.jpg",
+        "source": "og"
+      }
+    },
+    {
       "topic": "technology",
-      "title": "Energia z idealnego dwuwymiarowego labiryntu. Polscy badacze pokazują, jak geometria porów rewolucjonizuje superkondensatory",
+      "title": "Poniżej milisekundy na nowy obraz. Co musi zrobić komputer, żeby wykorzystać 1 100 Hz?",
       "source": "CHIP",
-      "url": "https://www.chip.pl/2027/01/energia-z-idealnego-dwuwymiarowego-labiryntu-polscy-badacze-pokazuja-jak-geometria-porow-rewolucjonizuje-superkondensatory",
-      "publishedAt": "2026-12-31T23:01:00Z",
+      "url": "https://www.chip.pl/2027/01/ponizej-milisekundy-na-nowy-obraz-co-musi-zrobic-komputer-zeby-wykorzystac-1-100-hz",
+      "publishedAt": "2027-01-01T12:00:00Z",
       "preview": {
-        "file": "00bbc2e3081a8842c17f9552.jpg",
+        "file": "96e31ea0a4a213e1bcaca613.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Konkurs w Ga-Pa przełożony! Pilne wieści z Niemiec",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/skoki/7,65074,33200734,konkurs-w-ga-pa-przeniesiony-pilne-wiesci-z-niemiec.html",
+      "publishedAt": "2027-01-01T11:39:00Z",
+      "preview": {
+        "file": "b36289449c3e8de813efa190.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Pierwszy w pełni niklowy analog błękitu pruskiego z rekordowym przewodnictwem protonowym. Japońscy naukowcy omijają ograniczenia chemiczne",
+      "title": "Ducati bez benzyny i wyścigowych osiągów. Takiego pojazdu się nie spodziewacie",
       "source": "CHIP",
-      "url": "https://www.chip.pl/2026/12/pierwszy-w-pelni-niklowy-analog-blekitu-pruskiego-z-rekordowym-przewodnictwem-protonowym-japonscy-naukowcy-omijaja-ograniczenia-chemiczne",
-      "publishedAt": "2026-12-31T21:38:00Z",
+      "url": "https://www.chip.pl/2027/01/skuter-elektryczny-ducati-corse",
+      "publishedAt": "2027-01-01T10:52:00Z",
       "preview": {
-        "file": "6994ca8a40031f7f35f24282.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Chwalińska i Hurkacz wracają do gry! Kiedy mecze United Cup? [TRANSMISJA]",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/tenis/7,64987,33200294,chwalinska-i-hurkacz-wracaja-do-gry-kiedy-mecze-united-cup.html",
-      "publishedAt": "2026-12-31T21:01:00Z",
-      "preview": {
-        "file": "63f3544e032d93f69038ad5a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Polska może stracić wielką imprezę! Wszystko przez Rosję",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/zimowe/7,64996,33200149,polska-moze-stracic-wielka-impreze-wszystko-przez-rosje.html",
-      "publishedAt": "2026-12-31T20:32:00Z",
-      "preview": {
-        "file": "0d53e77878ce3eb62a5cb7f4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Były kapitan uderzył w klub Ekstraklasy. \"Jedyną regularną płatnością były podatki\"",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/pilka/7,64946,33200210,byly-kapitan-uderzyl-w-klub-ekstraklasy-jedyna-regularna-platnoscia.html",
-      "publishedAt": "2026-12-31T20:03:00Z",
-      "preview": {
-        "file": "63d3ace940b6d25aacb20eb4.jpg",
+        "file": "4ab5c02255c3c9a161bc15e6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "One UI 9.5 samo ogarnie mi rezerwacje z maili. Odkryto nową funkcję w telefonach Samsunga",
+      "title": "Trump straszy III wojną światową wywołaną z powodu chipów. Po czym robi krok w jej kierunku",
       "source": "Spider’s Web",
-      "url": "https://spidersweb.pl/2026/12/one-ui-9-5-personal-data-intelligence.html",
-      "publishedAt": "2026-12-31T18:02:00Z",
+      "url": "https://spidersweb.pl/2027/01/trump-tajwan-chiny-wojna-procesory.html",
+      "publishedAt": "2027-01-01T08:15:00Z",
       "preview": {
-        "file": "a1236c30306632df078cd068.jpg",
+        "file": "9f513435c30e3a661315dbe8.jpg",
         "source": "og"
       }
     },

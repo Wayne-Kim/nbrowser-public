@@ -1,39 +1,127 @@
 {
   "version": 1,
   "language": "vi",
-  "updatedAt": "2027-01-01T02:47:49Z",
-  "checkedAt": "2027-01-01T02:47:49Z",
+  "updatedAt": "2027-01-01T12:53:39Z",
+  "checkedAt": "2027-01-01T12:53:39Z",
   "items": [
     {
       "topic": "travel",
-      "title": "Bộ ảnh Hà Nội xưa cực hiếm của Pierre Dieulefils",
+      "title": "Metro số 1 TP.HCM đón hơn 108.000 lượt khách dịp Tết Dương lịch",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/bo-anh-ha-noi-xua-cuc-hiem-cua-pierre-dieulefils-100261231103605105.htm",
-      "publishedAt": "2027-01-01T01:50:00Z",
+      "url": "https://tuoitre.vn/metro-so-1-tphcm-don-hon-108000-luot-khach-dip-tet-duong-lich-100270101174014289.htm",
+      "publishedAt": "2027-01-01T11:08:00Z",
       "preview": {
-        "file": "d81dd3b6280d11c535d86f0a.jpg",
+        "file": "5817c73ee2e9ab88ca9da414.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Bộ KH-CN mời chuyên gia AI Việt Nam toàn cầu đăng ký giảng dạy, hướng dẫn nghiên cứu sinh",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/bo-kh-cn-moi-chuyen-gia-ai-viet-nam-toan-cau-dang-ky-giang-day-huong-dan-nghien-cuu-sinh-100270101170807899.htm",
+      "publishedAt": "2027-01-01T11:04:00Z",
+      "preview": {
+        "file": "a72fd95a701de4a97d6f294c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "8 điểm sáng mang lại hy vọng cho Trái đất năm 2027",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/8-diem-sang-mang-lai-hy-vong-cho-trai-dat-nam-2027-100270101154821007.htm",
+      "publishedAt": "2027-01-01T10:00:00Z",
+      "preview": {
+        "file": "0cf67549dc58acb29050e405.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Ghé Chợ Lớn, ăn bột chiên mềm kiểu Tiều thơm hành lá",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/ghe-cho-lon-an-bot-chien-mem-kieu-tieu-thom-hanh-la-100270101140643806.htm",
+      "publishedAt": "2027-01-01T09:22:00Z",
+      "preview": {
+        "file": "61b533aef4c844ed244dbc5d.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "Sáng đầu năm 2027, người dân TP.HCM xuống phố chạy bộ, cà phê sớm",
+      "title": "Năm nay linh vật dê lần đầu xuất hiện trên Đường hoa Tết Nguyễn Huệ",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/sang-dau-nam-2027-nguoi-dan-tphcm-xuong-pho-chay-bo-ca-phe-som-100270101074641508.htm",
-      "publishedAt": "2027-01-01T01:44:00Z",
+      "url": "https://tuoitre.vn/nam-nay-linh-vat-de-lan-dau-xuat-hien-tren-duong-hoa-tet-nguyen-hue-100270101151838911.htm",
+      "publishedAt": "2027-01-01T08:37:00Z",
       "preview": {
-        "file": "d48e94d00b2ace6b001b6f10.jpg",
+        "file": "abfb42869d66ba33b5fabaa5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Cầu thủ nhập tịch trái phép của Malaysia trải lòng ngày đầu năm",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/cau-thu-nhap-tich-trai-phep-cua-malaysia-trai-long-ngay-dau-nam-100270101152231596.htm",
+      "publishedAt": "2027-01-01T08:36:00Z",
+      "preview": {
+        "file": "67d7818c910c978470cc46f1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "travel",
-      "title": "Hiến kế phát triển TP.HCM: Đánh thức nguồn lực văn hóa đô thị",
+      "title": "Nhập cảnh 20 giây ở Tân Sơn Nhất: Nhanh đến bất ngờ",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/hien-ke-phat-trien-tphcm-danh-thuc-nguon-luc-van-hoa-do-thi-100270101081045958.htm",
-      "publishedAt": "2027-01-01T01:42:00Z",
+      "url": "https://tuoitre.vn/nhap-canh-20-giay-o-tan-son-nhat-nhanh-den-bat-ngo-100270101130213559.htm",
+      "publishedAt": "2027-01-01T08:09:00Z",
       "preview": {
-        "file": "98d3db3b52e8a9cbe88dd341.jpg",
+        "file": "798a75edbd510423eabaca5f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "10 việc không nên làm trong ngày đầu năm mới",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/10-viec-khong-nen-lam-trong-ngay-dau-nam-moi-100270101104243535.htm",
+      "publishedAt": "2027-01-01T04:12:00Z",
+      "preview": {
+        "file": "be4d8a0ad326a6a12b22b998.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Đình Bắc là VĐV được yêu mến nhất Cúp Chiến thắng 2026",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/dinh-bac-la-vdv-duoc-yeu-men-nhat-cup-chien-thang-2026-100270101105838444.htm",
+      "publishedAt": "2027-01-01T04:04:00Z",
+      "preview": {
+        "file": "53e0881a345aec218ea72c9c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Chờ màn ra mắt của Nguyễn Xuân Son tại CLB Công An Nhân Dân",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/cho-man-ra-mat-cua-nguyen-xuan-son-tai-clb-cong-an-nhan-dan-100270101102912676.htm",
+      "publishedAt": "2027-01-01T03:44:00Z",
+      "preview": {
+        "file": "8aad12cf2b771e38422b00c5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Năm 2027: Con số 'ngàn năm có một' trong toán học",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/nam-2027-con-so-ngan-nam-co-mot-trong-toan-hoc-100261231160314897.htm",
+      "publishedAt": "2027-01-01T02:06:00Z",
+      "preview": {
+        "file": "074f47f6305553344a6b53ad.jpg",
         "source": "og"
       }
     },
@@ -49,17 +137,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Cầu thủ Việt kiều Pháp của CLB Hà Nội khao khát thi đấu cho tuyển Việt Nam",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/cau-thu-viet-kieu-phap-cua-clb-ha-noi-khao-khat-thi-dau-cho-tuyen-viet-nam-100270101073231052.htm",
-      "publishedAt": "2027-01-01T00:44:00Z",
-      "preview": {
-        "file": "67999d499a9dae56f252f556.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "10 dấu ấn nổi bật của TP.HCM năm 2026",
       "source": "Tuổi Trẻ",
@@ -67,50 +144,6 @@
       "publishedAt": "2026-12-31T23:30:00Z",
       "preview": {
         "file": "4eb20a3e1873a2d41fab3a05.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "'Thần đồng' của Arsenal mừng sinh nhật 17 bằng bản hợp đồng chuyên nghiệp đầu tiên",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/than-dong-cua-arsenal-mung-sinh-nhat-17-bang-ban-hop-dong-chuyen-nghiep-dau-tien-10027010105543359.htm",
-      "publishedAt": "2026-12-31T23:23:00Z",
-      "preview": {
-        "file": "4fc75241b79aeb813ac10595.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Những dấu ấn đáng tự hào của bóng đá Việt Nam trong năm 2026",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/dau-an-dang-tu-hao-cua-bong-da-viet-nam-trong-nam-2026-100261229152225965.htm",
-      "publishedAt": "2026-12-31T23:00:00Z",
-      "preview": {
-        "file": "88fae3e9306410f673d6b0ed.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Dấu ấn 2026: Chuyển động mạnh mẽ của đất nước",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/dau-an-2026-chuyen-dong-manh-me-cua-dat-nuoc-100261231233550124.htm",
-      "publishedAt": "2026-12-31T16:50:00Z",
-      "preview": {
-        "file": "1142dc28622c1e198a243e8a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Ngắm những khoảnh khắc pháo hoa rực rỡ chào năm 2027 trên khắp Việt Nam",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/ngam-nhung-khoanh-khac-phao-hoa-ruc-ro-chao-nam-2027-tren-khap-viet-nam-100261231203825146.htm",
-      "publishedAt": "2026-12-31T16:49:00Z",
-      "preview": {
-        "file": "ec3b977b65d0b0c355c64ca2.jpg",
         "source": "og"
       }
     },
@@ -133,39 +166,6 @@
       "publishedAt": "2026-12-31T08:49:00Z",
       "preview": {
         "file": "3cf0f45308435e8ca163d39d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "SpaceX bị tố 'mượn' AI đối thủ huấn luyện Grok, tỉ phú Elon Musk phản pháo gì?",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/spacex-bi-to-muon-ai-doi-thu-huan-luyen-grok-ti-phu-elon-musk-phan-phao-gi-100261231133545407.htm",
-      "publishedAt": "2026-12-31T07:06:00Z",
-      "preview": {
-        "file": "be5bd3a4325d6765b4c71f71.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Thụy Điển phát triển vắc xin chống vi khuẩn HP, mở hướng ngăn ung thư dạ dày",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/thuy-dien-phat-trien-vac-xin-chong-vi-khuan-hp-mo-huong-ngan-ung-thu-da-day-100261231102618039.htm",
-      "publishedAt": "2026-12-31T03:59:00Z",
-      "preview": {
-        "file": "309ab9bbcb39043a0768e5c9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "'Cúm đàn ông' có thực sự tồn tại?",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/cum-dan-ong-co-thuc-su-ton-tai-100261230105327512.htm",
-      "publishedAt": "2026-12-30T05:41:00Z",
-      "preview": {
-        "file": "22a28a8bcab7c41e2f19ac45.jpg",
         "source": "og"
       }
     },

@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "ml",
-  "updatedAt": "2026-12-31T21:55:58Z",
-  "checkedAt": "2026-12-31T21:55:58Z",
+  "updatedAt": "2027-01-01T12:54:31Z",
+  "checkedAt": "2027-01-01T12:54:31Z",
   "items": [
     {
       "topic": "sports",
-      "title": "കെസിഎ-തൃശൂർ ടൈറ്റൻസ് ഇന്‍റർ-സ്കൂൾ ക്രിക്കറ്റ് ചാമ്പ്യൻഷിപ്പിന് നാളെ തുടക്കം",
+      "title": "'ആരുടെ പദ്ധതിയിലായിരുന്നു ഞാൻ ഇല്ലാതിരുന്നതെന്ന് തുറന്നു പറയൂ'; ഗൗതം ഗംഭീറിനെതിരെ ഒളിയമ്പുമായി മുഹമ്മദ് ഷമി",
       "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/sports/kca-thrissur-titans-inter-school-cricket-championship-kicks-off-tomorrow-articleshow-54im9u7",
-      "publishedAt": "2026-12-31T16:30:30Z",
+      "url": "https://www.asianetnews.com/sports/speak-out-about-whose-plan-i-wasnt-in-mohammed-shami-jabs-at-gautam-gambhir-articleshow-hxsmecc",
+      "publishedAt": "2027-01-01T11:03:47Z",
       "preview": {
-        "file": "b5cf561ef62d8a594c3f15f2.jpg",
+        "file": "beb89f7c3b8d3e878e3300c7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "കോടികളുടെ ജോലി വിട്ട് ജനൽ കഴുകാനിറങ്ങിയ എൻജിനീയർ",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/web-technology/amazon-techie-quits-job-articleshow-htvx554",
+      "publishedAt": "2027-01-01T08:51:56Z",
+      "preview": {
+        "file": "3a449e2f6561a8b56d9bbb94.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "സർക്കാർ രേഖകൾ ചാറ്റ്ജിപിടിയിൽ അപ്‌ലോഡ് ചെയ്യാമോ?",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/web-technology/government-ai-usage-guidelines-articleshow-fm9lfu9",
+      "publishedAt": "2027-01-01T08:48:29Z",
+      "preview": {
+        "file": "d8f2cacf1d34302118a248a0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "ആപ്പിൾ ഉൽപ്പന്നങ്ങൾക്ക് വൻ ഓഫർ; അറിയേണ്ടതെല്ലാം!",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/gadget-technology/vijay-sales-apple-days-articleshow-020hdrx",
+      "publishedAt": "2027-01-01T08:43:21Z",
+      "preview": {
+        "file": "97cae0296ca0417b2ebf85a5.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "പിയൂഷ്‌ ചൗളയുടെ പ്ലെയര്‍ ഓഫ്‌ ദ ഇയര്‍ കോലിയോ സൂര്യവംശിയോ അല്ല, 2026 ലെ മികച്ച ഇന്നിംഗ്‌സ്‌ സഞ്‌ജുവിന്റേത്‌, ബൗളിംഗ്‌ ബുമ്‌റയുടേത്‌",
+      "title": "വളർത്തു പൂച്ചക്ക് 'ജിജി' എന്ന് പേരിട്ട സംഭവം, ഗൗതം ഗംഭീറിനെ വലിച്ചിഴച്ച ആരാധകർക്ക് മറുപടിയുമായി ശ്രേയസ് അയ്യരുടെ സഹോദരി",
       "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/cricket-sports/not-virat-kohli-or-vaibhav-suryavanshi-piyush-chawla-picks-another-india-star-as-player-of-the-year-of-2026-articleshow-f3hr8gz",
-      "publishedAt": "2026-12-31T15:20:57Z",
+      "url": "https://www.asianetnews.com/cricket-sports/shreyas-iyers-sister-clarifies-old-video-slams-trolls-linking-cats-name-to-gautam-gambhir-articleshow-y0m8hrz",
+      "publishedAt": "2027-01-01T07:44:49Z",
       "preview": {
-        "file": "bbe6362e7b0740b50fc3e6d9.jpg",
+        "file": "b70dcb1ccf4f532f85d40bf4.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "ഇന്ത്യൻ ക്രിക്കറ്റിന് ഹാപ്പി ന്യൂ ഇയര്‍, ലോസ് ഏഞ്ചൽസ് ഒളിമ്പിക്സിന് നേരിട്ട് യോഗ്യത നേടി പുരുഷ-വനിതാ ടീമുകൾ",
+      "title": "2026ലെ സഞ്ജുവിനെ മറന്ന ബിസിസിഐ! പക്ഷേ, ചരിത്രവും കാലവും ഓർമപ്പെടുത്തും",
       "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/sports/happy-new-year-indian-cricket-mens-and-womens-teams-qualify-directly-for-la-olympics-20-articleshow-wz73cip",
-      "publishedAt": "2026-12-31T15:00:59Z",
+      "url": "https://www.asianetnews.com/sports-special/bcci-did-not-include-sanju-samson-in-2026-video-sparks-controversy-explained-articleshow-lurkdz5",
+      "publishedAt": "2027-01-01T06:58:56Z",
       "preview": {
-        "file": "28501aa1b944336de523a312.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "സർക്കാർ വിവരങ്ങൾ ഐഐ പ്ലാറ്റ്ഫോമുകളിൽ പങ്കിടരുത്, കർശന നിർദേശവുമായി കേന്ദ്രസർക്കാർ",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/technology/do-not-share-government-information-on-ai-platforms-the-central-government-directs-strictly-articleshow-t3pc235",
-      "publishedAt": "2026-12-31T07:53:16Z",
-      "preview": {
-        "file": "8d41bf6dcd31ea367f916389.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "നിരാശകളുടെ 2026, പ്രതീക്ഷകളുടെ 2027; ഇന്ത്യൻ ബഹിരാകാശ രം​ഗത്ത് സംഭവിക്കുന്നതും സംഭവിക്കാനിരിക്കുന്നതും...",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/technology/what-is-happening-and-what-is-set-to-happen-indian-space-sector-and-isro-articleshow-gytbzyf",
-      "publishedAt": "2026-12-30T12:21:19Z",
-      "preview": {
-        "file": "16e829c77871269b2d1aa1fc.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "ഗൂഗിളിന് നേരെ സൈബർ ആക്രമണം: 'ഹൈഡ്രജൻ, കാർബൺ' എ.ഐ മോഡലുകളുടെ കോഡ് മോഷ്ടിക്കാൻ ശ്രമം; ഉപയോക്താക്കളുടെ വിവരങ്ങൾ സുരക്ഷിതം",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/technology/google-confirms-hackers-stole-gemini-4-ai-model-code-in-christmas-cyberattack-says-report-articleshow-oyiyggl",
-      "publishedAt": "2026-12-29T20:16:49Z",
-      "preview": {
-        "file": "93bbc5765a6260f3b56a6e8d.jpg",
+        "file": "cd254e2f023fb2f49032ad80.jpg",
         "source": "og"
       }
     },

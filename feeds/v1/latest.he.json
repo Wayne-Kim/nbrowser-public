@@ -1,72 +1,83 @@
 {
   "version": 1,
   "language": "he",
-  "updatedAt": "2027-01-01T02:47:37Z",
-  "checkedAt": "2027-01-01T02:47:37Z",
+  "updatedAt": "2027-01-01T12:53:28Z",
+  "checkedAt": "2027-01-01T12:53:28Z",
   "items": [
     {
       "topic": "sports",
-      "title": "השבוע שבו דני אבדיה גילה את הצד הלא נעים בלהיות כוכב NBA",
+      "title": "ישראל תשתתף במשחקי אירופה בטורקיה? \"זה לא יהיה קל\"",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/hjbofq4z7x",
-      "publishedAt": "2026-12-31T23:30:00Z",
+      "url": "https://www.ynet.co.il/sport/article/skwhvxbmmg",
+      "publishedAt": "2027-01-01T11:26:48Z",
       "preview": {
-        "file": "20726f288baefbdd8d55a5a6.jpg",
+        "file": "72eabeedbccbe41805d39437.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "חשיפה | ינאי איים לתבוע את הפועל ת\"א בכדורגל: \"אוהדיכם קיללו אותי\"",
+      "title": "רבע 4, 00:32: נס ציונה - הפועל חולון 67:67",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/israelisoccer/article/rj76q4eg7l",
-      "publishedAt": "2026-12-31T23:30:00Z",
+      "url": "https://www.ynet.co.il/sport/article/one543377",
+      "publishedAt": "2027-01-01T10:59:10Z",
       "preview": {
-        "file": "8aa604da749b9249604708d3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "שחר חסון מספר איך הפך למלך הקומדיה ומה המחיר שהוא משלם",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/yokra15002985",
-      "publishedAt": "2026-12-31T22:00:00Z",
-      "preview": {
-        "file": "5de97e8c2b3fe885b10b1f63.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "איפה הילד / רענן שקד",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/yokra15005440",
-      "publishedAt": "2026-12-31T22:00:00Z",
-      "preview": {
-        "file": "9813d02a201d52091be264f8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "על דובים ואנשים / שלמה ארצי",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/yokra15005229",
-      "publishedAt": "2026-12-31T22:00:00Z",
-      "preview": {
-        "file": "458a0d29d7c3b9d67240d7ab.jpg",
+        "file": "decfd2c9aa2bb6fe683cf8f9.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "חיזוק מנועלת הטבלה? קייס גאנם מועמד להצטרף למכבי חיפה בינואר",
+      "title": "יחזור ללוק המקורי? ההבטחה של ארלינג הולאנד",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/israelisoccer/article/hj011fhez7l",
-      "publishedAt": "2026-12-31T21:04:23Z",
+      "url": "https://www.ynet.co.il/sport/worldsoccer/article/rj6pn6vg7x",
+      "publishedAt": "2027-01-01T10:00:02Z",
       "preview": {
-        "file": "4c13efd677735e504212c792.jpg",
+        "file": "064cf0ddb4a60864b6308a1c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "2026 הייתה אחת השנים הכי גרועות בפופ. איזה מזל שהיא סוף-סוף נגמרה",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/sjf0pkbmml",
+      "publishedAt": "2027-01-01T09:00:40Z",
+      "preview": {
+        "file": "a95d299e47ca701496a6c78e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "מטראמפ ועד ביל גייטס: ההפתעות שהתגלו בקוד המקור של ווינדוס 3.1",
+      "source": "ynet דיגיטל",
+      "url": "https://www.ynet.co.il/digital/technews/article/bjagir4zmg",
+      "publishedAt": "2027-01-01T08:04:31Z",
+      "preview": {
+        "file": "22f45d0b440be34b55b499ae.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "אף אחד לא חושב שהוא בצד של הרעים - וזה מה שמטריד כל כך בסרט הזה",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/bkmd11j7mqx",
+      "publishedAt": "2027-01-01T06:00:00Z",
+      "preview": {
+        "file": "36dc74dcf95b0211d7d9f723.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "\"אני רוצה להרוס את עצמי\": רוק, קוקאין וסמי הזיה - החבורה הכי פרועה של תל אביב",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/Subculture/article/hkyz080117e",
+      "publishedAt": "2027-01-01T04:00:00Z",
+      "preview": {
+        "file": "e30be54bc9fb3e8d48e1ba38.jpg",
         "source": "og"
       }
     },
@@ -89,17 +100,6 @@
       "publishedAt": "2026-12-31T10:42:38Z",
       "preview": {
         "file": "dd20a86b9e4a7f993a3d886e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "אחרי הפריצה לגוגל: גם אנתרופיק סיכלה ניסיונות חדירה למערכותיה",
-      "source": "ynet דיגיטל",
-      "url": "https://www.ynet.co.il/digital/technews/article/syrugtqfxx",
-      "publishedAt": "2026-12-31T07:58:07Z",
-      "preview": {
-        "file": "b9da997dd62e33206552914f.jpg",
         "source": "og"
       }
     },

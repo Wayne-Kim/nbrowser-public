@@ -1,9 +1,53 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2027-01-01T02:48:09Z",
-  "checkedAt": "2027-01-01T02:48:09Z",
+  "updatedAt": "2027-01-01T12:54:04Z",
+  "checkedAt": "2027-01-01T12:54:04Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Závod Turné v Garmisch-Partenkirchenu začne dříve",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/zimni-sporty-lyzovani-zavod-turne-v-garmisch-partenkirchenu-zacne-drive-5604537",
+      "publishedAt": "2027-01-01T12:05:03Z",
+      "preview": {
+        "file": "0212866caf657da2930093b1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Xiaomi ukázalo parádní chytrou zásuvku. I bez mobilu uvidíte, kolik si spotřebič bere elektřiny",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/chytra-zasuvka-xiaomi-smart-socket-4-pro-displej/",
+      "publishedAt": "2027-01-01T11:00:00Z",
+      "preview": {
+        "file": "92bb962735ad6623b1a05512.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "V zámořském sportu se schyluje k obří transakci ve výši 290 miliard",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/basketbal-v-zamorskem-sportu-se-schyluje-k-obri-transakci-ve-vysi-290-miliard-5604535",
+      "publishedAt": "2027-01-01T10:40:42Z",
+      "preview": {
+        "file": "6945641201b3e328030b1fe2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Powerbanka UGREEN s vestavěným kabelem nikdy nestála míň. Za 552 Kč dostanete 20 000 mAh a 45 W",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/powerbanka-ugreen-45w-20000-mah-sleva/",
+      "publishedAt": "2027-01-01T07:00:00Z",
+      "preview": {
+        "file": "eeffc6b797f23149d98710fe.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Slováci po nevydařené první třetině padli s Finy",
@@ -23,50 +67,6 @@
       "publishedAt": "2026-12-31T23:00:00Z",
       "preview": {
         "file": "62be771a17e84bd1edcf651c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Brankář Postava prožil v NHL třetinu hrůzy",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-nhl-brankar-postava-prozil-v-nhl-tretinu-hruzy-5604398",
-      "publishedAt": "2026-12-31T21:46:00Z",
-      "preview": {
-        "file": "ff41f3b74995c01ba2ee1a6b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Real Madrid koupil z Manchesteru United mimořádně talentovaného mladíka",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/fotbal-la-liga-real-madrid-koupil-z-manchesteru-united-mimoradne-talentovaneho-mladika-5604395",
-      "publishedAt": "2026-12-31T18:45:13Z",
-      "preview": {
-        "file": "c5ef99860259f8d834594a73.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Bezplatná aplikace GlassCamera mění iPhone v Leicu či Hasselblad. O Vánocích se stala hitem, ale má háček",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/glasscamera-iphone-analogova-fotoaplikace/",
-      "publishedAt": "2026-12-31T17:00:00Z",
-      "preview": {
-        "file": "4cb74d02ef9811e2eab799b1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Home Assistant: programujeme vlastní zařízení pro Matter",
-      "source": "Root.cz",
-      "url": "https://www.root.cz/clanky/home-assistant-programujeme-vlastni-zarizeni-pro-matter/",
-      "publishedAt": "2026-12-30T23:00:10Z",
-      "preview": {
-        "file": "65e927be88ecc67fdff61343.jpg",
         "source": "og"
       }
     },

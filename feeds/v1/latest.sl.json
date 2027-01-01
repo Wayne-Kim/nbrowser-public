@@ -1,105 +1,105 @@
 {
   "version": 1,
   "language": "sl",
-  "updatedAt": "2027-01-01T02:48:51Z",
-  "checkedAt": "2027-01-01T02:48:51Z",
+  "updatedAt": "2027-01-01T12:54:54Z",
+  "checkedAt": "2027-01-01T12:54:54Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Španski mediji: Sekulić je bivši, Barcelona že našla naslednika",
+      "title": "Do zmag norveški superzvezdnik in Švedinja",
       "source": "Sportklub",
-      "url": "https://sportklub.si/kosarka/spanski-mediji-sekulic-je-bivsi-barcelona-ze-nasla-naslednika/",
-      "publishedAt": "2026-12-31T20:14:46Z",
+      "url": "https://sportklub.si/zimski-sporti/smucarski-teki/do-zmag-norveski-superzvezdnik-in-svedinja/",
+      "publishedAt": "2027-01-01T12:10:51Z",
       "preview": {
-        "file": "69b906cb890f2813271df6f3.jpg",
+        "file": "516b6d4d379a782f7622f000.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Vdor v NLB Lease&Go, ukradli osebne podatke komitentov",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/vdor-v-nlb-leasego-ukradli-osebne-podatke-komitentov/255075/",
+      "publishedAt": "2027-01-01T12:00:00Z",
+      "preview": {
+        "file": "96d55964c89acfd040c6faf9.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Klara Lukan izvrstna v Madridu",
+      "title": "Sprememba načrtov za Domna Prevca",
       "source": "Sportklub",
-      "url": "https://sportklub.si/atletika/klara-lukan-izvrstna-v-madridu/",
-      "publishedAt": "2026-12-31T19:58:45Z",
+      "url": "https://sportklub.si/zimski-sporti/smucarski-skoki/sprememba-nacrtov-za-domna-prevca/",
+      "publishedAt": "2027-01-01T11:51:23Z",
       "preview": {
-        "file": "f5c6d265498316a05fe8689c.jpg",
+        "file": "68388a6332ec8d9a871eb156.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Luka Dončić na novoletnem gostovanju v New Orleansu",
+      "title": "Kratko in jedrnato: Adiós, Aleksander Sekulić",
       "source": "Sportklub",
-      "url": "https://sportklub.si/kosarka/liga-nba/new-orleans-pelicans-la-lakers-doncic/",
-      "publishedAt": "2026-12-31T19:28:49Z",
+      "url": "https://sportklub.si/kosarka/kratko-in-jedrnato-adios-aleksander-sekulic/",
+      "publishedAt": "2027-01-01T11:36:47Z",
       "preview": {
-        "file": "1b64f3b005fcc6c844f86ebc.jpg",
+        "file": "994d7179f11f5fe52a9d2ccd.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Dunaj: Ko ti turisti trkajo na vrata",
+      "title": "Noctiferia: Človeštvo je z UI-jem zbudilo nekaj, nad čimer nima nadzora",
       "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/dunaj-ko-ti-turisti-trkajo-na-vrata/804835",
-      "publishedAt": "2026-12-31T15:56:44Z",
+      "url": "https://www.rtvslo.si/zabava-in-slog/noctiferia-clovestvo-je-z-ui-jem-zbudilo-nekaj-nad-cimer-nima-nadzora/803101",
+      "publishedAt": "2027-01-01T11:01:36Z",
       "preview": {
-        "file": "5f96e2d3cbaee348e4e17daf.jpg",
+        "file": "26ac0364b6962aa42c64d3c0.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Največji dunajski sejem obiskalo kar 2,7 milijona ljudi z vsega sveta",
+      "title": "Raperja Futura nekdanje dekle obtožuje posilstva in nasilja",
       "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/najvecji-dunajski-sejem-obiskalo-kar-2-7-milijona-ljudi-z-vsega-sveta/804817",
-      "publishedAt": "2026-12-31T12:28:29Z",
+      "url": "https://www.rtvslo.si/zabava-in-slog/raperja-futura-nekdanje-dekle-obtozuje-posilstva-in-nasilja/804869",
+      "publishedAt": "2027-01-01T10:58:40Z",
       "preview": {
-        "file": "9427f95c4c077bd7897bb61c.jpg",
+        "file": "51c1a7dafeeb55e164004aa2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Alarm za uporabnike telefonov iPhone",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/alarm-za-uporabnike-telefonov-iphone/255074/",
+      "publishedAt": "2027-01-01T10:00:00Z",
+      "preview": {
+        "file": "41accdd221ff887378633cc4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Ne v mojem imenu",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/clanek/ne-v-mojem-imenu/254914/",
+      "publishedAt": "2027-01-01T09:59:59Z",
+      "preview": {
+        "file": "04f03d172238b3fdb4243c7f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Koliko risov živi pri nas, ni znano, saj se opazovanje ne izvaja",
+      "title": "Drzneži bodo novo leto pozdravili s skokom v ledeno vodo",
       "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/koliko-risov-zivi-pri-nas-ni-znano-saj-se-opazovanje-ne-izvaja/804796",
-      "publishedAt": "2026-12-31T09:31:06Z",
+      "url": "https://www.rtvslo.si/zabava-in-slog/drznezi-bodo-novo-leto-pozdravili-s-skokom-v-ledeno-vodo/804864",
+      "publishedAt": "2027-01-01T09:40:29Z",
       "preview": {
-        "file": "c7e6f0fee1b365394e72eaa8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Avstralski trgovec v hekerskem napadu izgubil milijardo dolarjev",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/avstralski-trgovec-v-hekerskem-napadu-izgubil-milijardo-dolarjev/255061/",
-      "publishedAt": "2026-12-31T07:00:00Z",
-      "preview": {
-        "file": "7e9af046df6b8b7d574253fe.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Srečno 2027",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/srecno-2027/255060/",
-      "publishedAt": "2026-12-31T06:54:45Z",
-      "preview": {
-        "file": "2fa60acc5c428e9785ba461a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Microsoftova tehnična podpora za aktivacijo uporabila kar piratski crack",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/microsoftova-tehnicna-podpora-za-aktivacijo-uporabila-kar-piratski-crack/255054/",
-      "publishedAt": "2026-12-31T04:00:00Z",
-      "preview": {
-        "file": "a48fb188adc4606da4765adb.jpg",
+        "file": "5d6038cefbb7bb611696f5d6.jpg",
         "source": "og"
       }
     },

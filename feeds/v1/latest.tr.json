@@ -1,39 +1,61 @@
 {
   "version": 1,
   "language": "tr",
-  "updatedAt": "2027-01-01T02:47:44Z",
-  "checkedAt": "2027-01-01T02:47:44Z",
+  "updatedAt": "2027-01-01T12:53:34Z",
+  "checkedAt": "2027-01-01T12:53:34Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Disney+ Türkiye Ocak 2027 takvimi: Ahsoka, Spider-Man ve Pera: Gör Beni",
+      "title": "Soundcore V20i açık kulak kulaklığın fiyatı 1.919 TL’ye indi",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/disney-plus-turkiye-ocak-2027-yeni-dizi-ve-filmler/",
-      "publishedAt": "2027-01-01T02:00:00Z",
+      "url": "https://www.teknoblog.com/soundcore-v20i-beyaz-kulaklik-1-919-tl-ye-indi/",
+      "publishedAt": "2027-01-01T12:35:00Z",
       "preview": {
-        "file": "e5871c2e0a383d84e057e710.jpg",
+        "file": "9f28091dd08c113fbc4898e8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/kekova-batigi-bbcnin-2026-bilimsel-kesifler-listesinde-zirvede-968782.html",
+      "publishedAt": "2027-01-01T11:41:00Z",
+      "preview": {
+        "file": "243ebfa516c1e88dc55e1686.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Prime Video Türkiye Ocak 2027 takvimi: Yeni diziler, filmler ve yarışmalar",
+      "title": "Samsung Galaxy Fit4 1,7 inç ekran ve 15 gün pille gelebilir",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/prime-video-turkiye-ocak-2027-yeni-dizi-ve-filmler/",
-      "publishedAt": "2027-01-01T01:00:00Z",
+      "url": "https://www.teknoblog.com/samsung-galaxy-fit4-ozellikleri-ve-cikis-tarihi-netlesiyor/",
+      "publishedAt": "2027-01-01T10:18:00Z",
       "preview": {
-        "file": "0e81caa122d6600819f2d360.jpg",
+        "file": "82a8fccd445fa077a7e94c66.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "HBO Max Türkiye Ocak 2027 takvimi: Yeni dizi ve bölümler",
+      "title": "Menü Günlüğü haftalık akşam yemeği listesinin kaç TL tutacağını hesaplıyor",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/hbo-max-turkiye-ocak-2027-yeni-dizi-ve-filmler/",
-      "publishedAt": "2027-01-01T00:00:00Z",
+      "url": "https://www.teknoblog.com/menu-gunlugu-haftalik-butce/",
+      "publishedAt": "2027-01-01T08:55:00Z",
       "preview": {
-        "file": "bfba5ae02d67ac887863499f.jpg",
+        "file": "fc39e6c996179d2c7e06c700.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Futbolda ara transfer dönemi başladı",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/spor/futbolda-ara-transfer-donemi-basladi-968741.html",
+      "publishedAt": "2027-01-01T07:55:00Z",
+      "preview": {
+        "file": "6305190d3f2999d35f47cc2a.jpg",
         "source": "og"
       }
     },
@@ -82,17 +104,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "Sinemalarda 2026'nın en çok izlenen filmi belli oldu",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/kultur-sanat/sinemalarda-2026nin-en-cok-izlenen-filmi-belli-oldu-968450.html",
-      "publishedAt": "2026-12-30T10:35:00Z",
-      "preview": {
-        "file": "de8dae1588080e39c46e1e8e.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "Öğrencilerinin geliştirdiği roket ilk denemede 300 metreye ulaştı",
       "source": "TRT Haber",
@@ -122,17 +133,6 @@
       "publishedAt": "2026-12-28T13:47:00Z",
       "preview": {
         "file": "2631636d93855ad1fc57c747.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Milli sporculardan 2026'da 6 bin 801 madalya",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/spor/milli-sporculardan-2026da-6-bin-801-madalya-967863.html",
-      "publishedAt": "2026-12-25T08:49:00Z",
-      "preview": {
-        "file": "e4ef2cbba008c495b95fc3ca.jpg",
         "source": "og"
       }
     },
