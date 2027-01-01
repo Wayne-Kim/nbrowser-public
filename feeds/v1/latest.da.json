@@ -1,39 +1,49 @@
 {
   "version": 1,
   "language": "da",
-  "updatedAt": "2027-01-01T12:54:09Z",
-  "checkedAt": "2027-01-01T12:54:09Z",
+  "updatedAt": "2027-01-01T22:19:37Z",
+  "checkedAt": "2027-01-01T22:19:37Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Dansk træner tager tøjlerne i polsk topklub",
+      "title": "Formstærke Leeds fortsætter optur i 2027",
       "source": "DR",
-      "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold",
-      "publishedAt": "2027-01-01T12:10:00Z",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold",
+      "publishedAt": "2027-01-01T22:14:00Z"
+    },
+    {
+      "topic": "sports",
+      "title": "Manchester United kalder dansker hjem",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13136792",
+      "publishedAt": "2027-01-01T19:35:00Z"
+    },
+    {
+      "topic": "sports",
+      "title": "Brasilianer dør efter træningsuheld i december",
+      "source": "DR",
+      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13135941",
+      "publishedAt": "2027-01-01T17:16:00Z"
+    },
+    {
+      "topic": "culture",
+      "title": "Manuskriptforfatter til Edward Saksehånd-filmen død",
+      "source": "DR",
+      "url": "https://www.dr.dk/nyheder/kultur/manuskriptforfatter-til-edward-saksehaand-filmen-doed",
+      "publishedAt": "2027-01-01T16:06:00Z",
       "preview": {
-        "file": "b41a2eb2da3b662e8a2f5ab9.jpg",
+        "file": "f60eafab4fc6cd69548fe31b.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "sports",
-      "title": "Dansker smadrer sin egen rekord igen, igen: 'Det er fantastisk'",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/atletik/flyvende-loeber-smadrer-sin-egen-danske-rekord-igen-igen",
-      "publishedAt": "2027-01-01T10:51:18Z",
+      "topic": "science",
+      "title": "Fire lande befæster grænsen til Rusland, men hvad tænker de mennesker, der bor i grænseområderne?",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/kultur-samfund/fire-lande-befaester-graensen-til-rusland-men-hvad-taenker-de-mennesker-der-bor-i-graenseomraaderne/",
+      "publishedAt": "2027-01-01T13:37:00Z",
       "preview": {
-        "file": "96544da03d06d4bbfe2adc7d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Schmeichel råder Riemer til at udpege ny førstemålmand",
-      "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13134111",
-      "publishedAt": "2027-01-01T09:21:08Z",
-      "preview": {
-        "file": "87bf5f251d1f043dd181c2bb.jpg",
+        "file": "ab45af4c68271e3933881f4a.jpg",
         "source": "og"
       }
     },
@@ -78,28 +88,6 @@
       "publishedAt": "2027-01-01T03:25:00Z",
       "preview": {
         "file": "f870923424af8a82c080b1da.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Anders Hemmingsen og hans følgere har fået nok. Her er det, de vil efterlade i 2026",
-      "source": "DR",
-      "url": "https://www.dr.dk/nyheder/kultur/anders-hemmingsen-og-hans-foelgere-har-faaet-nok-her-er-det-de-vil-efterlade-i-2026",
-      "publishedAt": "2026-12-31T15:40:20Z",
-      "preview": {
-        "file": "f9ea9d7ef286761b1e2f62f6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Stort gennembrud i kræftforskningen i 2026 får forskere til at juble: »Det er et kæmpe fremskridt«",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/krop-sundhed/stort-gennembrud-i-kraeftforskningen-i-2026-faar-forskere-til-at-juble-det-er-et-kaempe-fremskridt/",
-      "publishedAt": "2026-12-31T14:56:12Z",
-      "preview": {
-        "file": "c5cbe5309c22f11fb7aa68f5.jpg",
         "source": "og"
       }
     },

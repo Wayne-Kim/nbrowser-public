@@ -1,37 +1,15 @@
 {
   "version": 1,
   "language": "en",
-  "updatedAt": "2027-01-01T12:52:51Z",
-  "checkedAt": "2027-01-01T12:52:51Z",
+  "updatedAt": "2027-01-01T22:18:15Z",
+  "checkedAt": "2027-01-01T22:18:15Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Patterson-White can handle decider - Atkinson",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T12:36:19Z",
-      "preview": {
-        "file": "4718879b7457c76f446640d1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Millwall v Wolves, transfer window opens, Gabriel ‘fulfilling dream’ at Madrid: football news – live",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-      "publishedAt": "2027-01-01T12:36:03Z",
-      "preview": {
-        "file": "a36acbc8efd2339ff5924d11.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "PDC world darts quarter-finals: Soutar v Joyce, Anderson v Smith, and more – live",
+      "title": "PDC world darts quarter-finals: Luke Littler v Rob Cross, Luke Humphries sweeps past Andrew Gilding – live",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-      "publishedAt": "2027-01-01T12:20:23Z",
+      "publishedAt": "2027-01-01T22:15:06Z",
       "preview": {
         "file": "67d11153fa91b7f3ada915d9.jpg",
         "source": "og"
@@ -39,23 +17,188 @@
     },
     {
       "topic": "sports",
-      "title": "Glasgow's Brown agrees shock Edinburgh move",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm5yygedxn7no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T12:17:38Z",
+      "title": "Leeds United 3-1 Everton: Premier League – live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+      "publishedAt": "2027-01-01T22:14:58Z",
       "preview": {
-        "file": "a8953d5275b88cb1e4674f7e.jpg",
+        "file": "32ca399251c00dbba747eeff.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Gus Atkinson says ‘there’s a lot more thought’ under new England regime",
+      "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/2027/jan/01/gus-atkinson-england-cricket-mccullum-fleming",
-      "publishedAt": "2027-01-01T12:16:03Z",
+      "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+      "publishedAt": "2027-01-01T22:03:05Z",
       "preview": {
-        "file": "ec28ab8e15c52711a8b3cc8d.jpg",
+        "file": "aa8b3a47e28f424bea8cede5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Ross Smith, Ryan Joyce and Luke Humphries book PDC world darts semi-final spots",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
+      "publishedAt": "2027-01-01T21:32:25Z",
+      "preview": {
+        "file": "debbb924defdab76fd0800a3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T20:17:58Z",
+      "preview": {
+        "file": "a7f96aaeeeb396ab05601bbe.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T19:08:26Z",
+      "preview": {
+        "file": "912706ee5dc9f9243df29581.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
+      "publishedAt": "2027-01-01T19:07:23Z",
+      "preview": {
+        "file": "3bc04becbb9502709b8ab6c7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Swansea boss plans one beer to mark first home win",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx244977l9e4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T19:05:32Z",
+      "preview": {
+        "file": "b7af0843d229bab39b5339b2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "publishedAt": "2027-01-01T19:01:50Z",
+      "preview": {
+        "file": "ab7f3b577443b289e2209489.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Meet the 14-year-old, trailblazing tennis player",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/cr7887eggqwqo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T19:00:50Z",
+      "preview": {
+        "file": "8213100efc85d0362f38ef9e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+      "publishedAt": "2027-01-01T17:54:12Z",
+      "preview": {
+        "file": "a36acbc8efd2339ff5924d11.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "publishedAt": "2027-01-01T17:01:02Z",
+      "preview": {
+        "file": "2cea7dc77ea1de5e4ffd5d35.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T16:52:59Z",
+      "preview": {
+        "file": "f77fc303ac15af1e606a8a5e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "publishedAt": "2027-01-01T16:21:15Z",
+      "preview": {
+        "file": "118f41b6e107cca6fbef7475.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-01T16:12:40Z",
+      "preview": {
+        "file": "f861ddadfaa8694ce6943de5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "14 most-wanted PS5 games of early 2027",
+      "source": "PlayStation.Blog",
+      "url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+      "publishedAt": "2027-01-01T16:00:00Z",
+      "preview": {
+        "file": "028c9f114c15ff21dad5f830.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Pork Fried Rice",
+      "source": "Budget Bytes",
+      "url": "https://www.budgetbytes.com/pork-fried-rice/",
+      "publishedAt": "2027-01-01T14:30:00Z",
+      "preview": {
+        "file": "11234a2de7531ca6745a74a5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+      "publishedAt": "2027-01-01T13:00:00Z",
+      "preview": {
+        "file": "1c07349579f55c66c9f8e396.jpg",
         "source": "og"
       }
     },
@@ -71,39 +214,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
-      "publishedAt": "2027-01-01T12:00:18Z",
-      "preview": {
-        "file": "3daa610d45e5184c71e7c433.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Darts player’s amputated toe, pickled in vodka for 27 years, sells for £5,000",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
-      "publishedAt": "2027-01-01T11:58:39Z",
-      "preview": {
-        "file": "44729d7e5a43225923efcb34.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Burrow & Chase inspire Bengals to win over Ravens",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/american-football/videos/c6x22jye7v7vo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T11:39:16Z",
-      "preview": {
-        "file": "9d0bd719fc1cec1240a39c3e.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "nature",
       "title": "Black Sea sturgeon win protection for spawning grounds in Georgia river",
       "source": "Mongabay",
@@ -111,50 +221,6 @@
       "publishedAt": "2027-01-01T11:36:03Z",
       "preview": {
         "file": "2904e8ab434d9700ac6004f7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
-      "publishedAt": "2027-01-01T11:33:45Z",
-      "preview": {
-        "file": "3d1b4deffa4ce7c06aefdce2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Ten storylines to follow in Irish motorsport in 2027",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/motorsport/articles/cm8xxlqkpqp9o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T11:12:23Z",
-      "preview": {
-        "file": "0a6bb6b6b51f590b7e60a9d8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T11:01:11Z",
-      "preview": {
-        "file": "6fdca75d8bc40decbae6208e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "MVP release 'hundreds' of fighters as PFL brand dropped",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cw622vrdng14o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T10:53:25Z",
-      "preview": {
-        "file": "b7596f92b877c74319aadb7d.jpg",
         "source": "og"
       }
     },
@@ -390,17 +456,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-      "publishedAt": "2026-12-31T13:00:55Z",
-      "preview": {
-        "file": "c02286c49403673d3f87c558.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "nature",
       "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
       "source": "Mongabay",
@@ -467,28 +522,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-      "publishedAt": "2026-12-30T21:07:58Z",
-      "preview": {
-        "file": "bd42d7aab2fd84f4abed254a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "The Trump Administration doesn't have a science policy; it has four",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
-      "publishedAt": "2026-12-30T20:12:33Z",
-      "preview": {
-        "file": "05d580353420303cc221e229.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
       "title": "Does This Man Have the Strangest Job at an XBOX Studio?",
       "source": "Xbox Wire",
@@ -551,17 +584,6 @@
       "publishedAt": "2026-12-30T07:00:15Z",
       "preview": {
         "file": "7c8208142f7bfcd3d9c0c134.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Politics overrules personal experience: partisanship and antidepressants",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-      "publishedAt": "2026-12-29T20:41:40Z",
-      "preview": {
-        "file": "ff80c61e50bca5f0d3ea8258.jpg",
         "source": "og"
       }
     },
@@ -782,17 +804,6 @@
       }
     },
     {
-      "topic": "food",
-      "title": "Dutch Baby",
-      "source": "Budget Bytes",
-      "url": "https://www.budgetbytes.com/dutch-baby/",
-      "publishedAt": "2026-12-23T14:30:00Z",
-      "preview": {
-        "file": "ad664a0678edf6d86b958302.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "We Asked Some of the Biggest Fans of ‘It’s a Wonderful Life’ What It Would Be Like if the Movie Never Existed",
       "source": "Smithsonian Magazine",
@@ -972,17 +983,6 @@
       "publishedAt": "2026-12-21T17:00:40Z",
       "preview": {
         "file": "75bec6c7108f470fe77e1e23.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
-      "source": "PlayStation.Blog",
-      "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
-      "publishedAt": "2026-12-21T15:00:28Z",
-      "preview": {
-        "file": "d4a5ef3623dbe6c32ce60384.jpg",
         "source": "og"
       }
     },

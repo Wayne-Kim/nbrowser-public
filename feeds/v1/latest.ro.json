@@ -1,9 +1,53 @@
 {
   "version": 1,
   "language": "ro",
-  "updatedAt": "2027-01-01T12:54:48Z",
-  "checkedAt": "2027-01-01T12:54:48Z",
+  "updatedAt": "2027-01-01T22:20:37Z",
+  "checkedAt": "2027-01-01T22:20:37Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "Mamelodi Sundowns, două tragedii în șase luni: Fotbalistul Arthur Sales a murit după o accidentare gravă la cap suferită la un antrenament",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/mamelodi-sundowns-doua-tragedii-in-sase-luni-fotbalistul-arthur-sales-a-murit-dupa-o-accidentare-grava-la-cap-suferita-la-un-antrenament.html",
+      "publishedAt": "2027-01-01T17:30:12Z",
+      "preview": {
+        "file": "73c34d3a15f858ce4a7e22af.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Edi Iordănescu începe anul cu o înfrângere la Watford: eșec la limită cu QPR acasă",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/edi-iordanescu-incepe-anul-cu-o-infrangere-la-watford-esec-la-limita-cu-qpr-acasa.html",
+      "publishedAt": "2027-01-01T17:18:53Z",
+      "preview": {
+        "file": "229b5ef9d022c904c77d5339.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Veste importantă pentru Barcelona – Lamine Yamal va fi apt pentru derbiul orașului",
+      "source": "G4Media",
+      "url": "https://www.g4media.ro/veste-importanta-pentru-barcelona-lamine-yamal-va-fi-apt-pentru-derbiul-orasului.html",
+      "publishedAt": "2027-01-01T15:43:18Z",
+      "preview": {
+        "file": "d9a7f95207e8c93da9223ce7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Peste 3.000 de fotografii și nicio identificare certă. Pasărea care îi nedumerește pe ornitologi",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/natura/21178134-peste-3-000-de-fotografii-si-nicio-identificare-certa-pasarea-care-ii-nedumereste-pe-ornitologi",
+      "publishedAt": "2027-01-01T14:00:47Z",
+      "preview": {
+        "file": "fbd84b547e82f8a5f9674177.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "science",
       "title": "Lemurul aye-aye, animalul care „ascultă” interiorul copacilor cu un singur deget. Secretul descoperit cu ajutorul unui robot",
@@ -16,17 +60,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Gabriela Ruse, traseu dificil la Brisbane – românca debutează împotriva Alyciei Parks / Begu, meci decisiv în calificări",
-      "source": "G4Media",
-      "url": "https://www.g4media.ro/gabriela-ruse-traseu-dificil-la-brisbane-romanca-debuteaza-impotriva-alyciei-parks-begu-meci-decisiv-in-calificari.html",
-      "publishedAt": "2027-01-01T12:13:16Z",
-      "preview": {
-        "file": "296ec648c99fa3fcbcea1f42.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "Păsările care frecventează „saunele” naturii. Ce au descoperit cercetătorii în apropierea izvoarelor vulcanice",
       "source": "Descoperă",
@@ -34,39 +67,6 @@
       "publishedAt": "2027-01-01T12:00:18Z",
       "preview": {
         "file": "baf8316afeb01c1bf44488e1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Aryna Sabalenka, schimbare interesantă pentru 2027: va colabora cu Severin Luthi, fostul antrenor al lui Roger Federer",
-      "source": "G4Media",
-      "url": "https://www.g4media.ro/aryna-sabalenka-schimbare-interesanta-pentru-2027-va-colabora-cu-severin-luthi-fostul-antrenor-al-lui-roger-federer.html",
-      "publishedAt": "2027-01-01T08:15:54Z",
-      "preview": {
-        "file": "abf03a501bbc14f5799f7e1b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Ce l-a convins pe Max Verstappen să nu se retragă din Formula 1 în 2026",
-      "source": "G4Media",
-      "url": "https://www.g4media.ro/ce-l-a-convins-pe-max-verstappen-sa-nu-se-retraga-din-formula-1-in-2026.html",
-      "publishedAt": "2027-01-01T07:00:39Z",
-      "preview": {
-        "file": "25f72a19f6086426fe6b7df3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Adoptarea Calendarului iulian. Cine a fost iniţiatorul acestui demers",
-      "source": "Descoperă",
-      "url": "https://www.descopera.ro/cultura/14946839-adoptarea-calendarului-iulian-cine-a-fost-initiatorul-acestui-demers",
-      "publishedAt": "2027-01-01T05:35:00Z",
-      "preview": {
-        "file": "e3f23670d2e2702e326b96d4.jpg",
         "source": "og"
       }
     },

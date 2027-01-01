@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "ur",
-  "updatedAt": "2026-12-31T21:56:51Z",
-  "checkedAt": "2026-12-31T21:56:51Z",
+  "updatedAt": "2027-01-01T22:21:16Z",
+  "checkedAt": "2027-01-01T22:21:16Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "صائم ایوب کی 264 رنز کی اننگ، پاکستان کے سب سے زیادہ انفرادی سکور بنانیوالے بیٹر بن گئے",
+      "source": "ہم نیوز",
+      "url": "https://www.humnews.pk/news/1001316/",
+      "publishedAt": "2027-01-01T14:42:24Z",
+      "preview": {
+        "file": "62de54f4a7c9482e841905b9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "2026 کے دوران کتنے ٹورنامنٹس اور میچز کرائے؟ اے سی سی کی سالانہ کارکردگی رپورٹ آ گئی",
+      "source": "ہم نیوز",
+      "url": "https://www.humnews.pk/news/1001314/",
+      "publishedAt": "2027-01-01T14:22:40Z",
+      "preview": {
+        "file": "cdce7c832020bcbe84345a15.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "تاریخی کامیابیاں، مایوس کن نتائج، بدلتے عزائم: 2026 پاکستان میں کھیلوں کے لیے کیسا رہا؟",
@@ -12,28 +34,6 @@
       "publishedAt": "2026-12-31T19:14:38Z",
       "preview": {
         "file": "d07f734c820b6b9e42efcfc4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "کوچ نے مکے کیوں مارے؟ مارشل آرٹس کھلاڑی جویریہ کا بیان سامنے آ گیا",
-      "source": "ہم نیوز",
-      "url": "https://www.humnews.pk/news/1001292/",
-      "publishedAt": "2026-12-31T19:12:49Z",
-      "preview": {
-        "file": "abe57cdac42848fb297b7ffb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ٹیسٹ کرکٹ 2026، بابر پاکستانی بیٹرز میں سرِفہرست، عباس نے بولنگ میں میدان مار لیا",
-      "source": "ہم نیوز",
-      "url": "https://www.humnews.pk/news/1001287/",
-      "publishedAt": "2026-12-31T18:34:09Z",
-      "preview": {
-        "file": "3f96b38ba913e933bc915d3a.jpg",
         "source": "og"
       }
     },

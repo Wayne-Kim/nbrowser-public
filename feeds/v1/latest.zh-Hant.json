@@ -1,28 +1,39 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2027-01-01T12:53:10Z",
-  "checkedAt": "2027-01-01T12:53:10Z",
+  "updatedAt": "2027-01-01T22:18:29Z",
+  "checkedAt": "2027-01-01T22:18:29Z",
   "items": [
     {
       "topic": "games",
-      "title": "YOASOBI台北城市應援啟動！101電話亭、板南線車廂打造「超惑星」樂園",
+      "title": "動畫第三季《無職轉生》第二季度7月登場",
       "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84335/yoasobi-super-planet-taipei-101-mrt-city-events-2027",
-      "publishedAt": "2027-01-01T12:11:46Z",
+      "url": "https://www.4gamers.com.tw/news/detail/84337/mushoku-tensei-season-3-part-2-to-air-in-july",
+      "publishedAt": "2027-01-01T16:20:41Z",
       "preview": {
-        "file": "783ffeaf038b7d6e005f5b5b.jpg",
+        "file": "ad11dd8a4b98fdab58f3eb67.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "解讀月球 1 億年宇宙檔案，最新模型精準預測超新星「鐵-60」分布",
+      "source": "科技新報",
+      "url": "https://technews.tw/2027/01/02/lunar-soil-preserves-supernova-records-80-million-years/",
+      "publishedAt": "2027-01-01T16:00:59Z",
+      "preview": {
+        "file": "ebed0db23b7ab68ab6f3ce76.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "繼任天堂後索尼對美國政府開告 要求退還川普關稅",
+      "title": "羊羊得意！角卷綿芽啟動2027「超DODODO級羊祭」 hololive全員參演主題曲MV",
       "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84334/sony-follows-nintendo-in-suing-the-us-government",
-      "publishedAt": "2027-01-01T12:07:30Z",
+      "url": "https://www.4gamers.com.tw/news/detail/84336/tsunomaki-watame-2027-super-dododo-sheep-festival-horie-shota-hololive-theme-song",
+      "publishedAt": "2027-01-01T13:21:39Z",
       "preview": {
-        "file": "b316df5c908eb4b969412f8a.jpg",
+        "file": "2fb300a43e3149ac61bbe31c.jpg",
         "source": "og"
       }
     },
@@ -45,17 +56,6 @@
       "publishedAt": "2027-01-01T07:45:45Z",
       "preview": {
         "file": "e97aa199a274c7b11b65913f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "長毛象復活、太空旅館、載人登火星：這些喊出 2026 年達成的科技承諾全數跳票",
-      "source": "科技新報",
-      "url": "https://technews.tw/2027/01/01/space-hotels-and-wooly-mammoths-these-wild-2026-predictions-were-way-off/",
-      "publishedAt": "2027-01-01T07:15:30Z",
-      "preview": {
-        "file": "d138f5694eb3e387b9ec15d4.jpg",
         "source": "og"
       }
     },

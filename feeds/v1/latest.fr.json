@@ -1,17 +1,50 @@
 {
   "version": 1,
   "language": "fr",
-  "updatedAt": "2027-01-01T12:53:15Z",
-  "checkedAt": "2027-01-01T12:53:15Z",
+  "updatedAt": "2027-01-01T22:18:32Z",
+  "checkedAt": "2027-01-01T22:18:32Z",
   "items": [
     {
       "topic": "science",
-      "title": "La course contre la montre est lancée : la NSA révèle les systèmes de chiffrement à remplacer face aux progrès de l’IA",
+      "title": "Il y a 40 ans, des radiotélescopes détectaient les mouvements des continents avec l'ouverture de l'Atlantique !",
       "source": "Futura",
-      "url": "https://www.futura-sciences.com/tech/actualites/cryptographie-course-montre-lancee-nsa-revele-systemes-chiffrement-remplacer-face-progres-ia-140639/",
-      "publishedAt": "2027-01-01T11:23:31Z",
+      "url": "https://www.futura-sciences.com/planete/actualites/geologie-il-y-40-ans-radiotelescopes-detectaient-mouvements-continents-ouverture-atlantique-140602/",
+      "publishedAt": "2027-01-01T19:01:35Z",
       "preview": {
-        "file": "b7ad3728ebbd6b4af1d5230e.jpg",
+        "file": "f1831ffc80b00da5fe2c60e9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Les femmes ont souvent plus froid que les hommes : une étude sur des souris pointe le rôle d'une hormone en particulier",
+      "source": "Futura",
+      "url": "https://www.futura-sciences.com/sante/actualites/hormone-femmes-ont-souvent-plus-froid-hommes-etude-souris-pointe-role-hormone-particulier-k8p9-140530/",
+      "publishedAt": "2027-01-01T17:00:00Z",
+      "preview": {
+        "file": "1f03d7abbefa4f22ac685292.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Des fontaines de lave plus hautes que la tour Eiffel : deux ans et 59 épisodes d'éruptions à Hawaï en vidéo",
+      "source": "Futura",
+      "url": "https://www.futura-sciences.com/planete/actualites/kilauea-fontaines-lave-plus-hautes-tour-eiffel-deux-ans-59-episodes-eruptions-hawai-video-140614/",
+      "publishedAt": "2027-01-01T16:03:52Z",
+      "preview": {
+        "file": "a1ced8e3d269f75c093b793f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Les 14 jeux les plus attendus du début d’année 2027",
+      "source": "PlayStation.Blog France",
+      "url": "https://blog.fr.playstation.com/2027/01/01/les-14-jeux-les-plus-attendus-du-debut-dannee-2027/",
+      "publishedAt": "2027-01-01T15:10:00Z",
+      "preview": {
+        "file": "028c9f114c15ff21dad5f830.jpg",
         "source": "og"
       }
     },
@@ -23,28 +56,6 @@
       "publishedAt": "2027-01-01T10:58:28Z",
       "preview": {
         "file": "74a7d834c79bbea61178b5b7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Un ferrailleur américain a failli faire fondre un œuf en or acheté environ 14 000 dollars : c'était un œuf impérial de Fabergé disparu",
-      "source": "Futura",
-      "url": "https://www.futura-sciences.com/sciences/actualites/histoire-ferrailleur-americain-failli-faire-fondre-oeuf-or-achete-environ-14-000-dollars-cetait-oeuf-imperial-faberge-disparu-prf21-140245/",
-      "publishedAt": "2027-01-01T10:29:23Z",
-      "preview": {
-        "file": "bd858d70214153ab82cfe938.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Sous la boue de deux lacs du Yucatán, les chercheurs découvrent une pollution au mercure laissée par les Mayas",
-      "source": "Futura",
-      "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-sous-boue-deux-lacs-yucatan-chercheurs-decouvrent-pollution-mercure-laissee-mayas-k8p9-140522/",
-      "publishedAt": "2027-01-01T09:00:00Z",
-      "preview": {
-        "file": "e1fb44bae93671b5f676dfd0.jpg",
         "source": "og"
       }
     },
@@ -122,17 +133,6 @@
       "publishedAt": "2026-12-27T16:17:22Z",
       "preview": {
         "file": "ed3cda59ac2d57c4cd15cee6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Dans les coulisses d’Échos de Spencer avec le producteur de Resident Evil Requiem, précommandes ouvertes dès aujourd’hui",
-      "source": "PlayStation.Blog France",
-      "url": "https://blog.fr.playstation.com/2026/12/23/dans-les-coulisses-dechos-de-spencer-avec-le-producteur-de-resident-evil-requiem-precommandes-ouvertes-des-aujourdhui/",
-      "publishedAt": "2026-12-23T11:20:51Z",
-      "preview": {
-        "file": "c9054232180a6fbb1faf1b1c.jpg",
         "source": "og"
       }
     },

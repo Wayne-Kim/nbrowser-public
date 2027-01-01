@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "ml",
-  "updatedAt": "2027-01-01T12:54:31Z",
-  "checkedAt": "2027-01-01T12:54:31Z",
+  "updatedAt": "2027-01-01T22:20:14Z",
+  "checkedAt": "2027-01-01T22:20:14Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "മൊബൈൽ നെറ്റ്‌വർക്ക് നിലച്ചാൽ ഉപഭോക്താക്കൾക്ക് ഇനി നഷ്ടപരിഹാരം",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/whats-new-technology/trai-network-outage-compensation-articleshow-l0lgyoa",
+      "publishedAt": "2027-01-01T18:25:29Z",
+      "preview": {
+        "file": "50e02c813a27e2efc5f8f1cc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "ഐഫോണുകളെ വിറപ്പിച്ച് പി7 മാൽവെയർ",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/web-technology/iphone-malware-attack-articleshow-v8qi021",
+      "publishedAt": "2027-01-01T18:21:46Z",
+      "preview": {
+        "file": "01b39d93f7a9db1cba4edf0d.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "'ആരുടെ പദ്ധതിയിലായിരുന്നു ഞാൻ ഇല്ലാതിരുന്നതെന്ന് തുറന്നു പറയൂ'; ഗൗതം ഗംഭീറിനെതിരെ ഒളിയമ്പുമായി മുഹമ്മദ് ഷമി",
@@ -23,28 +45,6 @@
       "publishedAt": "2027-01-01T08:51:56Z",
       "preview": {
         "file": "3a449e2f6561a8b56d9bbb94.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "സർക്കാർ രേഖകൾ ചാറ്റ്ജിപിടിയിൽ അപ്‌ലോഡ് ചെയ്യാമോ?",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/web-technology/government-ai-usage-guidelines-articleshow-fm9lfu9",
-      "publishedAt": "2027-01-01T08:48:29Z",
-      "preview": {
-        "file": "d8f2cacf1d34302118a248a0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "ആപ്പിൾ ഉൽപ്പന്നങ്ങൾക്ക് വൻ ഓഫർ; അറിയേണ്ടതെല്ലാം!",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/gadget-technology/vijay-sales-apple-days-articleshow-020hdrx",
-      "publishedAt": "2027-01-01T08:43:21Z",
-      "preview": {
-        "file": "97cae0296ca0417b2ebf85a5.jpg",
         "source": "og"
       }
     },

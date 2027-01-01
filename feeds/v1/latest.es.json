@@ -1,94 +1,105 @@
 {
   "version": 1,
   "language": "es",
-  "updatedAt": "2027-01-01T12:53:21Z",
-  "checkedAt": "2027-01-01T12:53:21Z",
+  "updatedAt": "2027-01-01T22:18:38Z",
+  "checkedAt": "2027-01-01T22:18:38Z",
   "items": [
     {
+      "topic": "technology",
+      "title": "\"Hice la mejor tipografía del mundo\": Vincent Connare creó Comic Sans y décadas después no se arrepiente de nada",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/historia-tecnologica/hice-mejor-tipografia-mundo-vincent-connare-creo-comic-sans-decadas-despues-no-se-arrepiente-nada",
+      "publishedAt": "2027-01-01T20:00:47Z",
+      "preview": {
+        "file": "fddafe261578708806c31a50.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Alemania quiere despedirse del carbón, pero tiene un problema: necesitará hasta 25,3 GW de nuevas centrales de gas",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas",
+      "publishedAt": "2027-01-01T19:00:48Z",
+      "preview": {
+        "file": "a8cbcf70380ae9eb6ff41f24.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Qué hacer con las guarniciones que te sobran de Nochevieja: así es el pastel británico ideal para reciclar cualquier verdura",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/recetas-vegetarianas/que-hacer-guarniciones-que-te-sobran-nochevieja-asi-pastel-britanico-ideal-para-reciclar-cualquier-verdura",
+      "publishedAt": "2027-01-01T19:00:48Z",
+      "preview": {
+        "file": "5218573561f66620496cf245.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Un psiquiatra infantil explica por qué hay que decir \"no\" a los niños: ceder para evitar rabietas genera más problemas de conducta",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/medicina-y-salud/psiquiatra-infantil-explica-que-hay-que-decir-no-a-ninos-ceder-para-evitar-rabietas-genera-problemas-conducta",
+      "publishedAt": "2027-01-01T18:00:49Z",
+      "preview": {
+        "file": "fa7631f501a7d696553ea182.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "El pueblo blanco de Granada a casi 1.500 metros donde en invierno la nieve puede llegar hasta sus calles",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/viajes/pueblo-blanco-granada-a-casi-1-500-metros-donde-invierno-nieve-puede-llegar-sus-calles",
+      "publishedAt": "2027-01-01T18:00:49Z",
+      "preview": {
+        "file": "76d87b01b2a31184f3dad7f4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Crema ligera de espinacas y escarola: una receta ideal para volver a la calma tras las fiestas",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/recetas-de-sopas-y-cremas/crema-ligera-espinacas-escarola-receta-ideal-para-volver-a-calma-fiestas",
+      "publishedAt": "2027-01-01T17:00:47Z",
+      "preview": {
+        "file": "7b8c1a22ccc3374f68f97910.jpg",
+        "source": "og"
+      }
+    },
+    {
       "topic": "games",
-      "title": "Los padres de Baldur's Gate 3 prefieren quedarse atrás antes que depender de Epic Games. La resistencia a Unreal Engine 5 tiene mucho que decir",
+      "title": "Es uno de los mejores RPG de Star Wars y tuvo un éxito enorme, pero su diseñador aún recuerda uno de los momentos más \"deprimentes\" de KOTOR 2",
       "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/juegos/baldurs-gate-3/noticias/padres-baldur-s-gate-3-prefieren-quedarse-atras-depender-epic-games-resistencia-a-unreal-engine-5-tiene-mucho-que-decir",
-      "publishedAt": "2027-01-01T12:30:48Z",
+      "url": "https://www.3djuegos.com/juegos/star-wars-knights-of-the-old-republic-ii-the-sith-lords/noticias/uno-mejores-rpg-star-wars-tuvo-exito-enorme-su-disenador-recuerda-uno-momentos-deprimentes-kotor-2",
+      "publishedAt": "2027-01-01T17:00:47Z",
       "preview": {
-        "file": "a71a1dfb7f94cc8288d388be.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Una empresa ha diseñado un electrodoméstico con dos RTX 4090. La idea es aprovechar algo que solemos desperdiciar",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/robotica-e-ia/empresa-ha-disenado-electrodomestico-dos-rtx-4090-idea-aprovechar-algo-que-solemos-desperdiciar",
-      "publishedAt": "2027-01-01T12:00:51Z",
-      "preview": {
-        "file": "3c82ceb6fd13035244f4905d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "En España se nos está yendo la olla con el turismo",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/opinion/espana-se-nos-esta-yendo-olla-turismo",
-      "publishedAt": "2027-01-01T11:30:50Z",
-      "preview": {
-        "file": "8f210e2237f3719bda7e7f14.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
-      "publishedAt": "2027-01-01T11:00:48Z",
-      "preview": {
-        "file": "487ebf4689fbcd9a0397c783.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Arroz blanco mexicano, la guarnición más clásica para acompañar carnes, pescados y guisos",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/recetas-de-arroces/arroz-blanco-mexicano-guarnicion-clasica-para-acompanar-carnes-pescados-guisos",
-      "publishedAt": "2027-01-01T11:00:48Z",
-      "preview": {
-        "file": "14a7114c724fdf09a32b1b21.jpg",
+        "file": "afe85c749a76a606f30013ce.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Hay una campaña de Dungeons & Dragons que nació para fastidiar a los jugadores más presumidos. Hoy, es uno de los desafíos más icónicos del RPG",
+      "title": "Los catorce juegos más esperados de principios de 2027",
+      "source": "PlayStation.Blog España",
+      "url": "https://blog.es.playstation.com/2027/01/01/los-catorce-juegos-mas-esperados-de-principios-de-2027/",
+      "publishedAt": "2027-01-01T16:05:00Z",
+      "preview": {
+        "file": "028c9f114c15ff21dad5f830.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Una icónica saga RPG de ciencia ficción está en pausa \"por culpa\" de una persona. El padre de Deus Ex reconoce lo que hizo mal con System Shock 3",
       "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/fenomeno-fan/noticias/hay-campana-dungeons-dragons-que-nacio-para-fastidiar-a-jugadores-presumidos-hoy-uno-desafios-iconicos-rpg",
-      "publishedAt": "2027-01-01T10:16:46Z",
+      "url": "https://www.3djuegos.com/juegos/system-shock-3/noticias/iconica-saga-rpg-ciencia-ficcion-esta-pausa-culpa-persona-padre-deus-ex-reconoce-que-hizo-mal-system-shock-3",
+      "publishedAt": "2027-01-01T14:00:55Z",
       "preview": {
-        "file": "a2457ca75e981792f6d9ea94.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Biel Medina, 22 años, de reponer en Mercadona a llevar la comunicación de un eurodiputado en Bruselas",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/consumidores/biel-medina-22-anos-reponer-mercadona-a-llevar-comunicacion-eurodiputado-bruselas",
-      "publishedAt": "2027-01-01T10:00:51Z",
-      "preview": {
-        "file": "d215ab49c181edb2e604630e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Alfonso, panadero: “Para guardar el pan dos o tres días”, el truco está en combinar papel y algodón",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/consumidores/alfonso-panadero-para-guardar-pan-dos-tres-dias-truco-esta-combinar-papel-algodon",
-      "publishedAt": "2027-01-01T09:00:47Z",
-      "preview": {
-        "file": "5baa1bc2c197e659d369cee6.jpg",
+        "file": "8ff59e886471d819af964882.jpg",
         "source": "og"
       }
     },
@@ -166,17 +177,6 @@
       "publishedAt": "2026-12-31T10:22:22Z",
       "preview": {
         "file": "19b316651900a50f5b1322bf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Juegos mensuales de PlayStation Plus de enero: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals y Tails of Iron 2",
-      "source": "PlayStation.Blog España",
-      "url": "https://blog.es.playstation.com/2026/12/30/juegos-mensuales-de-playstation-plus-de-enero-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-y-tails-of-iron-2/",
-      "publishedAt": "2026-12-30T16:31:29Z",
-      "preview": {
-        "file": "24328b59734805764c946de2.jpg",
         "source": "og"
       }
     },

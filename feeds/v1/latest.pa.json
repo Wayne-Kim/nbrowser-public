@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "pa",
-  "updatedAt": "2027-01-01T12:54:44Z",
-  "checkedAt": "2027-01-01T12:54:44Z",
+  "updatedAt": "2027-01-01T22:20:30Z",
+  "checkedAt": "2027-01-01T22:20:30Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "WhatsApp ਯੂਜ਼ਰਾਂ ਨੂੰ ਆਵੇਗਾ ਨਵਾਂ ਨੋਟੀਫਿਕੇਸ਼ਨ! ਨਜ਼ਰਅੰਦਾਜ਼ ਕੀਤਾ ਤਾਂ ਬੰਦ ਹੋ ਸਕਦਾ ਹੈ ਅਕਾਊਂਟ",
+      "source": "ਏਬੀਪੀ ਸਾਂਝਾ",
+      "url": "https://punjabi.abplive.com/technology/whatsapp-sim-binding-rule-2027-sim-verification-may-become-mandatory-in-india-885041",
+      "publishedAt": "2027-01-01T14:17:45Z",
+      "preview": {
+        "file": "424b965102dcfe6c5d79a069.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "5G ਨਹੀਂ, ਵੱਡੀ ਬੈਟਰੀ 'ਤੇ ਦਾਅ! Oppo A7c 'ਚ ਕੀ ਹਨ ਖਾਸ ਫੀਚਰਸ?",
@@ -34,17 +45,6 @@
       "publishedAt": "2026-12-31T07:39:51Z",
       "preview": {
         "file": "c9d109364a4223eb072dcba5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Airtel Recharge Plan: Airtel ਯੂਜ਼ਰਸ ਦੇ ਲਈ ਵੱਡੀ ਖ਼ਬਰ! ਕੰਪਨੀ ਨੇ ਮਹਿੰਗਾ ਕੀਤਾ ਰਿਚਾਰਜ; ਵੱਧ ਗਈ ਇਸ ਡਾਟਾ ਪੈਕ ਦੀ ਕੀਮਤ",
-      "source": "ਏਬੀਪੀ ਸਾਂਝਾ",
-      "url": "https://punjabi.abplive.com/technology/airtel-rs-279-houseful-data-pack-price-hike-to-rs-300-884952",
-      "publishedAt": "2026-12-31T03:36:30Z",
-      "preview": {
-        "file": "74b1ba53cde49d3632b09297.jpg",
         "source": "og"
       }
     },

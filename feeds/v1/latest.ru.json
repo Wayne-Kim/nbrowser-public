@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2027-01-01T12:53:30Z",
-  "checkedAt": "2027-01-01T12:53:30Z",
+  "updatedAt": "2027-01-01T22:18:57Z",
+  "checkedAt": "2027-01-01T22:18:57Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Китайская Gotion High-Tech, работающая над твердотельными батареями с плотностью более 400 Вт·ч/кг, поставит Leapmotor литиевые аккумуляторы на 100 ГВт·ч",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2027/01/02/kitaiskaia-gotion-high-tech-rabotaiushhaia-nad-tverdotelnymi-batareiami-s-plotnostiu-bolee-400-vtckg-postavit-leapmotor-litievye-akkumuliatory-na-100-gvtc.html",
+      "publishedAt": "2027-01-01T22:14:00Z",
+      "preview": {
+        "file": "270817990b0718ba31ce97d1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Французский оператор подтвердил всю линейку Galaxy S27",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2027/01/02/francuzskii-operator-podtverdil-vsiu-lineiku-galaxy-s27.html",
+      "publishedAt": "2027-01-01T22:06:00Z",
+      "preview": {
+        "file": "7c44147405f83fed25866142.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Одновременная зарядка 46 аккумуляторов: Aukey собрала $330 000 на необычную зарядную станцию",
+      "source": "iXBT",
+      "url": "https://www.ixbt.com/news/2027/01/02/odnovremennaia-zariadka-46-akkumuliatorov-aukey-sobrala-330-000-na-neobycnuiu-zariadnuiu-stanciiu.html",
+      "publishedAt": "2027-01-01T21:38:00Z",
+      "preview": {
+        "file": "288829741db508b269fb9eea.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "games",
       "title": "Skyblivion — фанатский ремейк Oblivion﻿ на базе Skyrim — выйдет 20 марта 2027 года",
@@ -12,39 +45,6 @@
       "publishedAt": "2027-01-01T12:28:10Z",
       "preview": {
         "file": "744b0e77726f5e451d993033.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Этот игровой ноутбук Asus получит CPU Intel нового поколения. В Сеть попали характеристики нового TUF Gaming F14",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2027/01/01/etot-igrovoi-noutbuk-asus-polucit-cpu-intel-novogo-pokoleniia-v-set-popali-xarakteristiki-novogo-tuf-gaming-f14.html",
-      "publishedAt": "2027-01-01T12:17:00Z",
-      "preview": {
-        "file": "d14c9ed89476189f59e29287.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Теперь к Mac на Silicon можно подключить дискретные видеокарты AMD и Nvidia многих поколений. Вышел драйвер Windfall с открытым исходным кодом",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2027/01/01/teper-k-mac-na-silicon-mozno-podkliucit-diskretnye-videokarty-amd-i-nvidia-mnogix-pokolenii-vysel-draiver-windfall-s-otkrytym-isxodnym-kodom.html",
-      "publishedAt": "2027-01-01T12:09:00Z",
-      "preview": {
-        "file": "0d7c9c1f29d70237c223c0e2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Вот бы со всеми GeForce и Radeon так. Производительность Arc B580 всего за год выросла на 55%, если тестировать в Linux",
-      "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2027/01/01/vot-by-so-vsemi-geforce-i-radeon-tak-proizvoditelnost-arc-b580-vsego-za-god-vyrosla-na-55-esli-testirovat-v-linux.html",
-      "publishedAt": "2027-01-01T12:02:00Z",
-      "preview": {
-        "file": "dc0afd0d7e2ba6ddfdd6b12f.jpg",
         "source": "og"
       }
     },

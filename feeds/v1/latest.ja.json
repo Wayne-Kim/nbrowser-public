@@ -1,9 +1,42 @@
 {
   "version": 1,
   "language": "ja",
-  "updatedAt": "2027-01-01T12:52:58Z",
-  "checkedAt": "2027-01-01T12:52:58Z",
+  "updatedAt": "2027-01-01T22:18:19Z",
+  "checkedAt": "2027-01-01T22:18:19Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "箱根駅伝 往路【速報予定】注目は3冠狙う早稲田 阻止するのは",
+      "source": "NHK",
+      "url": "https://news.web.nhk/newsweb/na/nd-20270102de00225",
+      "publishedAt": "2027-01-01T21:41:45Z",
+      "preview": {
+        "file": "1a217d7d8a4fc6ef45be307e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "次の旅、まだ行き先を決めないで。世界28,000人が選んだ、2027年の旅行先の決め方9選",
+      "source": "TRiP EDiTOR",
+      "url": "https://tripeditor.com/500129",
+      "publishedAt": "2027-01-01T21:32:57Z",
+      "preview": {
+        "file": "187eb02a794c7f4e68efab9b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "吾輩は「未踏の島」である。名前はまだ無い",
+      "source": "ギズモード・ジャパン",
+      "url": "https://www.gizmodo.jp/article/2612-new-uncharted-island-discovered-in-antarctica/",
+      "publishedAt": "2027-01-01T13:00:00Z",
+      "preview": {
+        "file": "c0d6a51f97638e17aed36714.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "「中国が技術を盗んでる！」と言ってたアメリカ、その逆もやってました",
@@ -23,17 +56,6 @@
       "publishedAt": "2027-01-01T11:00:00Z",
       "preview": {
         "file": "46bc68988d7a9ac6d04b3a2c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "重機をロボが動かす。建設現場へフィジカルAI導入、人材不足の解決策となるか",
-      "source": "ギズモード・ジャパン",
-      "url": "https://www.gizmodo.jp/article/physical-ai-construction-robot/",
-      "publishedAt": "2027-01-01T10:00:00Z",
-      "preview": {
-        "file": "7788bbc9ca6622a7352d098b.jpg",
         "source": "og"
       }
     },
@@ -89,17 +111,6 @@
       "publishedAt": "2027-01-01T05:00:00Z",
       "preview": {
         "file": "47907f78448b3652c00c811f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "サッカー女子 皇后杯 マイナビ仙台が初優勝",
-      "source": "NHK",
-      "url": "https://news.web.nhk/newsweb/na/nd-20270101de99972",
-      "publishedAt": "2027-01-01T04:46:00Z",
-      "preview": {
-        "file": "87a3659981667d38d3440f03.jpg",
         "source": "og"
       }
     },
@@ -246,17 +257,6 @@
       "publishedAt": "2026-12-22T21:32:18Z",
       "preview": {
         "file": "94d3a39baed5e8e9718d9229.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "奈良ホテルで味わう「日本最古の酒造り」。清酒発祥の地・正暦寺の住職が語る、菩提酛と鉄板焼の特別な昼さがり",
-      "source": "TRiP EDiTOR",
-      "url": "https://tripeditor.com/499908",
-      "publishedAt": "2026-12-15T21:32:57Z",
-      "preview": {
-        "file": "c196a1eb0fb559df3f46b921.jpg",
         "source": "og"
       }
     },

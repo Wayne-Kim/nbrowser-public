@@ -1,17 +1,39 @@
 {
   "version": 1,
   "language": "tr",
-  "updatedAt": "2027-01-01T12:53:34Z",
-  "checkedAt": "2027-01-01T12:53:34Z",
+  "updatedAt": "2027-01-01T22:19:02Z",
+  "checkedAt": "2027-01-01T22:19:02Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Soundcore V20i açık kulak kulaklığın fiyatı 1.919 TL’ye indi",
+      "title": "Avocation yeni yıl hedefleri için 50’den fazla alışkanlık öneriyor",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/soundcore-v20i-beyaz-kulaklik-1-919-tl-ye-indi/",
-      "publishedAt": "2027-01-01T12:35:00Z",
+      "url": "https://www.teknoblog.com/avocation-aliskanlik-onerileri/",
+      "publishedAt": "2027-01-01T20:55:00Z",
       "preview": {
-        "file": "9f28091dd08c113fbc4898e8.jpg",
+        "file": "1dad9ad22c2a331d85476d5e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Print Fast iPhone’a gelen sipariş mesajını fişe dönüştürüyor",
+      "source": "Teknoblog",
+      "url": "https://www.teknoblog.com/print-fast-barkod-etiket/",
+      "publishedAt": "2027-01-01T20:39:00Z",
+      "preview": {
+        "file": "9bfd17065ed77a98bdd8b3ff.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Bookdote henüz okumadığınız sayfalarla ilgili mesajları gizliyor",
+      "source": "Teknoblog",
+      "url": "https://www.teknoblog.com/bookdote-kitap-kulubu-sohbet/",
+      "publishedAt": "2027-01-01T20:21:00Z",
+      "preview": {
+        "file": "c3e99a567d9db8a4edc35199.jpg",
         "source": "og"
       }
     },
@@ -23,28 +45,6 @@
       "publishedAt": "2027-01-01T11:41:00Z",
       "preview": {
         "file": "243ebfa516c1e88dc55e1686.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Samsung Galaxy Fit4 1,7 inç ekran ve 15 gün pille gelebilir",
-      "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/samsung-galaxy-fit4-ozellikleri-ve-cikis-tarihi-netlesiyor/",
-      "publishedAt": "2027-01-01T10:18:00Z",
-      "preview": {
-        "file": "82a8fccd445fa077a7e94c66.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Menü Günlüğü haftalık akşam yemeği listesinin kaç TL tutacağını hesaplıyor",
-      "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/menu-gunlugu-haftalik-butce/",
-      "publishedAt": "2027-01-01T08:55:00Z",
-      "preview": {
-        "file": "fc39e6c996179d2c7e06c700.jpg",
         "source": "og"
       }
     },

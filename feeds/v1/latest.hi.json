@@ -1,17 +1,39 @@
 {
   "version": 1,
   "language": "hi",
-  "updatedAt": "2027-01-01T12:53:56Z",
-  "checkedAt": "2027-01-01T12:53:56Z",
+  "updatedAt": "2027-01-01T22:19:20Z",
+  "checkedAt": "2027-01-01T22:19:20Z",
   "items": [
     {
       "topic": "sports",
-      "title": "14 करोड़ मिले, KKR ने कप्तान बनाया…फिर भी PSL की हरकत से खुश हैं बेन स्टोक्स, ये है वजह",
+      "title": "Virat Kohli Milestones: जिम्बाब्वे वनडे सीरीज में ये 13 कमाल कर सकते हैं विराट कोहली",
       "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/ben-stokes-happy-with-psl-strategy-find-out-why-4009888.html",
-      "publishedAt": "2027-01-01T12:35:55Z",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/virat-kohli-milestones-india-vs-zimbabwe-odi-series-4010019.html",
+      "publishedAt": "2027-01-01T17:45:48Z",
       "preview": {
-        "file": "6a0406ae9bd2bd54a0e33ede.jpg",
+        "file": "3ef87d63d87123d295fd0d78.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "टीम इंडिया ड्रेसिंग रूम से साल के पहले ही दिन आई विराट-रोहित और गंभीर को लेकर बुरी खबर",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/virat-kohli-rohit-sharma-gautam-gambhir-relations-indian-cricket-team-4009992.html",
+      "publishedAt": "2027-01-01T15:53:34Z",
+      "preview": {
+        "file": "9960a2569853f12210116623.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "IND vs ZIM: 11 बार श्रेयस अय्यर के साथ हो चुका है ऐसा… फिर भी टीम इंडिया क्यों बोल रही है ‘झूठ’?",
+      "source": "TV9 भारतवर्ष",
+      "url": "https://www.tv9hindi.com/sports/cricket-news/shreyas-iyer-is-not-vulnerable-against-short-ball-feels-team-india-4009977.html",
+      "publishedAt": "2027-01-01T15:30:40Z",
+      "preview": {
+        "file": "cac7b24788d14a93fadc7e3b.jpg",
         "source": "og"
       }
     },
@@ -23,28 +45,6 @@
       "publishedAt": "2027-01-01T12:03:14Z",
       "preview": {
         "file": "4c8c5b386c0e6219c1bee77b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Saim Ayub: सैम अय्यूब ने वनडे मैच में ठोके 264 रन, लगाए 20 छक्के, लेकिन फिर भी नहीं तोड़ पाए इस भारतीय का रिकॉर्ड",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/sports/cricket-news/saim-ayub-264-runs-in-a-list-a-match-still-narayan-jagadeesan-way-ahead-4009828.html",
-      "publishedAt": "2027-01-01T11:49:27Z",
-      "preview": {
-        "file": "e80b03be6108702635ffb50c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "IND vs ZIM: टीम इंडिया के लिए खतरा है जिम्बाब्वे का ये खिलाड़ी, 2026 में गेंद के साथ बल्ले से भी किया कमाल",
-      "source": "TV9 भारतवर्ष",
-      "url": "https://www.tv9hindi.com/photo-gallery/cricket-photos/zimbabwe-allrounder-brad-evans-good-form-threat-for-team-india-in-odi-series-ind-vs-zim-4009743.html",
-      "publishedAt": "2027-01-01T10:44:54Z",
-      "preview": {
-        "file": "ce4a6941e8d65ec9bed3f454.jpg",
         "source": "og"
       }
     },

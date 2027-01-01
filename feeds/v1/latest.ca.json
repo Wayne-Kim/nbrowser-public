@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "ca",
-  "updatedAt": "2027-01-01T12:54:02Z",
-  "checkedAt": "2027-01-01T12:54:02Z",
+  "updatedAt": "2027-01-01T22:19:28Z",
+  "checkedAt": "2027-01-01T22:19:28Z",
   "items": [
+    {
+      "topic": "culture",
+      "title": "“Els vikings”, de Rock per Xics, és el videoclip en català més vist del 2026 a YouTube",
+      "source": "VilaWeb",
+      "url": "https://www.vilaweb.cat/noticies/els-vikings-rock-per-xics-videoclip-catala-mes-vist-2026/",
+      "publishedAt": "2027-01-01T16:12:44Z",
+      "preview": {
+        "file": "e9be154056e1be24088f4153.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "culture",
       "title": "Unes 3.800 neules guarneixen l’església d’Ariany per reivindicar la tradició mallorquina",
@@ -23,17 +34,6 @@
       "publishedAt": "2027-01-01T00:50:38Z",
       "preview": {
         "file": "7cc6e91566853f2432c56e05.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Hilmar Ragnarsson, l’islandès que triomfa a Instagram aprenent català dia a dia",
-      "source": "VilaWeb",
-      "url": "https://www.vilaweb.cat/noticies/hilmar-ragnarsson-lislandes-que-triomfa-a-instagram-aprenent-catala-dia-a-dia/",
-      "publishedAt": "2026-12-31T19:40:55Z",
-      "preview": {
-        "file": "c8ab61a2ebcd4707e1ade4e2.jpg",
         "source": "og"
       }
     },

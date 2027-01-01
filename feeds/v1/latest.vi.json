@@ -1,17 +1,83 @@
 {
   "version": 1,
   "language": "vi",
-  "updatedAt": "2027-01-01T12:53:39Z",
-  "checkedAt": "2027-01-01T12:53:39Z",
+  "updatedAt": "2027-01-01T22:19:09Z",
+  "checkedAt": "2027-01-01T22:19:09Z",
   "items": [
     {
-      "topic": "travel",
-      "title": "Metro số 1 TP.HCM đón hơn 108.000 lượt khách dịp Tết Dương lịch",
+      "topic": "sports",
+      "title": "Lịch trực tiếp vòng 16 đội Cúp Quốc gia: Chờ Xuân Son ra mắt CLB Công An Nhân Dân",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/metro-so-1-tphcm-don-hon-108000-luot-khach-dip-tet-duong-lich-100270101174014289.htm",
-      "publishedAt": "2027-01-01T11:08:00Z",
+      "url": "https://tuoitre.vn/lich-truc-tiep-vong-16-doi-cup-quoc-gia-cho-xuan-son-ra-mat-clb-cong-an-nhan-dan-100261231225643113.htm",
+      "publishedAt": "2027-01-01T21:46:00Z",
       "preview": {
-        "file": "5817c73ee2e9ab88ca9da414.jpg",
+        "file": "6a09d32e7a6b161311797191.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Lịch trực tiếp bóng đá châu Âu ngày 2-1: Man United đấu Brighton, Arsenal và Barca ra sân",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/lich-truc-tiep-bong-da-chau-au-ngay-2-1-man-united-dau-brighton-arsenal-va-barca-ra-san-100270101212153734.htm",
+      "publishedAt": "2027-01-01T21:44:00Z",
+      "preview": {
+        "file": "e5bd54c40eb8de15bea3cb5c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Nữ hacker 23 tuổi bị truy nã vì nghi tấn công hệ thống tủ lạnh hàng trăm siêu thị châu Âu",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/nu-hacker-23-tuoi-bi-truy-na-vi-nghi-tan-cong-he-thong-tu-lanh-hang-tram-sieu-thi-chau-au-100270101212854561.htm",
+      "publishedAt": "2027-01-01T14:57:00Z",
+      "preview": {
+        "file": "893ac782bd9b0e510a642b88.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Cần Thơ: Đông đảo người dân xem trình diễn ánh sáng 3D mapping, nhiều điểm vui chơi từ 2 đến 4-1",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/can-tho-dong-dao-nguoi-dan-xem-trinh-dien-anh-sang-3d-mapping-nhieu-diem-vui-choi-tu-2-den-4-1-100270101212152617.htm",
+      "publishedAt": "2027-01-01T14:54:00Z",
+      "preview": {
+        "file": "a389467f11d849ac656fbfda.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Đã đến lúc doanh nghiệp công nghệ Việt bứt phá ra toàn cầu",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/da-den-luc-doanh-nghiep-cong-nghe-viet-but-pha-ra-toan-cau-100270101161129739.htm",
+      "publishedAt": "2027-01-01T14:13:00Z",
+      "preview": {
+        "file": "5da6a3255339ff18fa3668a5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Khách quốc tế mê biển xanh, cát trắng, nắng vàng và khám phá văn hóa trên đảo Phú Quốc",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/khach-quoc-te-me-bien-xanh-cat-trang-nang-vang-va-kham-pha-van-hoa-tren-dao-phu-quoc-100270101192554361.htm",
+      "publishedAt": "2027-01-01T13:22:00Z",
+      "preview": {
+        "file": "a74e127275427fb6e53e16b5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Rộn ràng festival bên sông Nhật Lệ trong ngày đầu năm mới 2027",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/ron-rang-festival-ben-song-nhat-le-trong-ngay-dau-nam-moi-2027-100270101190011228.htm",
+      "publishedAt": "2027-01-01T13:10:00Z",
+      "preview": {
+        "file": "3452249a79e1f71ad02dd732.jpg",
         "source": "og"
       }
     },
@@ -49,17 +115,6 @@
       }
     },
     {
-      "topic": "travel",
-      "title": "Năm nay linh vật dê lần đầu xuất hiện trên Đường hoa Tết Nguyễn Huệ",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nam-nay-linh-vat-de-lan-dau-xuat-hien-tren-duong-hoa-tet-nguyen-hue-100270101151838911.htm",
-      "publishedAt": "2027-01-01T08:37:00Z",
-      "preview": {
-        "file": "abfb42869d66ba33b5fabaa5.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "Cầu thủ nhập tịch trái phép của Malaysia trải lòng ngày đầu năm",
       "source": "Tuổi Trẻ",
@@ -71,17 +126,6 @@
       }
     },
     {
-      "topic": "travel",
-      "title": "Nhập cảnh 20 giây ở Tân Sơn Nhất: Nhanh đến bất ngờ",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nhap-canh-20-giay-o-tan-son-nhat-nhanh-den-bat-ngo-100270101130213559.htm",
-      "publishedAt": "2027-01-01T08:09:00Z",
-      "preview": {
-        "file": "798a75edbd510423eabaca5f.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "10 việc không nên làm trong ngày đầu năm mới",
       "source": "Tuổi Trẻ",
@@ -89,28 +133,6 @@
       "publishedAt": "2027-01-01T04:12:00Z",
       "preview": {
         "file": "be4d8a0ad326a6a12b22b998.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Đình Bắc là VĐV được yêu mến nhất Cúp Chiến thắng 2026",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/dinh-bac-la-vdv-duoc-yeu-men-nhat-cup-chien-thang-2026-100270101105838444.htm",
-      "publishedAt": "2027-01-01T04:04:00Z",
-      "preview": {
-        "file": "53e0881a345aec218ea72c9c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Chờ màn ra mắt của Nguyễn Xuân Son tại CLB Công An Nhân Dân",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/cho-man-ra-mat-cua-nguyen-xuan-son-tai-clb-cong-an-nhan-dan-100270101102912676.htm",
-      "publishedAt": "2027-01-01T03:44:00Z",
-      "preview": {
-        "file": "8aad12cf2b771e38422b00c5.jpg",
         "source": "og"
       }
     },
@@ -144,28 +166,6 @@
       "publishedAt": "2026-12-31T23:30:00Z",
       "preview": {
         "file": "4eb20a3e1873a2d41fab3a05.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Sàn tài sản mã hóa đầu tiên được cấp phép tại Việt Nam vận hành từ ngày 5-1-2027",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/san-tai-san-ma-hoa-dau-tien-duoc-cap-phep-tai-viet-nam-van-hanh-tu-ngay-5-1-2027-10026123115520902.htm",
-      "publishedAt": "2026-12-31T09:03:00Z",
-      "preview": {
-        "file": "8b06fa1d46d60d69144f33dc.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Pin dự phòng bốc cháy, khói mù mịt khoang máy bay Mỹ",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/pin-du-phong-boc-chay-khoi-mu-mit-khoang-may-bay-my-100261231140348352.htm",
-      "publishedAt": "2026-12-31T08:49:00Z",
-      "preview": {
-        "file": "3cf0f45308435e8ca163d39d.jpg",
         "source": "og"
       }
     },

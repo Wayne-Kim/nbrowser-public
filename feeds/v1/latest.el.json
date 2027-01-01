@@ -1,35 +1,39 @@
 {
   "version": 1,
   "language": "el",
-  "updatedAt": "2027-01-01T12:54:12Z",
-  "checkedAt": "2027-01-01T12:54:12Z",
+  "updatedAt": "2027-01-01T22:19:42Z",
+  "checkedAt": "2027-01-01T22:19:42Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Τι να δεις στο Netflix τον Ιανουάριο: Πρώτο το 3 Body Problem",
-      "source": "Techblog",
-      "url": "https://techblog.gr/internet/ti-na-deis-sto-netflix-ton-ianouario-proto-to-3-body-problem/",
-      "publishedAt": "2027-01-01T12:00:02Z"
-    },
-    {
-      "topic": "technology",
-      "title": "iPhone 20 Pro: Νέα διαρροή για οθόνη χωρίς ορατά bezels",
-      "source": "Techblog",
-      "url": "https://techblog.gr/mobile/iphone-20-pro-nea-diarroi-gia-othoni-choris-orata-bezels/",
-      "publishedAt": "2027-01-01T11:00:55Z",
+      "title": "Anthropic: Επί δύο χρόνια το Claude έστελνε τίτλους συνομιλιών και τοποθεσία στη Sift",
+      "source": "Techgear",
+      "url": "https://www.techgear.gr/anthropic-epi-dyo-chronia-to-claude-estelne-titloys-synomilion-kai-topothesia-sti-sift-51965",
+      "publishedAt": "2027-01-01T18:36:06Z",
       "preview": {
-        "file": "9693de4056aff6757fc6ae6a.jpg",
+        "file": "63fee5cf434e68d613109b7c.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Ελλάδα: Σε ισχύ το όριο 15 ετών στα social media από 1η Ιανουαρίου 2027 με απενεργοποιήσεις από Meta και TikTok",
+      "title": "Optimus Gen 3: Τα ανθρωποειδή ρομπότ της Tesla παίζουν ποδόσφαιρο χωρίς τηλεχειρισμό",
       "source": "Techgear",
-      "url": "https://www.techgear.gr/ellada-se-ischy-to-orio-15-eton-sta-social-media-apo-1i-ianoyarioy-2027-me-apenergopoiiseis-apo-meta-kai-tiktok-51960",
-      "publishedAt": "2027-01-01T09:43:00Z",
+      "url": "https://www.techgear.gr/optimus-gen-3-ta-anthropoeidi-rompot-tis-tesla-paizoyn-podosfairo-choris-tilecheirismo-51964",
+      "publishedAt": "2027-01-01T18:18:00Z",
       "preview": {
-        "file": "3eae324fe19881500a892900.jpg",
+        "file": "e6054bdff32c61eb739fb1da.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Κενά ασφαλείας στο iPhone: Ποιες εκδόσεις iOS 27 κινδυνεύουν",
+      "source": "Techblog",
+      "url": "https://techblog.gr/mobile/kena-asfaleias-sto-iphone-poies-ekdoseis-ios-27-kindynevoun/",
+      "publishedAt": "2027-01-01T17:00:12Z",
+      "preview": {
+        "file": "24c94fbb21e1a3f192e592cf.jpg",
         "source": "og"
       }
     },

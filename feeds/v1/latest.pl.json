@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2027-01-01T12:54:45Z",
-  "checkedAt": "2027-01-01T12:54:45Z",
+  "updatedAt": "2027-01-01T22:20:33Z",
+  "checkedAt": "2027-01-01T22:20:33Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Turniej Czterech Skoczni. O której konkurs w Ga-Pa? Gdzie oglądać? [TRANSMISJA, ZMIANA GODZINY]",
+      "title": "Chaos w klubie Ekstraklasy. \"Pod choinką nie zastali wypłaty\"",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/skoki/7,65074,33200748,turniej-czterech-skoczni-o-ktorej-konkurs-w-ga-pa-gdzie-ogladac.html",
-      "publishedAt": "2027-01-01T12:35:00Z",
+      "url": "https://www.sport.pl/pilka/7,65039,33200913,chaos-w-klubie-ekstraklasy-pod-choinka-nie-zastali-wyplaty.html",
+      "publishedAt": "2027-01-01T21:50:00Z",
       "preview": {
-        "file": "a4b4a9639a80dadd3c42668b.jpg",
+        "file": "aad24efb8364f37ddd18fa99.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Chwalińska zapomniała, gdzie gra. Rywalka nie wiedziała, co się dzieje",
+      "title": "O krok od dramatu w Garmisch-Partenkirchen. \"Myślałem, ze umrę\"",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/tenis/7,64987,33200739,chwalinska-zapomniala-gdzie-gra-rywalka-nie-wiedziala-co.html",
-      "publishedAt": "2027-01-01T12:09:00Z",
+      "url": "https://www.sport.pl/skoki/7,65074,33200910,o-krok-od-dramatu-w-garmisch-partenkirchen-myslalem-ze-umre.html",
+      "publishedAt": "2027-01-01T21:23:00Z",
       "preview": {
-        "file": "50f8236b139a9f87723c23e8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Poniżej milisekundy na nowy obraz. Co musi zrobić komputer, żeby wykorzystać 1 100 Hz?",
-      "source": "CHIP",
-      "url": "https://www.chip.pl/2027/01/ponizej-milisekundy-na-nowy-obraz-co-musi-zrobic-komputer-zeby-wykorzystac-1-100-hz",
-      "publishedAt": "2027-01-01T12:00:00Z",
-      "preview": {
-        "file": "96e31ea0a4a213e1bcaca613.jpg",
+        "file": "10ebf9bc68e8355e0d01f341.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Konkurs w Ga-Pa przełożony! Pilne wieści z Niemiec",
+      "title": "Dopiero co grał z PSG. Tragiczna śmierć 24-letniego piłkarza",
       "source": "Sport.pl",
-      "url": "https://www.sport.pl/skoki/7,65074,33200734,konkurs-w-ga-pa-przeniesiony-pilne-wiesci-z-niemiec.html",
-      "publishedAt": "2027-01-01T11:39:00Z",
+      "url": "https://www.sport.pl/pilka/7,64946,33200906,dopiero-co-gral-z-psg-tragiczna-smierc-24-letniego-pilkarza.html",
+      "publishedAt": "2027-01-01T21:04:00Z",
       "preview": {
-        "file": "b36289449c3e8de813efa190.jpg",
+        "file": "8e6b949080199eff3f525cbd.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Ducati bez benzyny i wyścigowych osiągów. Takiego pojazdu się nie spodziewacie",
+      "title": "Mimo braku pola magnetycznego ten metal robi coś niespodziewanego. Fizyczny paradoks zmieni przyszłość technologii",
       "source": "CHIP",
-      "url": "https://www.chip.pl/2027/01/skuter-elektryczny-ducati-corse",
-      "publishedAt": "2027-01-01T10:52:00Z",
+      "url": "https://www.chip.pl/2027/01/metal-magnetyzm-falowy-wlasciwosci",
+      "publishedAt": "2027-01-01T19:56:00Z",
       "preview": {
-        "file": "4ab5c02255c3c9a161bc15e6.jpg",
+        "file": "34a28982f48eee763ddd80f4.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Trump straszy III wojną światową wywołaną z powodu chipów. Po czym robi krok w jej kierunku",
+      "title": "Koniec z nudnymi zegarkami żeglarskimi. Citizen stawia na szampański błysk i Eco-Drive",
+      "source": "CHIP",
+      "url": "https://www.chip.pl/2027/01/koniec-z-nudnymi-zegarkami-zeglarskimi-citizen-stawia-na-szampanski-blysk-i-eco-drive",
+      "publishedAt": "2027-01-01T17:00:00Z",
+      "preview": {
+        "file": "dcc8fb4e3a5eee6f3a6a6d58.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Wystarczy wejść na zhakowaną stronę. Hakerzy na żywo budują atak na iPhone’y z iOS 27, który kradnie zalogowane sesje",
       "source": "Spider’s Web",
-      "url": "https://spidersweb.pl/2027/01/trump-tajwan-chiny-wojna-procesory.html",
-      "publishedAt": "2027-01-01T08:15:00Z",
+      "url": "https://spidersweb.pl/2027/01/d0wnp0ur-iphone-luka-bezpieczenstwa.html",
+      "publishedAt": "2027-01-01T15:50:00Z",
       "preview": {
-        "file": "9f513435c30e3a661315dbe8.jpg",
+        "file": "b59764a92f24cdc65c84e96d.jpg",
         "source": "og"
       }
     },

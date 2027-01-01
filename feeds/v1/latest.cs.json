@@ -1,61 +1,61 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2027-01-01T12:54:04Z",
-  "checkedAt": "2027-01-01T12:54:04Z",
+  "updatedAt": "2027-01-01T22:19:31Z",
+  "checkedAt": "2027-01-01T22:19:31Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Závod Turné v Garmisch-Partenkirchenu začne dříve",
+      "title": "Fotbalisté Leedsu jsou po výhře nad Evertonem čtvrtí v Premier League",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/zimni-sporty-lyzovani-zavod-turne-v-garmisch-partenkirchenu-zacne-drive-5604537",
-      "publishedAt": "2027-01-01T12:05:03Z",
+      "url": "https://www.sport.cz/clanek/fotbal-premier-league-fotbaliste-leedsu-zvladli-predehravku-proti-evertonu-5604578",
+      "publishedAt": "2027-01-01T22:02:39Z",
       "preview": {
-        "file": "0212866caf657da2930093b1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Xiaomi ukázalo parádní chytrou zásuvku. I bez mobilu uvidíte, kolik si spotřebič bere elektřiny",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/chytra-zasuvka-xiaomi-smart-socket-4-pro-displej/",
-      "publishedAt": "2027-01-01T11:00:00Z",
-      "preview": {
-        "file": "92bb962735ad6623b1a05512.jpg",
+        "file": "2195753bd945dc0ec229bdbb.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "V zámořském sportu se schyluje k obří transakci ve výši 290 miliard",
+      "title": "Hvězdou prosince v NHL je jasný lídr produktivity McDavid",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/basketbal-v-zamorskem-sportu-se-schyluje-k-obri-transakci-ve-vysi-290-miliard-5604535",
-      "publishedAt": "2027-01-01T10:40:42Z",
+      "url": "https://www.sport.cz/clanek/hokej-nhl-hvezdou-prosince-v-nhl-je-jasny-lidr-produktivity-mcdavid-5604564",
+      "publishedAt": "2027-01-01T19:54:00Z",
       "preview": {
-        "file": "6945641201b3e328030b1fe2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Powerbanka UGREEN s vestavěným kabelem nikdy nestála míň. Za 552 Kč dostanete 20 000 mAh a 45 W",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/powerbanka-ugreen-45w-20000-mah-sleva/",
-      "publishedAt": "2027-01-01T07:00:00Z",
-      "preview": {
-        "file": "eeffc6b797f23149d98710fe.jpg",
+        "file": "f60e882673a794cbd5633171.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Slováci po nevydařené první třetině padli s Finy",
+      "title": "Sportovní kalendář 2027: Letošní rok nabízí hokejové mistrovství světa v Německu, Euro do 21 let, atletický šampionát a mnoho dalšího",
       "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-u20-ms-slovaci-po-nevydarene-prvni-tretine-padli-s-finy-5604401",
-      "publishedAt": "2026-12-31T23:05:15Z",
+      "url": "https://www.sport.cz/clanek/ostatni-sportovni-akce-udalosti-2027-kalendar-5604548",
+      "publishedAt": "2027-01-01T19:49:11Z",
       "preview": {
-        "file": "6b4c507c278fbf90cee3477e.jpg",
+        "file": "a25114db9bb332ca2bc58aa9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Bloger zfalšoval crash test Xiaomi SU7. Dostal za to 20 měsíců vězení",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/xiaomi-su7-falesny-crash-test-bloger-vezeni/",
+      "publishedAt": "2027-01-01T17:00:00Z",
+      "preview": {
+        "file": "5176e468e42592213b785e46.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "GTA 6 na základní PS5 dostalo AI upscaling. Nepřidal ho ale Rockstar, nýbrž modder",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/gta-6-ps5-qssr-mod-upscaling/",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "preview": {
+        "file": "6ee6acf274dd2f73a6d5c928.jpg",
         "source": "og"
       }
     },

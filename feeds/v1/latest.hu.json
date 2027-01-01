@@ -1,9 +1,64 @@
 {
   "version": 1,
   "language": "hu",
-  "updatedAt": "2027-01-01T12:54:23Z",
-  "checkedAt": "2027-01-01T12:54:23Z",
+  "updatedAt": "2027-01-01T22:20:01Z",
+  "checkedAt": "2027-01-01T22:20:01Z",
   "items": [
+    {
+      "topic": "science",
+      "title": "Háttérzajból térkép: még egy távoli repülőgép hangja is lebuktathat",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20270101_repulogep-hangbol-megallapithato-egy-video-keszitesenek-helye",
+      "publishedAt": "2027-01-01T19:03:00Z",
+      "preview": {
+        "file": "6a1a2493ba70fc37d6a4b6c9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Fontaines DC, Morphine, Paul McCartney – Íme 2026 tíz legjobb albuma",
+      "source": "HVG",
+      "url": "https://hvg.hu/kultura/20270101_fotaines-dc-morphine-paul-mccartney-ime-2026-tiz-legjobb-albuma",
+      "publishedAt": "2027-01-01T18:00:00Z",
+      "preview": {
+        "file": "531319bbc2215e4f4abca177.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Mi születik két fekete öves manipulátor találkozásából?",
+      "source": "HVG",
+      "url": "https://hvg.hu/360/20270101_dokumentumfilm-elizabeth-holmesmitosz-igazsagkereses-vert-kivan-hvg",
+      "publishedAt": "2027-01-01T17:00:00Z",
+      "preview": {
+        "file": "24371fcdaada8d0e90335ba1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Különleges kötetek ünneplik a 35 éves Quimby „femilit” és a 4 milliárd éves Zenét",
+      "source": "HVG",
+      "url": "https://hvg.hu/360/20270101_hvg-quimby-szilagyi-akos-kulturalis-ajanlo",
+      "publishedAt": "2027-01-01T16:30:00Z",
+      "preview": {
+        "file": "69518848120fce7e33806798.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Korai halált jelezhet ez a két testparaméter",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20270101_hasi-zsir-es-relativ-fogoero-halalozas-valoszinusege",
+      "publishedAt": "2027-01-01T15:03:00Z",
+      "preview": {
+        "file": "96b1153a3c4444c783ddff2e.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "science",
       "title": "15 jóslat 2027-re: az év, amikor eldőlhet az emberiség és a szuperintelligencia sorsa",
@@ -23,61 +78,6 @@
       "publishedAt": "2027-01-01T09:24:35Z",
       "preview": {
         "file": "ca334a4ac21c1209ede0ea3e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Meghalt a La Bamba című dallal világhíressé vált Los Lobos alapítója, Louie Pérez",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20270101_meghalt-a-la-bamba-cimu-dallal-hiresse-valt-zenekart-alapito-louie-perez",
-      "publishedAt": "2027-01-01T08:52:02Z",
-      "preview": {
-        "file": "fa7591195b62aa04f477bc58.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Mától újra vígan akciózhatnak a könyvkiadók",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20270101_matol-ujra-vigan-akciozhatnak-a-konyvkiadok",
-      "publishedAt": "2027-01-01T07:08:11Z",
-      "preview": {
-        "file": "5bf687cd4c622c5b3f930763.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Azt hiszi, jól mos fogat? Lehet, hogy ebben téved",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20270101_helyes-fogmosas-tanacsok-fogorvos",
-      "publishedAt": "2027-01-01T07:03:00Z",
-      "preview": {
-        "file": "b6feccc0ef94a9000f062bf0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Csernobilra hajazó katasztrófát jósol az AI keresztapja",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20261231_ai-hinton-csernobil",
-      "publishedAt": "2026-12-31T19:03:00Z",
-      "preview": {
-        "file": "c33325992840baab9ada3721.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Cseppet sem volt rossz éve a magyar zenének 2026 – Íme a legjobb nyolc album",
-      "source": "HVG",
-      "url": "https://hvg.hu/kultura/20261231_2026-a-legjobb-nyolc-album-magyar-zene",
-      "publishedAt": "2026-12-31T18:30:00Z",
-      "preview": {
-        "file": "4f0d41a27825217afddba4b3.jpg",
         "source": "og"
       }
     },

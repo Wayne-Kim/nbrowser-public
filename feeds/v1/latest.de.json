@@ -1,17 +1,72 @@
 {
   "version": 1,
   "language": "de",
-  "updatedAt": "2027-01-01T12:53:17Z",
-  "checkedAt": "2027-01-01T12:53:17Z",
+  "updatedAt": "2027-01-01T22:18:34Z",
+  "checkedAt": "2027-01-01T22:18:34Z",
   "items": [
     {
       "topic": "sports",
-      "title": "FC Bayern München: Uli Hoeneß verteidigt Äußerungen über Jamal Musiala",
+      "title": "Vierschanzentournee: Windchaos beim Neujahrsspringen, Wellinger setzt Hoffnungszeichen",
       "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/sport/fussball/fc-bayern-muenchen-uli-hoeness-verteidigt-aeusserungen-ueber-jamal-musiala-a-72215dd1-b74d-4da3-96c3-5c8a9be74ec9",
-      "publishedAt": "2027-01-01T10:20:00Z",
+      "url": "https://www.spiegel.de/sport/wintersport/skispringen-windchaos-beim-neujahrsspringen-wellinger-setzt-hoffnungszeichen-a-d126dc23-03dc-43b0-be23-abde1c807dc4",
+      "publishedAt": "2027-01-01T18:23:00Z",
       "preview": {
-        "file": "3d2c203e70f947725ef12626.jpg",
+        "file": "d9d4cc4acdde7ed2c8da1de1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Leberzirrhose: Was schützt die Leber vor Alkoholschäden?",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/wissenschaft/medizin/leberzirrhose-warum-es-nicht-nur-auf-die-alkoholmenge-ankommt-a-ea3d9eb0-692b-4e0a-a662-f7a2274830fc",
+      "publishedAt": "2027-01-01T18:14:00Z",
+      "preview": {
+        "file": "f24aec572c01aae33ac1ba25.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Arthur Sales: Mamelodi-Sundowns-Profi nach Trainingsunfall gestorben",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/sport/fussball/arthur-sales-mamelodi-sundowns-profi-nach-trainingsunfall-gestorben-a-4e42bac5-81c9-47fe-86e1-fec5339a48aa",
+      "publishedAt": "2027-01-01T18:02:00Z",
+      "preview": {
+        "file": "903cf980b7b2d630a9ffb15f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Vierschanzentournee: Gregor Deschwanden gewinnt in Garmisch – Abbruch nach einem Durchgang",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-gregor-deschwanden-gewinnt-neujahrsspringen-in-garmisch-abbruch-nach-einem-durchgang-a-54c259dc-5ab9-4dc5-b9a0-77bc8e4ca83e",
+      "publishedAt": "2027-01-01T16:39:00Z",
+      "preview": {
+        "file": "e04219a22eb72a315d7cd339.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "»Tatort« heute mit Charlotte Lindholm: »Schützenfest« im Schnellcheck",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/kultur/tv/tatort-heute-mit-charlotte-lindholm-schuetzenfest-im-schnellcheck-a-c58f16cf-2ddf-4bd8-92d5-114a5d41e9e1",
+      "publishedAt": "2027-01-01T13:08:00Z",
+      "preview": {
+        "file": "cabebe222ef214b21c1905c1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Transplantationen: Zahl der Gewebespenden erneut gestiegen",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/wissenschaft/medizin/transplantationen-zahl-der-gewebespenden-erneut-gestiegen-a-64e4b1f0-3345-459a-a5d1-b244c5540d99",
+      "publishedAt": "2027-01-01T12:50:00Z",
+      "preview": {
+        "file": "57dfb24e203d42fe0d0f2ccf.jpg",
         "source": "og"
       }
     },
@@ -23,17 +78,6 @@
       "publishedAt": "2027-01-01T05:42:00Z",
       "preview": {
         "file": "9e6b5be67be7f8129fc03a39.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Vierschanzentournee: Anna-Fay Scharfenberg begeistert mit Rang drei",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5",
-      "publishedAt": "2026-12-31T18:02:00Z",
-      "preview": {
-        "file": "7d34b6294558ff6bd1072b1a.jpg",
         "source": "og"
       }
     },
@@ -60,17 +104,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Toni Kroos zieht sich offenbar aus Icon League zurück",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/sport/fussball/icon-league-toni-kroos-steigt-offenbar-aus-der-hallenfussball-liga-aus-a-57d6e30a-cbaf-4e90-834c-c8e231c4b013",
-      "publishedAt": "2026-12-31T15:07:00Z",
-      "preview": {
-        "file": "9edfabe80a5a382c284d1978.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "culture",
       "title": "SPIEGEL-Pop-Kanon: Die 25 wichtigsten Alben aus 25 Jahren »Abgehört«-Kolumne",
       "source": "DER SPIEGEL",
@@ -93,17 +126,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "»Dinner for One« 2026 - Sendezeiten: Wann der Silvester-Klassiker heute im TV läuft",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/kultur/tv/dinner-for-one-2026-sendezeiten-wann-der-silvester-klassiker-heute-im-tv-laeuft-a-850e847c-cd1f-4fa4-9522-3138c8a2176d",
-      "publishedAt": "2026-12-31T09:44:00Z",
-      "preview": {
-        "file": "fe80c7972fc3be503c108d11.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
       "title": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
       "source": "PlayStation.Blog Deutschland",
@@ -122,28 +144,6 @@
       "publishedAt": "2026-12-30T16:58:00Z",
       "preview": {
         "file": "d84c1808410726cd9570b62a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Wetterbilanz 2026 des DWD: Nie gab es an einem einzigen Tag so viele Tornados",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados-a-b0f4cba3-9a2e-4f5e-bc0d-5339fcf30cd3",
-      "publishedAt": "2026-12-30T15:37:00Z",
-      "preview": {
-        "file": "31760688b808689e652b946d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Gesundheit: Warum geht jeder vierte Deutsche nicht zur Vorsorge?",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/wissenschaft/medizin/gesundheit-warum-geht-jeder-vierte-deutsche-nicht-zur-vorsorge-a-23970c31-0ab6-4692-976a-806abbddbd09",
-      "publishedAt": "2026-12-30T12:59:00Z",
-      "preview": {
-        "file": "126ab787b89327477b9703d8.jpg",
         "source": "og"
       }
     },
@@ -171,23 +171,23 @@
     },
     {
       "topic": "travel",
-      "title": "Weihnachtsgeschenke: Acht Reise-Bücher für Fernweh unter 50 Euro",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro-a-21775c2e-81bb-4592-8505-9412e6f5e07a",
-      "publishedAt": "2026-12-19T04:30:00Z",
-      "preview": {
-        "file": "fdb3eb06634d1dd90f314c86.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
       "title": "Winterwandern: Fünf Routen für ein verlängertes Wochenende im Schnee",
       "source": "DER SPIEGEL",
       "url": "https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2",
       "publishedAt": "2026-12-19T04:30:00Z",
       "preview": {
         "file": "282e7353572f7faa1677bb62.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Weihnachtsgeschenke: Acht Reise-Bücher für Fernweh unter 50 Euro",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro-a-21775c2e-81bb-4592-8505-9412e6f5e07a",
+      "publishedAt": "2026-12-19T04:30:00Z",
+      "preview": {
+        "file": "fdb3eb06634d1dd90f314c86.jpg",
         "source": "og"
       }
     },

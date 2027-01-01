@@ -1,17 +1,94 @@
 {
   "version": 1,
   "language": "sl",
-  "updatedAt": "2027-01-01T12:54:54Z",
-  "checkedAt": "2027-01-01T12:54:54Z",
+  "updatedAt": "2027-01-01T22:20:45Z",
+  "checkedAt": "2027-01-01T22:20:45Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Do zmag norveški superzvezdnik in Švedinja",
+      "title": "Leeds melje naprej, Bijol pa sedi na klopi (VIDEO)",
       "source": "Sportklub",
-      "url": "https://sportklub.si/zimski-sporti/smucarski-teki/do-zmag-norveski-superzvezdnik-in-svedinja/",
-      "publishedAt": "2027-01-01T12:10:51Z",
+      "url": "https://sportklub.si/nogomet/leeds-melje-naprej-bijol-pa-sedi-na-klopi-video/",
+      "publishedAt": "2027-01-01T22:03:05Z",
       "preview": {
-        "file": "516b6d4d379a782f7622f000.jpg",
+        "file": "6bd0b45c828ab87d2545b6d6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Novoletna avstrijska zaušnica za hokejiste Olimpije",
+      "source": "Sportklub",
+      "url": "https://sportklub.si/hokej/novoletna-avstrijska-zausnica-za-hokejiste-olimpije/",
+      "publishedAt": "2027-01-01T21:10:11Z",
+      "preview": {
+        "file": "dc40f2ecf401e84ffdb1de96.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Razblinjene dileme glede nastopa Jakova Faka na Pokljuki",
+      "source": "Sportklub",
+      "url": "https://sportklub.si/zimski-sporti/razblinjene-dileme-glede-nastopa-jakova-faka-na-pokljuki/",
+      "publishedAt": "2027-01-01T20:37:28Z",
+      "preview": {
+        "file": "c994ee8841fa6838c248eaf4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "V Portorožu več sto ljudi skočilo v mrzlo morje",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/v-portorozu-vec-sto-ljudi-skocilo-v-mrzlo-morje/804903",
+      "publishedAt": "2027-01-01T19:02:26Z",
+      "preview": {
+        "file": "d7aeef8f0af38b9760eae6a3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "iPhone Duo preživel 1,4 milijona pregibov - potem je odpovedal testni stroj",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/iphone-duo-prezivel-1-4-milijona-pregibov-potem-je-odpovedal-testni-stroj/255077/",
+      "publishedAt": "2027-01-01T19:00:00Z",
+      "preview": {
+        "file": "3df229a87c50d8701aeb25a4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Slovenija in njene Julijske Alpe uvrščene na seznam destinacij, vrednih ogleda",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/slovenija-in-njene-julijske-alpe-uvrscene-na-seznam-destinacij-vrednih-ogleda/804884",
+      "publishedAt": "2027-01-01T15:51:58Z",
+      "preview": {
+        "file": "cb1f49701076b383addbab2a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Kitajska želi prepovedati proizvodnjo in prodajo opreme za rudarjenje kriptovalut",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/kitajska-zeli-prepovedati-proizvodnjo-in-prodajo-opreme-za-rudarjenje-kriptovalut/255076/",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "preview": {
+        "file": "17002571353be6595f3d105a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Dobitniki stanovanj listke vplačali v Ljubljani, Kopru in prek spleta",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/dobitniki-stanovanj-listke-vplacali-v-ljubljani-kopru-in-prek-spleta/804882",
+      "publishedAt": "2027-01-01T14:03:26Z",
+      "preview": {
+        "file": "5ec9eb4a62cb946d1725c00e.jpg",
         "source": "og"
       }
     },
@@ -23,83 +100,6 @@
       "publishedAt": "2027-01-01T12:00:00Z",
       "preview": {
         "file": "96d55964c89acfd040c6faf9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Sprememba načrtov za Domna Prevca",
-      "source": "Sportklub",
-      "url": "https://sportklub.si/zimski-sporti/smucarski-skoki/sprememba-nacrtov-za-domna-prevca/",
-      "publishedAt": "2027-01-01T11:51:23Z",
-      "preview": {
-        "file": "68388a6332ec8d9a871eb156.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Kratko in jedrnato: Adiós, Aleksander Sekulić",
-      "source": "Sportklub",
-      "url": "https://sportklub.si/kosarka/kratko-in-jedrnato-adios-aleksander-sekulic/",
-      "publishedAt": "2027-01-01T11:36:47Z",
-      "preview": {
-        "file": "994d7179f11f5fe52a9d2ccd.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Noctiferia: Človeštvo je z UI-jem zbudilo nekaj, nad čimer nima nadzora",
-      "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/noctiferia-clovestvo-je-z-ui-jem-zbudilo-nekaj-nad-cimer-nima-nadzora/803101",
-      "publishedAt": "2027-01-01T11:01:36Z",
-      "preview": {
-        "file": "26ac0364b6962aa42c64d3c0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Raperja Futura nekdanje dekle obtožuje posilstva in nasilja",
-      "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/raperja-futura-nekdanje-dekle-obtozuje-posilstva-in-nasilja/804869",
-      "publishedAt": "2027-01-01T10:58:40Z",
-      "preview": {
-        "file": "51c1a7dafeeb55e164004aa2.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Alarm za uporabnike telefonov iPhone",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/alarm-za-uporabnike-telefonov-iphone/255074/",
-      "publishedAt": "2027-01-01T10:00:00Z",
-      "preview": {
-        "file": "41accdd221ff887378633cc4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Ne v mojem imenu",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/clanek/ne-v-mojem-imenu/254914/",
-      "publishedAt": "2027-01-01T09:59:59Z",
-      "preview": {
-        "file": "04f03d172238b3fdb4243c7f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Drzneži bodo novo leto pozdravili s skokom v ledeno vodo",
-      "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/drznezi-bodo-novo-leto-pozdravili-s-skokom-v-ledeno-vodo/804864",
-      "publishedAt": "2027-01-01T09:40:29Z",
-      "preview": {
-        "file": "5d6038cefbb7bb611696f5d6.jpg",
         "source": "og"
       }
     },

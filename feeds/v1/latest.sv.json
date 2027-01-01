@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2027-01-01T12:54:59Z",
-  "checkedAt": "2027-01-01T12:54:59Z",
+  "updatedAt": "2027-01-01T22:20:53Z",
+  "checkedAt": "2027-01-01T22:20:53Z",
   "items": [
     {
-      "topic": "games",
-      "title": "Mastodontprojektet Skyblivion har till slut fått ett släppdatum",
-      "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303940-mastodontprojektet-skyblivion-har-till-slut-fatt-ett-slappdatum",
-      "publishedAt": "2027-01-01T12:06:00Z",
+      "topic": "sports",
+      "title": "Elvira Öberg etta i världen: ”Häftigt att kunna säga”",
+      "source": "SVT",
+      "url": "https://www.svt.se/sport/skidskytte/elvira-oberg-etta-i-varlden-haftigt-att-kunna-saga",
+      "publishedAt": "2027-01-01T20:30:06Z",
       "preview": {
-        "file": "9a862c6c11d94255146e01b1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "2027 års första Indiespelklubb - Huntdown anmäler sig till rakning",
-      "source": "FZ",
-      "url": "https://www.fz.se/spelklubb/303931-2027-ars-forsta-indiespelklubb-huntdown-anmaler-sig-till-rakning",
-      "publishedAt": "2027-01-01T11:00:00Z",
-      "preview": {
-        "file": "f29f60747eb33955863606ed.jpg",
+        "file": "349dd557bec22f40c20da5ca.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Stark start av Frida Karlsson i Tour de Ski: ”Bådar gott inför i morgon”",
+      "title": "Sebastian Samuelsson har varit sjuk: ”Hoppas på det bästa”",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/langdskidor/stark-start-av-frida-karlsson-i-tour-de-ski",
-      "publishedAt": "2027-01-01T10:53:22Z",
+      "url": "https://www.svt.se/sport/skidskytte/sebastian-samuelsson-har-varit-sjuk-hoppas-pa-det-basta",
+      "publishedAt": "2027-01-01T17:43:51Z",
       "preview": {
-        "file": "a455840d4bec48930c32607b.jpg",
+        "file": "da2bc7a010c92bdca5b8ab15.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Edvin Anger inledde Tour de Ski med stavincident: ”Tråkigt”",
+      "title": "Fotbollsspelaren Arthur Sales död – efter skada på träning",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/langdskidor/edvin-anger-inledde-tour-de-ski-med-stavincident",
-      "publishedAt": "2027-01-01T10:45:37Z",
+      "url": "https://www.svt.se/sport/fotboll/fotbollsspelaren-arthur-sales-dod-efter-skada-pa-traning",
+      "publishedAt": "2027-01-01T17:13:53Z",
       "preview": {
-        "file": "3f828879d8cf3c720371f430.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Maja Dahlqvist skrällde och vann duell med Linn Svahn: ”Helt sjukt”",
-      "source": "SVT",
-      "url": "https://www.svt.se/sport/langdskidor/maja-dahlqvist-vann-duell-med-linn-svahn",
-      "publishedAt": "2027-01-01T10:35:06Z",
-      "preview": {
-        "file": "714f65bcc4333a9465049a6e.jpg",
+        "file": "f1df66f0f979810ec10dd145.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Kojima Productions skräckspel OD går in i en \"avgörande utvecklingsfas\" i år",
+      "title": "Welcome to Lightford är ett 90-talsmysterium med tidsresor",
       "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303939-kojima-productions-skrackspel-od-gar-in-i-en-avgorande-utvecklingsfas-i-ar",
-      "publishedAt": "2027-01-01T10:01:00Z",
+      "url": "https://www.fz.se/nyhet/303942-welcome-to-lightford-ar-ett-90-talsmysterium-med-tidsresor",
+      "publishedAt": "2027-01-01T16:00:00Z",
       "preview": {
-        "file": "6c61629ba032e04c79e72c09.jpg",
+        "file": "e969ee9ef6d743cc816ec9b9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Huntdown - Så tar du första stegen som prisjägare",
+      "source": "FZ",
+      "url": "https://www.fz.se/spelklubb/303932-huntdown-sa-tar-du-forsta-stegen-som-prisjagare",
+      "publishedAt": "2027-01-01T14:21:05Z",
+      "preview": {
+        "file": "9ab06fa2dfd78784debdae20.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Digital Foundry tittar på den andra omgången av spel med QSSR-uppskalning",
+      "source": "FZ",
+      "url": "https://www.fz.se/nyhet/303941-digital-foundry-tittar-pa-den-andra-omgangen-av-spel-med-qssr-uppskalning",
+      "publishedAt": "2027-01-01T14:05:00Z",
+      "preview": {
+        "file": "0c3125b6decf2ad655a00147.jpg",
         "source": "og"
       }
     },

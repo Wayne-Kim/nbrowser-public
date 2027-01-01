@@ -1,72 +1,105 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2027-01-01T12:53:24Z",
-  "checkedAt": "2027-01-01T12:53:24Z",
+  "updatedAt": "2027-01-01T22:18:42Z",
+  "checkedAt": "2027-01-01T22:18:42Z",
   "items": [
     {
-      "topic": "culture",
-      "title": "Saviano, Postorino, il 'Gabito' di Petri tra le novità di narrativa italiana 2027",
+      "topic": "sports",
+      "title": "Simone Inzaghi torna dopo l'operazione e vince il big match di Saudi Pro League",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2027/01/01/saviano-postorino-il-gabito-di-petri-tra-le-novita-di-narrativa-italiana-2027_f7e874ef-ba73-4aae-a2a7-ec5489271484.html",
-      "publishedAt": "2027-01-01T12:41:35Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/simone-inzaghi-torna-dopo-loperazione-e-vince-il-big-match-di-saudi-pro_cbf2b73b-7228-433d-82f9-a4296a86623a.html",
+      "publishedAt": "2027-01-01T20:16:19Z",
       "preview": {
-        "file": "3ebe7f055f1833d45aa8f158.jpg",
+        "file": "5318fe1085d3724e61e84f3e.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Calcio: Gattuso, 'sciopero tifosi? Sono molto arrabbiato, meglio se sto zitto..'",
+      "title": "Altra tragedia nel calcio, muore a 24 anni il brasiliano Sales",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/calcio-gattuso-sciopero-tifosi-sono-molto-arrabbiato-meglio-se-sto-zitto.._f9e00fff-bc3b-49e1-bec2-28dc9e532729.html",
-      "publishedAt": "2027-01-01T12:36:30Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/altra-tragedia-nel-calcio-muore-a-24-anni-il-brasiliano-sales_ea857e3d-cc6a-421e-8261-5034d5f043e4.html",
+      "publishedAt": "2027-01-01T20:16:07Z",
       "preview": {
-        "file": "05f96948af5dacd36cae7e90.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Addio a Louie Pérez, fondatore dei Los Lobos di La Bamba",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/01/addio-a-louie-perez-fondatore-dei-los-lobos-di-la-bamba_8d17de5c-27ed-4f88-83d5-9bd1c48e54be.html",
-      "publishedAt": "2027-01-01T12:20:00Z",
-      "preview": {
-        "file": "bf852bf66ee3ae50a7c88b75.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Quasi 11 milioni di telespettatori per il messaggio di fine anno di Mattarella",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2027/01/01/quasi-11-milioni-di-telespettatori-per-il-messaggio-di-fine-anno-di-mattarella_22132d28-322c-4981-ada8-2f12acc95c2b.html",
-      "publishedAt": "2027-01-01T12:12:36Z",
-      "preview": {
-        "file": "602029765fcfcf2b320993ef.jpg",
+        "file": "1a2125707bc764ba66fefa3b.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Tennis: Cocciaretto-Cobolli alla United Cup,'modo migliore per cominciare la stagione'",
+      "title": "Endrick ko cambia i piani del Milan, il Real chiama Mastantuono",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2027/01/01/tennis-cocciaretto-cobolli-alla-united-cupmodo-migliore-per-cominciare-la-stagione_a901fbfe-e1f3-4b06-be3f-5eb75b95c04f.html",
-      "publishedAt": "2027-01-01T10:34:14Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/2027/01/01/endrick-ko-cambia-i-piani-del-milan-il-real-chiama-mastantuono_764dc0b0-6600-40f7-bc74-1bd76b4b9abe.html",
+      "publishedAt": "2027-01-01T20:15:17Z",
       "preview": {
-        "file": "8d89579f970d5457a9be9a38.jpg",
+        "file": "fd4bfe8a65c674bc9841c013.jpg",
         "source": "og"
       }
     },
     {
-      "topic": "sports",
-      "title": "Calcio: il Real perde Coutois per tre settimane, infortunio alla caviglia",
+      "topic": "culture",
+      "title": "Floris, 'benvenuti al nuovo tg di La7, raffronteremo le parole ai fatti'",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-real-perde-coutois-per-tre-settimane-infortunio-alla-caviglia_f91409c5-d783-455f-8940-d54945ef5d5d.html",
-      "publishedAt": "2026-12-31T16:25:26Z",
+      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2027/01/01/floris-benvenuti-al-nuovo-tg-di-la7-raffronteremo-le-parole-ai-fatti_bf1e8ac9-ff30-4803-a298-7250c164cce6.html",
+      "publishedAt": "2027-01-01T20:06:14Z",
       "preview": {
-        "file": "8b74750a247be16dab2514c7.jpg",
+        "file": "4ab22c3c3f97b716347ec36c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Addio a Damásio, il neuroscienziato che riconciliò ragione ed emozioni",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2027/01/01/addio-a-damasio-il-neuroscienziato-che-riconcilio-ragione-ed-emozioni_d91ddf27-0398-4605-b9f9-84b465eeeb37.html",
+      "publishedAt": "2027-01-01T20:03:50Z",
+      "preview": {
+        "file": "e1c83393ce540f487a9919ea.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Morto Andrea Messuti, uno dei registi del day time di Amici",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/31/morto-andrea-messuti-uno-dei-registi-del-day-time-di-amici_74d16920-d32c-48fc-bcd4-920ef9d60ede.html",
+      "publishedAt": "2027-01-01T19:24:55Z",
+      "preview": {
+        "file": "5f3158f6da3f3661626a47a7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Agenti IA: il 2027 banco di prova, tra i temi aperti il conflitto di interessi",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2027/01/01/agenti-ia-il-2027-banco-di-prova-tra-temi-aperti-il-conflitto-di-interessi_7c7ed165-d35d-4a5d-a896-e2ce75efdd85.html",
+      "publishedAt": "2027-01-01T16:29:23Z",
+      "preview": {
+        "file": "14d67f80b21ba8cb2145cc50.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "I 14 giochi più attesi di inizio 2027",
+      "source": "PlayStation.Blog Italia",
+      "url": "https://blog.it.playstation.com/2027/01/01/i-14-giochi-piu-attesi-di-inizio-2027/",
+      "publishedAt": "2027-01-01T16:05:00Z",
+      "preview": {
+        "file": "028c9f114c15ff21dad5f830.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Entra in vigore la legge di New York sulla sicurezza dell'IA",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2027/01/01/entra-in-vigore-la-legge-di-new-york-sulla-sicurezza-dellia_0c525560-fba0-4968-bdde-60ea1c476a60.html",
+      "publishedAt": "2027-01-01T14:38:09Z",
+      "preview": {
+        "file": "992f170c177c64d55c8e41a8.jpg",
         "source": "og"
       }
     },
@@ -82,17 +115,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "Snap patteggia con gli Usa per la dipendenza da social nei minori",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/web_social/2026/12/31/snap-patteggia-con-gli-usa-per-la-dipendenza-da-social-nei-minori_547b8ee0-f6c7-413d-b4dd-2da05ec7f06f.html",
-      "publishedAt": "2026-12-31T13:38:11Z",
-      "preview": {
-        "file": "9fffd1fa339729a484659cb4.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "Al via il caricamento del propellente sulla navetta spaziale Starliner",
       "source": "ANSA",
@@ -100,17 +122,6 @@
       "publishedAt": "2026-12-31T11:34:27Z",
       "preview": {
         "file": "0e368bbbb54836aa6556a58f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Huawei sfiderà Apple e Android fuori dalla Cina. E in patria ha già superato iPhone",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/31/huawei-sfidera-apple-e-android-fuori-dalla-cina.-e-in-patria-ha-gia-superato_2c92d72b-2ea5-4285-a6b6-7dd0533b1c0c.html",
-      "publishedAt": "2026-12-31T10:37:54Z",
-      "preview": {
-        "file": "df23d2f17cb83acc0ffdfbc2.jpg",
         "source": "og"
       }
     },
@@ -155,17 +166,6 @@
       "publishedAt": "2026-12-28T16:05:00Z",
       "preview": {
         "file": "d8d1964f93849461e6e0708d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "10 classici PlayStation Plus aggiunti nel 2026 che vale la pena riscoprire",
-      "source": "PlayStation.Blog Italia",
-      "url": "https://blog.it.playstation.com/2026/12/22/10-classici-playstation-plus-aggiunti-nel-2026-che-vale-la-pena-riscoprire/",
-      "publishedAt": "2026-12-22T16:01:52Z",
-      "preview": {
-        "file": "20313a62e0294e95ec85a73c.jpg",
         "source": "og"
       }
     },

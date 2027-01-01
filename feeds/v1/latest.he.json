@@ -1,39 +1,50 @@
 {
   "version": 1,
   "language": "he",
-  "updatedAt": "2027-01-01T12:53:28Z",
-  "checkedAt": "2027-01-01T12:53:28Z",
+  "updatedAt": "2027-01-01T22:18:55Z",
+  "checkedAt": "2027-01-01T22:18:55Z",
   "items": [
     {
       "topic": "sports",
-      "title": "ישראל תשתתף במשחקי אירופה בטורקיה? \"זה לא יהיה קל\"",
+      "title": "תעלומה באנגליה: המאמן הודה - \"אני לא יודע איפה החלוץ שלנו נמצא\"",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/skwhvxbmmg",
-      "publishedAt": "2027-01-01T11:26:48Z",
+      "url": "https://www.ynet.co.il/sport/worldsoccer/article/bjcnkkrfmx",
+      "publishedAt": "2027-01-01T19:41:46Z",
       "preview": {
-        "file": "72eabeedbccbe41805d39437.jpg",
+        "file": "631e4224701dca9f6c9f201a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "רבע 4, 00:32: נס ציונה - הפועל חולון 67:67",
+      "title": "רונאלדו פגע במשקוף והוחלף: אל נאסר נכנעה בדרבי",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/one543377",
-      "publishedAt": "2027-01-01T10:59:10Z",
+      "url": "https://www.ynet.co.il/sport/article/one543416",
+      "publishedAt": "2027-01-01T18:29:53Z",
       "preview": {
-        "file": "decfd2c9aa2bb6fe683cf8f9.jpg",
+        "file": "3c3c4e378ca232d26466f466.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "יחזור ללוק המקורי? ההבטחה של ארלינג הולאנד",
+      "title": "טרגדיה בדרום אפריקה: כדורגלן ברזילאי מת בגיל 24 לאחר תאונה באימון",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/worldsoccer/article/rj6pn6vg7x",
-      "publishedAt": "2027-01-01T10:00:02Z",
+      "url": "https://www.ynet.co.il/sport/worldsoccer/article/hkdcy00bg7l",
+      "publishedAt": "2027-01-01T18:27:46Z",
       "preview": {
-        "file": "064cf0ddb4a60864b6308a1c.jpg",
+        "file": "f541567e9821705670022141.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "לואי פרס, ממייסדי להקת לוס לובוס (\"לה במבה\"), הלך לעולמו",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/byy4nsrzme",
+      "publishedAt": "2027-01-01T15:30:04Z",
+      "preview": {
+        "file": "aee64c5df46d0a6aa640aa42.jpg",
         "source": "og"
       }
     },
@@ -67,17 +78,6 @@
       "publishedAt": "2027-01-01T06:00:00Z",
       "preview": {
         "file": "36dc74dcf95b0211d7d9f723.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "\"אני רוצה להרוס את עצמי\": רוק, קוקאין וסמי הזיה - החבורה הכי פרועה של תל אביב",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/Subculture/article/hkyz080117e",
-      "publishedAt": "2027-01-01T04:00:00Z",
-      "preview": {
-        "file": "e30be54bc9fb3e8d48e1ba38.jpg",
         "source": "og"
       }
     },

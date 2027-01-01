@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "nb",
-  "updatedAt": "2027-01-01T12:54:38Z",
-  "checkedAt": "2027-01-01T12:54:38Z",
+  "updatedAt": "2027-01-01T22:20:21Z",
+  "checkedAt": "2027-01-01T22:20:21Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Slik kan en startup treffe blink med pitchen",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/it-bransjen/slik-kan-en-startup-treffe-blink-med-pitchen/7198776",
+      "publishedAt": "2027-01-01T14:10:00Z",
+      "preview": {
+        "file": "932363b64cf96e3a0fbf37d7.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Rekorddyrt å forsikre seg mot mislighold hos KI-selskapene",
@@ -23,17 +34,6 @@
       "publishedAt": "2026-12-31T13:30:00Z",
       "preview": {
         "file": "ce6796573e44006e1386deda.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Ordbøkene har fått nok av KI",
-      "source": "Digi.no",
-      "url": "https://www.digi.no/it-bransjen/ordbokene-har-fatt-nok-av-ki/7192264",
-      "publishedAt": "2026-12-31T04:00:00Z",
-      "preview": {
-        "file": "ed421e13f5f88c60cf9262b6.jpg",
         "source": "og"
       }
     },

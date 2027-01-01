@@ -1,9 +1,64 @@
 {
   "version": 1,
   "language": "kn",
-  "updatedAt": "2027-01-01T12:54:27Z",
-  "checkedAt": "2027-01-01T12:54:27Z",
+  "updatedAt": "2027-01-01T22:20:05Z",
+  "checkedAt": "2027-01-01T22:20:05Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "ಕೊಹ್ಲಿಯನ್ನು ನೋಡಲು ಮುಗಿಬಿದ್ದ ಅಭಿಮಾನಿ; ತಡೆದ ಪೊಲೀಸರಿಗೇ ಕಚ್ಚಿದ ಮಹಿಳೆ",
+      "source": "TV9 ಕನ್ನಡ",
+      "url": "https://tv9kannada.com/sports/cricket-news/virat-kohli-india-zimbabwe-odi-series-practice-fan-controversy-1279805.html",
+      "publishedAt": "2027-01-01T17:00:46Z",
+      "preview": {
+        "file": "77635644392aba07bd14f47e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "ಭಾರತದಲ್ಲಿ ಹೊಸ ಸಿಮ್ ಬೈಂಡಿಂಗ್ ನಿಯಮ: ವಾಟ್ಸಾಪ್, ಟೆಲಿಗ್ರಾಂ ಖಾತೆಗಳು ಬ್ಲಾಕ್ ಆಗಬಹುದು, ಎಚ್ಚರ!",
+      "source": "ಗಿಜ್‌ಬಾಟ್",
+      "url": "https://kannada.gizbot.com/mobile/sim-binding-rule-india-2027-secure-whatsapp-telegram-accounts-011-53293.html",
+      "publishedAt": "2027-01-01T16:46:06Z",
+      "preview": {
+        "file": "0bdda1222c035faaf1745f18.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "ರಿಯಲ್‌ಮಿ 17 ಆಲ್ಟ್ರಾ ಭಾರತಕ್ಕೆ ಎಂಟ್ರಿ: BIS ಸರ್ಟಿಫಿಕೇಶನ್ ಮತ್ತು ಗೀಕ್‌ಬೆಂಚ್ ಲೀಕ್ ವಿವರಗಳು",
+      "source": "ಗಿಜ್‌ಬಾಟ್",
+      "url": "https://kannada.gizbot.com/mobile/realme-17-ultra-india-launch-bis-certification-geekbench-specs-2027-011-53291.html",
+      "publishedAt": "2027-01-01T16:46:06Z",
+      "preview": {
+        "file": "e5d8d5f8152e40d08baf20c2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "20 ಸಿಕ್ಸರ್, 18 ಬೌಂಡರಿ; 141 ಎಸೆತಗಳಲ್ಲಿ 264 ರನ್ ಚಚ್ಚಿದ ಸ್ಯಾಮ್ ಅಯ್ಯೂಬ್",
+      "source": "TV9 ಕನ್ನಡ",
+      "url": "https://tv9kannada.com/sports/cricket-news/saim-ayub-264-runs-list-a-cricket-record-pakistan-1279785.html",
+      "publishedAt": "2027-01-01T16:12:14Z",
+      "preview": {
+        "file": "458d679d332b167d96b593dc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "ಅಣ್ಣಾ, ನನಗೆ ಮೋಸ ಮಾಡಿದ್ರಿ ಎಂದ ವೈಭವ್; ಶಮಿ ಬಿಚ್ಚಿಟ್ರು ಸ್ವಾರಸ್ಯಕರ ಘಟನೆ",
+      "source": "TV9 ಕನ್ನಡ",
+      "url": "https://tv9kannada.com/sports/cricket-news/mohammed-shami-vaibhav-sooryavanshi-cricket-wicket-dhokha-reaction-1279773.html",
+      "publishedAt": "2027-01-01T15:10:17Z",
+      "preview": {
+        "file": "ca1b9aaeeeadd705da8c5c28.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "ಅಮೆಜಾನ್, ಫ್ಲಿಪ್‌ಕಾರ್ಟ್ ಆಫರ್ ಸಿಗುತ್ತಿಲ್ಲವೇ? ಪೇಮೆಂಟ್ ಮಾಡುವ ಮುನ್ನ ಈ 6 ತಪ್ಪುಗಳನ್ನು ಮಾಡಬೇಡಿ!",
@@ -12,61 +67,6 @@
       "publishedAt": "2027-01-01T12:02:13Z",
       "preview": {
         "file": "b2d7918a5a0f2dcacfe5e03b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ಶಮಿ ಒಳ್ಳೆಯ ಗಂಡನೂ ಅಲ್ಲ, ತಂದೆಯೂ ಅಲ್ಲ; ಪತಿ ವಿರುದ್ಧ ಹಸಿನ್ ಜಹಾನ್ ಗಂಭೀರ ಆರೋಪ",
-      "source": "TV9 ಕನ್ನಡ",
-      "url": "https://tv9kannada.com/sports/cricket-news/mohammed-shami-politics-hasin-jahan-allegations-1279711.html",
-      "publishedAt": "2027-01-01T11:49:10Z",
-      "preview": {
-        "file": "2b5499ae78714d8c3869e326.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ಈಡನ್ ಗಾರ್ಡನ್ಸ್‌ನಲ್ಲಿ ಕೊಹ್ಲಿ ಅಬ್ಬರಕ್ಕೆ ಕ್ಷಣಗಣನೆ; ಕೋಲ್ಕತ್ತಾಗೆ ಬಂದಿಳಿದ ಸ್ಟಾರ್",
-      "source": "TV9 ಕನ್ನಡ",
-      "url": "https://tv9kannada.com/photo-gallery/cricket-photos/virat-kohli-india-zimbabwe-odi-series-schedule-squad-1279693.html",
-      "publishedAt": "2027-01-01T11:15:38Z",
-      "preview": {
-        "file": "8e9fe1a555c1d23e247575bf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ಇಮ್ರಾನ್ ಖಾನ್ ಸಹಿಯ ಬ್ಯಾಟ್‌ಗೆ 6 ಕೋಟಿ ರೂ. ಬೆಲೆ; ಖರೀದಿಸಿದ ಮಹಿಳೆ ಫುಲ್ ಖುಷ್",
-      "source": "TV9 ಕನ್ನಡ",
-      "url": "https://tv9kannada.com/sports/cricket-news/imran-khan-autographed-bat-sells-18-crore-pkr-1279670.html",
-      "publishedAt": "2027-01-01T10:38:22Z",
-      "preview": {
-        "file": "76eb8054a3f3de6ffef76532.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "ರೆಡ್‌ಮಿ ನೋಟ್ 17 ಔರಾ ಎಡಿಷನ್: ಲಾಂಚ್‌ಗೂ ಮುನ್ನವೇ ಈ 3 ವಿಷಯಗಳನ್ನು ಗಮನಿಸಿ, ಇಲ್ಲದಿದ್ದರೆ ಪಶ್ಚಾತ್ತಾಪ ಪಡುತ್ತೀರಿ!",
-      "source": "ಗಿಜ್‌ಬಾಟ್",
-      "url": "https://kannada.gizbot.com/mobile/redmi-note-17-aura-edition-india-launch-things-to-check-before-buying-2027-011-53287.html",
-      "publishedAt": "2027-01-01T09:52:08Z",
-      "preview": {
-        "file": "9e54b3e4901cfe1aac953090.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "ಜನವರಿ 7ರಂದು ಒಂದೇ ದಿನ 3 ಫೋನ್ ಲಾಂಚ್: ಶಓಮಿ, ಐಕೂ, ಒಪ್ಪೋದಲ್ಲಿ ಯಾವುದು ಬೆಸ್ಟ್?",
-      "source": "ಗಿಜ್‌ಬಾಟ್",
-      "url": "https://kannada.gizbot.com/mobile/xiaomi-18-pro-iqoo-16-oppo-reno-17-india-launch-january-7-guide-2027-011-53285.html",
-      "publishedAt": "2027-01-01T07:22:12Z",
-      "preview": {
-        "file": "2aad69ad9b396ce56db9f624.jpg",
         "source": "og"
       }
     },

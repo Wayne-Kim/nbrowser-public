@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "pt",
-  "updatedAt": "2026-12-30T22:09:24Z",
-  "checkedAt": "2026-12-31T21:54:42Z",
+  "updatedAt": "2027-01-01T22:18:52Z",
+  "checkedAt": "2027-01-01T22:18:52Z",
   "items": [
+    {
+      "topic": "games",
+      "title": "14 jogos mais aguardados do início de 2027",
+      "source": "PlayStation.Blog Brasil",
+      "url": "https://blog.br.playstation.com/2027/01/01/14-jogos-mais-aguardados-do-inicio-de-2027/",
+      "publishedAt": "2027-01-01T16:00:00Z",
+      "preview": {
+        "file": "028c9f114c15ff21dad5f830.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "games",
       "title": "Jogos mensais PlayStation Plus para janeiro: Ghost of Yōtei: Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-23T08:00:36Z",
       "preview": {
         "file": "7aa89c6a420ac7dfad7a6b4b.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Jogo do Ano de 2026 do PS Blog: os vencedores",
-      "source": "PlayStation.Blog Brasil",
-      "url": "https://blog.br.playstation.com/2026/12/18/jogo-do-ano-de-2026-do-ps-blog-os-vencedores/",
-      "publishedAt": "2026-12-18T13:41:50Z",
-      "preview": {
-        "file": "98567ce7421dfbba23d48dae.jpg",
         "source": "og"
       }
     },

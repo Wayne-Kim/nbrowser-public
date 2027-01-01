@@ -1,17 +1,61 @@
 {
   "version": 1,
   "language": "uk",
-  "updatedAt": "2027-01-01T12:55:08Z",
-  "checkedAt": "2027-01-01T12:55:08Z",
+  "updatedAt": "2027-01-01T22:21:04Z",
+  "checkedAt": "2027-01-01T22:21:04Z",
   "items": [
     {
-      "topic": "culture",
-      "title": "Віртуальні мандри: на Прикарпатті створили інтерактивну мапу «Сильвети Покуття»",
+      "topic": "sports",
+      "title": "Кубок світу з біатлону: оголосили склад команди України на естафеті четвертого етапу",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4200955-virtualni-mandri-na-prikarpatti-stvorili-interaktivnu-mapu-silveti-pokutta.html",
-      "publishedAt": "2027-01-01T12:17:34Z",
+      "url": "https://www.ukrinform.ua/rubric-sports/4201047-kubok-svitu-z-biatlonu-ogolosili-sklad-komandi-ukraini-na-estafeti-cetvertogo-etapu.html",
+      "publishedAt": "2027-01-01T20:12:00Z",
       "preview": {
-        "file": "ea74255c466c41df770712f6.jpg",
+        "file": "aa264caafa7120b957267af6.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "У списку міжнародних арбітрів ФІФА на 2027 рік - 26 українців",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4201031-u-spisku-miznarodnih-arbitriv-fifa-na-2027-rik-26-ukrainciv.html",
+      "publishedAt": "2027-01-01T17:36:30Z",
+      "preview": {
+        "file": "e9e7f23170f56970fa2447cd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Кіно для військових і популяризація кобзарів: асоціація «Дивись українське» провела торік понад 1 300 подій",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4201022-kino-dla-vijskovih-i-popularizacia-kobzariv-asociacia-divis-ukrainske-provela-torik-ponad-1-300-podij.html",
+      "publishedAt": "2027-01-01T16:21:00Z",
+      "preview": {
+        "file": "17a0f84a2be885f292426036.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "У соборі на Тернопільщині виявили унікальне поховання XVII століття із золотими дукатами",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4200974-u-sobori-na-ternopilsini-viavili-unikalne-pohovanna-xvii-stolitta-iz-zolotimi-dukatami.html",
+      "publishedAt": "2027-01-01T14:55:00Z",
+      "preview": {
+        "file": "32eff8d712eb777a50538085.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Померла артистка Національної оперети Валентина Донченко-Бутковська",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-culture/4200981-pomerla-artistka-nacionalnoi-opereti-valentina-doncenkobutkovska.html",
+      "publishedAt": "2027-01-01T13:48:57Z",
+      "preview": {
+        "file": "4c93f89fc02920ee551bd4e9.jpg",
         "source": "og"
       }
     },
@@ -23,50 +67,6 @@
       "publishedAt": "2027-01-01T12:08:22Z",
       "preview": {
         "file": "df694810fbc9b16ef56ac2f4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Українці виграли за рік 31 одиночний титул World Tennis Tour",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4200932-ukrainci-vigrali-za-rik-31-odinocnij-titul-world-tennis-tour.html",
-      "publishedAt": "2027-01-01T11:21:00Z",
-      "preview": {
-        "file": "a0c511caa339166dd91fea32.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ФК «Карпати» подовжив контракт із капітаном команди Бабоглом",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4200921-fk-karpati-podovziv-kontrakt-iz-kapitanom-komandi-baboglom.html",
-      "publishedAt": "2027-01-01T10:58:00Z",
-      "preview": {
-        "file": "a232897887663d0964d1b87a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Василь Ільчишин, директор Кременецько-Почаївського історико-архітектурного заповідника",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4200620-vasil-ilcisin-direktor-kremeneckopocaivskogo-istorikoarhitekturnogo-zapovidnika.html",
-      "publishedAt": "2027-01-01T10:00:00Z",
-      "preview": {
-        "file": "dc59f7f2c7bc95d1309c7159.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Мінкульт та МЗС підтримують рішення не транслювати концерт Віденської філармонії за участю диригента з РФ",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-culture/4200751-minkult-ta-mzs-pidtrimuut-risenna-ne-transluvati-koncert-videnskoi-filarmonii-za-ucastu-dirigenta-z-rf.html",
-      "publishedAt": "2026-12-31T15:56:00Z",
-      "preview": {
-        "file": "5f128f223c7947ff99e394ca.jpg",
         "source": "og"
       }
     },
