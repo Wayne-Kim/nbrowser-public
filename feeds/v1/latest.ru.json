@@ -1,39 +1,61 @@
 {
   "version": 1,
   "language": "ru",
-  "updatedAt": "2027-01-01T22:18:57Z",
-  "checkedAt": "2027-01-01T22:18:57Z",
+  "updatedAt": "2027-01-02T11:33:59Z",
+  "checkedAt": "2027-01-02T11:33:59Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Китайская Gotion High-Tech, работающая над твердотельными батареями с плотностью более 400 Вт·ч/кг, поставит Leapmotor литиевые аккумуляторы на 100 ГВт·ч",
+      "title": "У производителей ПК существенно выросли запасы модулей ОЗУ на складах из-за низкого спроса",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2027/01/02/kitaiskaia-gotion-high-tech-rabotaiushhaia-nad-tverdotelnymi-batareiami-s-plotnostiu-bolee-400-vtckg-postavit-leapmotor-litievye-akkumuliatory-na-100-gvtc.html",
-      "publishedAt": "2027-01-01T22:14:00Z",
+      "url": "https://www.ixbt.com/news/2027/01/02/u-proizvoditelei-pk-sushhestvenno-vyrosli-zapasy-modulei-ozu-na-skladax-iz-za-nizkogo-sprosa.html",
+      "publishedAt": "2027-01-02T11:24:00Z",
       "preview": {
-        "file": "270817990b0718ba31ce97d1.jpg",
+        "file": "8e2608a3197075219b8d3cac.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Французский оператор подтвердил всю линейку Galaxy S27",
+      "title": "Nvidia и Google держат почти весь рынок ИИ-чипов, согласно свежей статистике",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2027/01/02/francuzskii-operator-podtverdil-vsiu-lineiku-galaxy-s27.html",
-      "publishedAt": "2027-01-01T22:06:00Z",
+      "url": "https://www.ixbt.com/news/2027/01/02/nvidia-i-google-derzat-pocti-ves-rynok-ii-cipov-soglasno-svezei-statistike.html",
+      "publishedAt": "2027-01-02T11:15:00Z",
       "preview": {
-        "file": "7c44147405f83fed25866142.jpg",
+        "file": "093834b293cbdd2774b5847b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Авторы Warhammer 40,000: Dawn of War 4 рассказали, какие функции в работе, какие — на рассмотрении",
+      "source": "Игромания",
+      "url": "https://www.igromania.ru/news/171127/avtoryi-warhammer-40000-dawn-of-war-4-rasskazali-kakie-funktsii-v-rabote-kakie-na-rassmotrenii/",
+      "publishedAt": "2027-01-02T11:08:00Z",
+      "preview": {
+        "file": "5149c1ad1b50e1de0f0dfd5a.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Одновременная зарядка 46 аккумуляторов: Aukey собрала $330 000 на необычную зарядную станцию",
+      "title": "Китайский Верховный суд постановил, что искусственный интеллект не может быть изобретателем патента",
       "source": "iXBT",
-      "url": "https://www.ixbt.com/news/2027/01/02/odnovremennaia-zariadka-46-akkumuliatorov-aukey-sobrala-330-000-na-neobycnuiu-zariadnuiu-stanciiu.html",
-      "publishedAt": "2027-01-01T21:38:00Z",
+      "url": "https://www.ixbt.com/news/2027/01/02/kitaiskii-verxovnyi-sud-postanovil-cto-iskusstvennyi-intellekt-ne-mozet-byt-izobretatelem-patenta.html",
+      "publishedAt": "2027-01-02T11:04:00Z",
       "preview": {
-        "file": "288829741db508b269fb9eea.jpg",
+        "file": "774c8a8754af76065152c736.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "«Игровая индустрия способствует развитию ИИ» — считает Аша Шарма",
+      "source": "StopGame",
+      "url": "https://stopgame.ru/newsdata/74041/igrovaya_industriya_sposobstvuet_razvitiyu_ii_schitaet_asha_sharma",
+      "publishedAt": "2027-01-02T10:13:22Z",
+      "preview": {
+        "file": "77e9ffefdd9d7e5ede71e343.jpg",
         "source": "og"
       }
     },
@@ -45,28 +67,6 @@
       "publishedAt": "2027-01-01T12:28:10Z",
       "preview": {
         "file": "744b0e77726f5e451d993033.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Skyblivion выйдет 20 марта — смотрим новый видеодневник",
-      "source": "StopGame",
-      "url": "https://stopgame.ru/newsdata/74039/skyblivion_vyydet_20_marta_smotrim_novyy_videodnevnik",
-      "publishedAt": "2027-01-01T03:32:11Z",
-      "preview": {
-        "file": "31120c041e2cae6e2a096d5f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "С Новым Годом!",
-      "source": "Игромания",
-      "url": "https://www.igromania.ru/news/171117/s-novyim-godom/",
-      "publishedAt": "2026-12-31T20:18:00Z",
-      "preview": {
-        "file": "e348e7d70f208665c3ef13cb.jpg",
         "source": "og"
       }
     },

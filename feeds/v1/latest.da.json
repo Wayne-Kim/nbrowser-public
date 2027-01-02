@@ -1,29 +1,74 @@
 {
   "version": 1,
   "language": "da",
-  "updatedAt": "2027-01-01T22:19:37Z",
-  "checkedAt": "2027-01-01T22:19:37Z",
+  "updatedAt": "2027-01-02T11:34:44Z",
+  "checkedAt": "2027-01-02T11:34:44Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Formstærke Leeds fortsætter optur i 2027",
+      "title": "Rune og Tauson får perfekt start på 2027",
       "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold",
-      "publishedAt": "2027-01-01T22:14:00Z"
+      "url": "https://www.dr.dk/sporten/tennis/reels/rune-og-tauson-faar-perfekt-start-paa-2027",
+      "publishedAt": "2027-01-02T11:17:15Z",
+      "preview": {
+        "file": "3f1d09ba6458be23441dfaba.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "sports",
-      "title": "Manchester United kalder dansker hjem",
+      "title": "Dommerbrøler i 11-årigs VM-finale kaldes en kæmpe skandale",
       "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13136792",
-      "publishedAt": "2027-01-01T19:35:00Z"
+      "url": "https://www.dr.dk/sporten/skak/dommerbroeler-i-11-aarigs-vm-finale-kaldes-en-kaempe-skandale",
+      "publishedAt": "2027-01-02T11:13:00Z",
+      "preview": {
+        "file": "7df807fb58e74ab90fb7c22c.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "sports",
-      "title": "Brasilianer dør efter træningsuheld i december",
+      "title": "Møllgaard bliver cheftræner i Holstebro",
       "source": "DR",
-      "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13135941",
-      "publishedAt": "2027-01-01T17:16:00Z"
+      "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold",
+      "publishedAt": "2027-01-02T09:17:00Z",
+      "preview": {
+        "file": "11ba3f33592bdb2c07e05884.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Forskere opfinder spiseligt batteri – formet som nudler",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/teknologi/forskere-opfinder-spiseligt-batteri-formet-som-nudler/",
+      "publishedAt": "2027-01-02T07:45:00Z",
+      "preview": {
+        "file": "15e3590eb4e36ff2337f5d77.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Falske jobsamtaler med nordkoreanske hackere hærger virksomheder: Sådan gik min jobsamtale med Lazarus-gruppen",
+      "source": "Version2",
+      "url": "https://www.version2.dk/artikel/falske-jobsamtaler-med-nordkoreanske-hackere-haerger-virksomheder-saadan-gik-min-jobsamtale-med-0",
+      "publishedAt": "2027-01-02T07:00:00Z",
+      "preview": {
+        "file": "295ccf75f341fef37cfc3344.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Hvorfor opsøger nogle kvinder mænd, der sidder i fængsel for alvorlige forbrydelser?",
+      "source": "Videnskab.dk",
+      "url": "https://videnskab.dk/kultur-samfund/hvorfor-opsoeger-nogle-kvinder-maend-der-sidder-i-faengsel-for-alvorlige-forbrydelser/",
+      "publishedAt": "2027-01-02T03:30:00Z",
+      "preview": {
+        "file": "b3751841fad2791c6a087885.jpg",
+        "source": "og"
+      }
     },
     {
       "topic": "culture",
@@ -44,17 +89,6 @@
       "publishedAt": "2027-01-01T13:37:00Z",
       "preview": {
         "file": "ab45af4c68271e3933881f4a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "»Spektakulært« fund i Egypten: 3.200 år gammelt gravkammer knyttes til Ramses II’s familie",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/kultur-samfund/arkaeologer-i-egypten-har-udgravet-en-3-200-aar-gammel-gravskakt-og-tre-sarkofager-fra-ramses-iis-familie/",
-      "publishedAt": "2027-01-01T08:56:00Z",
-      "preview": {
-        "file": "d445255fb34d1b79de58bb7c.jpg",
         "source": "og"
       }
     },
@@ -81,17 +115,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "Kig op i januar: Se en død komet – og en levende",
-      "source": "Videnskab.dk",
-      "url": "https://videnskab.dk/rummet/kig-op-i-januar-se-baade-en-doed-og-en-levende-komet/",
-      "publishedAt": "2027-01-01T03:25:00Z",
-      "preview": {
-        "file": "f870923424af8a82c080b1da.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Blogindlæg: Det er (mere) kompliceret",
       "source": "Version2",
@@ -110,17 +133,6 @@
       "publishedAt": "2026-12-30T15:00:00Z",
       "preview": {
         "file": "0e90197070b1564ea29412b0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Banedanmarks russiske it-affære arbejdede for Putins missilchef",
-      "source": "Version2",
-      "url": "https://www.version2.dk/artikel/banedanmarks-russiske-it-affaere-arbejdede-putins-missilchef-0",
-      "publishedAt": "2026-12-30T13:00:00Z",
-      "preview": {
-        "file": "3d1639a2a430de854ca9e7da.jpg",
         "source": "og"
       }
     },

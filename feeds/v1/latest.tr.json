@@ -1,39 +1,61 @@
 {
   "version": 1,
   "language": "tr",
-  "updatedAt": "2027-01-01T22:19:02Z",
-  "checkedAt": "2027-01-01T22:19:02Z",
+  "updatedAt": "2027-01-02T11:34:06Z",
+  "checkedAt": "2027-01-02T11:34:06Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Avocation yeni yıl hedefleri için 50’den fazla alışkanlık öneriyor",
+      "title": "Goodreads ve 1000Kitap’taki kitapları iPhone’da Kitaplık’a taşımak kolaylaştı",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/avocation-aliskanlik-onerileri/",
-      "publishedAt": "2027-01-01T20:55:00Z",
+      "url": "https://www.teknoblog.com/kitaplik-goodreads-1000kitap-aktarma/",
+      "publishedAt": "2027-01-02T11:22:00Z",
       "preview": {
-        "file": "1dad9ad22c2a331d85476d5e.jpg",
+        "file": "ea65268b547e87d8ed461ae1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Print Fast iPhone’a gelen sipariş mesajını fişe dönüştürüyor",
+      "title": "Eski ve yeni HomePod mini’yi Mac’te stereo hoparlör olarak kullanmak mümkün oldu",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/print-fast-barkod-etiket/",
-      "publishedAt": "2027-01-01T20:39:00Z",
+      "url": "https://www.teknoblog.com/tutti-mac-homepod-mini-stereo/",
+      "publishedAt": "2027-01-02T11:10:00Z",
       "preview": {
-        "file": "9bfd17065ed77a98bdd8b3ff.jpg",
+        "file": "9de6934a01dd081247a02a00.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Bookdote henüz okumadığınız sayfalarla ilgili mesajları gizliyor",
+      "title": "Skorer imza atan futbolcularla transfer söylentilerini aynı ekrana taşıdı",
       "source": "Teknoblog",
-      "url": "https://www.teknoblog.com/bookdote-kitap-kulubu-sohbet/",
-      "publishedAt": "2027-01-01T20:21:00Z",
+      "url": "https://www.teknoblog.com/skorer-transferler-nokta-atisi/",
+      "publishedAt": "2027-01-02T10:55:00Z",
       "preview": {
-        "file": "c3e99a567d9db8a4edc35199.jpg",
+        "file": "f8c0b942e0a6f27f7e7bcc95.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Halk kütüphanelerinde kitap sayısı 27,6 milyona, üye sayısı 7,5 milyona ulaştı",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/halk-kutuphanelerinde-kitap-sayisi-276-milyona-uye-sayisi-75-milyona-ulasti-968931.html",
+      "publishedAt": "2027-01-02T09:19:00Z",
+      "preview": {
+        "file": "e1db536009a1df7afebc8103.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Bilişim sektörü 2027'de çift haneli büyüme hedefliyor",
+      "source": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/bilim-teknoloji/bilisim-sektoru-2027de-cift-haneli-buyume-hedefliyor-968918.html",
+      "publishedAt": "2027-01-02T08:35:00Z",
+      "preview": {
+        "file": "8f774516c93f0ec4f18158ad.jpg",
         "source": "og"
       }
     },
@@ -89,28 +111,6 @@
       "publishedAt": "2026-12-31T00:57:00Z",
       "preview": {
         "file": "308c6367180dd66e9e2d9881.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "2026 yılının kelimesi gerçeklik oldu",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/kultur-sanat/2026-yilinin-kelimesi-gerceklik-oldu-968454.html",
-      "publishedAt": "2026-12-30T11:00:00Z",
-      "preview": {
-        "file": "718794dd1b4c4532d001f1fd.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Öğrencilerinin geliştirdiği roket ilk denemede 300 metreye ulaştı",
-      "source": "TRT Haber",
-      "url": "https://www.trthaber.com/haber/bilim-teknoloji/ogrencilerinin-gelistirdigi-roket-ilk-denemede-300-metreye-ulasti-968438.html",
-      "publishedAt": "2026-12-30T09:40:00Z",
-      "preview": {
-        "file": "6e8d3d19bbe24923f70c2a5e.jpg",
         "source": "og"
       }
     },

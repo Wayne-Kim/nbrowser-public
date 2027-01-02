@@ -1,72 +1,83 @@
 {
   "version": 1,
   "language": "it",
-  "updatedAt": "2027-01-01T22:18:42Z",
-  "checkedAt": "2027-01-01T22:18:42Z",
+  "updatedAt": "2027-01-02T11:33:49Z",
+  "checkedAt": "2027-01-02T11:33:49Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Simone Inzaghi torna dopo l'operazione e vince il big match di Saudi Pro League",
+      "topic": "technology",
+      "title": "Netblocks, in Iran autorità disattivano le ultime reti Internet ancora attive",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/simone-inzaghi-torna-dopo-loperazione-e-vince-il-big-match-di-saudi-pro_cbf2b73b-7228-433d-82f9-a4296a86623a.html",
-      "publishedAt": "2027-01-01T20:16:19Z",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/tlc/2027/01/02/netblocks-in-iran-autorita-disattivano-le-ultime-reti-internet-ancora-attive_6a986ab4-14d5-4ec4-8aab-2df298f5562d.html",
+      "publishedAt": "2027-01-02T11:24:29Z",
       "preview": {
-        "file": "5318fe1085d3724e61e84f3e.jpg",
+        "file": "83573b865168b942ac549499.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Altra tragedia nel calcio, muore a 24 anni il brasiliano Sales",
+      "title": "Serie A: Cagliari-Genoa - DIRETTA",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/01/altra-tragedia-nel-calcio-muore-a-24-anni-il-brasiliano-sales_ea857e3d-cc6a-421e-8261-5034d5f043e4.html",
-      "publishedAt": "2027-01-01T20:16:07Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/02/serie-a-cagliari-genoa-diretta_80f3e866-43c9-4ce0-aad4-bcdf76803503.html",
+      "publishedAt": "2027-01-02T11:14:10Z",
       "preview": {
-        "file": "1a2125707bc764ba66fefa3b.jpg",
+        "file": "36e14dd91cea4750e42647d3.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Pianista senza fissa dimora all'Opera di Roma, 'vorrei incontrare il Papa'",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/musica/2027/01/02/pianista-senza-fissa-dimora-allopera-di-roma-vorrei-incontrare-il-papa_86b0bb68-b48a-4954-898f-4d0edca5dace.html",
+      "publishedAt": "2027-01-02T11:10:42Z",
+      "preview": {
+        "file": "bc8f94110e0b1eaa06027d51.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Ottanta e novant'anni nel 2027, ancora sul palco ma già nel mito",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/cultura/libri/2027/01/02/ottanta-e-novantanni-nel-2027-ancora-sul-palco-ma-gia-nel-mito_91958428-4fa3-4141-a5ec-2fd1d5eaa4f5.html",
+      "publishedAt": "2027-01-02T11:02:23Z",
+      "preview": {
+        "file": "7cfadbdfa9234785f86fb7f2.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Endrick ko cambia i piani del Milan, il Real chiama Mastantuono",
+      "title": "La Danimarca batte 3-0 l'Italia in United Cup, ko Cobolli e Cocciaretto",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/sport/2027/01/01/endrick-ko-cambia-i-piani-del-milan-il-real-chiama-mastantuono_764dc0b0-6600-40f7-bc74-1bd76b4b9abe.html",
-      "publishedAt": "2027-01-01T20:15:17Z",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/2027/01/02/danimarca-batte-italia-in-united-cup-ko-sia-cobolli-sia-cocciaretto_1f306ef9-aa4d-4a9d-aff6-75672c6b96db.html",
+      "publishedAt": "2027-01-02T10:52:35Z",
       "preview": {
-        "file": "fd4bfe8a65c674bc9841c013.jpg",
+        "file": "94e3523b79ce78bfef4a2168.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Torino: Zapata non recupera, è out per il Venezia",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/02/torino-zapata-non-recupera-e-out-per-il-venezia_6b7db9c1-b555-48cd-8145-c1223d2e33af.html",
+      "publishedAt": "2027-01-02T10:32:45Z",
+      "preview": {
+        "file": "faa6d74fd1a7568673460d88.jpg",
         "source": "og"
       }
     },
     {
       "topic": "culture",
-      "title": "Floris, 'benvenuti al nuovo tg di La7, raffronteremo le parole ai fatti'",
+      "title": "Alessandro Borghese 4 Ristoranti, primo episodio itinerante lungo l'autostrada A7",
       "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2027/01/01/floris-benvenuti-al-nuovo-tg-di-la7-raffronteremo-le-parole-ai-fatti_bf1e8ac9-ff30-4803-a298-7250c164cce6.html",
-      "publishedAt": "2027-01-01T20:06:14Z",
+      "url": "https://www.ansa.it/sito/notizie/cultura/tv/2027/01/02/alessandro-borghese-4-ristoranti-primo-episodio-itinerante-lungo-lautostrada-a7_9ba8f7fc-b6fe-460c-a0f4-4f957edeb995.html",
+      "publishedAt": "2027-01-02T10:27:04Z",
       "preview": {
-        "file": "4ab22c3c3f97b716347ec36c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Addio a Damásio, il neuroscienziato che riconciliò ragione ed emozioni",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2027/01/01/addio-a-damasio-il-neuroscienziato-che-riconcilio-ragione-ed-emozioni_d91ddf27-0398-4605-b9f9-84b465eeeb37.html",
-      "publishedAt": "2027-01-01T20:03:50Z",
-      "preview": {
-        "file": "e1c83393ce540f487a9919ea.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Morto Andrea Messuti, uno dei registi del day time di Amici",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/cultura/2026/12/31/morto-andrea-messuti-uno-dei-registi-del-day-time-di-amici_74d16920-d32c-48fc-bcd4-920ef9d60ede.html",
-      "publishedAt": "2027-01-01T19:24:55Z",
-      "preview": {
-        "file": "5f3158f6da3f3661626a47a7.jpg",
+        "file": "ed3e4b59e49048635677b6a7.jpg",
         "source": "og"
       }
     },
@@ -75,9 +86,53 @@
       "title": "Agenti IA: il 2027 banco di prova, tra i temi aperti il conflitto di interessi",
       "source": "ANSA",
       "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2027/01/01/agenti-ia-il-2027-banco-di-prova-tra-temi-aperti-il-conflitto-di-interessi_7c7ed165-d35d-4a5d-a896-e2ce75efdd85.html",
-      "publishedAt": "2027-01-01T16:29:23Z",
+      "publishedAt": "2027-01-02T09:57:30Z",
       "preview": {
         "file": "14d67f80b21ba8cb2145cc50.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "In 12 mesi 9mila attacchi hacker a infrastrutture in Italia,50mila alert",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2027/01/02/in-12-mesi-9mila-attacchi-hacker-a-infrastrutture-in-italia50mila-alert_aefdc8a3-c45a-44c1-b6bf-e185b4be5895.html",
+      "publishedAt": "2027-01-02T09:54:35Z",
+      "preview": {
+        "file": "48e076707001e8b3bd645d73.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Quando ci si presenta le parole contano più di quanto si creda",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2027/01/02/quando-ci-si-presenta-le-parole-contano-piu-di-quanto-si-creda_a5b762c1-e3de-4740-86f1-b7ab30ef9c82.html",
+      "publishedAt": "2027-01-02T09:17:11Z",
+      "preview": {
+        "file": "07a6334c864b19c072ab8992.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "I buoni propositi di inizio anno funzionano più di quanto si pensi",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/ragazzi/news/2027/01/02/i-buoni-propositi-di-inizio-anno-funzionano-piu-di-quanto-si-pensi_957225da-61b9-473e-b8af-17dc14593a9e.html",
+      "publishedAt": "2027-01-02T08:58:49Z",
+      "preview": {
+        "file": "fcabbba552d21ec968b8346e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "La Luna e la prima stazione spaziale privata nello spazio del 2027 VIDEO",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2027/01/02/la-luna-e-la-prima-stazione-spaziale-privata-nello-spazio-del-2027_d213c07c-b589-4fc5-80cb-d6704de4d8ab.html",
+      "publishedAt": "2027-01-02T08:54:44Z",
+      "preview": {
+        "file": "06ff306404d8371dc2135036.jpg",
         "source": "og"
       }
     },
@@ -89,61 +144,6 @@
       "publishedAt": "2027-01-01T16:05:00Z",
       "preview": {
         "file": "028c9f114c15ff21dad5f830.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Entra in vigore la legge di New York sulla sicurezza dell'IA",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2027/01/01/entra-in-vigore-la-legge-di-new-york-sulla-sicurezza-dellia_0c525560-fba0-4968-bdde-60ea1c476a60.html",
-      "publishedAt": "2027-01-01T14:38:09Z",
-      "preview": {
-        "file": "992f170c177c64d55c8e41a8.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "WhatsApp si aggiorna per festeggiare il 2027 con animazioni dedicate al nuovo anno",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/31/whatsapp-si-aggiorna-per-festeggiare-il-2027-con-animazioni-dedicate-al-nuovo-anno_f6c46c55-8f93-421d-bc07-a9bed51ff965.html",
-      "publishedAt": "2026-12-31T13:38:31Z",
-      "preview": {
-        "file": "baaa3c17ee1b6867dfcdbae4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Al via il caricamento del propellente sulla navetta spaziale Starliner",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/31/al-via-il-caricamento-del-propellente-sulla-navetta-spaziale-starliner_ccfd97c4-96e2-4905-b084-e390a9645128.html",
-      "publishedAt": "2026-12-31T11:34:27Z",
-      "preview": {
-        "file": "0e368bbbb54836aa6556a58f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Trasportato ai confini del mondo quantistico il più grande oggetto di sempre",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/31/trasportato-ai-confini-del-mondo-quantistico-il-piu-grande-oggetto-di-sempre_1badc233-fbcf-474e-aee9-7f4895103d08.html",
-      "publishedAt": "2026-12-31T07:10:17Z",
-      "preview": {
-        "file": "1217701884cce08ac459dac1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Così il tumore del seno silenzia il sistema immunitario",
-      "source": "ANSA",
-      "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/30/cosi-il-tumore-al-seno-silenzia-il-sistema-immunitario-_dc5b7a63-0f77-4dc2-a8f7-8e283ee7c61c.html",
-      "publishedAt": "2026-12-31T07:08:35Z",
-      "preview": {
-        "file": "8a1ab5a99ff52b4f21b4e3b9.jpg",
         "source": "og"
       }
     },

@@ -1,40 +1,47 @@
 {
   "version": 1,
   "language": "zh-Hans",
-  "updatedAt": "2027-01-01T22:18:27Z",
-  "checkedAt": "2027-01-01T22:18:27Z",
+  "updatedAt": "2027-01-02T11:33:31Z",
+  "checkedAt": "2027-01-02T11:33:31Z",
   "items": [
     {
       "topic": "technology",
-      "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
+      "title": "我国首次开放动态标志申请，新商标法施行首日受理 35 件",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/050/845.htm",
-      "publishedAt": "2027-01-01T15:44:37Z",
+      "url": "https://www.ithome.com/1/050/987.htm",
+      "publishedAt": "2027-01-02T11:25:16Z"
+    },
+    {
+      "topic": "technology",
+      "title": "两年抱仨：OpenAI CEO 奥尔特曼与丈夫迎来第三个孩子，晒出一家五口合照",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/050/986.htm",
+      "publishedAt": "2027-01-02T11:22:09Z",
       "preview": {
-        "file": "794ca214eb0a6c5d563dd878.jpg",
+        "file": "a56c1da54ec35a3d0bd152b6.jpg",
         "source": "article"
       }
     },
     {
       "topic": "technology",
-      "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
+      "title": "无限套娃：玩家成功在《GTA 6》里玩上《GTA 6》，用的是杰森家的电视",
       "source": "IT之家",
-      "url": "https://www.ithome.com/1/050/843.htm",
-      "publishedAt": "2027-01-01T15:34:59Z",
+      "url": "https://www.ithome.com/1/050/984.htm",
+      "publishedAt": "2027-01-02T10:49:58Z",
       "preview": {
-        "file": "76cbd5536ac4a36609b58001.jpg",
+        "file": "9c1e724f43ac74883ab44b3d.jpg",
         "source": "article"
       }
     },
     {
-      "topic": "technology",
-      "title": "第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/050/841.htm",
-      "publishedAt": "2027-01-01T15:16:02Z",
+      "topic": "games",
+      "title": "《塞尔达传说》真人电影首支预告解析：林克还是哑巴吗？加侬多夫成队友了？",
+      "source": "IGN 中国",
+      "url": "https://www.ign.com.cn/the-legend-of-zelda-3/64994/sai-er-da-chuan-shuo-zhen-ren-dian-ying-shou-zhi-yu-gao-jie-xi-lin-ke-huan-shi-ya-ba-ma-jia-nong-duo",
+      "publishedAt": "2027-01-01T23:00:23Z",
       "preview": {
-        "file": "42ac0ad812da861d666b11b1.jpg",
-        "source": "article"
+        "file": "de827206086cb96d6ba9fb34.jpg",
+        "source": "og"
       }
     },
     {
@@ -56,17 +63,6 @@
       "publishedAt": "2026-12-31T06:00:21Z",
       "preview": {
         "file": "eb4c4df70a31060309aa5f45.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "未上映版《神奇四侠》的毁灭博士演员呼吁发行该片",
-      "source": "IGN 中国",
-      "url": "https://www.ign.com.cn/fu-chou-zhe-lian-meng-5hui-mie-zhi-ri/65067/wei-shang-ying-ban-shen-qi-si-xia-de-hui-mie-bo-shi-yan-yuan-hu-xu-fa-xing-gai-pian",
-      "publishedAt": "2026-12-31T03:14:47Z",
-      "preview": {
-        "file": "02bed8c632f70760d6e9bf1e.jpg",
         "source": "og"
       }
     },

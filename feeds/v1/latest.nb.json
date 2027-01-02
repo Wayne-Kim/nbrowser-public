@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "nb",
-  "updatedAt": "2027-01-01T22:20:21Z",
-  "checkedAt": "2027-01-01T22:20:21Z",
+  "updatedAt": "2027-01-02T11:35:12Z",
+  "checkedAt": "2027-01-02T11:35:12Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "KI er ikke hyllevare",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/debatt/ki-er-ikke-hyllevare/7196467",
+      "publishedAt": "2027-01-02T06:49:10Z",
+      "preview": {
+        "file": "e37253665d22471d945805c8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "– Begynner å se at folk ikke har råd til smarttelefoner lenger",
+      "source": "Digi.no",
+      "url": "https://www.digi.no/it-bransjen/brikkene-blir-ikke-billigere-begynner-a-se-at-folk-ikke-har-rad-til-smarttelefoner-lenger/7194779",
+      "publishedAt": "2027-01-02T04:00:00Z",
+      "preview": {
+        "file": "4ab73e19d2073265f84b77c2.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "Slik kan en startup treffe blink med pitchen",
@@ -12,28 +34,6 @@
       "publishedAt": "2027-01-01T14:10:00Z",
       "preview": {
         "file": "932363b64cf96e3a0fbf37d7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Rekorddyrt å forsikre seg mot mislighold hos KI-selskapene",
-      "source": "Digi.no",
-      "url": "https://www.digi.no/kunstig-intelligens/rekorddyrt-a-forsikre-seg-mot-mislighold-hos-ki-selskapene/7198600",
-      "publishedAt": "2027-01-01T04:00:00Z",
-      "preview": {
-        "file": "7e5fa0c34566c7e18d785d0e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Voksne barn er de digitale velferds-tjenestenes helpdesk",
-      "source": "Digi.no",
-      "url": "https://www.digi.no/digitalisering-og-offentlig-it/voksne-barn-er-brukerstotte-for-foreldrene/7196872",
-      "publishedAt": "2026-12-31T13:30:00Z",
-      "preview": {
-        "file": "ce6796573e44006e1386deda.jpg",
         "source": "og"
       }
     },

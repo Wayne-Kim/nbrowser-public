@@ -1,9 +1,31 @@
 {
   "version": 1,
   "language": "pa",
-  "updatedAt": "2027-01-01T22:20:30Z",
-  "checkedAt": "2027-01-01T22:20:30Z",
+  "updatedAt": "2027-01-02T11:35:20Z",
+  "checkedAt": "2027-01-02T11:35:20Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "ਚਾਰ ਦਿਨ ਦੇ ਅੰਦਰ ਦੂਜੀ ਮੌਤ ਨਾਲ ਦਹਿਲਿਆ ਖੇਡ ਜਗਤ, 24 ਸਾਲ ਦੇ ਖਿਡਾਰੀ ਦੀ ਹੋਈ ਮੌਤ; ਪਸਰਿਆ ਮਾਤਮ",
+      "source": "ਏਬੀਪੀ ਸਾਂਝਾ",
+      "url": "https://punjabi.abplive.com/sports/cricket/two-brazil-football-players-dies-under-four-days-24-years-old-arthur-sales-diogenes-vinicius-885061",
+      "publishedAt": "2027-01-02T07:44:17Z",
+      "preview": {
+        "file": "886d94e7701dc5b738f16b15.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Upcoming Smartphones: ਜਨਵਰੀ 2027 ਦੇ ਪਹਿਲੇ ਹਫਤੇ ਕਿਹੜੇ ਨਵੇਂ ਫੋਨ ਹੋਣਗੇ ਲਾਂਚ? ਦੇਖ ਲਓ ਪੂਰੀ ਲਿਸਟ",
+      "source": "ਏਬੀਪੀ ਸਾਂਝਾ",
+      "url": "https://punjabi.abplive.com/technology/smartphones-launching-in-india-january-2027-first-week-honor-vivo-redmi-iqoo-oppo-xiaomi-885055",
+      "publishedAt": "2027-01-02T06:07:27Z",
+      "preview": {
+        "file": "4833646a0a41682729385fb3.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "WhatsApp ਯੂਜ਼ਰਾਂ ਨੂੰ ਆਵੇਗਾ ਨਵਾਂ ਨੋਟੀਫਿਕੇਸ਼ਨ! ਨਜ਼ਰਅੰਦਾਜ਼ ਕੀਤਾ ਤਾਂ ਬੰਦ ਹੋ ਸਕਦਾ ਹੈ ਅਕਾਊਂਟ",
@@ -27,17 +49,6 @@
       }
     },
     {
-      "topic": "technology",
-      "title": "WhatsApp New Rules : ਨਵੇਂ ਸਾਲ 'ਤੇ WhatsApp ਯੂਜ਼ਰਾਂ ਲਈ ਵੱਡਾ ਬਦਲਾਅ ! ਇਨ੍ਹਾਂ ਖਾਤਿਆਂ 'ਤੇ ਲੱਗ ਸਕਦੀ ਹੈ ਪਾਬੰਦੀ",
-      "source": "ਏਬੀਪੀ ਸਾਂਝਾ",
-      "url": "https://punjabi.abplive.com/technology/whatsapp-business-otp-rules-change-from-january-1-2027-who-will-be-affected-885001",
-      "publishedAt": "2026-12-31T14:49:35Z",
-      "preview": {
-        "file": "8351c132fe5fda090491aaaf.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "sports",
       "title": "ਟੀਮ ਇੰਡੀਆ ਦਾ ਜਨਵਰੀ 2027 ਦਾ ਪੂਰਾ ਸ਼ਡਿਊਲ, ਨੋਟ ਕਰ ਲਓ ਸਾਰੇ ਮੈਚਾਂ ਦੀ ਤਰੀਕ",
       "source": "ਏਬੀਪੀ ਸਾਂਝਾ",
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-29T05:29:05Z",
       "preview": {
         "file": "bbd3d87313391e5f98048193.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "ਕ੍ਰਿਕਟ ਜਗਤ 'ਚ ਮੱਚੀ ਹਲਚਲ, ਟੀਮ ਦੇ ਸਾਬਕਾ ਕਪਤਾਨ ਅਤੇ ਪਿਤਾ ਨੂੰ ਲਿਆ ਹਿਰਾਸਤ 'ਚ; ਜਾਣੋ ਪੂਰਾ ਮਾਮਲਾ",
-      "source": "ਏਬੀਪੀ ਸਾਂਝਾ",
-      "url": "https://punjabi.abplive.com/sports/cricket/bangladesh-former-captain-and-his-father-arrest-884849",
-      "publishedAt": "2026-12-29T02:15:42Z",
-      "preview": {
-        "file": "280e490d869b1fa390e8ee6b.jpg",
         "source": "og"
       }
     },

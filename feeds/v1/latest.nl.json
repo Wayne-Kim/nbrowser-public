@@ -1,9 +1,64 @@
 {
   "version": 1,
   "language": "nl",
-  "updatedAt": "2027-01-01T22:20:24Z",
-  "checkedAt": "2027-01-01T22:20:24Z",
+  "updatedAt": "2027-01-02T11:35:14Z",
+  "checkedAt": "2027-01-02T11:35:14Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Vergeet Gmail: deze app lost grote frustraties op",
+      "source": "WANT",
+      "url": "https://www.want.nl/vergeet-gmail-app-lost-frustaties-op/",
+      "publishedAt": "2027-01-02T11:04:04Z",
+      "preview": {
+        "file": "baafe7aede1855fdc8d5865e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Gratis Samsung-app maakt je foto’s veel beter",
+      "source": "WANT",
+      "url": "https://www.want.nl/gratis-samsung-app-fotos-beter/",
+      "publishedAt": "2027-01-02T10:37:10Z",
+      "preview": {
+        "file": "4c0b92a653cd1ab076644e6f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "28 doorbraken van 2026 waarin AI een hoofdrol speelde",
+      "source": "Scientias",
+      "url": "https://scientias.nl/28-doorbraken-van-2026-waarin-ai-een-hoofdrol-speelde/",
+      "publishedAt": "2027-01-02T10:01:06Z",
+      "preview": {
+        "file": "ea9a7d79d2532f9c4f84b98f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Nierstenen en verkalkte hartkleppen hebben verrassend veel gemeen",
+      "source": "Scientias",
+      "url": "https://scientias.nl/nierstenen-en-verkalkte-hartkleppen-hebben-verrassend-veel-gemeen/",
+      "publishedAt": "2027-01-02T08:00:51Z",
+      "preview": {
+        "file": "651e4626ec0c755ee407b6cd.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Terug in het dagelijkse ritme: met dit weekmenu staat het eten zo op tafel",
+      "source": "Foodies",
+      "url": "https://www.foodiesmagazine.nl/trends/weekmenu-lekker-snel/",
+      "publishedAt": "2027-01-02T07:00:00Z",
+      "preview": {
+        "file": "5dfb0000b55c0d2827d12317.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "science",
       "title": "De oorsprong van walrusslagtanden ligt mogelijk in een bijzondere tandstructuur",
@@ -27,50 +82,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "Waar de ganzen gaan gaat de griep: model voorspelt per maand waar de vogelgriep toeslaat",
-      "source": "Scientias",
-      "url": "https://scientias.nl/waar-de-ganzen-gaan-gaat-de-griep-model-voorspelt-per-maand-waar-de-vogelgriep-toeslaat/",
-      "publishedAt": "2027-01-01T14:00:23Z",
-      "preview": {
-        "file": "2d1207a6c8371b34ae534131.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Zet je nieuwe smart-tv nooit op deze plaats neer",
-      "source": "WANT",
-      "url": "https://www.want.nl/smart-tv-nooit-deze-plaats/",
-      "publishedAt": "2027-01-01T13:05:00Z",
-      "preview": {
-        "file": "3d9a9c7c918aaf5e2a33681e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Is depressie een ziekte van het hele lichaam?",
-      "source": "Scientias",
-      "url": "https://scientias.nl/is-depressie-een-ziekte-van-het-hele-lichaam/",
-      "publishedAt": "2027-01-01T12:00:37Z",
-      "preview": {
-        "file": "b6743dc34b5933d2cac1c496.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Je iPhone wordt beter met opdrachten: zo maak je de beste",
-      "source": "WANT",
-      "url": "https://www.want.nl/iphone-beter-snelkoppelingen/",
-      "publishedAt": "2027-01-01T10:54:00Z",
-      "preview": {
-        "file": "3e49830d671490005f220e14.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "food",
       "title": "Oud en nieuw in Berlijn? Kijk uit als je in dit gebakje bijt",
       "source": "Foodies",
@@ -89,17 +100,6 @@
       "publishedAt": "2026-12-30T16:12:42Z",
       "preview": {
         "file": "39f65d44fa009827faf313a6.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Gekonfijte sinaasappelschijven",
-      "source": "Foodies",
-      "url": "https://www.foodiesmagazine.nl/recepten/gekonfijte-sinaasappelschijven/",
-      "publishedAt": "2026-12-30T15:59:44Z",
-      "preview": {
-        "file": "208ead19a8bb29c906f7f4e1.jpg",
         "source": "og"
       }
     },

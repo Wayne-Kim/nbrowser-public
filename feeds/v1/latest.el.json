@@ -1,39 +1,39 @@
 {
   "version": 1,
   "language": "el",
-  "updatedAt": "2027-01-01T22:19:42Z",
-  "checkedAt": "2027-01-01T22:19:42Z",
+  "updatedAt": "2027-01-02T11:34:47Z",
+  "checkedAt": "2027-01-02T11:34:47Z",
   "items": [
     {
       "topic": "technology",
-      "title": "Anthropic: Επί δύο χρόνια το Claude έστελνε τίτλους συνομιλιών και τοποθεσία στη Sift",
+      "title": "Qwen-Image-3.5: Νέο AI μοντέλο διατηρεί αναλλοίωτες λεπτομέρειες σε πάνω από 100 διαδοχικές επεξεργασίες",
       "source": "Techgear",
-      "url": "https://www.techgear.gr/anthropic-epi-dyo-chronia-to-claude-estelne-titloys-synomilion-kai-topothesia-sti-sift-51965",
-      "publishedAt": "2027-01-01T18:36:06Z",
+      "url": "https://www.techgear.gr/qwen-image-3-5-neo-ai-montelo-diatirei-analloiotes-leptomereies-se-pano-apo-100-diadochikes-epexergasies-51968",
+      "publishedAt": "2027-01-02T10:39:00Z",
       "preview": {
-        "file": "63fee5cf434e68d613109b7c.jpg",
+        "file": "1fef246a3a7a623e56685983.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Optimus Gen 3: Τα ανθρωποειδή ρομπότ της Tesla παίζουν ποδόσφαιρο χωρίς τηλεχειρισμό",
+      "title": "Blood: Η νέα γλώσσα προγραμματισμού για δημιουργία εφαρμογών από AI Agents",
       "source": "Techgear",
-      "url": "https://www.techgear.gr/optimus-gen-3-ta-anthropoeidi-rompot-tis-tesla-paizoyn-podosfairo-choris-tilecheirismo-51964",
-      "publishedAt": "2027-01-01T18:18:00Z",
+      "url": "https://www.techgear.gr/blood-i-nea-glossa-programmatismoy-gia-dimioyrgia-efarmogon-apo-ai-agents-51967",
+      "publishedAt": "2027-01-02T05:48:00Z",
       "preview": {
-        "file": "e6054bdff32c61eb739fb1da.jpg",
+        "file": "b7e56d15ba88097648cee0a5.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Κενά ασφαλείας στο iPhone: Ποιες εκδόσεις iOS 27 κινδυνεύουν",
+      "title": "Κρυπτονομίσματα: Φόρος 10% στα κέρδη από 1/1/2027",
       "source": "Techblog",
-      "url": "https://techblog.gr/mobile/kena-asfaleias-sto-iphone-poies-ekdoseis-ios-27-kindynevoun/",
-      "publishedAt": "2027-01-01T17:00:12Z",
+      "url": "https://techblog.gr/internet/kryptonomismata-foros-10-sta-kerdi-apo-1-1-2027/",
+      "publishedAt": "2027-01-02T04:53:19Z",
       "preview": {
-        "file": "24c94fbb21e1a3f192e592cf.jpg",
+        "file": "0b5162266cf2b4d845fc454c.jpg",
         "source": "og"
       }
     },

@@ -1,83 +1,94 @@
 {
   "version": 1,
   "language": "es",
-  "updatedAt": "2027-01-01T22:18:38Z",
-  "checkedAt": "2027-01-01T22:18:38Z",
+  "updatedAt": "2027-01-02T11:33:42Z",
+  "checkedAt": "2027-01-02T11:33:42Z",
   "items": [
     {
       "topic": "technology",
-      "title": "\"Hice la mejor tipografía del mundo\": Vincent Connare creó Comic Sans y décadas después no se arrepiente de nada",
+      "title": "El coche chino que Europa compra, EEUU lo prohíbe por ley hasta 2042",
       "source": "Xataka",
-      "url": "https://www.xataka.com/historia-tecnologica/hice-mejor-tipografia-mundo-vincent-connare-creo-comic-sans-decadas-despues-no-se-arrepiente-nada",
-      "publishedAt": "2027-01-01T20:00:47Z",
+      "url": "https://www.xataka.com/movilidad/coche-chino-que-europa-compra-eeuu-prohibe-ley-2042",
+      "publishedAt": "2027-01-02T11:30:52Z",
       "preview": {
-        "file": "fddafe261578708806c31a50.jpg",
+        "file": "06f34ed680efd0f81fa00004.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "Alemania quiere despedirse del carbón, pero tiene un problema: necesitará hasta 25,3 GW de nuevas centrales de gas",
+      "title": "Reino Unido tiene 22 submarinos nucleares esperando desguace: es el primer país del mundo en desmontarlos pieza a pieza",
       "source": "Xataka",
-      "url": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas",
-      "publishedAt": "2027-01-01T19:00:48Z",
+      "url": "https://www.xataka.com/magnet/reino-unido-tiene-22-submarinos-nucleares-esperando-desguace-asi-ha-empezado-a-desmontar-primero-pieza-a-pieza",
+      "publishedAt": "2027-01-02T11:00:53Z",
       "preview": {
-        "file": "a8cbcf70380ae9eb6ff41f24.jpg",
+        "file": "b5c334b578649f0e9ad209c3.jpg",
         "source": "og"
       }
     },
     {
       "topic": "food",
-      "title": "Qué hacer con las guarniciones que te sobran de Nochevieja: así es el pastel británico ideal para reciclar cualquier verdura",
+      "title": "Pollo con rajas poblanas: receta mexicana para rellenar tortillas o servir con arroz",
       "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/recetas-vegetarianas/que-hacer-guarniciones-que-te-sobran-nochevieja-asi-pastel-britanico-ideal-para-reciclar-cualquier-verdura",
-      "publishedAt": "2027-01-01T19:00:48Z",
+      "url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/pollo-rajas-poblanas-receta-mexicana-para-rellenar-tortillas-servir-arroz",
+      "publishedAt": "2027-01-02T11:00:53Z",
       "preview": {
-        "file": "5218573561f66620496cf245.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Un psiquiatra infantil explica por qué hay que decir \"no\" a los niños: ceder para evitar rabietas genera más problemas de conducta",
-      "source": "Xataka",
-      "url": "https://www.xataka.com/medicina-y-salud/psiquiatra-infantil-explica-que-hay-que-decir-no-a-ninos-ceder-para-evitar-rabietas-genera-problemas-conducta",
-      "publishedAt": "2027-01-01T18:00:49Z",
-      "preview": {
-        "file": "fa7631f501a7d696553ea182.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "El pueblo blanco de Granada a casi 1.500 metros donde en invierno la nieve puede llegar hasta sus calles",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/viajes/pueblo-blanco-granada-a-casi-1-500-metros-donde-invierno-nieve-puede-llegar-sus-calles",
-      "publishedAt": "2027-01-01T18:00:49Z",
-      "preview": {
-        "file": "76d87b01b2a31184f3dad7f4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "Crema ligera de espinacas y escarola: una receta ideal para volver a la calma tras las fiestas",
-      "source": "Directo al Paladar",
-      "url": "https://www.directoalpaladar.com/recetas-de-sopas-y-cremas/crema-ligera-espinacas-escarola-receta-ideal-para-volver-a-calma-fiestas",
-      "publishedAt": "2027-01-01T17:00:47Z",
-      "preview": {
-        "file": "7b8c1a22ccc3374f68f97910.jpg",
+        "file": "c399cb84113f40dbbeb1a274.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "Es uno de los mejores RPG de Star Wars y tuvo un éxito enorme, pero su diseñador aún recuerda uno de los momentos más \"deprimentes\" de KOTOR 2",
+      "title": "Antes del videojuego de Capcom, un artista de Disney imaginó una secuela de Pesadilla antes de Navidad en la que Jack y Sally tenían hijos",
       "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/juegos/star-wars-knights-of-the-old-republic-ii-the-sith-lords/noticias/uno-mejores-rpg-star-wars-tuvo-exito-enorme-su-disenador-recuerda-uno-momentos-deprimentes-kotor-2",
-      "publishedAt": "2027-01-01T17:00:47Z",
+      "url": "https://www.3djuegos.com/retro-gaming/noticias/antes-videojuego-capcom-artista-disney-imagino-secuela-pesadilla-antes-navidad-que-jack-sally-tenian-hijos",
+      "publishedAt": "2027-01-02T10:15:00Z",
       "preview": {
-        "file": "afe85c749a76a606f30013ce.jpg",
+        "file": "688cdb9a8303fe2c3cda693f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Cómo puedes maximizar tu protección ante ataques de IA: las passkeys como solución",
+      "source": "Xataka",
+      "url": "https://www.xataka.com/seguridad/como-puedes-maximizar-tu-proteccion-ataques-ia-passkeys-como-solucion",
+      "publishedAt": "2027-01-02T10:00:51Z",
+      "preview": {
+        "file": "8e4c88ce7bc7bbe3fcdc7ec7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Ni vinagre, ni bicarbonato: solo hay una forma para que la coliflor no se ponga fea y amarilla al cocerla y David de Jorge lo explica",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/curso-de-cocina/vinagre-bicarbonato-solo-hay-forma-coliflor-no-se-ponga-fea-amarilla-al-cocerla-david-jorge-explica-1",
+      "publishedAt": "2027-01-02T10:00:51Z",
+      "preview": {
+        "file": "bb9276e9894ac4000878d1ba.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "Todos conocen el acueducto de Segovia, pero pocos la calzada romana de Madrid con puentes de piedra que llevaba hasta allí",
+      "source": "Directo al Paladar",
+      "url": "https://www.directoalpaladar.com/viajes/todos-conocen-acueducto-segovia-pocos-calzada-romana-madrid-puentes-piedra-que-llevaba-alli",
+      "publishedAt": "2027-01-02T09:00:48Z",
+      "preview": {
+        "file": "817a01165e3e23c1ce6e517f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "En España es imposible crear los videojuegos que se hacen en Polonia. Le hemos pedido a dos desarrolladores que nos expliquen por qué",
+      "source": "3DJuegos",
+      "url": "https://www.3djuegos.com/juegos/denshattack/noticias/espana-imposible-crear-videojuegos-que-se-hacen-polonia-le-hemos-pedido-a-dos-desarrolladores-que-nos-expliquen-que",
+      "publishedAt": "2027-01-02T06:30:51Z",
+      "preview": {
+        "file": "2ddd36bf038683a09793c954.jpg",
         "source": "og"
       }
     },
@@ -89,17 +100,6 @@
       "publishedAt": "2027-01-01T16:05:00Z",
       "preview": {
         "file": "028c9f114c15ff21dad5f830.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Una icónica saga RPG de ciencia ficción está en pausa \"por culpa\" de una persona. El padre de Deus Ex reconoce lo que hizo mal con System Shock 3",
-      "source": "3DJuegos",
-      "url": "https://www.3djuegos.com/juegos/system-shock-3/noticias/iconica-saga-rpg-ciencia-ficcion-esta-pausa-culpa-persona-padre-deus-ex-reconoce-que-hizo-mal-system-shock-3",
-      "publishedAt": "2027-01-01T14:00:55Z",
-      "preview": {
-        "file": "8ff59e886471d819af964882.jpg",
         "source": "og"
       }
     },

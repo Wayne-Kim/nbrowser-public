@@ -1,39 +1,72 @@
 {
   "version": 1,
   "language": "he",
-  "updatedAt": "2027-01-01T22:18:55Z",
-  "checkedAt": "2027-01-01T22:18:55Z",
+  "updatedAt": "2027-01-02T11:33:57Z",
+  "checkedAt": "2027-01-02T11:33:57Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "תעלומה באנגליה: המאמן הודה - \"אני לא יודע איפה החלוץ שלנו נמצא\"",
-      "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/worldsoccer/article/bjcnkkrfmx",
-      "publishedAt": "2027-01-01T19:41:46Z",
+      "topic": "culture",
+      "title": "ניו יורק: מפגין התיז צבע אדום על \"ליל כוכבים\" של ואן גוך במחאה נגד ישראל",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/byzure8zqg",
+      "publishedAt": "2027-01-02T08:45:31Z",
       "preview": {
-        "file": "631e4224701dca9f6c9f201a.jpg",
+        "file": "a68ac3c7ba82006e49ba1d37.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "רונאלדו פגע במשקוף והוחלף: אל נאסר נכנעה בדרבי",
+      "title": "דיווח בברזיל: ניימאר רוצה לשחק במונדיאל 2030",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/article/one543416",
-      "publishedAt": "2027-01-01T18:29:53Z",
+      "url": "https://www.ynet.co.il/sport/worldsoccer/article/s1nymnim7g",
+      "publishedAt": "2027-01-02T08:21:38Z",
       "preview": {
-        "file": "3c3c4e378ca232d26466f466.jpg",
+        "file": "89cc85547ea7200603c71196.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "טרגדיה בדרום אפריקה: כדורגלן ברזילאי מת בגיל 24 לאחר תאונה באימון",
+      "title": "גם דרך טאבה? מכבי ת\"א, הפועל ת\"א והפועל ירושלים מנסות לצאת מהארץ",
       "source": "ynet ספורט",
-      "url": "https://www.ynet.co.il/sport/worldsoccer/article/hkdcy00bg7l",
-      "publishedAt": "2027-01-01T18:27:46Z",
+      "url": "https://www.ynet.co.il/sport/israelibasketball/article/hy00d4xlz7l",
+      "publishedAt": "2027-01-02T07:20:04Z",
       "preview": {
-        "file": "f541567e9821705670022141.jpg",
+        "file": "7e137cb3fa6ce351eb1663f9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "לא רק טילים: מערך הסייבר מעלה כוננות ומזהיר מגל מתקפות חסר תקדים",
+      "source": "ynet דיגיטל",
+      "url": "https://www.ynet.co.il/digital/technews/article/r1x66f8fxg",
+      "publishedAt": "2027-01-02T06:59:13Z",
+      "preview": {
+        "file": "efe01ed3eb47a32fa808faff.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "\"כמעט בלתי אפשרית\": חזרת היורוליג לישראל בספק גדול",
+      "source": "ynet ספורט",
+      "url": "https://www.ynet.co.il/sport/israelibasketball/article/rjcz00zimqg",
+      "publishedAt": "2027-01-02T06:27:26Z",
+      "preview": {
+        "file": "5fc14cbe0d5515b503cad8ce.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "רגע לפני שנאבד - חלק תשיעי",
+      "source": "ynet תרבות",
+      "url": "https://www.ynet.co.il/entertainment/article/1egvpkri9",
+      "publishedAt": "2027-01-02T03:42:00Z",
+      "preview": {
+        "file": "38be881fd711ef279e2a94bb.jpg",
         "source": "og"
       }
     },
@@ -49,17 +82,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "2026 הייתה אחת השנים הכי גרועות בפופ. איזה מזל שהיא סוף-סוף נגמרה",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/sjf0pkbmml",
-      "publishedAt": "2027-01-01T09:00:40Z",
-      "preview": {
-        "file": "a95d299e47ca701496a6c78e.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "מטראמפ ועד ביל גייטס: ההפתעות שהתגלו בקוד המקור של ווינדוס 3.1",
       "source": "ynet דיגיטל",
@@ -71,17 +93,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "אף אחד לא חושב שהוא בצד של הרעים - וזה מה שמטריד כל כך בסרט הזה",
-      "source": "ynet תרבות",
-      "url": "https://www.ynet.co.il/entertainment/article/bkmd11j7mqx",
-      "publishedAt": "2027-01-01T06:00:00Z",
-      "preview": {
-        "file": "36dc74dcf95b0211d7d9f723.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "ספייס X וטסלה נחסמו משימוש בקלוד",
       "source": "ynet דיגיטל",
@@ -89,17 +100,6 @@
       "publishedAt": "2026-12-31T16:42:47Z",
       "preview": {
         "file": "4c3974a400757de06bc2c823.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "השנה שהייתה: מרוץ הבינה המלאכותית הגיע לנקודת רתיחה",
-      "source": "ynet דיגיטל",
-      "url": "https://www.ynet.co.il/digital/technology/article/sy700nt7zml",
-      "publishedAt": "2026-12-31T10:42:38Z",
-      "preview": {
-        "file": "dd20a86b9e4a7f993a3d886e.jpg",
         "source": "og"
       }
     },

@@ -1,39 +1,50 @@
 {
   "version": 1,
   "language": "bn",
-  "updatedAt": "2027-01-01T22:19:24Z",
-  "checkedAt": "2027-01-01T22:19:24Z",
+  "updatedAt": "2027-01-02T11:34:34Z",
+  "checkedAt": "2027-01-02T11:34:34Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "‘দাদা, আমায় ধোঁকা দিলে’, বৈভবের করুণ আর্তি আজও ভুলতে পারেননি শামি! কী হয়েছিল?",
+      "topic": "technology",
+      "title": "নতুন বছরে টিভি-স্মার্টফোন কিনবেন? ‘জলের দরে ফলের রস’ মিলছে ফ্লিপকার্টের সেলে",
       "source": "সংবাদ প্রতিদিন",
-      "url": "https://www.sangbadpratidin.in/sports/cricket/why-vaibhav-sooryavanshi-hates-batting-against-mohammed-shami/pid/1500465/",
-      "publishedAt": "2027-01-01T15:57:36Z",
+      "url": "https://www.sangbadpratidin.in/lifestyle/tech/new-sale-begins-on-flipkart-phones-tvs-and-much-more-available-at-low-prices/pid/1501339/",
+      "publishedAt": "2027-01-02T11:10:28Z",
       "preview": {
-        "file": "8588c92ae9cacc957bf0d5c7.jpg",
+        "file": "3fe67c4a14b31e68eeb03a14.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "কোহলিকে দেখতে এসে শ্রীঘরে ঠাঁই ভক্তের, নববর্ষের সন্ধ্যায় কী হল ইডেনের সামনে?",
+      "title": "মদ্যপ অবস্থায় বাড়িতে ঢুকে গুন্ডামি, মারধর! ব্যারাকপুরে গ্রেপ্তার আন্তর্জাতিক ক্রিকেটার",
       "source": "সংবাদ প্রতিদিন",
-      "url": "https://www.sangbadpratidin.in/sports/cricket/one-virat-kohli-fan-detained-by-kolkata-police/pid/1500363/",
-      "publishedAt": "2027-01-01T15:10:00Z",
+      "url": "https://www.sangbadpratidin.in/sports/cricket/international-cricketer-in-police-custody-after-couple-attacked-in-barrackpore/pid/1501312/",
+      "publishedAt": "2027-01-02T11:09:09Z",
       "preview": {
-        "file": "dbb6e53fe0d8a732045925da.jpg",
+        "file": "2a0904ed46ad6a0239d70b28.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "হোঁচট খেলেও শ্রেয়সে আস্থা হারাচ্ছে না ভারত, রো-কো টোটকায় তরুণদের চাঙ্গা করছেন কোচ",
+      "title": "অনুশীলনে মাথায় মারাত্মক চোট! বছরের শুরুতেই মৃত্যু ২৪ বছর বয়সি ফুটবলারের",
       "source": "সংবাদ প্রতিদিন",
-      "url": "https://www.sangbadpratidin.in/sports/cricket/india-cricket-teams-does-not-is-not-losing-faith-in-shreyas-iyer-and-also-relying-on-rohit-sharma-and-virat-kohli/pid/1500220/",
-      "publishedAt": "2027-01-01T14:51:08Z",
+      "url": "https://www.sangbadpratidin.in/sports/football/brazilian-footballer-arthur-sales-passed-away-at-24/pid/1501257/",
+      "publishedAt": "2027-01-02T10:58:34Z",
       "preview": {
-        "file": "6bf82aa5c4d8c3b83de6ddca.jpg",
+        "file": "a8c11514a1ec178d4b440e55.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "পিছিয়ে গেল ইস্টবেঙ্গল-নর্থইস্ট ম্যাচ, বদলাচ্ছে লাল-হলুদের একাধিক ম্যাচের ভেন্যু",
+      "source": "সংবাদ প্রতিদিন",
+      "url": "https://www.sangbadpratidin.in/sports/football/east-bengal-vs-northeast-united-match-rescheduled-in-isl/pid/1501159/",
+      "publishedAt": "2027-01-02T09:30:58Z",
+      "preview": {
+        "file": "cb81cb15593f037de0e5fdb0.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2026-12-31T10:34:45Z",
       "preview": {
         "file": "75f41d7ff5b0ed255acdf558.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "১ জানুয়ারি থেকে বদলাচ্ছে মোবাইল রিচার্জের নিয়ম! জেনে নিন খুঁটিনাটি",
-      "source": "সংবাদ প্রতিদিন",
-      "url": "https://www.sangbadpratidin.in/lifestyle/tech/mobile-recharge-rules-changing-from-january-1-2027/pid/1498368/",
-      "publishedAt": "2026-12-31T08:41:23Z",
-      "preview": {
-        "file": "f930f4ca0dc5f06a098518b2.jpg",
         "source": "og"
       }
     },

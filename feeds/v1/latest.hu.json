@@ -1,17 +1,39 @@
 {
   "version": 1,
   "language": "hu",
-  "updatedAt": "2027-01-01T22:20:01Z",
-  "checkedAt": "2027-01-01T22:20:01Z",
+  "updatedAt": "2027-01-02T11:35:01Z",
+  "checkedAt": "2027-01-02T11:35:01Z",
   "items": [
     {
       "topic": "science",
-      "title": "Háttérzajból térkép: még egy távoli repülőgép hangja is lebuktathat",
+      "title": "Itt az idő: mutatjuk a legszebb, legkülönlegesebb luxusórákat",
       "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20270101_repulogep-hangbol-megallapithato-egy-video-keszitesenek-helye",
-      "publishedAt": "2027-01-01T19:03:00Z",
+      "url": "https://hvg.hu/360/20270102_hvg-orakulonlegessegek-orapiaci-trendek",
+      "publishedAt": "2027-01-02T11:30:00Z",
       "preview": {
-        "file": "6a1a2493ba70fc37d6a4b6c9.jpg",
+        "file": "dcfd7d762b8cbd2d3004cf9b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Mérleg és BMI? Inkább jöjjön az okostelefon kamerája",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20270102_google-kutatas-testosszetetel-meres-az-okostelefon-kamerajaval",
+      "publishedAt": "2027-01-02T11:03:00Z",
+      "preview": {
+        "file": "4b7adfa8d62a4f576da9078f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Röntgenfelvétel-elemzés helyett Fortnite: bizarr lett ez a videokártya",
+      "source": "HVG",
+      "url": "https://hvg.hu/tudomany/20270102_jatekok-futtatasa-orvosi-videokartyan",
+      "publishedAt": "2027-01-02T09:03:00Z",
+      "preview": {
+        "file": "9e26f61a2e3f5a4700cdd5d3.jpg",
         "source": "og"
       }
     },
@@ -45,28 +67,6 @@
       "publishedAt": "2027-01-01T16:30:00Z",
       "preview": {
         "file": "69518848120fce7e33806798.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Korai halált jelezhet ez a két testparaméter",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20270101_hasi-zsir-es-relativ-fogoero-halalozas-valoszinusege",
-      "publishedAt": "2027-01-01T15:03:00Z",
-      "preview": {
-        "file": "96b1153a3c4444c783ddff2e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "15 jóslat 2027-re: az év, amikor eldőlhet az emberiség és a szuperintelligencia sorsa",
-      "source": "HVG",
-      "url": "https://hvg.hu/tudomany/20270101_mustafa-suleyman-microsoft-ai-joslatok-2027",
-      "publishedAt": "2027-01-01T11:03:00Z",
-      "preview": {
-        "file": "190cbd8616de6cd17d0d8ed9.jpg",
         "source": "og"
       }
     },

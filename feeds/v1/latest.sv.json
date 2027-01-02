@@ -1,39 +1,50 @@
 {
   "version": 1,
   "language": "sv",
-  "updatedAt": "2027-01-01T22:20:53Z",
-  "checkedAt": "2027-01-01T22:20:53Z",
+  "updatedAt": "2027-01-02T11:35:37Z",
+  "checkedAt": "2027-01-02T11:35:37Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Elvira Öberg etta i världen: ”Häftigt att kunna säga”",
+      "title": "Märkliga bilder på Sturla Holm Lägreid: ”Vad gör han?”",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/skidskytte/elvira-oberg-etta-i-varlden-haftigt-att-kunna-saga",
-      "publishedAt": "2027-01-01T20:30:06Z",
+      "url": "https://www.svt.se/sport/skidskytte/markliga-bilder-pa-sturla-holm-lagreid-vad-gor-han",
+      "publishedAt": "2027-01-02T11:28:05Z",
       "preview": {
-        "file": "349dd557bec22f40c20da5ca.jpg",
+        "file": "f1a24b4ceb7b85bf14b24f46.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Sebastian Samuelsson har varit sjuk: ”Hoppas på det bästa”",
+      "title": "Ebba Andersson slet med fästet: ”Tufft att få fast skidorna”",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/skidskytte/sebastian-samuelsson-har-varit-sjuk-hoppas-pa-det-basta",
-      "publishedAt": "2027-01-01T17:43:51Z",
+      "url": "https://www.svt.se/sport/langdskidor/ebba-andersson-slet-med-fastet-tufft-att-fa-fast-skidorna",
+      "publishedAt": "2027-01-02T11:21:50Z",
       "preview": {
-        "file": "da2bc7a010c92bdca5b8ab15.jpg",
+        "file": "089e6b2f562a2eb3674b4d4f.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Fotbollsspelaren Arthur Sales död – efter skada på träning",
+      "title": "Svensk dubbelseger i Tour de Ski – Svahn vann före Karlsson",
       "source": "SVT",
-      "url": "https://www.svt.se/sport/fotboll/fotbollsspelaren-arthur-sales-dod-efter-skada-pa-traning",
-      "publishedAt": "2027-01-01T17:13:53Z",
+      "url": "https://www.svt.se/sport/langdskidor/svensk-dubbelseger-i-tour-de-ski-svahn-vann-fore-karlsson",
+      "publishedAt": "2027-01-02T10:23:13Z",
       "preview": {
-        "file": "f1df66f0f979810ec10dd145.jpg",
+        "file": "56eeb22512fc020c191c4d9b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "Diskutera – Vad är ditt spellöfte för 2027?",
+      "source": "FZ",
+      "url": "https://www.fz.se/artikel/303929-diskutera-vad-ar-ditt-spellofte-for-2027",
+      "publishedAt": "2027-01-02T10:00:00Z",
+      "preview": {
+        "file": "bd95ce8160e88b12efb3f870.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2027-01-01T14:21:05Z",
       "preview": {
         "file": "9ab06fa2dfd78784debdae20.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "Digital Foundry tittar på den andra omgången av spel med QSSR-uppskalning",
-      "source": "FZ",
-      "url": "https://www.fz.se/nyhet/303941-digital-foundry-tittar-pa-den-andra-omgangen-av-spel-med-qssr-uppskalning",
-      "publishedAt": "2027-01-01T14:05:00Z",
-      "preview": {
-        "file": "0c3125b6decf2ad655a00147.jpg",
         "source": "og"
       }
     },

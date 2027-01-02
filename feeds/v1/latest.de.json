@@ -1,17 +1,116 @@
 {
   "version": 1,
   "language": "de",
-  "updatedAt": "2027-01-01T22:18:34Z",
-  "checkedAt": "2027-01-01T22:18:34Z",
+  "updatedAt": "2027-01-02T11:33:38Z",
+  "checkedAt": "2027-01-02T11:33:38Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Vierschanzentournee: Windchaos beim Neujahrsspringen, Wellinger setzt Hoffnungszeichen",
+      "title": "Darts-WM in London: Halbfinalist Ryan Joyce will abnehmen - »Bin zu fett«",
       "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/sport/wintersport/skispringen-windchaos-beim-neujahrsspringen-wellinger-setzt-hoffnungszeichen-a-d126dc23-03dc-43b0-be23-abde1c807dc4",
-      "publishedAt": "2027-01-01T18:23:00Z",
+      "url": "https://www.spiegel.de/sport/darts-wm-in-london-halbfinalist-ryan-joyce-will-abnehmen-bin-zu-fett-a-a78b211d-dbd5-4630-940b-a2b2160b04b0",
+      "publishedAt": "2027-01-02T11:15:00Z",
       "preview": {
-        "file": "d9d4cc4acdde7ed2c8da1de1.jpg",
+        "file": "0d5876d74745d48e52e9e886.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Laura Dahlmeier: ZDF-Dokumentation mit ihrer Mutter Susi Dahlmeier über den Bergunfall",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/sport/laura-dahlmeier-zdf-dokumentation-ueber-den-bergunfall-mit-ihrer-mutter-a-ead99b1b-f1d7-4615-a994-222c2adebb0e",
+      "publishedAt": "2027-01-02T10:47:00Z",
+      "preview": {
+        "file": "0b466c7ad3dafa659fb9ba07.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Hamburg: Zehn Jahre Elbphilharmonie - der wohltuende Klang des Staubs",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/kultur/musik/hamburg-zehn-jahre-elbphilharmonie-der-wohltuende-klang-des-staubs-a-232b6a24-9e16-4860-9f9e-0cf86c7001dc",
+      "publishedAt": "2027-01-02T10:17:00Z",
+      "preview": {
+        "file": "45ab6e97de839fc953b9bcb4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Künstliche Intelligenz: So holen Sie mehr aus ChatGPT und Co. heraus",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-so-holen-sie-mehr-aus-chatgpt-und-co-heraus-a-fe007eab-58c9-4fa3-a1de-37ac5b1e01db",
+      "publishedAt": "2027-01-02T09:31:00Z",
+      "preview": {
+        "file": "26f5845548c17e1d95a0edb1.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Kader Loth: »Ich lehne mich zurück und beobachte, wie die anderen über Leichen gehen«",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/kultur/kader-loth-ich-lehne-mich-zurueck-und-beobachte-wie-die-anderen-ueber-leichen-gehen-a-2d5ad798-85dc-4746-ada7-e165fd8e77f8",
+      "publishedAt": "2027-01-02T09:19:00Z",
+      "preview": {
+        "file": "c964b024e8715f65ca5b04ac.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Iran-Krieg: Was kann die amerikanische Superbombe GBU-43/B ausrichten?",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/wissenschaft/technik/iran-krieg-was-kann-die-amerikanische-superbombe-gbu-43-b-ausrichten-a-40cb942e-edfc-467e-98d5-c3c0d150a42e",
+      "publishedAt": "2027-01-02T09:04:00Z",
+      "preview": {
+        "file": "caee7f08c8058a5218b47bf7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "»Tatort«-Vote: Wie gefiel Ihnen »Schützenfest« mit Maria Furtwängler?",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-schuetzenfest-mit-maria-furtwaengler-a-a7542ce9-b2c7-4ef2-9594-571ba6687fe9",
+      "publishedAt": "2027-01-02T06:01:00Z",
+      "preview": {
+        "file": "df74befb99de8faae53119e5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Skihalle Alpincenter Hamburg-Wittenburg: Mein Selbstversuch als Outdoor-Fahrer",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/reise/deutschland/skihalle-alpincenter-hamburg-wittenburg-mein-selbstversuch-als-outdoor-fahrer-a-a10bd450-af0a-4c95-b864-15a3baa59deb",
+      "publishedAt": "2027-01-02T04:30:00Z",
+      "preview": {
+        "file": "38e70dceaac30cae6fdf0c22.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Hotels: So kommen Sie mit Insidertipps günstiger an Zimmer",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/reise/hotels-so-kommen-sie-mit-insidertipps-guenstiger-an-zimmer-a-fc3288ea-1763-4123-b85c-567cd40591f2",
+      "publishedAt": "2027-01-02T04:30:00Z",
+      "preview": {
+        "file": "5747e92b750ca0313d87864e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Darts-WM 2027: Luke Littler siegt gegen Rob Cross und ist erneut im Halbfinale",
+      "source": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/sport/darts-wm-2027-luke-littler-siegt-gegen-rob-cross-und-ist-erneut-im-halbfinale-a-d38b7877-23d9-4555-8005-c113ae2bacbd",
+      "publishedAt": "2027-01-01T22:44:00Z",
+      "preview": {
+        "file": "035bf866f6cd4d676ad564b6.jpg",
         "source": "og"
       }
     },
@@ -27,39 +126,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Arthur Sales: Mamelodi-Sundowns-Profi nach Trainingsunfall gestorben",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/sport/fussball/arthur-sales-mamelodi-sundowns-profi-nach-trainingsunfall-gestorben-a-4e42bac5-81c9-47fe-86e1-fec5339a48aa",
-      "publishedAt": "2027-01-01T18:02:00Z",
-      "preview": {
-        "file": "903cf980b7b2d630a9ffb15f.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Vierschanzentournee: Gregor Deschwanden gewinnt in Garmisch – Abbruch nach einem Durchgang",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-gregor-deschwanden-gewinnt-neujahrsspringen-in-garmisch-abbruch-nach-einem-durchgang-a-54c259dc-5ab9-4dc5-b9a0-77bc8e4ca83e",
-      "publishedAt": "2027-01-01T16:39:00Z",
-      "preview": {
-        "file": "e04219a22eb72a315d7cd339.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "»Tatort« heute mit Charlotte Lindholm: »Schützenfest« im Schnellcheck",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/kultur/tv/tatort-heute-mit-charlotte-lindholm-schuetzenfest-im-schnellcheck-a-c58f16cf-2ddf-4bd8-92d5-114a5d41e9e1",
-      "publishedAt": "2027-01-01T13:08:00Z",
-      "preview": {
-        "file": "cabebe222ef214b21c1905c1.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "Transplantationen: Zahl der Gewebespenden erneut gestiegen",
       "source": "DER SPIEGEL",
@@ -67,17 +133,6 @@
       "publishedAt": "2027-01-01T12:50:00Z",
       "preview": {
         "file": "57dfb24e203d42fe0d0f2ccf.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Ist das neue »Traumschiff« der bessere »Tatort«?",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/kultur/tv/ist-das-neue-traumschiff-der-bessere-tatort-a-c0c48a70-916e-4e37-978a-a1579a64cdcd",
-      "publishedAt": "2027-01-01T05:42:00Z",
-      "preview": {
-        "file": "9e6b5be67be7f8129fc03a39.jpg",
         "source": "og"
       }
     },
@@ -104,28 +159,6 @@
       }
     },
     {
-      "topic": "culture",
-      "title": "SPIEGEL-Pop-Kanon: Die 25 wichtigsten Alben aus 25 Jahren »Abgehört«-Kolumne",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/kultur/musik/spiegel-pop-kanon-die-25-wichtigsten-alben-aus-25-jahren-abgehoert-kolumne-a-ab0e48ab-de49-4abe-bf45-8e2e30a94af8",
-      "publishedAt": "2026-12-31T14:36:00Z",
-      "preview": {
-        "file": "761b507521a0994f41882047.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Aiways U5: Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b",
-      "publishedAt": "2026-12-31T13:14:00Z",
-      "preview": {
-        "file": "90e06492b8ef47775a978626.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "games",
       "title": "PlayStation Plus monatliche Spiele für Januar: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
       "source": "PlayStation.Blog Deutschland",
@@ -133,17 +166,6 @@
       "publishedAt": "2026-12-30T17:54:12Z",
       "preview": {
         "file": "9c81a43327fe97a116331fa0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Hilfe bei Migräne: So können Betroffene lernen, Attacken vorzubeugen",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/wissenschaft/hilfe-bei-migraene-so-lernen-betroffene-ihre-attacken-zu-lesen-a-bafac9f4-6913-4ae2-a68c-aed3ad046b2f",
-      "publishedAt": "2026-12-30T16:58:00Z",
-      "preview": {
-        "file": "d84c1808410726cd9570b62a.jpg",
         "source": "og"
       }
     },
@@ -171,34 +193,12 @@
     },
     {
       "topic": "travel",
-      "title": "Winterwandern: Fünf Routen für ein verlängertes Wochenende im Schnee",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/reise/winterwandern-fuenf-routen-fuer-ein-verlaengertes-wochenende-im-schnee-a-0ff65d8e-7157-4676-8d5f-938512d46fa2",
-      "publishedAt": "2026-12-19T04:30:00Z",
-      "preview": {
-        "file": "282e7353572f7faa1677bb62.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
       "title": "Weihnachtsgeschenke: Acht Reise-Bücher für Fernweh unter 50 Euro",
       "source": "DER SPIEGEL",
       "url": "https://www.spiegel.de/reise/fernweh/weihnachtsgeschenke-acht-reise-buecher-fuer-fernweh-unter-50-euro-a-21775c2e-81bb-4592-8505-9412e6f5e07a",
       "publishedAt": "2026-12-19T04:30:00Z",
       "preview": {
         "file": "fdb3eb06634d1dd90f314c86.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Schlittschuhlaufen: Das sind die schönsten Eisbahnen in Deutschland, Österreich und der Schweiz",
-      "source": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/reise/schlittschuhlaufen-das-sind-die-schoensten-eisbahnen-in-deutschland-oesterreich-und-der-schweiz-a-09f4b0e7-c411-429f-878d-f21c23b10d52",
-      "publishedAt": "2026-12-09T13:56:00Z",
-      "preview": {
-        "file": "47448f92e7674f25a35332ee.jpg",
         "source": "og"
       }
     },

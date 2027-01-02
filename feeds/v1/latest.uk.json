@@ -1,28 +1,39 @@
 {
   "version": 1,
   "language": "uk",
-  "updatedAt": "2027-01-01T22:21:04Z",
-  "checkedAt": "2027-01-01T22:21:04Z",
+  "updatedAt": "2027-01-02T11:35:44Z",
+  "checkedAt": "2027-01-02T11:35:44Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Кубок світу з біатлону: оголосили склад команди України на естафеті четвертого етапу",
+      "title": "Українська волейболістка повторила рекорд сезону за ейсами у Польщі",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4201047-kubok-svitu-z-biatlonu-ogolosili-sklad-komandi-ukraini-na-estafeti-cetvertogo-etapu.html",
-      "publishedAt": "2027-01-01T20:12:00Z",
+      "url": "https://www.ukrinform.ua/rubric-sports/4201147-ukrainska-volejbolistka-povtorila-rekord-sezonu-za-ejsami-u-polsi.html",
+      "publishedAt": "2027-01-02T10:59:34Z",
       "preview": {
-        "file": "aa264caafa7120b957267af6.jpg",
+        "file": "1b421ce4db998a8233aca765.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "У списку міжнародних арбітрів ФІФА на 2027 рік - 26 українців",
+      "title": "Українські тенісистки отримали суперниць в основі турніру WTA у Брисбені",
       "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4201031-u-spisku-miznarodnih-arbitriv-fifa-na-2027-rik-26-ukrainciv.html",
-      "publishedAt": "2027-01-01T17:36:30Z",
+      "url": "https://www.ukrinform.ua/rubric-sports/4201144-ukrainski-tenisistki-otrimali-supernic-v-osnovi-turniru-wta-u-brisbeni.html",
+      "publishedAt": "2027-01-02T10:39:59Z",
       "preview": {
-        "file": "e9e7f23170f56970fa2447cd.jpg",
+        "file": "992d6b15ec23386e7057096e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Михайлюк набрав 14 очок у грі НБА проти «Бостона»",
+      "source": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-sports/4201121-mihajluk-nabrav-14-ocok-u-gri-nba-proti-bostona.html",
+      "publishedAt": "2027-01-02T09:20:44Z",
+      "preview": {
+        "file": "eafbdbf2432f6c316abb6a24.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2027-01-01T13:48:57Z",
       "preview": {
         "file": "4c93f89fc02920ee551bd4e9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Ястремська потрапила до списку учасниць основної сітки Australian Open",
-      "source": "Укрінформ",
-      "url": "https://www.ukrinform.ua/rubric-sports/4200953-astremska-potrapila-do-spisku-ucasnic-osnovnoi-sitki-australian-open.html",
-      "publishedAt": "2027-01-01T12:08:22Z",
-      "preview": {
-        "file": "df694810fbc9b16ef56ac2f4.jpg",
         "source": "og"
       }
     },

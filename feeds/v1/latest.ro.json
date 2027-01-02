@@ -1,39 +1,50 @@
 {
   "version": 1,
   "language": "ro",
-  "updatedAt": "2027-01-01T22:20:37Z",
-  "checkedAt": "2027-01-01T22:20:37Z",
+  "updatedAt": "2027-01-02T11:35:25Z",
+  "checkedAt": "2027-01-02T11:35:25Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Mamelodi Sundowns, două tragedii în șase luni: Fotbalistul Arthur Sales a murit după o accidentare gravă la cap suferită la un antrenament",
+      "title": "McLaren anunță că nu va copia modelul RedBull în ceea ce privește motorul din F1",
       "source": "G4Media",
-      "url": "https://www.g4media.ro/mamelodi-sundowns-doua-tragedii-in-sase-luni-fotbalistul-arthur-sales-a-murit-dupa-o-accidentare-grava-la-cap-suferita-la-un-antrenament.html",
-      "publishedAt": "2027-01-01T17:30:12Z",
+      "url": "https://www.g4media.ro/mclaren-anunta-ca-nu-va-copia-modelul-redbull-in-ceea-ce-priveste-motorul-din-f1.html",
+      "publishedAt": "2027-01-02T10:46:08Z",
       "preview": {
-        "file": "73c34d3a15f858ce4a7e22af.jpg",
+        "file": "0761bf0892db62833d703736.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Edi Iordănescu începe anul cu o înfrângere la Watford: eșec la limită cu QPR acasă",
+      "title": "Juventus a refuzat o ofertă de 100 de milioane de euro din partea lui PSG pentru Kenan Yildiz",
       "source": "G4Media",
-      "url": "https://www.g4media.ro/edi-iordanescu-incepe-anul-cu-o-infrangere-la-watford-esec-la-limita-cu-qpr-acasa.html",
-      "publishedAt": "2027-01-01T17:18:53Z",
+      "url": "https://www.g4media.ro/juventus-a-refuzat-o-oferta-de-100-de-milioane-de-euro-din-partea-lui-psg-pentru-kenan-yildiz.html",
+      "publishedAt": "2027-01-02T09:16:32Z",
       "preview": {
-        "file": "229b5ef9d022c904c77d5339.jpg",
+        "file": "feb2fec29f66d05dbe8bc126.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Veste importantă pentru Barcelona – Lamine Yamal va fi apt pentru derbiul orașului",
+      "title": "VIDEO: Emma Răducanu, prima victorie după aproape șapte luni",
       "source": "G4Media",
-      "url": "https://www.g4media.ro/veste-importanta-pentru-barcelona-lamine-yamal-va-fi-apt-pentru-derbiul-orasului.html",
-      "publishedAt": "2027-01-01T15:43:18Z",
+      "url": "https://www.g4media.ro/video-emma-raducanu-prima-victorie-dupa-aproape-sapte-luni.html",
+      "publishedAt": "2027-01-02T08:52:39Z",
       "preview": {
-        "file": "d9a7f95207e8c93da9223ce7.jpg",
+        "file": "a52aff4553ca224edc0baf0a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Ziua în care Consiliul Dirigent al Transilvaniei decide organizarea administrativă a teritoriilor unite cu România",
+      "source": "Descoperă",
+      "url": "https://www.descopera.ro/istorie/14949899-ziua-in-care-consiliul-dirigent-al-transilvaniei-decide-organizarea-administrativa-a-teritoriilor-unite-cu-romania",
+      "publishedAt": "2027-01-02T05:35:00Z",
+      "preview": {
+        "file": "69297f7ec332b67f8dc61977.jpg",
         "source": "og"
       }
     },
@@ -56,17 +67,6 @@
       "publishedAt": "2027-01-01T12:30:13Z",
       "preview": {
         "file": "eb7f7f21e132c408416aba6c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Păsările care frecventează „saunele” naturii. Ce au descoperit cercetătorii în apropierea izvoarelor vulcanice",
-      "source": "Descoperă",
-      "url": "https://www.descopera.ro/stiinta/21178157-pasarile-care-frecventeaza-saunele-naturii-ce-au-descoperit-cercetatorii-in-apropierea-izvoarelor-vulcanice",
-      "publishedAt": "2027-01-01T12:00:18Z",
-      "preview": {
-        "file": "baf8316afeb01c1bf44488e1.jpg",
         "source": "og"
       }
     },

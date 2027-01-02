@@ -1,105 +1,105 @@
 {
   "version": 1,
   "language": "sl",
-  "updatedAt": "2027-01-01T22:20:45Z",
-  "checkedAt": "2027-01-01T22:20:45Z",
+  "updatedAt": "2027-01-02T11:35:31Z",
+  "checkedAt": "2027-01-02T11:35:31Z",
   "items": [
     {
       "topic": "sports",
-      "title": "Leeds melje naprej, Bijol pa sedi na klopi (VIDEO)",
+      "title": "Žan Kranjec po domači klofuti: Ne vem, kaj prinaša prihodnost",
       "source": "Sportklub",
-      "url": "https://sportklub.si/nogomet/leeds-melje-naprej-bijol-pa-sedi-na-klopi-video/",
-      "publishedAt": "2027-01-01T22:03:05Z",
+      "url": "https://sportklub.si/zimski-sporti/zan-kranjec-po-domaci-klofuti-ne-vem-kaj-prinasa-prihodnost/",
+      "publishedAt": "2027-01-02T11:34:10Z",
       "preview": {
-        "file": "6bd0b45c828ab87d2545b6d6.jpg",
+        "file": "03097e8aef4e34e79f0f21e0.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "\"Moje ime je Boyle. Susan Boyle. Pretresena, a ne zmešana.\"",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/moje-ime-je-boyle-susan-boyle-pretresena-a-ne-zmesana/804927",
+      "publishedAt": "2027-01-02T11:26:08Z",
+      "preview": {
+        "file": "4dc3ab36a22e9cab4a64c2c6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Novoletna avstrijska zaušnica za hokejiste Olimpije",
+      "title": "Močna avstrijska falanga grozi Domnu Prevcu",
       "source": "Sportklub",
-      "url": "https://sportklub.si/hokej/novoletna-avstrijska-zausnica-za-hokejiste-olimpije/",
-      "publishedAt": "2027-01-01T21:10:11Z",
+      "url": "https://sportklub.si/zimski-sporti/mocna-avstrijska-falanga-grozi-domnu-prevcu/",
+      "publishedAt": "2027-01-02T09:41:28Z",
       "preview": {
-        "file": "dc40f2ecf401e84ffdb1de96.jpg",
+        "file": "b295236607f88bbaec4319c7.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Kitajska bo z zakonom preprečevala pobeg umetne inteligence",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/kitajska-bo-z-zakonom-preprecevala-pobeg-umetne-inteligence/255080/",
+      "publishedAt": "2027-01-02T09:33:08Z",
+      "preview": {
+        "file": "ba4503523e01d5aae5eddbd2.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Direktorica skupnosti zdravilišč: Evropa želi manj gneče ter več miru in narave. To Slovenija ima!",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/direktorica-skupnosti-zdravilisc-evropa-zeli-manj-gnece-ter-vec-miru-in-narave-to-slovenija-ima/804570",
+      "publishedAt": "2027-01-02T07:45:12Z",
+      "preview": {
+        "file": "258f8e0518ea82800198512f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Teslin robot je tako podoben človeku, da mu ljudje ne verjamejo",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/novica/teslin-robot-je-tako-podoben-cloveku-da-mu-ljudje-ne-verjamejo/255079/",
+      "publishedAt": "2027-01-02T07:00:00Z",
+      "preview": {
+        "file": "affc34728cb222c1a47ee8d5.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Po 2028 bo vse drugače",
+      "source": "Monitor",
+      "url": "https://www.monitor.si/clanek/po-2028-bo-vse-drugace/254922/",
+      "publishedAt": "2027-01-02T06:59:59Z",
+      "preview": {
+        "file": "3384852d611c9d459eeb7dce.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Od \"letos pa res\" do \"jaz jih nimam\": Znani Slovenci in njihove novoletne zaobljube",
+      "source": "MMC RTV Slovenija",
+      "url": "https://www.rtvslo.si/zabava-in-slog/od-letos-pa-res-do-jaz-jih-nimam-znani-slovenci-in-njihove-novoletne-zaobljube/804885",
+      "publishedAt": "2027-01-02T06:50:38Z",
+      "preview": {
+        "file": "d9f1b7305b0795296d8d5412.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Razblinjene dileme glede nastopa Jakova Faka na Pokljuki",
+      "title": "Biatlonci na domačem prizorišču na popravnem izpitu",
       "source": "Sportklub",
-      "url": "https://sportklub.si/zimski-sporti/razblinjene-dileme-glede-nastopa-jakova-faka-na-pokljuki/",
-      "publishedAt": "2027-01-01T20:37:28Z",
+      "url": "https://sportklub.si/zimski-sporti/biatlonci-na-domacem-prizoriscu-na-popravnem-izpitu/",
+      "publishedAt": "2027-01-02T06:32:51Z",
       "preview": {
-        "file": "c994ee8841fa6838c248eaf4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "V Portorožu več sto ljudi skočilo v mrzlo morje",
-      "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/v-portorozu-vec-sto-ljudi-skocilo-v-mrzlo-morje/804903",
-      "publishedAt": "2027-01-01T19:02:26Z",
-      "preview": {
-        "file": "d7aeef8f0af38b9760eae6a3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "iPhone Duo preživel 1,4 milijona pregibov - potem je odpovedal testni stroj",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/iphone-duo-prezivel-1-4-milijona-pregibov-potem-je-odpovedal-testni-stroj/255077/",
-      "publishedAt": "2027-01-01T19:00:00Z",
-      "preview": {
-        "file": "3df229a87c50d8701aeb25a4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Slovenija in njene Julijske Alpe uvrščene na seznam destinacij, vrednih ogleda",
-      "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/slovenija-in-njene-julijske-alpe-uvrscene-na-seznam-destinacij-vrednih-ogleda/804884",
-      "publishedAt": "2027-01-01T15:51:58Z",
-      "preview": {
-        "file": "cb1f49701076b383addbab2a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Kitajska želi prepovedati proizvodnjo in prodajo opreme za rudarjenje kriptovalut",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/kitajska-zeli-prepovedati-proizvodnjo-in-prodajo-opreme-za-rudarjenje-kriptovalut/255076/",
-      "publishedAt": "2027-01-01T15:00:00Z",
-      "preview": {
-        "file": "17002571353be6595f3d105a.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Dobitniki stanovanj listke vplačali v Ljubljani, Kopru in prek spleta",
-      "source": "MMC RTV Slovenija",
-      "url": "https://www.rtvslo.si/zabava-in-slog/dobitniki-stanovanj-listke-vplacali-v-ljubljani-kopru-in-prek-spleta/804882",
-      "publishedAt": "2027-01-01T14:03:26Z",
-      "preview": {
-        "file": "5ec9eb4a62cb946d1725c00e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Vdor v NLB Lease&Go, ukradli osebne podatke komitentov",
-      "source": "Monitor",
-      "url": "https://www.monitor.si/novica/vdor-v-nlb-leasego-ukradli-osebne-podatke-komitentov/255075/",
-      "publishedAt": "2027-01-01T12:00:00Z",
-      "preview": {
-        "file": "96d55964c89acfd040c6faf9.jpg",
+        "file": "b596992b275a3322d8ea7e2b.jpg",
         "source": "og"
       }
     },

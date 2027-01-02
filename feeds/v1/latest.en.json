@@ -1,94 +1,182 @@
 {
   "version": 1,
   "language": "en",
-  "updatedAt": "2027-01-01T22:18:15Z",
-  "checkedAt": "2027-01-01T22:18:15Z",
+  "updatedAt": "2027-01-02T11:33:19Z",
+  "checkedAt": "2027-01-02T11:33:19Z",
   "items": [
     {
       "topic": "sports",
-      "title": "PDC world darts quarter-finals: Luke Littler v Rob Cross, Luke Humphries sweeps past Andrew Gilding – live",
+      "title": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-      "publishedAt": "2027-01-01T22:15:06Z",
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+      "publishedAt": "2027-01-02T11:23:23Z",
       "preview": {
-        "file": "67d11153fa91b7f3ada915d9.jpg",
+        "file": "efc5e7f22683dc84ce3ba5ff.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Leeds United 3-1 Everton: Premier League – live",
+      "title": "Brighton v Manchester United: Premier League – live",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
-      "publishedAt": "2027-01-01T22:14:58Z",
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+      "publishedAt": "2027-01-02T11:19:28Z",
       "preview": {
-        "file": "32ca399251c00dbba747eeff.jpg",
+        "file": "23aabca71c99dedf59869578.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
-      "publishedAt": "2027-01-01T22:03:05Z",
-      "preview": {
-        "file": "aa8b3a47e28f424bea8cede5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Ross Smith, Ryan Joyce and Luke Humphries book PDC world darts semi-final spots",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
-      "publishedAt": "2027-01-01T21:32:25Z",
-      "preview": {
-        "file": "debbb924defdab76fd0800a3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+      "title": "Benitez appointed new Ipswich boss",
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T20:17:58Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T11:19:28Z",
       "preview": {
-        "file": "a7f96aaeeeb396ab05601bbe.jpg",
+        "file": "5535ccfa03e2cd2e060de042.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T19:08:26Z",
-      "preview": {
-        "file": "912706ee5dc9f9243df29581.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+      "title": "Rafael Benítez makes shock return after taking Ipswich Town manager’s job",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
-      "publishedAt": "2027-01-01T19:07:23Z",
+      "url": "https://www.theguardian.com/football/2027/jan/02/rafael-benitez-makes-shock-return-after-taking-ipswich-town-manager-job",
+      "publishedAt": "2027-01-02T11:16:33Z",
       "preview": {
-        "file": "3bc04becbb9502709b8ab6c7.jpg",
+        "file": "2359b6e4376b717c6d853515.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Swansea boss plans one beer to mark first home win",
+      "title": "Ipswich reject Forest's bid for defender Davis",
       "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx244977l9e4o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T19:05:32Z",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T11:11:40Z",
       "preview": {
-        "file": "b7af0843d229bab39b5339b2.jpg",
+        "file": "659a08080e4107762d88ef89.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "What lies ahead in the 2027 GAA inter-county season?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/articles/ckn8897lqqx1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T10:12:17Z",
+      "preview": {
+        "file": "e6828459bf2d655c78528a67.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T09:26:07Z",
+      "preview": {
+        "file": "cfc168b7d8cb82b7f8fa991e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "The books to look out for in 2027",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/books/ng-interactive/2027/jan/02/the-books-to-look-out-for-in-2027",
+      "publishedAt": "2027-01-02T09:00:45Z",
+      "preview": {
+        "file": "a4a83096071116bceaa9271f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "books",
+      "title": "Books to look out for in 2027 – debuts",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/culture/2027/jan/02/books-to-look-out-for-in-2027-debuts",
+      "publishedAt": "2027-01-02T09:00:44Z",
+      "preview": {
+        "file": "841c0cc055570e4baec48b7a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Could Guantánamo Bay be next for Donald Trump and the UFC after the White House?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/sport/2027/jan/02/donald-trump-ufc-cuba-guantanamo-bay-military-strikes",
+      "publishedAt": "2027-01-02T09:00:44Z",
+      "preview": {
+        "file": "7ace474065654112e505046d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup",
+      "publishedAt": "2027-01-02T08:00:44Z",
+      "preview": {
+        "file": "3ca132cf0a745fb48f0eb314.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Old Firm clash pits beleaguered O’Neill against merry McInnes at Ibrox",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox",
+      "publishedAt": "2027-01-02T08:00:44Z",
+      "preview": {
+        "file": "5776eaf19cac87db994e4268.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Littler 'might not' play in 2027 Premier League",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T07:59:25Z",
+      "preview": {
+        "file": "fe0b31632e8e9e2806e99e1c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Babysitters & nappy-changing owner - England captain's rugby return",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T07:31:00Z",
+      "preview": {
+        "file": "85149e9b2866e6813562a311.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "10 alternative city breaks: readers’ favourite European getaways",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/travel/2027/jan/02/10-best-alternative-city-breaks-europe-readers-travel-tips",
+      "publishedAt": "2027-01-02T07:00:43Z",
+      "preview": {
+        "file": "f91a93e30f9e6eecf8a61ba9.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "publishedAt": "2027-01-02T05:05:00Z",
+      "preview": {
+        "file": "9cbd23ad92a966ec5faf4907.jpg",
         "source": "og"
       }
     },
@@ -104,28 +192,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Meet the 14-year-old, trailblazing tennis player",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/cr7887eggqwqo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T19:00:50Z",
-      "preview": {
-        "file": "8213100efc85d0362f38ef9e.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-      "publishedAt": "2027-01-01T17:54:12Z",
-      "preview": {
-        "file": "a36acbc8efd2339ff5924d11.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "Bacterial debris can reset cells' internal clocks",
       "source": "Ars Technica",
@@ -137,17 +203,6 @@
       }
     },
     {
-      "topic": "sports",
-      "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T16:52:59Z",
-      "preview": {
-        "file": "f77fc303ac15af1e606a8a5e.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "science",
       "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
       "source": "Ars Technica",
@@ -155,17 +210,6 @@
       "publishedAt": "2027-01-01T16:21:15Z",
       "preview": {
         "file": "118f41b6e107cca6fbef7475.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2027-01-01T16:12:40Z",
-      "preview": {
-        "file": "f861ddadfaa8694ce6943de5.jpg",
         "source": "og"
       }
     },
@@ -401,28 +445,6 @@
       }
     },
     {
-      "topic": "science",
-      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
-      "publishedAt": "2026-12-31T17:00:05Z",
-      "preview": {
-        "file": "ff415308a3dc8f8f190b7a4c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "books",
-      "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
-      "publishedAt": "2026-12-31T16:15:00Z",
-      "preview": {
-        "file": "e2d7a1b3a8b05d3ced9f589b.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "nature",
       "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
       "source": "Mongabay",
@@ -430,17 +452,6 @@
       "publishedAt": "2026-12-31T15:54:23Z",
       "preview": {
         "file": "5804f1daa04e40da2b61a7c0.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "books",
-      "title": "How to Be Hopeful by Caitlin Moran audiobook review – advice for a sunnier outlook",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/books/2026/dec/31/how-to-be-hopeful-by-caitlin-moran-audiobook-review-advice-for-a-sunnier-outlook",
-      "publishedAt": "2026-12-31T15:00:53Z",
-      "preview": {
-        "file": "450b9159b4d341b3ab34e2ae.jpg",
         "source": "og"
       }
     },
@@ -954,17 +965,6 @@
       "publishedAt": "2026-12-22T16:00:12Z",
       "preview": {
         "file": "20313a62e0294e95ec85a73c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Winter walking on the Isle of Wight: ‘The famous chalk splinters of the Needles vanish into the mist’",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/travel/2026/dec/22/winter-walking-isle-of-wight",
-      "publishedAt": "2026-12-22T07:00:59Z",
-      "preview": {
-        "file": "d4458d8177cd31f26b4d7d25.jpg",
         "source": "og"
       }
     },

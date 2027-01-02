@@ -1,9 +1,53 @@
 {
   "version": 1,
   "language": "ml",
-  "updatedAt": "2027-01-01T22:20:14Z",
-  "checkedAt": "2027-01-01T22:20:14Z",
+  "updatedAt": "2027-01-02T11:35:06Z",
+  "checkedAt": "2027-01-02T11:35:06Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "'രോഹിത്തും കോലിയും യുവതാരങ്ങളില്‍ വലിയ സ്വാധീനം ചെലുത്തുന്നു': പ്രശംസിച്ച് ബാറ്റിംഗ് കോച്ച് ഋഷികേശ് കനിത്കര്‍",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/cricket-sports/rohit-sharma-and-virat-kohli-have-massive-impact-on-youngsters-says-hrishikesh-kanitkar-articleshow-ggkc64t",
+      "publishedAt": "2027-01-02T10:36:00Z",
+      "preview": {
+        "file": "72b866005efb03636cb5347d.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "'ഐപിഎല്ലില്‍ നിന്ന് പിന്മാറിയതിന് പിന്നാലെ 138 കോടിയുടെ പിഎസ്എല്‍ ഓഫര്‍'; പ്രതികരിച്ച് ട്രാവിസ് ഹെഡ്",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/cricket-sports/travis-head-breaks-silence-on-massive-rs-138-crore-psl-offer-after-opting-out-of-ipl-2027-articleshow-pxwguye",
+      "publishedAt": "2027-01-02T10:29:02Z",
+      "preview": {
+        "file": "72a34fc9a3559bb177c59782.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "'ധീരമായമെടുക്കൂ, വൈഭവിനെ ഓസ്‌ട്രേലിയക്കെതിരെ കളിപ്പിക്കൂ'; ഇന്ത്യന്‍ ടീമിന് നിര്‍ദേശവുമായി ഗ്രേഗ് ചാപ്പല്‍",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/cricket-sports/pick-vaibhav-sooryavanshi-for-australia-tests-urges-greg-chappell-ahead-of-bgt-articleshow-lpdihyf",
+      "publishedAt": "2027-01-02T10:21:58Z",
+      "preview": {
+        "file": "72d5e2c4d1387a62ef758b6c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "ശമ്പളം വന്നതിന് പിന്നാലെ അക്കൗണ്ട് പൂജ്യം; സംഭവിച്ചതെന്ത്?",
+      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
+      "url": "https://www.asianetnews.com/web-technology/bank-of-maharashtra-salary-issue-articleshow-7geef22",
+      "publishedAt": "2027-01-02T05:42:21Z",
+      "preview": {
+        "file": "d3431f488d2ba110ed150886.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "technology",
       "title": "മൊബൈൽ നെറ്റ്‌വർക്ക് നിലച്ചാൽ ഉപഭോക്താക്കൾക്ക് ഇനി നഷ്ടപരിഹാരം",
@@ -23,50 +67,6 @@
       "publishedAt": "2027-01-01T18:21:46Z",
       "preview": {
         "file": "01b39d93f7a9db1cba4edf0d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "'ആരുടെ പദ്ധതിയിലായിരുന്നു ഞാൻ ഇല്ലാതിരുന്നതെന്ന് തുറന്നു പറയൂ'; ഗൗതം ഗംഭീറിനെതിരെ ഒളിയമ്പുമായി മുഹമ്മദ് ഷമി",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/sports/speak-out-about-whose-plan-i-wasnt-in-mohammed-shami-jabs-at-gautam-gambhir-articleshow-hxsmecc",
-      "publishedAt": "2027-01-01T11:03:47Z",
-      "preview": {
-        "file": "beb89f7c3b8d3e878e3300c7.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "കോടികളുടെ ജോലി വിട്ട് ജനൽ കഴുകാനിറങ്ങിയ എൻജിനീയർ",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/web-technology/amazon-techie-quits-job-articleshow-htvx554",
-      "publishedAt": "2027-01-01T08:51:56Z",
-      "preview": {
-        "file": "3a449e2f6561a8b56d9bbb94.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "വളർത്തു പൂച്ചക്ക് 'ജിജി' എന്ന് പേരിട്ട സംഭവം, ഗൗതം ഗംഭീറിനെ വലിച്ചിഴച്ച ആരാധകർക്ക് മറുപടിയുമായി ശ്രേയസ് അയ്യരുടെ സഹോദരി",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/cricket-sports/shreyas-iyers-sister-clarifies-old-video-slams-trolls-linking-cats-name-to-gautam-gambhir-articleshow-y0m8hrz",
-      "publishedAt": "2027-01-01T07:44:49Z",
-      "preview": {
-        "file": "b70dcb1ccf4f532f85d40bf4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "2026ലെ സഞ്ജുവിനെ മറന്ന ബിസിസിഐ! പക്ഷേ, ചരിത്രവും കാലവും ഓർമപ്പെടുത്തും",
-      "source": "ഏഷ്യാനെറ്റ് ന്യൂസ്",
-      "url": "https://www.asianetnews.com/sports-special/bcci-did-not-include-sanju-samson-in-2026-video-sparks-controversy-explained-articleshow-lurkdz5",
-      "publishedAt": "2027-01-01T06:58:56Z",
-      "preview": {
-        "file": "cd254e2f023fb2f49032ad80.jpg",
         "source": "og"
       }
     },

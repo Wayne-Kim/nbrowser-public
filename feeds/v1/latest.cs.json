@@ -1,9 +1,53 @@
 {
   "version": 1,
   "language": "cs",
-  "updatedAt": "2027-01-01T22:19:31Z",
-  "checkedAt": "2027-01-01T22:19:31Z",
+  "updatedAt": "2027-01-02T11:34:39Z",
+  "checkedAt": "2027-01-02T11:34:39Z",
   "items": [
+    {
+      "topic": "technology",
+      "title": "Podívejte se na Samsung Galaxy S27 Ultra. Fotky maket ukazují hranaté tělo a obří ostrůvek",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/samsung-galaxy-s27-ultra-design-makety/",
+      "publishedAt": "2027-01-02T11:00:00Z",
+      "preview": {
+        "file": "7fe2b20ecf4d9ea91690a08b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Světová jedenáctka zbrojí. Pomoci má grandslamový šampion",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/tenis-svetova-jedenactka-zbroji-pomoci-ma-grandslamovy-sampion-5604798",
+      "publishedAt": "2027-01-02T09:19:47Z",
+      "preview": {
+        "file": "63e8fb859d0f0aa22891df01.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "James má další triple double, Boston dosáhl v NBA čtrnáctou výhru za sebou",
+      "source": "Sport.cz",
+      "url": "https://www.sport.cz/clanek/basketbal-james-ma-dalsi-triple-double-boston-dosahl-v-nba-ctrnactou-vyhru-za-sebou-5604679",
+      "publishedAt": "2027-01-02T07:52:12Z",
+      "preview": {
+        "file": "a3dc1f4523b4d4d302f9924f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Výrobce AI diktafonů Plaud čelil útoku. Hacker se dostal i k nahrávkám",
+      "source": "Svět Androida",
+      "url": "https://www.svetandroida.cz/plaud-utok-unik-nahravek/",
+      "publishedAt": "2027-01-02T07:00:00Z",
+      "preview": {
+        "file": "b3df74c233ea281be7d0d851.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "Fotbalisté Leedsu jsou po výhře nad Evertonem čtvrtí v Premier League",
@@ -12,50 +56,6 @@
       "publishedAt": "2027-01-01T22:02:39Z",
       "preview": {
         "file": "2195753bd945dc0ec229bdbb.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Hvězdou prosince v NHL je jasný lídr produktivity McDavid",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/hokej-nhl-hvezdou-prosince-v-nhl-je-jasny-lidr-produktivity-mcdavid-5604564",
-      "publishedAt": "2027-01-01T19:54:00Z",
-      "preview": {
-        "file": "f60e882673a794cbd5633171.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Sportovní kalendář 2027: Letošní rok nabízí hokejové mistrovství světa v Německu, Euro do 21 let, atletický šampionát a mnoho dalšího",
-      "source": "Sport.cz",
-      "url": "https://www.sport.cz/clanek/ostatni-sportovni-akce-udalosti-2027-kalendar-5604548",
-      "publishedAt": "2027-01-01T19:49:11Z",
-      "preview": {
-        "file": "a25114db9bb332ca2bc58aa9.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Bloger zfalšoval crash test Xiaomi SU7. Dostal za to 20 měsíců vězení",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/xiaomi-su7-falesny-crash-test-bloger-vezeni/",
-      "publishedAt": "2027-01-01T17:00:00Z",
-      "preview": {
-        "file": "5176e468e42592213b785e46.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "GTA 6 na základní PS5 dostalo AI upscaling. Nepřidal ho ale Rockstar, nýbrž modder",
-      "source": "Svět Androida",
-      "url": "https://www.svetandroida.cz/gta-6-ps5-qssr-mod-upscaling/",
-      "publishedAt": "2027-01-01T15:00:00Z",
-      "preview": {
-        "file": "6ee6acf274dd2f73a6d5c928.jpg",
         "source": "og"
       }
     },

@@ -1,72 +1,72 @@
 {
   "version": 1,
   "language": "pl",
-  "updatedAt": "2027-01-01T22:20:33Z",
-  "checkedAt": "2027-01-01T22:20:33Z",
+  "updatedAt": "2027-01-02T11:35:21Z",
+  "checkedAt": "2027-01-02T11:35:21Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Chaos w klubie Ekstraklasy. \"Pod choinką nie zastali wypłaty\"",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/pilka/7,65039,33200913,chaos-w-klubie-ekstraklasy-pod-choinka-nie-zastali-wyplaty.html",
-      "publishedAt": "2027-01-01T21:50:00Z",
-      "preview": {
-        "file": "aad24efb8364f37ddd18fa99.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "O krok od dramatu w Garmisch-Partenkirchen. \"Myślałem, ze umrę\"",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/skoki/7,65074,33200910,o-krok-od-dramatu-w-garmisch-partenkirchen-myslalem-ze-umre.html",
-      "publishedAt": "2027-01-01T21:23:00Z",
-      "preview": {
-        "file": "10ebf9bc68e8355e0d01f341.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Dopiero co grał z PSG. Tragiczna śmierć 24-letniego piłkarza",
-      "source": "Sport.pl",
-      "url": "https://www.sport.pl/pilka/7,64946,33200906,dopiero-co-gral-z-psg-tragiczna-smierc-24-letniego-pilkarza.html",
-      "publishedAt": "2027-01-01T21:04:00Z",
-      "preview": {
-        "file": "8e6b949080199eff3f525cbd.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
-      "title": "Mimo braku pola magnetycznego ten metal robi coś niespodziewanego. Fizyczny paradoks zmieni przyszłość technologii",
-      "source": "CHIP",
-      "url": "https://www.chip.pl/2027/01/metal-magnetyzm-falowy-wlasciwosci",
-      "publishedAt": "2027-01-01T19:56:00Z",
-      "preview": {
-        "file": "34a28982f48eee763ddd80f4.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Koniec z nudnymi zegarkami żeglarskimi. Citizen stawia na szampański błysk i Eco-Drive",
-      "source": "CHIP",
-      "url": "https://www.chip.pl/2027/01/koniec-z-nudnymi-zegarkami-zeglarskimi-citizen-stawia-na-szampanski-blysk-i-eco-drive",
-      "publishedAt": "2027-01-01T17:00:00Z",
-      "preview": {
-        "file": "dcc8fb4e3a5eee6f3a6a6d58.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "Wystarczy wejść na zhakowaną stronę. Hakerzy na żywo budują atak na iPhone’y z iOS 27, który kradnie zalogowane sesje",
+      "title": "Matka Wszystkich Bomb spadła na Iran. Eksplozja wygląda jak wybuch bomby atomowej",
       "source": "Spider’s Web",
-      "url": "https://spidersweb.pl/2027/01/d0wnp0ur-iphone-luka-bezpieczenstwa.html",
-      "publishedAt": "2027-01-01T15:50:00Z",
+      "url": "https://spidersweb.pl/2027/01/gbu-43-b-moab-matka-wszystkich-bomb-iran.html",
+      "publishedAt": "2027-01-02T11:20:00Z",
       "preview": {
-        "file": "b59764a92f24cdc65c84e96d.jpg",
+        "file": "3708b2cbca0a69cfd08069f4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Burza po skoku Tomasiaka. Polak przemówił. \"Też byłem zaskoczony\"",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/skoki/7,65074,33201109,burza-po-skoku-tomasiaka-polak-przemowil-tez-bylem-zaskoczony.html",
+      "publishedAt": "2027-01-02T11:15:00Z",
+      "preview": {
+        "file": "a4b4a9639a80dadd3c42668b.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Beton ma ponad 130 lat, a wciąż samodzielnie usuwa pęknięcia. Naukowcy odkryli jego niezwykłą właściwość",
+      "source": "CHIP",
+      "url": "https://www.chip.pl/2027/01/beton-naprawia-uszkodzenia-po-132-latach",
+      "publishedAt": "2027-01-02T11:00:00Z",
+      "preview": {
+        "file": "278bc61cc068e3f65d354e15.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Tak Gauff rozpoczęła sezon. Po 66 minutach było już po meczu",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/tenis/7,64987,33201097,tak-gauff-rozpoczela-sezon-po-66-minutach-bylo-juz-po-meczu.html",
+      "publishedAt": "2027-01-02T10:46:00Z",
+      "preview": {
+        "file": "5bc4788369a7e13155068832.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Po porażce ze Świątek zapadła się pod ziemię. Wraca z byłym trenerem Djokovicia",
+      "source": "Sport.pl",
+      "url": "https://www.sport.pl/tenis/7,64987,33198157,po-porazce-ze-swiatek-zapadla-sie-pod-ziemie-wraca-z-bylym.html",
+      "publishedAt": "2027-01-02T10:25:00Z",
+      "preview": {
+        "file": "e4f4536e9cd6c3d5228fdf58.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "Zeszpecili wybrzeże Bałtyku, teraz pora na Tatry. \"Najwyżej położony hotel tej klasy w Polsce\"",
+      "source": "Spider’s Web",
+      "url": "https://spidersweb.pl/2027/01/hotel-salamandra-widok-tatry.html",
+      "publishedAt": "2027-01-02T08:17:00Z",
+      "preview": {
+        "file": "924104a23a3fab8e4b71a5cb.jpg",
         "source": "og"
       }
     },

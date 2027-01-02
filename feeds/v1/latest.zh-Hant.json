@@ -1,61 +1,83 @@
 {
   "version": 1,
   "language": "zh-Hant",
-  "updatedAt": "2027-01-01T22:18:29Z",
-  "checkedAt": "2027-01-01T22:18:29Z",
+  "updatedAt": "2027-01-02T11:33:33Z",
+  "checkedAt": "2027-01-02T11:33:33Z",
   "items": [
     {
       "topic": "games",
-      "title": "動畫第三季《無職轉生》第二季度7月登場",
+      "title": "鬼在身後還在找鑰匙開門！免費網頁恐怖遊戲《玄關的鑰匙打不開》恐怖片老梗考驗危機反應力",
       "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84337/mushoku-tensei-season-3-part-2-to-air-in-july",
-      "publishedAt": "2027-01-01T16:20:41Z",
+      "url": "https://www.4gamers.com.tw/news/detail/84339/the-door-wont-open-horror-game",
+      "publishedAt": "2027-01-02T08:51:02Z",
       "preview": {
-        "file": "ad11dd8a4b98fdab58f3eb67.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "解讀月球 1 億年宇宙檔案，最新模型精準預測超新星「鐵-60」分布",
-      "source": "科技新報",
-      "url": "https://technews.tw/2027/01/02/lunar-soil-preserves-supernova-records-80-million-years/",
-      "publishedAt": "2027-01-01T16:00:59Z",
-      "preview": {
-        "file": "ebed0db23b7ab68ab6f3ce76.jpg",
+        "file": "e743371bea5bb1b91d5a7ad5.jpg",
         "source": "og"
       }
     },
     {
       "topic": "games",
-      "title": "羊羊得意！角卷綿芽啟動2027「超DODODO級羊祭」 hololive全員參演主題曲MV",
+      "title": "Asmongold開10萬美元獎金挑戰開發者 28天做出比《星鳴特攻》更好的遊戲",
       "source": "4Gamers",
-      "url": "https://www.4gamers.com.tw/news/detail/84336/tsunomaki-watame-2027-super-dododo-sheep-festival-horie-shota-hololive-theme-song",
-      "publishedAt": "2027-01-01T13:21:39Z",
+      "url": "https://www.4gamers.com.tw/news/detail/84338/asmongold-100k-dollars-ai-game-jam-better-than-concord",
+      "publishedAt": "2027-01-02T08:33:42Z",
       "preview": {
-        "file": "2fb300a43e3149ac61bbe31c.jpg",
+        "file": "0a9ac5fb8188095be15fa3c1.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "血液檢查可揪出 75% 阿茲海默症誤判，台灣參與跨國研究",
+      "title": "「日行萬步」只是 60 年前廣告詞，哈佛研究揭穿戴裝置數字迷思：其實走 7,500 步就夠了",
       "source": "科技新報",
-      "url": "https://technews.tw/2027/01/01/a-simple-blood-test-catches-3-out-of-4-alzheimers-diagnostic-errors/",
-      "publishedAt": "2027-01-01T08:30:56Z",
+      "url": "https://technews.tw/2027/01/02/10000-steps-marketing-slogan-dont-replace-body-awareness/",
+      "publishedAt": "2027-01-02T08:30:11Z",
       "preview": {
-        "file": "7366b8b7a5384c307cf1645e.jpg",
+        "file": "ef91009ba93a43c356e274e0.jpg",
         "source": "og"
       }
     },
     {
       "topic": "technology",
-      "title": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
+      "title": "歐洲太空總署通過斥資 2.6 億歐元發展獨立上太空能力",
       "source": "科技新報",
-      "url": "https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/",
-      "publishedAt": "2027-01-01T07:45:45Z",
+      "url": "https://technews.tw/2027/01/02/esa-approves-260-million-to-develop-europe-independent-spaceflight-capabilities/",
+      "publishedAt": "2027-01-02T08:00:16Z",
       "preview": {
-        "file": "e97aa199a274c7b11b65913f.jpg",
+        "file": "db1a67d41379a3aac2833d2e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "花 2,000 美元用 Kling 搶拍〈鬼滅之刃〉結局，AI 侵權成日本動漫界惡夢",
+      "source": "科技新報",
+      "url": "https://technews.tw/2027/01/02/fan-spends-2000-on-kling-to-animate-demon-slayer-finale-ahead-of-official-release-as-ai-copyright-infringement-becomes-a-nightmare-for-japans-anime-industry/",
+      "publishedAt": "2027-01-02T07:45:10Z",
+      "preview": {
+        "file": "a3902bf1cd2119c616e2a6fc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "全球抹茶供不應求！食品大廠探索抹茶粉減量技術 如何兼顧茶香、色澤與口感？",
+      "source": "食力",
+      "url": "https://www.foodnext.net/science/machining/paper/6611222663",
+      "publishedAt": "2027-01-02T00:00:00Z",
+      "preview": {
+        "file": "bbef605e0ecb6ab52c794d8f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "food",
+      "title": "全聯烘焙滲透率僅次蔬菜！一日商品如何撐起一站式超市新價值？",
+      "source": "食力",
+      "url": "https://www.foodnext.net/news/industry/paper/6611115965",
+      "publishedAt": "2027-01-02T00:00:00Z",
+      "preview": {
+        "file": "10d198476f0be1e37d633f33.jpg",
         "source": "og"
       }
     },
@@ -67,28 +89,6 @@
       "publishedAt": "2027-01-01T00:00:00Z",
       "preview": {
         "file": "33d6aca773a38902a17fd2db.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "【食驗室點評】北斗鎮農會「香菇油蔥香菜乾拌麵」整包香菜加下去還是吃不出香菜味！在地食材反被油蔥醬搶走風頭",
-      "source": "食力",
-      "url": "https://www.foodnext.net/news/newssafe/paper/6111220518",
-      "publishedAt": "2026-12-31T00:00:00Z",
-      "preview": {
-        "file": "612e5da97348fa0144ea0d8c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "food",
-      "title": "餐飲品牌遇到奧客就該提告嗎？採取法律行動前必須評估的3大品牌風險",
-      "source": "食力",
-      "url": "https://www.foodnext.net/column/columnist/paper/6591222875",
-      "publishedAt": "2026-12-31T00:00:00Z",
-      "preview": {
-        "file": "b5cff3411ba00c141df07a86.jpg",
         "source": "og"
       }
     },

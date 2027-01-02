@@ -1,28 +1,138 @@
 {
   "version": 1,
   "language": "vi",
-  "updatedAt": "2027-01-01T22:19:09Z",
-  "checkedAt": "2027-01-01T22:19:09Z",
+  "updatedAt": "2027-01-02T11:34:11Z",
+  "checkedAt": "2027-01-02T11:34:11Z",
   "items": [
     {
-      "topic": "sports",
-      "title": "Lịch trực tiếp vòng 16 đội Cúp Quốc gia: Chờ Xuân Son ra mắt CLB Công An Nhân Dân",
+      "topic": "culture",
+      "title": "Kép cải lương Trọng Nhân lại tiếp tục hát Lương Sơn Bá trong Gánh hát về khuya",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/lich-truc-tiep-vong-16-doi-cup-quoc-gia-cho-xuan-son-ra-mat-clb-cong-an-nhan-dan-100261231225643113.htm",
-      "publishedAt": "2027-01-01T21:46:00Z",
+      "url": "https://tuoitre.vn/kep-cai-luong-trong-nhan-lai-tiep-tuc-hat-luong-son-ba-trong-ganh-hat-ve-khuya-100270102165517896.htm",
+      "publishedAt": "2027-01-02T10:12:00Z",
       "preview": {
-        "file": "6a09d32e7a6b161311797191.jpg",
+        "file": "4dd8b7c0586da7ca16536aa4.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "Họa sĩ Nguyễn Văn Thiệu và những thanh nhã còn lại",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/hoa-si-nguyen-van-thieu-va-nhung-thanh-nha-con-lai-100270102101409536.htm",
+      "publishedAt": "2027-01-02T10:02:00Z",
+      "preview": {
+        "file": "1e61f9c53d7cd37b000df92a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Hiến kế phát triển TP.HCM: Bốn đột phá để công nghiệp văn hóa thắp sáng kinh tế đêm",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/hien-ke-phat-trien-tphcm-bon-dot-pha-de-cong-nghiep-van-hoa-thap-sang-kinh-te-dem-10027010216044508.htm",
+      "publishedAt": "2027-01-02T09:17:00Z",
+      "preview": {
+        "file": "a599e57d06c898f564ff6fc8.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Nha Trang trở lạnh, du khách 'đổi gió' tìm về hoài niệm dân gian",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/nha-trang-tro-lanh-du-khach-doi-gio-tim-ve-hoai-niem-dan-gian-10027010215040275.htm",
+      "publishedAt": "2027-01-02T08:54:00Z",
+      "preview": {
+        "file": "038ea11d39f1b7ab6bbf638f.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "travel",
+      "title": "Du khách về thăm quê Bác những ngày đầu năm mới",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/du-khach-ve-tham-que-bac-nhung-ngay-dau-nam-moi-100270102121414165.htm",
+      "publishedAt": "2027-01-02T07:46:00Z",
+      "preview": {
+        "file": "dfcadb5c33f58241507e63c6.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "Lịch trực tiếp bóng đá châu Âu ngày 2-1: Man United đấu Brighton, Arsenal và Barca ra sân",
+      "title": "Sôi động gần 1.000 vận động viên đua ván SUP, thuyền mô hình, ghe ngo mini tại Cần Thơ",
       "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/lich-truc-tiep-bong-da-chau-au-ngay-2-1-man-united-dau-brighton-arsenal-va-barca-ra-san-100270101212153734.htm",
-      "publishedAt": "2027-01-01T21:44:00Z",
+      "url": "https://tuoitre.vn/soi-dong-gan-1000-van-dong-vien-dua-van-sup-thuyen-mo-hinh-ghe-ngo-mini-tai-can-tho-100270102103842055.htm",
+      "publishedAt": "2027-01-02T07:40:00Z",
       "preview": {
-        "file": "e5bd54c40eb8de15bea3cb5c.jpg",
+        "file": "a934d9c4a7fddd9aec9af850.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "culture",
+      "title": "NSND Lệ Thủy hát bài Cô gái bán sầu riêng cho người già ở trung tâm dưỡng lão",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/nsnd-le-thuy-hat-bai-co-gai-ban-sau-rieng-cho-nguoi-gia-o-trung-tam-duong-lao-100270102135105707.htm",
+      "publishedAt": "2027-01-02T07:36:00Z",
+      "preview": {
+        "file": "c8698401b3ecd68b9bf13a3c.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Bất ngờ hơn 5.500 em nhỏ đăng ký tuyển sinh tại CLB Công An TP.HCM",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/bat-ngo-hon-5500-em-nho-dang-ky-tuyen-sinh-tai-clb-cong-an-tphcm-100270102123511641.htm",
+      "publishedAt": "2027-01-02T07:17:00Z",
+      "preview": {
+        "file": "6e16cc8918bb8cc0a461156e.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Pháo hoa lạnh giao thừa gây sốt mạng: nóng tới 800°C, sao vẫn gọi là 'lạnh'?",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/phao-hoa-lanh-giao-thua-gay-sot-mang-nong-toi-800c-sao-van-goi-la-lanh-100270102015557944.htm",
+      "publishedAt": "2027-01-02T07:03:00Z",
+      "preview": {
+        "file": "4993d176a44d20a6cd4f5276.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "sports",
+      "title": "Vợ sao Ngoại hạng Anh bị đe dọa sau khi chồng rời Everton",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/vo-sao-ngoai-hang-anh-bi-de-doa-sau-khi-chong-roi-everton-100270102112340818.htm",
+      "publishedAt": "2027-01-02T06:45:00Z",
+      "preview": {
+        "file": "157801c536faae863be6bcea.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Ấn Độ trải qua năm nóng nhất lịch sử, 74% diện tích bang giàu nhất bị hạn hán",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/an-do-trai-qua-nam-nong-nhat-lich-su-74-dien-tich-bang-giau-nhat-bi-han-han-100270102000727695.htm",
+      "publishedAt": "2027-01-01T22:41:00Z",
+      "preview": {
+        "file": "0e3d828c4765fa8e4415f86a.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "science",
+      "title": "Trái đất gần Mặt trời nhất năm vào sáng 3-1, vì sao vẫn là mùa đông?",
+      "source": "Tuổi Trẻ",
+      "url": "https://tuoitre.vn/trai-dat-gan-mat-troi-nhat-nam-vao-sang-3-1-vi-sao-van-la-mua-dong-100270101221830743.htm",
+      "publishedAt": "2027-01-01T21:42:00Z",
+      "preview": {
+        "file": "a868e1e822ea4ac7a4a22cd2.jpg",
         "source": "og"
       }
     },
@@ -38,17 +148,6 @@
       }
     },
     {
-      "topic": "travel",
-      "title": "Cần Thơ: Đông đảo người dân xem trình diễn ánh sáng 3D mapping, nhiều điểm vui chơi từ 2 đến 4-1",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/can-tho-dong-dao-nguoi-dan-xem-trinh-dien-anh-sang-3d-mapping-nhieu-diem-vui-choi-tu-2-den-4-1-100270101212152617.htm",
-      "publishedAt": "2027-01-01T14:54:00Z",
-      "preview": {
-        "file": "a389467f11d849ac656fbfda.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Đã đến lúc doanh nghiệp công nghệ Việt bứt phá ra toàn cầu",
       "source": "Tuổi Trẻ",
@@ -60,28 +159,6 @@
       }
     },
     {
-      "topic": "travel",
-      "title": "Khách quốc tế mê biển xanh, cát trắng, nắng vàng và khám phá văn hóa trên đảo Phú Quốc",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/khach-quoc-te-me-bien-xanh-cat-trang-nang-vang-va-kham-pha-van-hoa-tren-dao-phu-quoc-100270101192554361.htm",
-      "publishedAt": "2027-01-01T13:22:00Z",
-      "preview": {
-        "file": "a74e127275427fb6e53e16b5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "travel",
-      "title": "Rộn ràng festival bên sông Nhật Lệ trong ngày đầu năm mới 2027",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/ron-rang-festival-ben-song-nhat-le-trong-ngay-dau-nam-moi-2027-100270101190011228.htm",
-      "publishedAt": "2027-01-01T13:10:00Z",
-      "preview": {
-        "file": "3452249a79e1f71ad02dd732.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "Bộ KH-CN mời chuyên gia AI Việt Nam toàn cầu đăng ký giảng dạy, hướng dẫn nghiên cứu sinh",
       "source": "Tuổi Trẻ",
@@ -89,83 +166,6 @@
       "publishedAt": "2027-01-01T11:04:00Z",
       "preview": {
         "file": "a72fd95a701de4a97d6f294c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "8 điểm sáng mang lại hy vọng cho Trái đất năm 2027",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/8-diem-sang-mang-lai-hy-vong-cho-trai-dat-nam-2027-100270101154821007.htm",
-      "publishedAt": "2027-01-01T10:00:00Z",
-      "preview": {
-        "file": "0cf67549dc58acb29050e405.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "Ghé Chợ Lớn, ăn bột chiên mềm kiểu Tiều thơm hành lá",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/ghe-cho-lon-an-bot-chien-mem-kieu-tieu-thom-hanh-la-100270101140643806.htm",
-      "publishedAt": "2027-01-01T09:22:00Z",
-      "preview": {
-        "file": "61b533aef4c844ed244dbc5d.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "Cầu thủ nhập tịch trái phép của Malaysia trải lòng ngày đầu năm",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/cau-thu-nhap-tich-trai-phep-cua-malaysia-trai-long-ngay-dau-nam-100270101152231596.htm",
-      "publishedAt": "2027-01-01T08:36:00Z",
-      "preview": {
-        "file": "67d7818c910c978470cc46f1.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "10 việc không nên làm trong ngày đầu năm mới",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/10-viec-khong-nen-lam-trong-ngay-dau-nam-moi-100270101104243535.htm",
-      "publishedAt": "2027-01-01T04:12:00Z",
-      "preview": {
-        "file": "be4d8a0ad326a6a12b22b998.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Năm 2027: Con số 'ngàn năm có một' trong toán học",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/nam-2027-con-so-ngan-nam-co-mot-trong-toan-hoc-100261231160314897.htm",
-      "publishedAt": "2027-01-01T02:06:00Z",
-      "preview": {
-        "file": "074f47f6305553344a6b53ad.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "science",
-      "title": "Phát hiện hai loài thu hải đường mới trên vách đá Phong Nha - Kẻ Bàng",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/phat-hien-hai-loai-thu-hai-duong-moi-tren-vach-da-phong-nha-ke-bang-100261231160033169.htm",
-      "publishedAt": "2027-01-01T01:28:00Z",
-      "preview": {
-        "file": "f9665338e1c775ab3e4840e5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "culture",
-      "title": "10 dấu ấn nổi bật của TP.HCM năm 2026",
-      "source": "Tuổi Trẻ",
-      "url": "https://tuoitre.vn/10-dau-an-noi-bat-cua-tphcm-nam-2026-100261224212026283.htm",
-      "publishedAt": "2026-12-31T23:30:00Z",
-      "preview": {
-        "file": "4eb20a3e1873a2d41fab3a05.jpg",
         "source": "og"
       }
     },

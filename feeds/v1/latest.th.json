@@ -1,39 +1,83 @@
 {
   "version": 1,
   "language": "th",
-  "updatedAt": "2027-01-01T22:19:07Z",
-  "checkedAt": "2027-01-01T22:19:07Z",
+  "updatedAt": "2027-01-02T11:34:07Z",
+  "checkedAt": "2027-01-02T11:34:07Z",
   "items": [
     {
       "topic": "sports",
-      "title": "เอ็มบีเค ร่วมต้อนรับ 5 โปรกอล์ฟหญิงชื่อดัง ในศึก SCG Exclusive Golf Tournament 2026",
+      "title": "ไทยลีก 1 ครองเบอร์ 1 อาเซียน! รั้งอันดับ 125 ของโลก จากการจัดอันดับ Opta",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/news_6033301",
-      "publishedAt": "2027-01-01T21:04:48Z",
+      "url": "https://www.matichon.co.th/sport/footballlocal/news_6034416",
+      "publishedAt": "2027-01-02T11:08:28Z",
       "preview": {
-        "file": "04176fff8b2167184395d023.jpg",
+        "file": "496f9496f9d06cf326f65c91.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "ผู้รับบท Boobie Ike เคยเข้าใจผิดว่าโดนชวนไปรับบทในเกมมือถือ ก่อนมารู้ทีหลังว่าเป็น GTA 6",
+      "source": "GamingDose",
+      "url": "https://www.gamingdose.com/news/%e0%b8%9c%e0%b8%b9%e0%b9%89%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b8%9a%e0%b8%97-boobie-ike-%e0%b9%80%e0%b8%84%e0%b8%a2%e0%b9%80%e0%b8%82%e0%b9%89%e0%b8%b2%e0%b9%83%e0%b8%88%e0%b8%9c%e0%b8%b4%e0%b8%94/",
+      "publishedAt": "2027-01-02T10:54:30Z",
+      "preview": {
+        "file": "54f0209205ca4f7ca6c4b324.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "LHAT ซิวแชมป์ FC Pro All-Star 2026 เปิดศึกตำนาน สตีวี่จี ดวลอาซาร์ ที่เวียดนาม",
+      "title": "ฮอนด้า เรซซิ่ง ไทยแลนด์ เดินหน้าสร้างผลงานสุดยิ่งใหญ่ สานต่อแนวคิดสร้างนักบิดไทยบนเวทีโลก",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/news_6033278",
-      "publishedAt": "2027-01-01T19:02:51Z",
+      "url": "https://www.matichon.co.th/sport/sportscoop/news_6034278",
+      "publishedAt": "2027-01-02T09:06:57Z",
       "preview": {
-        "file": "c6613dd3d6f8b6715d31788a.jpg",
+        "file": "9852a384a39370323fa829dc.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "AI ยังไม่ทำคนตกงานครั้งใหญ่ในปี 2027 แต่ ‘เด็กจบใหม่’ เสี่ยงหางานยากขึ้น เมื่อบริษัทชะลอรับพนักงานระดับเริ่มต้น",
+      "source": "THE STANDARD",
+      "url": "https://thestandard.co/ai-job-market-impact-entry-level/",
+      "publishedAt": "2027-01-02T07:20:37Z",
+      "preview": {
+        "file": "fa092fce3b39abc73edd2a58.jpg",
         "source": "og"
       }
     },
     {
       "topic": "sports",
-      "title": "สยบลือย้ายลีกเกาหลี! สต็อกมันน์ ยันอยู่ต่อฮารุดอท ชลบุรี ล่าแชมป์ไทยแลนด์ลีก 2027",
+      "title": "มาเรสก้าชี้รับช่วงต่อจากเป๊ปไม่ง่าย เทียบตอนเฟอร์กี้-เวนเกอร์ลาผี-ปืน",
       "source": "มติชน",
-      "url": "https://www.matichon.co.th/sport/thai-sport/news_6033224",
-      "publishedAt": "2027-01-01T17:02:32Z",
+      "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6034257",
+      "publishedAt": "2027-01-02T07:05:43Z",
       "preview": {
-        "file": "203c4f685ac66d2f7d27ea77.jpg",
+        "file": "4463e74ac6d371dbb26b3820.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "technology",
+      "title": "สรุปเทรนด์ AI 2027 จาก AWS และสถาบัน BDI องค์กรต้องปรับตัวอย่างไร ในโลกที่ AI ฝังตัวอยู่ในทุกบทบาท",
+      "source": "THE STANDARD",
+      "url": "https://thestandard.co/aws-bdi-ai-trends-2027/",
+      "publishedAt": "2027-01-02T06:38:53Z",
+      "preview": {
+        "file": "c980f151fc72ecfd55930154.jpg",
+        "source": "og"
+      }
+    },
+    {
+      "topic": "games",
+      "title": "ANANTA เตรียมโชว์ของเต็มที่ เผยระบบ Combat การใช้ชีวิตในเมือง และโหมด Multiplayer ใน Release Showcase 9 มกราคมนี้",
+      "source": "GamingDose",
+      "url": "https://www.gamingdose.com/news/ananta-%e0%b9%80%e0%b8%95%e0%b8%a3%e0%b8%b5%e0%b8%a2%e0%b8%a1%e0%b9%82%e0%b8%8a%e0%b8%a7%e0%b9%8c%e0%b8%82%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%95%e0%b9%87%e0%b8%a1%e0%b8%97%e0%b8%b5%e0%b9%88-%e0%b9%80/",
+      "publishedAt": "2027-01-02T04:54:57Z",
+      "preview": {
+        "file": "ce0f7c361486bbbb121b41c0.jpg",
         "source": "og"
       }
     },
@@ -49,28 +93,6 @@
       }
     },
     {
-      "topic": "games",
-      "title": "เบบี้โจลี่สตาร์ ออกละคร Roblox เรื่องใหม่ “อเวนเจอร์ ดูมดา” เรียกเสียงฮาระดับโลกาวินาศ รับชมได้แล้วตอนนี้",
-      "source": "GamingDose",
-      "url": "https://www.gamingdose.com/news/%e0%b9%80%e0%b8%9a%e0%b8%9a%e0%b8%b5%e0%b9%89%e0%b9%82%e0%b8%88%e0%b8%a5%e0%b8%b5%e0%b9%88%e0%b8%aa%e0%b8%95%e0%b8%b2%e0%b8%a3%e0%b9%8c-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%a5%e0%b8%b0%e0%b8%84%e0%b8%a3/",
-      "publishedAt": "2026-12-31T06:51:34Z",
-      "preview": {
-        "file": "36881ba75ce5c8ad6ff2fcf5.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "games",
-      "title": "รัสเซียระบุให้ทีมสร้าง Metro เป็น “องค์กรไม่พึงประสงค์” ใครที่ร่วมงานด้วย อาจถูกจำคุกสูงสุด 6 ปี",
-      "source": "GamingDose",
-      "url": "https://www.gamingdose.com/news/%e0%b8%a3%e0%b8%b1%e0%b8%aa%e0%b9%80%e0%b8%8b%e0%b8%b5%e0%b8%a2%e0%b8%a3%e0%b8%b0%e0%b8%9a%e0%b8%b8%e0%b9%83%e0%b8%ab%e0%b9%89%e0%b8%97%e0%b8%b5%e0%b8%a1%e0%b8%aa%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%87-m/",
-      "publishedAt": "2026-12-30T18:54:53Z",
-      "preview": {
-        "file": "1d93d4d6e162eb6247b6ac87.jpg",
-        "source": "og"
-      }
-    },
-    {
       "topic": "technology",
       "title": "เปิดโผ 10 ความเสี่ยงโลกปี 2027 “AI คลั่ง” แซงหน้าสงครามการเมือง ขึ้นแท่นภัยคุกคามเบอร์หนึ่ง",
       "source": "THE STANDARD",
@@ -78,28 +100,6 @@
       "publishedAt": "2026-12-29T02:36:00Z",
       "preview": {
         "file": "8c6bba4ea93393daaec653a3.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "สหรัฐฯ ฟ้อง Roblox ชี้ทำผู้ปกครองเข้าใจผิด หลังระบบปิดแชทไม่เสถียร เปิดช่องผู้ใหญ่ล่อลวงเด็ก",
-      "source": "THE STANDARD",
-      "url": "https://thestandard.co/ftc-sues-roblox-child-safety/",
-      "publishedAt": "2026-12-26T06:39:50Z",
-      "preview": {
-        "file": "4497f609c99420f0c01a974c.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "technology",
-      "title": "ศาลเนเธอร์แลนด์สั่ง Meta หยุดขายแว่นตา AI ชี้เอื้อให้แอบถ่ายบุคคลอื่น หลังพบผู้หญิงหลายร้อยคนตกเป็นเหยื่อ",
-      "source": "THE STANDARD",
-      "url": "https://thestandard.co/dutch-court-bans-meta-smart-glasses/",
-      "publishedAt": "2026-12-26T04:55:00Z",
-      "preview": {
-        "file": "456d05d652c533f4d623d460.jpg",
         "source": "og"
       }
     },

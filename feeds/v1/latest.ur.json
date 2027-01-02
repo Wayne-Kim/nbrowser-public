@@ -1,9 +1,20 @@
 {
   "version": 1,
   "language": "ur",
-  "updatedAt": "2027-01-01T22:21:16Z",
-  "checkedAt": "2027-01-01T22:21:16Z",
+  "updatedAt": "2027-01-02T11:36:11Z",
+  "checkedAt": "2027-01-02T11:36:11Z",
   "items": [
+    {
+      "topic": "sports",
+      "title": "ٹی ٹوئنٹی کے کپتان صاحبزادہ فرحان کے ہاں بیٹی کی پیدائش",
+      "source": "ہم نیوز",
+      "url": "https://www.humnews.pk/news/1001349/",
+      "publishedAt": "2027-01-02T10:37:38Z",
+      "preview": {
+        "file": "1c578797624009e6a046a4ef.jpg",
+        "source": "og"
+      }
+    },
     {
       "topic": "sports",
       "title": "صائم ایوب کی 264 رنز کی اننگ، پاکستان کے سب سے زیادہ انفرادی سکور بنانیوالے بیٹر بن گئے",
@@ -23,17 +34,6 @@
       "publishedAt": "2027-01-01T14:22:40Z",
       "preview": {
         "file": "cdce7c832020bcbe84345a15.jpg",
-        "source": "og"
-      }
-    },
-    {
-      "topic": "sports",
-      "title": "تاریخی کامیابیاں، مایوس کن نتائج، بدلتے عزائم: 2026 پاکستان میں کھیلوں کے لیے کیسا رہا؟",
-      "source": "ہم نیوز",
-      "url": "https://www.humnews.pk/news/1001279/",
-      "publishedAt": "2026-12-31T19:14:38Z",
-      "preview": {
-        "file": "d07f734c820b6b9e42efcfc4.jpg",
         "source": "og"
       }
     },
